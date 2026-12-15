@@ -1,13 +1,13 @@
 const path=process.argv[2]||require('path').join(__dirname,'..');
 global.window=global; global.SZ=require(path+'/engine.js');
-for (const f of ['c01-03','c04-08','c09-14','reviews','cs-u1','cs-u23','cs-reviews','board','ar']) require(path+'/content/'+f+'.js');
+for (const f of ['c01-03','c04-08','c09-14','reviews','chem-1','chem-2','chem-3','cs-u1','cs-u23','cs-reviews','board','ar']) require(path+'/content/'+f+'.js');
 const Q=global.SZQ, R=global.SZR; let bad=0; const ids=new Set(); const per={};
 for (const q of Q){
   if(ids.has(q.id)){console.log('dup',q.id);bad++} ids.add(q.id); per[q.ch]=(per[q.ch]||0)+1;
   const cs=q.ch>100;
   if(cs&&!R[q.ch+':'+q.leaf]){console.log(q.id,'no review');bad++;}
   if(!q.topic||!q.leaf||!q.skill||!(q.diff>=1&&q.diff<=5)){console.log(q.id,'meta');bad++;}
-  for(let s=1;s<=(cs?60:300);s++){ const v=q.gen(SZ.rng(s*7919+q.id.length));
+  for(let s=1;s<=(q.ch>100&&q.ch<200?60:300);s++){ const v=q.gen(SZ.rng(s*7919+q.id.length));
     const err=m=>{console.log(q.id,s,m);bad++;};
     if(!v||!v.text||(cs&&(!v.sol||!v.hints))) {err('text'); continue;}
     if(q.type==='order'){ if(!v.steps||v.steps.length<3||new Set(v.steps).size!==v.steps.length) err('steps'); continue;}

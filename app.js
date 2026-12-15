@@ -18,6 +18,16 @@
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
+    chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', sheets: false, core: 2,
+      chapters: ['Solutions', 'Electrochemistry', 'Chemical Kinetics', 'The d- and f-Block Elements', 'Coordination Compounds', 'Haloalkanes and Haloarenes', 'Alcohols, Phenols and Ethers', 'Aldehydes, Ketones and Carboxylic Acids', 'Amines', 'Biomolecules'],
+      /* Unit marks, CBSE 2026-27 (70 marks) */
+      marks: [7, 9, 7, 7, 7, 6, 6, 8, 6, 7],
+      pages: () => [],
+      areas: [['Physical chemistry', [201, 202, 203]], ['Inorganic chemistry', [204, 205]], ['Halides, alcohols and ethers', [206, 207]], ['Carbonyls and amines', [208, 209]], ['Biomolecules', [210]]],
+      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units', 'selection']], ['Reactions', ['reaction']], ['Reasoning', ['application']], ['Assertion and reason', ['assertion']]],
+      pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
+      arena: { title: 'Numerical Arena', text: 'Numericals only: pick the formula, solve, choose the unit.', kind: 'num' },
+      fresh: 'each with several variants' },
     cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: true, notes: true, core: 2,
       /* 22 cheat sheet pages cover 14 topics; some pages serve two chapters */
       sheetMap: { 101: [1, 2, 3, 4], 102: [5, 6], 103: [7], 104: [8, 9], 105: [10], 106: [11], 107: [12], 108: [13, 14, 15, 16], 109: [17], 110: [18, 19], 111: [19, 20], 112: [20, 21], 113: [22] },
@@ -33,7 +43,7 @@
   };
   const CHAPTERS = {}, MARKS = {};
   for (const s of Object.values(SUBJECTS)) s.chapters.forEach((n, i) => { CHAPTERS[s.base + i + 1] = n; MARKS[s.base + i + 1] = s.marks[i]; });
-  const subOf = ch => ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
+  const subOf = ch => ch > 200 ? SUBJECTS.chem : ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
   const chNo = ch => ch - subOf(ch).base;
   const maxMark = Math.max(...Object.values(MARKS));
   const BYID = Object.fromEntries(SZQ.map(q => [q.id, q]));
@@ -129,7 +139,7 @@
   const REL_ORDER = { H: 0, M: 1, L: 2 };
   function focusCard(ch) {
     const f = BOARD.focus[ch]; if (!f) return '';
-    const high = [...new Map(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => [q.topic, q])).keys()];
+    const high = [...new Map(SZQ.filter(q => q.ch === ch && !q.ar && relOf(q) === 'H').map(q => [q.topic, q])).keys()];
     return `<div class="card focus"><h2>Exam focus</h2>
       <p><b>Marks.</b> ${esc(f.marks)}</p>
       <p><b>How it is asked.</b> ${esc(f.asked)}</p>
@@ -159,7 +169,7 @@
   const KIND = {};
   const kindOf = q => KIND[q.id] || (KIND[q.id] = q.type === 'order' ? 'order' : (v => v.opts ? 'mcq' : v.out !== undefined ? 'text' : 'num')(q.gen(SZ.rng(7))));
   /* One mark questions in the board paper are MCQs, assertion and reason, and for Computer Science short outputs */
-  const oneMark = q => kindOf(q) === 'mcq' || (q.ch > 100 && kindOf(q) === 'text' && q.diff <= 2);
+  const oneMark = q => kindOf(q) === 'mcq' || (subOf(q.ch).id === 'cs' && kindOf(q) === 'text' && q.diff <= 2);
   const SEC_FIT = { B: q => q.diff <= 2 ? 1 : 0.25, C: q => q.diff === 3 ? 1 : 0.3, D: q => (q.diff >= 3 ? 1 : 0.2) * (q.leaf === 'case' || kindOf(q) === 'order' ? 2 : 1), E: q => q.diff >= 4 ? 2 : q.diff === 3 ? 1 : 0.1 };
   /* Weighted draw without repeats: board relevance, chapter marks share, and a penalty for repeating a topic */
   function draw(pool, n, extra, used) {
@@ -731,7 +741,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
   const pbar = (label, n, total, col) => `<div class="pbar"><div class="pbar-top"><span>${label}</span><span><b>${n}</b> of ${total}</span></div><div class="pbar-track"><i style="width:${total ? Math.round(100 * n / total) : 0}%;background:${col}"></i></div></div>`;
   function trackerCards() {
-    return `<div class="grid two">${[SUBJECTS.phy, SUBJECTS.cs].map(sub => { const st = subjectStats(sub); const d = st.days;
+    return `<div class="grid three">${[SUBJECTS.phy, SUBJECTS.chem, SUBJECTS.cs].map(sub => { const st = subjectStats(sub); const d = st.days;
       /* The ring fills as the exam approaches, over a 120 day run-in */
       const col = d == null ? '#3a546e' : d <= 14 ? '#ff6b6b' : d <= 45 ? '#f2c14e' : '#4fd1e8';
       return `<div class="card tracker"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
@@ -823,7 +833,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
       <p class="small mute">Written by the AI tutor from the figures on this page only. It refreshes about once a week and counts as one tutor question.</p></div>`;
   }
   function dashboard() {
-    const st = subjectStats(SUB), col = SUB.id === 'phy' ? '#4fd1e8' : '#b58cff';
+    const st = subjectStats(SUB), col = { phy: '#4fd1e8', chem: '#5ad19a', cs: '#b58cff' }[SUB.id];
     return `<h2>Exam tracker</h2>${trackerCards()}
       <h2>Strengths and weak areas: ${SUB.name}</h2>
       <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>

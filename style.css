@@ -178,3 +178,6 @@ table.secs{width:auto;margin:8px 0}table.secs td{padding:3px 18px 3px 0;border:0
 .key{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px;vertical-align:middle}.key.cov{background:#2c4a66}
 .summary p{margin:8px 0}.summary h3{margin-top:0}
 @media (max-width:560px){.tracker{flex-direction:column;align-items:flex-start}.tracker-body{width:100%}.cbar{grid-template-columns:minmax(0,1fr) 64px}.cbar-track{grid-column:1 / -1;grid-row:2}}
+
+.grid.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.grid.three .tracker{flex-direction:column;align-items:flex-start}.grid.three .tracker-body{width:100%}.grid.three .tracker .ring{width:110px;height:110px}

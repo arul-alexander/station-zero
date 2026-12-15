@@ -1,6 +1,6 @@
 /* Assertion and reason questions, the one mark type in Section A of the CBSE board paper.
    The four options are fixed and stay in board order. Option (d) differs by subject, as in the board papers:
-   Physics: both statements false. Computer Science: assertion false, reason true. */
+   Physics: both statements false. Computer Science and Chemistry: assertion false, reason true. */
 (function (root) {
   const Q = root.SZQ = root.SZQ || [];
   const OPT = [
@@ -8,11 +8,11 @@
     'Both A and R are true, but R is not the correct explanation of A',
     'A is true, but R is false'
   ];
-  const D = { phy: 'A is false, and R is also false', cs: 'A is false, but R is true' };
+  const D = { phy: 'A is false, and R is also false', cs: 'A is false, but R is true', chem: 'A is false, but R is true' };
   const MC = ['Takes the reason as the explanation without checking the link', 'Misses that the reason explains the assertion', 'Judges one of the two statements wrongly', 'Judges one of the two statements wrongly'];
   const n = {};
   function AR(ch, leaf, topic, A, R, ans, why) {
-    const sub = ch > 100 ? 'cs' : 'phy', key = (ch > 100 ? 'CS' : 'C') + String(ch > 100 ? ch - 100 : ch).padStart(2, '0') + '-ar-' + leaf;
+    const sub = ch > 200 ? 'chem' : ch > 100 ? 'cs' : 'phy', key = { phy: 'C', cs: 'CS', chem: 'CH' }[sub] + String(ch % 100).padStart(2, '0') + '-ar-' + leaf;
     n[key] = (n[key] || 0) + 1;
     const right = 'abcd'.indexOf(ans), texts = OPT.concat(D[sub]);
     const v = { fixed: true,
@@ -83,4 +83,32 @@
   AR(112, 'product', 'Cartesian product', 'The Cartesian product of a table with 3 rows and a table with 4 rows has 12 rows.', 'A Cartesian product pairs every row of the first table with every row of the second.', 'a', 'Rows multiply: 3 × 4 = 12. Columns add.');
   AR(113, 'commit', 'Changing data', 'After an INSERT is executed from Python, <code>commit()</code> must be called on the connection.', 'Without <code>commit()</code> the change is not saved permanently in the database.', 'a', 'INSERT, UPDATE and DELETE stay pending until the connection commits them.');
   AR(113, 'fetch', 'fetchone() and fetchall()', '<code>fetchall()</code> returns a list of tuples.', '<code>fetchone()</code> returns a list of all the remaining rows.', 'c', 'fetchone() returns a single row as a tuple, or None when no rows are left.');
+  /* ---------- Chemistry ---------- */
+  AR(201, 'deviation', "Deviation from Raoult's law", 'A mixture of chloroform and acetone shows a negative deviation from Raoult\'s law.', 'Hydrogen bonds form between chloroform and acetone, so the attraction between unlike molecules is stronger than between like molecules.', 'a', 'Stronger A–B attraction lowers the escaping tendency, so the vapour pressure is lower than Raoult\'s law predicts.');
+  AR(201, 'vanthoff', "van 't Hoff factor", 'The van \'t Hoff factor of acetic acid in benzene is less than 1.', 'Acetic acid forms dimers in benzene through hydrogen bonding.', 'a', 'Dimerisation halves the number of particles, so i is close to 0.5.');
+  AR(201, 'osmotic', 'Osmotic pressure', 'Osmotic pressure is the preferred method to find the molar mass of proteins.', 'Osmotic pressure is measured at room temperature and gives a large value even for very dilute solutions.', 'a', 'Proteins are unstable at high temperature and their solutions are dilute, which suits osmotic pressure.');
+  AR(201, 'henry', "Henry's law", 'Soft drink bottles are sealed under high pressure.', 'The solubility of a gas in a liquid decreases as the pressure increases.', 'c', 'By Henry\'s law the solubility of a gas rises with pressure. That is why CO₂ is packed in under high pressure.');
+  AR(202, 'conductance', 'Molar conductivity', 'The molar conductivity of a weak electrolyte rises steeply on dilution.', 'The degree of dissociation of a weak electrolyte increases on dilution.', 'a', 'More ions form as the solution is diluted, so Λm rises sharply, unlike for a strong electrolyte.');
+  AR(202, 'gibbs', 'Cell EMF and ΔG', 'A cell reaction with a positive E°cell is spontaneous.', 'ΔG° = −nFE°cell, so a positive E°cell gives a negative ΔG°.', 'a', 'A negative ΔG° means the reaction is spontaneous.');
+  AR(202, 'corrosion', 'Corrosion', 'Zinc coating protects iron from rusting even after the coating is scratched.', 'Zinc is more easily oxidised than iron.', 'a', 'Zinc acts as a sacrificial anode: it is oxidised in place of iron.');
+  AR(203, 'half-life', 'Half-life', 'The half-life of a first order reaction does not depend on the initial concentration.', 'For a first order reaction, t½ = 0.693/k.', 'a', 'The formula has no concentration term, so t½ is fixed for a given k.');
+  AR(203, 'order', 'Order and molecularity', 'The order of a reaction can be a fraction.', 'The molecularity of a reaction can be a fraction.', 'c', 'Order is found by experiment and can be zero or fractional. Molecularity counts the molecules in an elementary step, so it is always a whole number.');
+  AR(203, 'arrhenius', 'Arrhenius equation', 'The rate of most reactions increases when the temperature is raised.', 'A rise in temperature increases the fraction of molecules with energy equal to or greater than the activation energy.', 'a', 'More molecules can cross the energy barrier, so k rises as e^(−Ea/RT) grows.');
+  AR(204, 'colour', 'Coloured ions', 'Zn²⁺ salts are white.', 'Zn²⁺ has a completely filled 3d¹⁰ configuration, so no d–d transition is possible.', 'a', 'With no vacant d orbital at the same level there is no d–d transition, so no visible light is absorbed.');
+  AR(204, 'e-values', 'E° values', 'Cu does not liberate H₂ from dilute acids.', 'E°(Cu²⁺/Cu) is positive.', 'a', 'A positive reduction potential means Cu is a weaker reducing agent than H₂, so it cannot displace hydrogen.');
+  AR(204, 'contraction', 'Lanthanoid contraction', 'Zr and Hf have almost the same atomic radius.', 'Lanthanoid contraction cancels the expected increase in size from the 4d to the 5d series.', 'a', 'The poorly shielding 4f electrons pull the 5d elements in, so Hf is about the same size as Zr.');
+  AR(205, 'vbt', 'Valence bond theory', '[Ni(CN)₄]²⁻ is diamagnetic.', 'CN⁻ is a strong field ligand that pairs the 3d electrons, giving dsp² hybridisation.', 'a', 'Pairing leaves no unpaired electrons, so the square planar complex is diamagnetic.');
+  AR(205, 'isomerism', 'Isomerism', '[Co(NH₃)₆]³⁺ shows geometrical isomerism.', 'Complexes of the type MA₆ cannot show geometrical isomerism.', 'd', 'All six ligands are the same, so no cis and trans forms exist. A is false, R is true.');
+  AR(206, 'sn', 'SN1 and SN2', 'Tertiary butyl bromide reacts faster by SN1 than ethyl bromide.', 'A tertiary carbocation is more stable than a primary carbocation.', 'a', 'SN1 goes through a carbocation, so the more stable tertiary carbocation forms faster.');
+  AR(206, 'haloarenes', 'Reactivity of haloarenes', 'Chlorobenzene is less reactive than chloromethane towards nucleophilic substitution.', 'The C–Cl bond in chlorobenzene has partial double bond character due to resonance.', 'a', 'Resonance makes the C–Cl bond shorter and stronger and harder to break.');
+  AR(207, 'acidity', 'Acidity of phenols', 'p-Nitrophenol is more acidic than phenol.', 'The nitro group withdraws electrons and stabilises the phenoxide ion.', 'a', 'A more stable conjugate base means a stronger acid.');
+  AR(207, 'williamson', 'Williamson synthesis', 'Tert-butyl methyl ether is prepared from sodium methoxide and tert-butyl bromide.', 'Tertiary halides undergo elimination with strong bases.', 'd', 'With a tertiary halide the alkoxide removes H and gives an alkene. The ether is made from sodium tert-butoxide and methyl bromide. A is false, R is true.');
+  AR(208, 'tests', 'Distinguishing tests', 'Benzaldehyde gives a silver mirror with Tollens\' reagent.', 'Benzaldehyde does not give Fehling\'s test.', 'b', 'Both are true: aldehydes reduce Tollens\' reagent, and aromatic aldehydes do not reduce Fehling\'s solution. R does not explain A.');
+  AR(208, 'cannizzaro', 'Cannizzaro reaction', 'Formaldehyde undergoes the Cannizzaro reaction.', 'Formaldehyde has no α-hydrogen.', 'a', 'Aldehydes without α-hydrogen cannot form an enolate, so they disproportionate in strong base.');
+  AR(208, 'acidity', 'Acidity of carboxylic acids', 'Chloroacetic acid is a stronger acid than acetic acid.', 'Chlorine shows a −I effect that stabilises the carboxylate ion.', 'a', 'The electron withdrawing Cl spreads the negative charge, making the anion more stable.');
+  AR(209, 'basicity', 'Basicity of amines', 'Aniline is a weaker base than methylamine.', 'The lone pair on nitrogen in aniline is delocalised over the benzene ring.', 'a', 'Delocalisation makes the lone pair less available to accept a proton.');
+  AR(209, 'prep', 'Gabriel synthesis', 'Aniline can be prepared by the Gabriel phthalimide synthesis.', 'Aryl halides do not undergo nucleophilic substitution with the phthalimide anion.', 'd', 'The Gabriel method gives only primary aliphatic amines, because aryl halides resist nucleophilic substitution. A is false, R is true.');
+  AR(210, 'glucose', 'Structure of glucose', 'Glucose does not give a positive Schiff\'s test.', 'Glucose exists mainly in a cyclic hemiacetal form with no free aldehyde group.', 'a', 'The open chain is present only in tiny amounts, so the free CHO tests fail.');
+  AR(210, 'reducing', 'Reducing sugars', 'Sucrose is a non reducing sugar.', 'In sucrose the glycosidic bond joins the reducing carbons of glucose (C1) and fructose (C2).', 'a', 'Both reducing groups are used up in the bond, so no free hemiacetal is left.');
+  AR(210, 'denaturation', 'Denaturation', 'Boiling an egg changes the structure of its proteins.', 'Denaturation breaks the peptide bonds of a protein.', 'c', 'Denaturation destroys the secondary and tertiary structure. The primary structure and its peptide bonds stay intact.');
 })(typeof window !== 'undefined' ? window : this);

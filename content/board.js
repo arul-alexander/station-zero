@@ -38,6 +38,18 @@
   set(112, 'H', 'equi natural join-write'); set(112, 'M', 'product join-on join-group join-ideas');
   set(113, 'H', 'fetch commit connect cursor'); set(113, 'M', 'rows params');
 
+  /* ---------- Chemistry ---------- */
+  set(201, 'H', 'raoult deviation elevation depression osmotic vanthoff henry'); set(201, 'M', 'molarity molality mole-fraction rlvp colligative');
+  set(202, 'H', 'nernst gibbs conductance kohlrausch cell-emf'); set(202, 'M', 'cell-rep faraday electrolysis batteries corrosion');
+  set(203, 'H', 'first-order half-life arrhenius order rate-expr'); set(203, 'M', 'zero-pseudo collision');
+  set(204, 'H', 'magnetic oxidation-states e-values kmno4 k2cr2o7 contraction properties'); set(204, 'M', 'config colour f-block');
+  set(205, 'H', 'nomenclature isomerism vbt cft'); set(205, 'M', 'werner terms oxidation-number colour-cft'); set(205, 'L', 'applications');
+  set(206, 'H', 'sn named haloarenes'); set(206, 'M', 'classify preparation elimination ambident physical optical'); set(206, 'L', 'polyhalogen');
+  set(207, 'H', 'acidity williamson ether-cleavage phenol-reactions identify'); set(207, 'M', 'prep-alcohol lucas oxidation dehydration phenol-prep physical');
+  set(208, 'H', 'tests aldol cannizzaro addition acidity reduction prep'); set(208, 'M', 'acid-reactions acid-prep physical');
+  set(209, 'H', 'basicity tests diazonium coupling prep'); set(209, 'M', 'classify nitrous aniline-reactions physical');
+  set(210, 'H', 'glucose reducing amino-acids protein-structure denaturation nucleic'); set(210, 'M', 'carb-class polysaccharides peptide enzymes vitamins'); set(210, 'L', 'hormones');
+
   const focus = {
     1: { marks: 'Unit I and II together (Chapters 1 to 3): 16 of 70 marks.',
       asked: 'One or two MCQs, a 2 or 3 mark numerical, and often a 5 mark question built on a Gauss derivation or the dipole.',
@@ -147,7 +159,47 @@
     113: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
       asked: 'A 4 or 5 mark question: complete or write a program that connects to MySQL and inserts, updates or displays records.',
       must: ['Write the fixed steps: import mysql.connector, connect(host, user, passwd, database), cursor(), execute(), then fetch or commit(), close().', 'Tell fetchone(), fetchmany(n) and fetchall() apart, and use rowcount.', 'Pass values into a query with %s or format().', 'Call commit() after INSERT, UPDATE or DELETE.'],
-      lose: 'Forgetting commit() after a change, and calling execute() on the connection in place of the cursor.' }
+      lose: 'Forgetting commit() after a change, and calling execute() on the connection in place of the cursor.' },
+    201: { marks: 'Unit 1, Solutions: 7 of 70 marks.',
+      asked: 'A 3 mark numerical on a colligative property (boiling point elevation, freezing point depression or osmotic pressure), often with the van \'t Hoff factor, plus 1 mark questions on Raoult\'s law deviations and Henry\'s law.',
+      must: ['Solve ΔTb = i Kb m, ΔTf = i Kf m and π = iCRT, and find molar mass from them.', 'Find i for an electrolyte that dissociates or a solute that associates.', 'Tell positive from negative deviation with an example and the sign of ΔH and ΔV.', 'Explain Henry\'s law with uses such as soda bottles and scuba diving.'],
+      lose: 'Forgetting to convert grams to kg of solvent for molality, leaving out i, and using °C where kelvin is needed for π.' },
+    202: { marks: 'Unit 2, Electrochemistry: 9 of 70 marks, the highest of any chapter.',
+      asked: 'A 3 or 5 mark Nernst equation numerical, often with ΔG° = −nFE°, plus questions on molar conductivity against concentration and Kohlrausch\'s law.',
+      must: ['Apply the Nernst equation to a cell and find E, E° or a concentration.', 'Link ΔG° = −nFE°cell and ΔG° = −RT ln K.', 'Explain why Λm rises on dilution for strong and weak electrolytes, and use Kohlrausch\'s law to find Λm° of a weak electrolyte.', 'Use Faraday\'s laws to find the mass deposited, and name the products of electrolysis.'],
+      lose: 'Wrong n in the Nernst equation, writing the reaction quotient upside down, and unit slips between S cm² mol⁻¹ and S m² mol⁻¹.' },
+    203: { marks: 'Unit 3, Chemical Kinetics: 7 of 70 marks.',
+      asked: 'A 3 mark first order numerical (rate constant, time for a given fraction, half-life) and a question on the Arrhenius equation, plus 1 mark questions on order and molecularity.',
+      must: ['Use k = (2.303/t) log([R]₀/[R]) and t½ = 0.693/k.', 'Find the order from a rate law or from units of k.', 'Use log(k₂/k₁) = Ea/(2.303R) (1/T₁ − 1/T₂).', 'Tell order from molecularity and explain pseudo first order reactions.'],
+      lose: 'Log slips, using °C in place of K in the Arrhenius equation, and mixing up order with molecularity.' },
+    204: { marks: 'Unit 4, The d- and f-Block Elements: 7 of 70 marks.',
+      asked: 'Reasoning questions: give reasons for high melting points, variable oxidation states, coloured ions, catalytic and magnetic behaviour, E° trends; plus the preparation of KMnO₄ or K₂Cr₂O₇ and lanthanoid contraction.',
+      must: ['Count unpaired electrons and find the spin only magnetic moment √(n(n+2)) BM.', 'Explain the E° trend, including the special values for Cu, Mn and Zn.', 'Write the preparation steps and the acid medium reactions of KMnO₄ and K₂Cr₂O₇.', 'State the causes and effects of lanthanoid contraction, and compare lanthanoids with actinoids.'],
+      lose: 'Reasons that restate the question, and unbalanced ionic equations for KMnO₄ and K₂Cr₂O₇.' },
+    205: { marks: 'Unit 5, Coordination Compounds: 7 of 70 marks.',
+      asked: 'IUPAC names and formulas, a hybridisation and magnetic behaviour question by valence bond theory, a crystal field splitting diagram, and isomers of a given complex.',
+      must: ['Name a complex in IUPAC style and write its formula from the name.', 'Predict hybridisation, shape and magnetic behaviour with VBT, using strong and weak field ligands.', 'Draw the octahedral d orbital splitting and fill electrons by Δo versus P.', 'Find the geometrical and optical isomers of a complex.'],
+      lose: 'Wrong oxidation number of the metal, ligands not in alphabetical order, and forgetting that strong field ligands pair electrons.' },
+    206: { marks: 'Unit 6, Haloalkanes and Haloarenes: 6 of 70 marks.',
+      asked: 'SN1 versus SN2 questions (which reacts faster and why), named reactions (Wurtz, Fittig, Sandmeyer, Finkelstein, Swarts) and reasons why haloarenes are less reactive.',
+      must: ['Predict whether a halide reacts by SN1 or SN2 and order halides by rate.', 'Write the named reactions with reagents.', 'Explain why haloarenes resist nucleophilic substitution, and why electrophilic substitution goes ortho and para.', 'Explain the KCN versus AgCN products.'],
+      lose: 'Confusing the SN1 and SN2 orders of reactivity, and leaving out the conditions in named reactions.' },
+    207: { marks: 'Unit 7, Alcohols, Phenols and Ethers: 6 of 70 marks.',
+      asked: 'Acidity of phenols with the effect of substituents, the Williamson synthesis, cleavage of ethers by HI, and reactions of phenol (Kolbe, Reimer Tiemann, bromination), often as conversions.',
+      must: ['Rank phenols by acidity and explain the effect of electron withdrawing groups.', 'Choose the right halide and alkoxide for a Williamson synthesis.', 'Write the products of an ether with HI.', 'Tell primary, secondary and tertiary alcohols apart with the Lucas test.'],
+      lose: 'Choosing a tertiary halide in Williamson synthesis, and wrong products in ether cleavage.' },
+    208: { marks: 'Unit 8, Aldehydes, Ketones and Carboxylic Acids: 8 of 70 marks.',
+      asked: 'Named reactions (Rosenmund, Stephen, Etard, Clemmensen, Wolff Kishner, aldol, Cannizzaro, HVZ), tests that tell two compounds apart, and the acidity of substituted acids. Conversions and a 5 mark question appear often.',
+      must: ['Write every named reaction with reagent and product.', 'Distinguish pairs with Tollens\', Fehling\'s and the iodoform test.', 'Decide whether a compound gives aldol or Cannizzaro.', 'Rank carboxylic acids by acidity with substituent effects.'],
+      lose: 'Mixing up which compounds give aldol and which give Cannizzaro, and forgetting that only methyl ketones and ethanal give iodoform.' },
+    209: { marks: 'Unit 9, Amines: 6 of 70 marks.',
+      asked: 'Basicity order of amines in water and in the gas phase, the Hofmann bromamide and Gabriel reactions, the Hinsberg test, and diazonium salt conversions.',
+      must: ['Rank amines by basicity and explain why aniline is weaker than methylamine.', 'Write Hofmann bromamide degradation and Gabriel phthalimide synthesis.', 'Use the Hinsberg test to tell 1°, 2° and 3° amines apart.', 'Convert through a diazonium salt, including the coupling reaction.'],
+      lose: 'Using the gas phase order for aqueous solution, and forgetting that the Gabriel method cannot make aromatic amines.' },
+    210: { marks: 'Unit 10, Biomolecules: 7 of 70 marks.',
+      asked: 'Mostly short direct questions: reactions of glucose that its open chain cannot explain, reducing sugars, structure of proteins and denaturation, peptide bond, DNA versus RNA, and vitamins. Often a case based question.',
+      must: ['Give the reactions of glucose and the facts that show its cyclic structure.', 'Tell reducing from non reducing sugars, and name the glycosidic link in sucrose, maltose and lactose.', 'Describe the four levels of protein structure and what denaturation changes.', 'Compare DNA with RNA, and name the deficiency diseases of vitamins.'],
+      lose: 'Vague one word answers where a reason is asked, and mixing up the bases of DNA and RNA.' }
   };
 
   window.SZB = { rel, focus, label: { H: 'High', M: 'Medium', L: 'Low' } };

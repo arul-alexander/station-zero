@@ -44,6 +44,8 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
   const bump = () => localStorage.setItem(USE, JSON.stringify({ d: new Date().toDateString(), n: T.usedToday() + 1 }));
 
   /* messages: [{role:'user'|'assistant', content:string}]. Resolves to the reply text; rejects with a message fit to show the student. */
+  SYSTEMS.summary = `You write a short progress summary for a Class 12 CBSE student and the family members who follow the student's revision. You are given figures from a revision app. Use only those figures: never invent numbers, topics, marks or dates. Never predict a board mark or grade. Be specific, warm and direct, and write to the student as "you".
+Write plain text in three short paragraphs that start with these bold labels: **Where you stand.** **Strengths and gaps.** **This week.** In the last paragraph give at most three concrete actions, putting high board relevance weak topics first, then chapters not started. Keep the whole summary under 140 words. No headings, lists or tables.`;
   T.ask = async function (messages, sub) {
     const key = localStorage.getItem(KEY);
     if (!key) throw new Error('The tutor is not set up on this device yet. Add the key under Progress, Settings.');

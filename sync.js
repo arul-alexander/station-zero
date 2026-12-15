@@ -35,6 +35,7 @@
     S.tests = byT(S.tests, B.tests);
     /* Tutor spend: per month, per device. Each device only ever raises its own figure, so the larger value is the newer one. */
     for (const [mo, devs] of Object.entries(B.tutor || {})) { S.tutor = S.tutor || {}; const mine = S.tutor[mo] = S.tutor[mo] || {}; for (const [d, usd] of Object.entries(devs || {})) if (!(mine[d] >= usd)) mine[d] = usd; }
+    for (const [k, v] of Object.entries(B.ai || {})) { S.ai = S.ai || {}; if (v && (!S.ai[k] || v.t > S.ai[k].t)) S.ai[k] = v; }
     if (B.profile && (!S.profile || !S.profile.name)) S.profile = B.profile;
     return added;
   }

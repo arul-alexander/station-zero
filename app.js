@@ -13,6 +13,8 @@
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
+      areas: [['Electrostatics and current', [1, 2, 3]], ['Magnetism, EMI and AC', [4, 5, 6, 7]], ['EM waves and optics', [8, 9, 10]], ['Modern physics', [11, 12, 13]], ['Semiconductors', [14]]],
+      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units']], ['Application', ['application', 'manipulation', 'selection']], ['Graphs and derivations', ['graph', 'derivation']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
@@ -23,6 +25,8 @@
       chapters: ['Python Revision Tour', 'Functions', 'Exception Handling', 'Text Files', 'Binary Files', 'CSV Files', 'Stack', 'Computer Networks', 'Database Concepts', 'SQL: Tables and Data', 'SQL: Queries and Aggregates', 'SQL: Joins', 'Python with MySQL'],
       /* Unit 1 Python 40 marks, Unit 2 Networks 10, Unit 3 Databases 20 (CBSE 2026-27) */
       marks: [6, 7, 4, 6, 6, 5, 6, 10, 3, 4, 6, 4, 3],
+      areas: [['Python core', [101, 102, 103]], ['File handling', [104, 105, 106]], ['Stack', [107]], ['Networks', [108]], ['Databases and SQL', [109, 110, 111, 112, 113]]],
+      types: [['Output tracing', ['output']], ['Writing code', ['code']], ['Finding errors', ['debug']], ['SQL queries', ['query']], ['Theory', ['concept', 'recall', 'assertion']]],
       pattern: [['A', 1, 21], ['B', 2, 7], ['C', 3, 3], ['D', 4, 4], ['E', 5, 2]], paperQ: 37,
       arena: { title: 'Output Arena', text: 'Read the code or the query and type exactly what it gives.', kind: 'text' },
       fresh: 'each with several variants' }
@@ -340,6 +344,7 @@
         </div>
       </section>
       ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
+      <h2>Exam tracker</h2>${trackerCards()}
       <h2>Station map</h2>
       <p class="mute small">Each division is a chapter. It lights up as your mastery grows, not as you rack up questions.</p>
       ${heatmap()}
@@ -702,6 +707,140 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
 
   /* ---------- progress & parent view ---------- */
+  /* ---------- progress dashboard: exam tracker, radar charts, bars, summaries ---------- */
+  const BAND_COL = { Secure: '#5ad19a', Developing: '#4fd1e8', Emerging: '#f2c14e', Gap: '#ff6b6b', New: '#3a546e', Started: '#7f97ad' };
+  const subChs = sub => sub.chapters.map((n, i) => sub.base + i + 1);
+  function subjectStats(sub) {
+    const map = {}; for (const q of SZQ) if (subOf(q.ch) === sub) { const k = leafKey(q); map[k] = map[k] || { key: k, ch: q.ch, q }; }
+    const leaves = Object.values(map).map(l => Object.assign(leafState(l.key), l));
+    const seen = leaves.filter(l => l.seen), secure = seen.filter(l => l.m >= 80);
+    const high = leaves.filter(l => relOf(l.q) === 'H'), highSecure = high.filter(l => l.seen && l.m >= 80);
+    const score = ls => ls.length ? Math.round(ls.reduce((p, l) => p + (l.seen ? l.m : 0), 0) / ls.length) : 0;
+    const A = S.attempts.filter(a => subOf(a.ch) === sub && !a.id.endsWith('f'));
+    const areas = sub.areas.map(([name, chs]) => { const ls = leaves.filter(l => chs.includes(l.ch)); return { name, v: score(ls), note: ls.filter(l => l.seen).length + ' of ' + ls.length + ' topics tried' }; });
+    const types = sub.types.map(([name, skills]) => { const at = A.filter(a => skills.includes(a.skill)); return { name, v: at.length >= 3 ? Math.round(100 * at.filter(a => a.correct).length / at.length) : 0, n: at.length, note: at.length >= 3 ? at.length + ' answers' : 'not enough answers yet' }; });
+    const chapters = subChs(sub).map(ch => { const ls = leaves.filter(l => l.ch === ch); return { ch, v: score(ls), seen: ls.filter(l => l.seen).length, total: ls.length }; });
+    const ex = examFor(sub), days = ex ? Math.ceil((ex - Date.now()) / DAY) : null;
+    return { sub, leaves, seen: seen.length, secure: secure.length, total: leaves.length, high: high.length, highSecure: highSecure.length, mastery: score(leaves), areas, types, chapters, A, days };
+  }
+  function ring(pct, big, small, col) {
+    const r = 46, c = 2 * Math.PI * r, p = Math.max(0, Math.min(100, pct));
+    return `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(big + ' ' + small)}"><circle cx="60" cy="60" r="${r}" fill="none" stroke="#1d3550" stroke-width="10"/>
+      <circle cx="60" cy="60" r="${r}" fill="none" stroke="${col}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(c * p / 100).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 60 60)"/>
+      <text x="60" y="60" text-anchor="middle" font-size="30" font-weight="800" fill="#eaf2f8">${esc(big)}</text><text x="60" y="80" text-anchor="middle" font-size="11" fill="#9fb6c9">${esc(small)}</text></svg>`;
+  }
+  const pbar = (label, n, total, col) => `<div class="pbar"><div class="pbar-top"><span>${label}</span><span><b>${n}</b> of ${total}</span></div><div class="pbar-track"><i style="width:${total ? Math.round(100 * n / total) : 0}%;background:${col}"></i></div></div>`;
+  function trackerCards() {
+    return `<div class="grid two">${[SUBJECTS.phy, SUBJECTS.cs].map(sub => { const st = subjectStats(sub); const d = st.days;
+      /* The ring fills as the exam approaches, over a 120 day run-in */
+      const col = d == null ? '#3a546e' : d <= 14 ? '#ff6b6b' : d <= 45 ? '#f2c14e' : '#4fd1e8';
+      return `<div class="card tracker"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
+        <div class="tracker-body"><h3>${sub.name}</h3><p class="small mute">${examDate(sub) ? 'Paper on ' + new Date(examDate(sub) + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Exam date not set'}</p>
+        ${pbar('Topics tried', st.seen, st.total, '#4fd1e8')}${pbar('Topics secure', st.secure, st.total, '#5ad19a')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ff9d5c')}</div></div>`; }).join('')}</div>`;
+  }
+  function radar(axes, col) {
+    const n = axes.length, cx = 180, cy = 150, Rr = 92;
+    const pt = (i, f) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Rr * f * Math.cos(a), cy + Rr * f * Math.sin(a)]; };
+    const poly = f => axes.map((x, i) => pt(i, typeof f === 'function' ? f(x) : f).map(v => v.toFixed(1)).join(',')).join(' ');
+    const lab = (x, i) => { const [px, py] = pt(i, 1.2), anchor = Math.abs(px - cx) < 12 ? 'middle' : px > cx ? 'start' : 'end'; const words = x.name.split(' '), half = Math.ceil(words.length / 2), l1 = words.length > 2 ? words.slice(0, half).join(' ') : x.name, l2 = words.length > 2 ? words.slice(half).join(' ') : '';
+      return `<text x="${px.toFixed(1)}" y="${(py - (l2 ? 6 : 0)).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" fill="#cfe0ee">${esc(l1)}${l2 ? `<tspan x="${px.toFixed(1)}" dy="13">${esc(l2)}</tspan>` : ''}<tspan x="${px.toFixed(1)}" dy="14" font-weight="800" fill="${x.n === undefined || x.n >= 3 ? '#eaf2f8' : '#7f97ad'}">${x.n === undefined || x.n >= 3 ? x.v : '–'}</tspan></text>`; };
+    return `<svg class="radar" viewBox="-50 0 460 310" role="img" aria-label="${esc(axes.map(x => x.name + ' ' + x.v).join(', '))}">
+      ${[0.25, 0.5, 0.75, 1].map(f => `<polygon points="${poly(f)}" fill="${f === 1 ? '#122840' : 'none'}" stroke="#25435f" stroke-width="1"/>`).reverse().join('')}
+      ${axes.map((x, i) => { const [px, py] = pt(i, 1); return `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="#25435f"/>`; }).join('')}
+      <polygon points="${poly(x => Math.max(0.03, x.v / 100))}" fill="${col}" fill-opacity="0.28" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
+      ${axes.map((x, i) => { const [px, py] = pt(i, Math.max(0.03, x.v / 100)); return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${col}"/>`; }).join('')}
+      ${axes.map(lab).join('')}</svg>`;
+  }
+  function chapterBars(st) {
+    return `<div class="cbars">${st.chapters.map(c => { const band = !c.seen ? 'New' : c.seen * 2 < c.total ? 'Started' : SZ.band(c.v);
+      return `<button class="cbar" data-ch="${c.ch}" title="Open chapter"><span class="cbar-name">Ch ${chNo(c.ch)} <span class="mute">${esc(CHAPTERS[c.ch])}</span></span>
+        <span class="cbar-track"><i class="cov" style="width:${Math.round(100 * c.seen / c.total)}%"></i><i style="width:${c.v}%;background:${BAND_COL[band]}"></i></span>
+        <span class="cbar-val"><b>${c.v}</b> <span class="small mute">${c.seen}/${c.total}</span></span></button>`; }).join('')}</div>
+      <p class="small mute"><span class="key" style="background:#5ad19a"></span>Secure <span class="key" style="background:#4fd1e8"></span>Developing <span class="key" style="background:#f2c14e"></span>Emerging <span class="key" style="background:#ff6b6b"></span>Gap <span class="key" style="background:#7f97ad"></span>Started <span class="key cov"></span>Share of topics tried. The number is mastery across all topics in the chapter, with untried topics counted as zero.</p>`;
+  }
+  function activityChart(A) {
+    const days = []; const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    for (let i = 13; i >= 0; i--) { const d = new Date(t0 - i * DAY), k = d.toDateString(), at = A.filter(a => new Date(a.t).toDateString() === k); days.push({ d, n: at.length, ok: at.filter(a => a.correct).length }); }
+    const max = Math.max(10, ...days.map(x => x.n)), W = 26, H = 110;
+    return `<svg class="act" viewBox="0 0 ${14 * W} ${H + 34}" role="img" aria-label="Questions answered on each of the last 14 days">
+      ${days.map((x, i) => { const h = x.n / max * H, hk = x.ok / max * H; return `<rect x="${i * W + 4}" y="${H - h}" width="${W - 8}" height="${Math.max(h, x.n ? 2 : 0)}" rx="3" fill="#33506c"/><rect x="${i * W + 4}" y="${H - hk}" width="${W - 8}" height="${hk}" rx="3" fill="#5ad19a"/>${x.n ? `<text x="${i * W + W / 2}" y="${H - h - 4}" text-anchor="middle" font-size="9" fill="#9fb6c9">${x.n}</text>` : `<rect x="${i * W + 4}" y="${H - 2}" width="${W - 8}" height="2" fill="#1d3550"/>`}
+        <text x="${i * W + W / 2}" y="${H + 14}" text-anchor="middle" font-size="9" fill="#9fb6c9">${x.d.getDate()}</text><text x="${i * W + W / 2}" y="${H + 26}" text-anchor="middle" font-size="8" fill="#6f879d">${'SMTWTFS'[x.d.getDay()]}</text>`; }).join('')}</svg>
+      <p class="small mute"><span class="key" style="background:#5ad19a"></span>Correct <span class="key" style="background:#33506c"></span>Answered</p>`;
+  }
+  /* The facts every summary is written from. The same lines go to the AI tutor, so it cannot invent numbers. */
+  function summaryFacts(st) {
+    const now = Date.now(), week = st.A.filter(a => now - a.t < 7 * DAY), pct = at => at.length ? Math.round(100 * at.filter(a => a.correct).length / at.length) : 0;
+    const tried = st.leaves.filter(l => l.seen), weak = tried.slice().sort((a, b) => a.m - b.m).slice(0, 4), strong = tried.slice().sort((a, b) => b.m - a.m).slice(0, 3);
+    const weakHigh = tried.filter(l => relOf(l.q) === 'H' && l.m < 60).sort((a, b) => a.m - b.m).slice(0, 4);
+    const untouched = st.chapters.filter(c => !c.seen).map(c => 'Ch ' + chNo(c.ch) + ' ' + CHAPTERS[c.ch]);
+    const errs = {}; st.A.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
+    const mocks = {}; st.A.filter(a => a.sid && /^(Board|One mark)/.test(a.mode || '')).forEach(a => (mocks[a.mode + '|' + a.sid] = mocks[a.mode + '|' + a.sid] || []).push(a));
+    const mockList = Object.entries(mocks).filter(([k, at]) => at.length >= 3).sort((a, b) => b[1][0].t - a[1][0].t).slice(0, 4).map(([k, at]) => k.split('|')[0] + ' ' + at.filter(a => a.correct).length + '/' + at.length);
+    const areasSorted = st.areas.slice().sort((a, b) => b.v - a.v);
+    return { week, weak, strong, weakHigh, untouched, mockList, areasSorted, days: new Set(week.map(a => new Date(a.t).toDateString())).size, weekPct: pct(week), allPct: pct(st.A),
+      topErr: Object.entries(errs).sort((a, b) => b[1] - a[1]).slice(0, 2).map(e => e[0] + ' (' + e[1] + ' times)') };
+  }
+  function autoSummary(st) {
+    const f = summaryFacts(st), name = S.profile.name || 'The student', t = l => l.q.topic + ' (Ch ' + chNo(l.ch) + ')';
+    if (!st.A.length) return `<p>${esc(name)} has not started ${st.sub.name} in Station Zero yet${st.days > 0 ? ', with ' + st.days + ' days to the paper' : ''}. A first 15 minute mission will fill this page in.</p>`;
+    const out = [];
+    out.push(`<b>Where things stand.</b> ${st.days > 0 ? st.days + ' days to the paper. ' : ''}${st.seen} of ${st.total} topics tried and ${st.secure} secure. Of the ${st.high} high relevance topics, ${st.highSecure} are secure. Overall ${f.allPct}% of ${st.A.length} answers were correct.`);
+    out.push(`<b>This week.</b> ${f.week.length ? `Practised on ${f.days} day${f.days === 1 ? '' : 's'} (target 4), ${f.week.length} questions, ${f.weekPct}% correct.` : 'No practice in the last 7 days.'}`);
+    if (f.strong.length) out.push(`<b>Strengths.</b> Strongest area: ${esc(f.areasSorted[0].name)} (${f.areasSorted[0].v}). Best topics: ${f.strong.map(l => esc(t(l)) + ' ' + l.m).join(', ')}.`);
+    out.push(`<b>Weak areas.</b> Lowest area: ${esc(f.areasSorted[f.areasSorted.length - 1].name)} (${f.areasSorted[f.areasSorted.length - 1].v}).${f.weak.length ? ' Lowest topics tried: ' + f.weak.map(l => esc(t(l)) + ' ' + l.m).join(', ') + '.' : ''}${f.untouched.length ? ' Not started: ' + esc(f.untouched.slice(0, 5).join(', ')) + (f.untouched.length > 5 ? ' and ' + (f.untouched.length - 5) + ' more' : '') + '.' : ''}`);
+    if (f.mockList.length) out.push(`<b>Mocks.</b> ${esc(f.mockList.join(', '))}.`);
+    out.push(`<b>Next steps.</b> ${f.weakHigh.length ? 'Fix these high relevance topics first: ' + f.weakHigh.map(l => esc(t(l))).join(', ') + '. ' : ''}${f.untouched.length ? 'Start ' + esc(f.untouched[0]) + '. ' : ''}${f.days < 4 ? 'Reach 4 practice days this week.' : 'Keep the 4 day rhythm and take a chapter mock.'}`);
+    return out.map(x => `<p>${x}</p>`).join('');
+  }
+  function aiPrompt(st) {
+    const f = summaryFacts(st), t = l => l.q.topic + ' (Ch ' + chNo(l.ch) + ', board relevance ' + BOARD.label[relOf(l.q)] + ') mastery ' + l.m;
+    return `Student: ${S.profile.name || 'the student'}. Subject: ${st.sub.name}, CBSE Class 12. Days to the board paper: ${st.days == null ? 'not set' : st.days}.
+Topics tried: ${st.seen} of ${st.total}. Topics secure (mastery 80 or more): ${st.secure}. High relevance topics secure: ${st.highSecure} of ${st.high}.
+Answers so far: ${st.A.length}, ${f.allPct}% correct. Last 7 days: ${f.week.length} answers on ${f.days} days, ${f.weekPct}% correct. Target is 4 practice days a week.
+Areas (0 to 100, untried topics count as zero): ${st.areas.map(a => a.name + ' ' + a.v + ' (' + a.note + ')').join('; ')}.
+Accuracy by question type: ${st.types.map(a => a.name + ' ' + (a.n >= 3 ? a.v + '% of ' + a.n : 'too few answers')).join('; ')}.
+Strongest topics: ${f.strong.map(t).join('; ') || 'none yet'}.
+Weakest topics tried: ${f.weak.map(t).join('; ') || 'none yet'}.
+Chapters not started: ${f.untouched.join('; ') || 'none'}.
+Most frequent mistakes: ${f.topErr.join('; ') || 'none recorded'}.
+Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none taken'}.`;
+  }
+  let aiBusy = false;
+  async function makeAiSummary(sub, quiet) {
+    if (aiBusy || guardian || !TUTOR || !TUTOR.hasKey()) return;
+    aiBusy = true; const st = subjectStats(sub), box = $('#ai-status'); if (box) box.textContent = 'Writing the summary…';
+    try {
+      const text = await TUTOR.ask([{ role: 'user', content: aiPrompt(st) }], 'summary');
+      S.ai = S.ai || {}; S.ai[sub.id] = { t: Date.now(), n: st.A.length, text }; save();
+      aiBusy = false; if (view === 'progress' && SUB === sub) render();
+    } catch (e) { aiBusy = false; if (box) box.textContent = quiet ? '' : e.message; }
+  }
+  function aiSummaryCard(st) {
+    const ai = (S.ai || {})[st.sub.id], can = !guardian && TUTOR && TUTOR.hasKey();
+    return `<div class="card summary"><h3>AI summary ${ai ? `<span class="small mute">· written ${new Date(ai.t).toLocaleDateString([], { day: 'numeric', month: 'short' })} from ${ai.n} answers</span>` : ''}</h3>
+      ${ai ? `<p>${tutorText(ai.text)}</p>` : `<p class="mute small">${guardian ? 'Not written yet. It appears here after the student opens the Progress page on a device where the AI tutor is on.' : can ? (st.A.length >= 10 ? 'Not written yet.' : 'Available after 10 answers in this subject.') : 'Needs the AI tutor to be on for this device (see Settings below).'}</p>`}
+      ${can && st.A.length >= 10 ? `<p class="row"><button class="btn" id="ai-go">${ai ? 'Update AI summary' : 'Write AI summary'}</button><span class="small mute" id="ai-status"></span></p>` : '<span id="ai-status"></span>'}
+      <p class="small mute">Written by the AI tutor from the figures on this page only. It refreshes about once a week and counts as one tutor question.</p></div>`;
+  }
+  function dashboard() {
+    const st = subjectStats(SUB), col = SUB.id === 'phy' ? '#4fd1e8' : '#b58cff';
+    return `<h2>Exam tracker</h2>${trackerCards()}
+      <h2>Strengths and weak areas: ${SUB.name}</h2>
+      <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
+        <div class="card"><h3>By type of question</h3>${radar(st.types, '#ff9d5c')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>
+      <h2>Summary</h2>
+      <div class="grid two"><div class="card summary"><h3>Progress so far</h3>${autoSummary(st)}</div>${aiSummaryCard(st)}</div>
+      <h2>Chapter progress</h2><div class="card">${chapterBars(st)}</div>
+      <h2>Last 14 days</h2><div class="card">${activityChart(st.A)}</div>`;
+  }
+  function bindDashboard() {
+    app.querySelectorAll('.cbar').forEach(b => b.addEventListener('click', () => { view = 'chapters'; renderChapter(+b.dataset.ch); window.scrollTo(0, 0); }));
+    const go = $('#ai-go'); if (go) go.addEventListener('click', () => makeAiSummary(SUB));
+    /* Weekly refresh for the guardian view: only with a key, online, and enough new answers to say something new */
+    const st = subjectStats(SUB), ai = (S.ai || {})[SUB.id];
+    if (!guardian && TUTOR && TUTOR.hasKey() && navigator.onLine !== false && st.A.length >= 20 && (!ai || (Date.now() - ai.t > 7 * DAY && st.A.length - ai.n >= 15))) makeAiSummary(SUB, true);
+  }
+
   function renderProgress() {
     const A = AT().filter(a => !a.id.endsWith('f')), now = Date.now();
     const pct = arr => arr.length ? Math.round(100 * arr.filter(a => a.correct).length / arr.length) + '%' : '–';
@@ -729,6 +868,8 @@ Actions: 1) Practise on 4+ days this week. 2) Focus on ${weakest[0] ? weakest[0]
 Mastery scores are practice indicators, not predicted board marks.`;
     app.innerHTML = `<h1>Progress: ${SUB.name}</h1>
       <p class="mute">Mastery uses solo solves, recall after a gap and unfamiliar problems. Lots of easy questions do not raise it. These are practice indicators, not predicted board marks.</p>
+      ${dashboard()}
+      <h2>Key figures</h2>
       <div class="stats">
         <div class="card"><div class="stat">${A.length}</div><div class="small mute">questions attempted</div></div>
         <div class="card"><div class="stat">${solo}%</div><div class="small mute">solved without help</div></div>
@@ -756,7 +897,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
         <p style="margin-top:14px"><label>${SUB.name} exam date <input type="date" id="exam" value="${esc(examDate(SUB) || '')}"></label></p>
       </div>`;
-    bindHeat();
+    bindHeat(); bindDashboard();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
     bindSync(); bindTutorSettings();
     $('#exp').addEventListener('click', exportFile);

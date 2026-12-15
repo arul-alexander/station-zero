@@ -137,6 +137,17 @@
   const relOf = q => BOARD.rel[q.ch + ':' + q.leaf] || 'M';
   const relTag = q => `<span class="tag b-${relOf(q)}" title="How often this topic is examined in the board paper (estimate)">Board: ${BOARD.label[relOf(q)]}</span>`;
   const REL_ORDER = { H: 0, M: 1, L: 2 };
+  /* ---------- NCERT textbooks: links to the official free PDFs ---------- */
+  const NC = window.SZN || null;
+  function ncertBooks() {
+    if (!NC || !NC.books[SUB.id]) return '';
+    return `<div class="card ncert"><h2>NCERT textbooks</h2><p class="small mute">The official ${SUB.name} books, free from NCERT. Board questions are set from these books, so read the chapter once before the exam. Needs internet.</p>
+      ${NC.books[SUB.id].map(b => `<p><b>${esc(b.title)}</b><br><a class="btn" href="${NC.bookPage(b)}" target="_blank" rel="noopener">Open on NCERT</a> <a class="btn" href="${NC.zip(b)}" target="_blank" rel="noopener">Download whole book${b.mb ? ` (zip, about ${b.mb} MB)` : ''}</a></p>`).join('')}</div>`;
+  }
+  function ncertLinks(ch) {
+    const L = NC && NC.map[ch]; if (!L) return '';
+    return `<p class="ncertl small"><b>NCERT:</b> ${L.map(([c, t]) => `<a href="${NC.url(c)}" target="_blank" rel="noopener">${esc(t)} (PDF)</a>`).join(' · ')}</p>`;
+  }
   function focusCard(ch) {
     const f = BOARD.focus[ch]; if (!f) return '';
     const high = [...new Map(SZQ.filter(q => q.ch === ch && !q.ar && relOf(q) === 'H').map(q => [q.topic, q])).keys()];
@@ -162,14 +173,14 @@
     return out.map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Board mock: no hints, one attempt.', bucket: 'mock' }));
   }
   const mockTitle = ch => 'Board mock: Ch ' + chNo(ch);
-  const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name;
+  const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name, CASEMOCK = () => 'Case study practice: ' + SUB.name;
   function buildMock(ch) { return pickMock(SZQ.filter(q => q.ch === ch), 10); }
 
   /* ----- board pattern paper and one mark mock ----- */
   const KIND = {};
   const kindOf = q => KIND[q.id] || (KIND[q.id] = q.type === 'order' ? 'order' : (v => v.opts ? 'mcq' : v.out !== undefined ? 'text' : 'num')(q.gen(SZ.rng(7))));
   /* One mark questions in the board paper are MCQs, assertion and reason, and for Computer Science short outputs */
-  const oneMark = q => kindOf(q) === 'mcq' || (subOf(q.ch).id === 'cs' && kindOf(q) === 'text' && q.diff <= 2);
+  const oneMark = q => !q.case && kindOf(q) === 'mcq' || (subOf(q.ch).id === 'cs' && kindOf(q) === 'text' && q.diff <= 2);
   const SEC_FIT = { B: q => q.diff <= 2 ? 1 : 0.25, C: q => q.diff === 3 ? 1 : 0.3, D: q => (q.diff >= 3 ? 1 : 0.2) * (q.leaf === 'case' || kindOf(q) === 'order' ? 2 : 1), E: q => q.diff >= 4 ? 2 : q.diff === 3 ? 1 : 0.1 };
   /* Weighted draw without repeats: board relevance, chapter marks share, and a penalty for repeating a topic */
   function draw(pool, n, extra, used) {
@@ -194,11 +205,21 @@
   function buildPaper(chs) {
     const pool = SZQ.filter(q => chs.includes(q.ch)), used = new Set(), items = [];
     for (const { sec, marks, n } of paperPlan(chs).secs) {
-      const cand = sec === 'A' ? pool.filter(oneMark) : pool.filter(q => !q.ar);
+      /* Section D in Physics and Chemistry is case based: whole case studies, four one mark parts each */
+      if (sec === 'D' && SUB.id !== 'cs') { const cs = buildCases(chs, n, used); if (cs.length) { items.push(...cs); continue; } }
+      const cand = sec === 'A' ? pool.filter(oneMark) : pool.filter(q => !q.ar && !q.case);
       const fit = sec === 'A' ? (q => q.ar ? 1.6 : 1) : (q => SEC_FIT[sec](q) * (kindOf(q) === 'mcq' ? 0.3 : 1));
       for (const q of draw(cand, n, fit, used)) items.push({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'no hints, one attempt', bucket: 'mock', sec, marks });
     }
     return items;
+  }
+  /* Case studies: n whole cases from the chosen chapters, parts in order */
+  const casesFor = chs => (window.SZCASE || []).filter(c => chs.includes(c.ch));
+  function buildCases(chs, n, used) {
+    const pool = SZ.rng(Date.now()).shuffle(casesFor(chs).slice()), seen = new Set(S.attempts.filter(a => /-case\d+-/.test(a.qid || '')).map(a => a.qid.replace(/-\d+$/, '')));
+    pool.sort((a, b) => (seen.has(a.id) ? 1 : 0) - (seen.has(b.id) ? 1 : 0));
+    const pick = pool.slice(0, n), roman = ['i', 'ii', 'iii', 'iv', 'v'];
+    return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: 'D', marks: 1 }; }));
   }
   function buildOneMark(chs) {
     const pool = SZQ.filter(q => chs.includes(q.ch) && oneMark(q));
@@ -218,7 +239,7 @@
     const ones = SZQ.filter(q => chs.includes(q.ch) && oneMark(q)).length;
     const row = (title, name, sub, ch) => `<tr><td>${name}<br><span class="small mute">${sub}</span></td><td>${lastResult(title)}</td><td><button class="btn ${mockHistory(title).length ? '' : 'primary'}" data-mock="${ch}">${mockHistory(title).length ? 'Retake' : 'Start'}</button></td></tr>`;
     app.innerHTML = `<h1>Board mock</h1>
-      <p class="mute">Three kinds of mock for ${SUB.name}. All have no hints and one attempt per question.</p>
+      <p class="mute">Four kinds of mock for ${SUB.name}. All have no hints and one attempt per question.</p>
       <div class="card"><h2 style="margin-top:0">Choose chapters</h2>
         <p class="small mute">Used by the board pattern paper and the one mark mock. Keep all chapters for a full subject mock, or pick the ones you have revised.</p>
         <div class="chips">${CHS().map(ch => `<button class="chip ${chs.includes(ch) ? 'on' : ''}" data-sel="${ch}" title="${esc(CHAPTERS[ch])}">Ch ${chNo(ch)} <span class="small">${esc(CHAPTERS[ch])}</span></button>`).join('')}</div>
@@ -235,6 +256,11 @@
           <p class="small mute">Section A carries ${SUB.pattern[0][2]} of the 70 marks. Aim for under a minute per question.</p>
           <p>Last result: ${lastResult(ONEMARK())}</p>
           <button class="btn primary" id="onemark" ${ones >= 5 ? '' : 'disabled'}>Start one mark mock</button></div>
+        <div class="card"><h2 style="margin-top:0">Case studies</h2>
+          <p><b>2 case studies, 4 parts each</b>, the Section D type: read a short passage, then answer questions on it.</p>
+          <p class="small mute">${casesFor(chs).length} case studies in the chosen chapters. Read the passage once, carefully, before the first part.</p>
+          <p>Last result: ${lastResult(CASEMOCK())}</p>
+          <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>
       </div>
       <h2>Chapter mocks</h2>
       <p class="small mute">Ten questions from one chapter, weighted to the topics the board asks most.</p>
@@ -248,6 +274,7 @@
     $('#selnone').addEventListener('click', () => { set.clear(); renderMock(); });
     $('#paper').addEventListener('click', () => startSession(buildPaper(selChs()), PAPER(), { test: true, mock: true, paper: true }));
     $('#onemark').addEventListener('click', () => startSession(buildOneMark(selChs()), ONEMARK(), { test: true, mock: true, paper: true }));
+    $('#casemock').addEventListener('click', () => startSession(buildCases(selChs(), 2), CASEMOCK(), { test: true, mock: true, paper: true }));
     app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }); }));
   }
 
@@ -410,6 +437,7 @@
       <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, ${SUB.fresh}.</p>
       <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn coral" id="cmock">Board mock</button><button class="btn" id="csheet">${SUB.sheets ? 'Cheat sheet' : 'Quick notes'}</button></div>
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
+      ${ncertLinks(ch)}
       ${focusCard(ch)}
       ${exploreCards(ch)}
       <h2>Skills</h2>
@@ -440,7 +468,7 @@
         <p class="mute">Cheat sheets for every chapter of ${SUB.name}: key points, examples, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
         <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>
         <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all ${allSheets().length} pages ready without internet (about ${Math.round(allSheets().length * 0.55)} MB), save them now while you are online.</p>
-        <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>`;
+        <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>${ncertBooks()}`;
       app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
       $('#refall').addEventListener('click', async e => {
         e.target.disabled = true; let ok = 0, n = 0; const all = allSheets(), T = all.length;
@@ -453,6 +481,7 @@
     const ch = refCh, list = CHS(), at = list.indexOf(ch), pages = SUB.pages(ch), P = pages.length;
     app.innerHTML = `<p class="row"><button class="btn" id="refback">← All sheets</button>${at > 0 ? `<button class="btn" data-go="${list[at - 1]}">← Ch ${chNo(list[at - 1])}</button>` : ''}${at < list.length - 1 ? `<button class="btn" data-go="${list[at + 1]}">Ch ${chNo(list[at + 1])} →</button>` : ''}<button class="btn primary" id="refprac">Practise this chapter</button></p>
       <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>
+      ${ncertLinks(ch)}
       ${ch === 13 ? '<p class="small mute">Note: radioactivity, decay law, half-life and mean life on page 2 are not in the 2026-27 CBSE syllabus. Skip those boxes for the board exam.</p>' : ''}
       ${pages.map((src, i) => `<figure class="sheet"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" width="${SUB.pageW}" height="${SUB.pageH}" loading="${i === 0 ? 'eager' : 'lazy'}" alt="Chapter ${chNo(ch)} ${esc(CHAPTERS[ch])} cheat sheet, page ${i + 1} of ${P}"></a><figcaption class="small mute">Page ${i + 1} of ${P}. Tap the sheet to open it full size and zoom.</figcaption></figure>`).join('')}
       ${SUB.notes && leafNotes(ch) ? `<h2>Quick notes</h2>${leafNotes(ch)}` : ''}`;
@@ -468,13 +497,13 @@
     if (!refCh) {
       app.innerHTML = `<h1>Reference</h1>
         <p class="mute">Quick notes for every chapter of ${SUB.name}: the idea, the syntax to remember, the common trap. Use them for a fast look before a mission or the night before a test.</p>
-        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>`;
+        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>${ncertBooks()}`;
       app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
       return;
     }
     const ch = refCh;
     app.innerHTML = `<p class="row"><button class="btn" id="refback">← All chapters</button><button class="btn primary" id="refprac">Practise this chapter</button></p>
-      <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>${notes(ch) || '<p class="mute">Notes for this chapter are on the way.</p>'}`;
+      <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>${ncertLinks(ch)}${notes(ch) || '<p class="mute">Notes for this chapter are on the way.</p>'}`;
     $('#refback').addEventListener('click', () => { refCh = 0; render(); window.scrollTo(0, 0); });
     $('#refprac').addEventListener('click', () => { view = 'chapters'; renderChapter(ch); window.scrollTo(0, 0); });
   }

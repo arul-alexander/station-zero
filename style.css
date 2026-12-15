@@ -223,3 +223,12 @@ details.explore[open] summary{margin-bottom:10px}
 .xfig svg{width:100%;height:auto}
 .xinfo{font-size:14px;line-height:1.6;background:rgba(255,255,255,.05);border-radius:10px;padding:10px 12px}
 @media (max-width:700px){.xctl{grid-template-columns:1fr}}
+
+.ncertl{margin:6px 0 10px;line-height:1.8}
+.ncertl a{color:#7fd3ff}
+.card.ncert{margin-top:16px}
+.card.ncert .btn{margin:4px 6px 4px 0;display:inline-block;text-decoration:none}
+
+.case{background:rgba(127,211,255,.07);border-left:3px solid #7fd3ff;border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.case p{margin:6px 0}
+.case pre.code{font-size:13px;overflow-x:auto}

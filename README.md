@@ -14,3 +14,7 @@ Adaptive Class 12 Physics revision app (CBSE 2026-27 syllabus). Works offline on
 - `ref/` holds the two-page cheat sheet for each chapter, shown under Reference.
 - Tests: `node tests/engine.test.js "$PWD/engine.js"`, `node tests/content.test.js "$PWD"`, `node tests/sync.test.js`.
 - `tutor.js` is the optional AI tutor (explains mistakes, answers doubts, never marks). It calls the Claude API directly from the browser with a key the account owner pastes into Settings. The key lives in that browser's localStorage only and is never in this repo, the backup file or the cloud sync.
+
+## Subjects
+- Physics: chapters 1 to 14. Computer Science (CBSE 083): chapters 101 to 113, switched from the header.
+- Computer Science content is authored in `tools/cs_*.py` and built with `python3 tools/cs_build.py`. The build runs every program in Python 3 and every query in SQLite to produce the answers, then writes `content/cs-u1.js`, `content/cs-u23.js` and `content/cs-reviews.js`. Nothing runs code on the device.

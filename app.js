@@ -4,9 +4,27 @@
   const app = $('#app');
   const DAY = SZ.DAY;
   const KEY = 'stationzero.v1';
-  const CHAPTERS = ['', 'Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'];
-  /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
-  const MARKS = { 1: 16 / 3, 2: 16 / 3, 3: 16 / 3, 4: 17 / 4, 5: 17 / 4, 6: 17 / 4, 7: 17 / 4, 8: 6, 9: 6, 10: 6, 11: 4, 12: 4, 13: 4, 14: 7 };
+  /* ---------- subjects ----------
+     Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
+     across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
+  const SUBJECTS = {
+    phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, core: 2,
+      chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
+      /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
+      marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
+      arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
+      fresh: 'each with fresh numbers every time' },
+    cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: false, core: 2,
+      chapters: ['Python Revision Tour', 'Functions', 'Exception Handling', 'Text Files', 'Binary Files', 'CSV Files', 'Stack', 'Computer Networks', 'Database Concepts', 'SQL: Tables and Data', 'SQL: Queries and Aggregates', 'SQL: Joins', 'Python with MySQL'],
+      /* Unit 1 Python 40 marks, Unit 2 Networks 10, Unit 3 Databases 20 (CBSE 2026-27) */
+      marks: [6, 7, 4, 6, 6, 5, 6, 10, 3, 4, 6, 4, 3],
+      arena: { title: 'Output Arena', text: 'Read the code or the query and type exactly what it gives.', kind: 'text' },
+      fresh: 'each with several variants' }
+  };
+  const CHAPTERS = {}, MARKS = {};
+  for (const s of Object.values(SUBJECTS)) s.chapters.forEach((n, i) => { CHAPTERS[s.base + i + 1] = n; MARKS[s.base + i + 1] = s.marks[i]; });
+  const subOf = ch => ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
+  const chNo = ch => ch - subOf(ch).base;
   const maxMark = Math.max(...Object.values(MARKS));
   const BYID = Object.fromEntries(SZQ.map(q => [q.id, q]));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -22,7 +40,15 @@
   const SYNC = window.SZSync || null;
   const save = () => { if (guardian) return; persist(); if (SYNC) SYNC.markDirty(); };
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-  const examMs = () => S.profile.exam ? Date.parse(S.profile.exam + 'T10:30:00+05:30') : null;
+  let SUB = SUBJECTS[S.subject] || SUBJECTS.phy;
+  const inSub = ch => subOf(ch) === SUB;
+  const CHS = () => SUB.chapters.map((n, i) => SUB.base + i + 1);
+  const examDate = sub => { const d = S.profile[sub.examKey]; return d === undefined ? sub.examDefault : d; };
+  const examFor = sub => examDate(sub) ? Date.parse(examDate(sub) + 'T10:30:00+05:30') : null;
+  const examMs = () => examFor(SUB);
+  /* Attempts and open mistakes of the subject on screen */
+  const AT = () => S.attempts.filter(a => inSub(a.ch));
+  const MIS = () => Object.values(S.mistakes).filter(m => BYID[m.qid] && inSub(BYID[m.qid].ch));
   const daysToExam = () => { const e = examMs(); return e ? Math.ceil((e - Date.now()) / DAY) : null; };
 
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); }
@@ -37,10 +63,10 @@
   }
   function allLeaves() {
     const map = {};
-    for (const q of SZQ) { const k = leafKey(q); (map[k] = map[k] || { key: k, ch: q.ch, leaf: q.leaf, skill: q.skill, topic: q.topic, qs: [] }).qs.push(q); }
+    for (const q of SZQ) { if (!inSub(q.ch)) continue; const k = leafKey(q); (map[k] = map[k] || { key: k, ch: q.ch, leaf: q.leaf, skill: q.skill, topic: q.topic, qs: [] }).qs.push(q); }
     return Object.values(map);
   }
-  const LEAVES = allLeaves();
+  let LEAVES = allLeaves();
   function chapterMastery(ch) {
     const ls = LEAVES.filter(l => l.ch === ch).map(l => leafState(l.key));
     const seen = ls.filter(l => l.seen);
@@ -57,7 +83,7 @@
   function compose(minutes, opts) {
     opts = opts || {};
     const now = Date.now(), n = LEN[minutes] || 10;
-    let pool = SZQ.filter(q => !opts.ch || q.ch === opts.ch).filter(q => !opts.numOnly || q.gen(SZ.rng(1)).ans !== undefined);
+    let pool = SZQ.filter(q => inSub(q.ch)).filter(q => !opts.ch || q.ch === opts.ch).filter(q => !opts.kind || (opts.kind === 'num' ? q.gen(SZ.rng(1)).ans !== undefined : q.gen(SZ.rng(1)).out !== undefined));
     const used = new Set(), items = [];
     const take = (q, why, bucket) => { if (!q || used.has(q.id) || items.length >= n) return false; used.add(q.id); items.push({ id: q.id, seed: (Math.random() * 1e9) | 0, why, bucket }); return true; };
     const states = {};
@@ -66,7 +92,7 @@
     const due = pool.filter(q => st(q).seen && st(q).srs && st(q).srs.due <= now);
     const overdueShare = due.length / n;
     const mix = minutes === 5 ? { review: 1, weak: 0, fresh: 0, mixed: 0, stretch: 0 } : SZ.sessionMix(overdueShare, dToE);
-    const pr = q => { const s = st(q); return SZ.priority({ m: s.m, srs: s.srs, lastT: s.last, examWeight: MARKS[q.ch] / maxMark, centrality: q.ch <= 2 ? 0.5 : 0.2, recurrence: recurrence(leafKey(q)) }, now); };
+    const pr = q => { const s = st(q); return SZ.priority({ m: s.m, srs: s.srs, lastT: s.last, examWeight: MARKS[q.ch] / maxMark, centrality: chNo(q.ch) <= SUB.core ? 0.5 : 0.2, recurrence: recurrence(leafKey(q)) }, now); };
     const byPr = arr => arr.slice().sort((a, b) => pr(b) - pr(a));
     const quota = k => Math.round(mix[k] * n);
     const ago = t => { const d = Math.round((now - t) / DAY); return d <= 0 ? 'earlier today' : d === 1 ? 'yesterday' : d + ' days ago'; };
@@ -111,10 +137,19 @@
     if (pool.length < 8) pool = pool.concat(r.shuffle(SZQ.filter(q => q.ch === ch && !pool.includes(q))).slice(0, 8 - pool.length));
     return pool.slice(0, 10).map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Test question: no hints, one attempt.', bucket: 'test' }));
   }
-  function testChapters() { return CHAPTERS.map((n, ch) => ({ ch, n: ch ? weakLeafKeys(ch).size : 0 })).filter(x => x.n > 0).sort((a, b) => b.n - a.n); }
+  function testChapters() { return CHS().map(ch => ({ ch, n: weakLeafKeys(ch).size })).filter(x => x.n > 0).sort((a, b) => b.n - a.n); }
+
+  /* Spaced revision is packed towards the exam of the subject each attempt belongs to */
+  const srsFor = (s, a, now) => SZ.srsUpdate(s, a, now, examFor(subOf(a.ch || 1)));
 
   /* ---------- views ---------- */
   let view = 'home', session = null;
+  function setSubject(id) {
+    if (!SUBJECTS[id] || SUB.id === id) return;
+    SUB = SUBJECTS[id]; S.subject = id; LEAVES = allLeaves(); refCh = 0; persist();
+    nav(view === 'play' || view === 'setup' ? 'home' : view);
+  }
+  document.querySelectorAll('#subj button').forEach(b => b.addEventListener('click', () => setSubject(b.dataset.sub)));
   function nav(v) { view = v; session = v === 'play' ? session : null; render(); window.scrollTo(0, 0); }
   document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => { refCh = 0; nav(b.dataset.view); }));
   $('#go-home').addEventListener('click', () => nav('home'));
@@ -124,7 +159,8 @@
     if (gb) { gb.hidden = !guardian; if (guardian) gb.textContent = S.profile.name ? `Guardian view: ${S.profile.name}'s progress, read-only.${guardianAt ? ' Last saved by ' + S.profile.name + ' on ' + new Date(guardianAt).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '.' : ''}` : 'Guardian view: no progress has been saved to the cloud yet. It appears here after the student signs in and practises.'; }
     if (guardian && !S.profile.name) { app.innerHTML = '<div class="card" style="max-width:620px;margin:20px auto"><h1>Nothing to show yet</h1><p class="mute">Progress appears here once the student has signed in to Station Zero with their Google account and answered a few questions.</p><div class="row"><button class="btn" id="g-ref0">Check again</button><button class="btn" id="g-out0">Sign out</button></div></div>'; $('#g-ref0').addEventListener('click', () => SYNC.syncNow()); $('#g-out0').addEventListener('click', guardianOut); return; }
     document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view));
-    const open = Object.values(S.mistakes).filter(m => m.status !== 'closed').length;
+    const open = MIS().filter(m => m.status !== 'closed').length;
+    document.querySelectorAll('#subj button').forEach(b => b.classList.toggle('on', b.dataset.sub === SUB.id));
     $('#nb-count').textContent = open || '';
     if (!S.profile.name && view !== 'setup') return renderSetup();
     ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, play: renderPlay, setup: renderSetup })[view]();
@@ -152,15 +188,15 @@
     const now = Date.now();
     const dueN = LEAVES.filter(l => { const s = S.srs[l.key]; return s && s.due <= now; }).length;
     const weak = LEAVES.map(l => Object.assign(leafState(l.key), { l })).filter(s => s.seen).sort((a, b) => a.m - b.m).slice(0, 3);
-    const todayN = S.attempts.filter(a => new Date(a.t).toDateString() === new Date().toDateString()).length;
-    const week = S.attempts.filter(a => now - a.t < 7 * DAY);
+    const todayN = AT().filter(a => new Date(a.t).toDateString() === new Date().toDateString()).length;
+    const week = AT().filter(a => now - a.t < 7 * DAY);
     const days = new Set(week.map(a => new Date(a.t).toDateString())).size;
     app.innerHTML = `
       <section class="hero">
         <div class="mission">
-          <p class="mute small">${d != null && d > 0 ? d + ' days to the Physics paper' : 'Exam date not set'}</p>
+          <p class="mute small">${d != null && d > 0 ? d + ' days to the ' + SUB.name + ' paper' : 'Exam date not set'}</p>
           <h1>Today's mission, ${esc(S.profile.name)}</h1>
-          <p>${dueN ? dueN + ' topics are due for revision. ' : ''}${weak.length ? 'Your weakest area right now is ' + esc(weak[0].l.topic) + ' (Ch ' + weak[0].l.ch + ').' : 'Start with a short mission so the station can learn what you know.'}</p>
+          <p>${dueN ? dueN + ' topics are due for revision. ' : ''}${weak.length ? 'Your weakest area right now is ' + esc(weak[0].l.topic) + ' (Ch ' + chNo(weak[0].l.ch) + ').' : 'Start with a short mission so the station can learn what you know.'}</p>
           <div class="lengths" role="group" aria-label="Session length">
             ${[5, 15, 30, 60].map(m => `<button class="btn ${m === 30 ? 'sel' : ''}" data-len="${m}">${m} min</button>`).join('')}
           </div>
@@ -184,9 +220,9 @@
       ${heatmap()}
       <h2>Other ways to practise</h2>
       <div class="grid">
-        <div class="card"><h3>Formula Arena</h3><p class="small mute">Numericals only: pick the formula, rearrange, solve, choose the unit.</p><button class="btn" data-mode="formula">Play 15 min</button></div>
+        <div class="card"><h3>${SUB.arena.title}</h3><p class="small mute">${SUB.arena.text}</p><button class="btn" data-mode="formula">Play 15 min</button></div>
         <div class="card"><h3>Mixed Challenge</h3><p class="small mute">Questions from any chapter, with no chapter label. Builds exam-style recognition.</p><button class="btn" data-mode="mixed">Play 15 min</button></div>
-        <div class="card"><h3>Mistake Notebook</h3><p class="small mute">Beat each past mistake twice with new numbers to close it.</p><button class="btn" data-mode="notebook">Open</button></div>
+        <div class="card"><h3>Mistake Notebook</h3><p class="small mute">Beat each past mistake twice with a new version to close it.</p><button class="btn" data-mode="notebook">Open</button></div>
       </div>`;
     let len = 30;
     app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { len = +b.dataset.len; app.querySelectorAll('[data-len]').forEach(x => x.classList.toggle('sel', x === b)); }));
@@ -195,15 +231,15 @@
     app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
       const m = b.dataset.mode;
       if (m === 'notebook') return nav('notebook');
-      if (m === 'formula') startSession(compose(15, { numOnly: true }), 'Formula Arena');
+      if (m === 'formula') startSession(compose(15, { kind: SUB.arena.kind }), SUB.arena.title);
       if (m === 'mixed') startSession(compose(15, { mixed: true }).map(i => Object.assign(i, { mixed: true })), 'Mixed Challenge');
     }));
     bindHeat();
   }
 
   function heatmap() {
-    return `<div class="heat">${CHAPTERS.slice(1).map((n, i) => { const c = chapterMastery(i + 1);
-      return `<button class="cell b-${c.band}" data-ch="${i + 1}"><b>Ch ${i + 1}</b><span>${esc(n)}</span><i>${c.m == null ? 'New' : c.band === 'Started' ? c.seen + '/' + c.total + ' tried' : c.m}</i></button>`; }).join('')}</div>`;
+    return `<div class="heat">${CHS().map(ch => { const c = chapterMastery(ch), n = CHAPTERS[ch];
+      return `<button class="cell b-${c.band}" data-ch="${ch}"><b>Ch ${chNo(ch)}</b><span>${esc(n)}</span><i>${c.m == null ? 'New' : c.band === 'Started' ? c.seen + '/' + c.total + ' tried' : c.m}</i></button>`; }).join('')}</div>`;
   }
   function bindHeat() { app.querySelectorAll('[data-ch]').forEach(b => b.addEventListener('click', () => { view = 'chapters'; renderChapter(+b.dataset.ch); })); }
 
@@ -217,9 +253,9 @@
     const leaves = LEAVES.filter(l => l.ch === ch).map(l => Object.assign(leafState(l.key), { l }));
     const c = chapterMastery(ch);
     app.innerHTML = `<p><button class="btn" id="back">← All chapters</button></p>
-      <h1>Ch ${ch}: ${esc(CHAPTERS[ch])}</h1>
-      <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, each with fresh numbers every time.</p>
-      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn" id="csheet">Cheat sheet</button></div>
+      <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>
+      <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, ${SUB.fresh}.</p>
+      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn" id="csheet">${SUB.sheets ? 'Cheat sheet' : 'Quick notes'}</button></div>
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
       <h2>Skills</h2>
       <div class="scroll"><table><thead><tr><th>Topic</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
@@ -229,21 +265,22 @@
       <h2>Review</h2>
       <p class="mute small">Short notes for every topic in this chapter. Topics you have slipped on are marked.</p>
       ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
-    $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + ch + ' test', { test: true }));
+    $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + chNo(ch) + ' test', { test: true }));
     $('#back').addEventListener('click', () => nav('chapters'));
     $('#csheet').addEventListener('click', () => { refCh = ch; nav('reference'); });
-    bindTutor(() => `The student is on the chapter page for Chapter ${ch}: ${CHAPTERS[ch]}, and has a doubt from this chapter.`, '');
-    app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + ch + ' practice')));
+    bindTutor(() => `Subject: ${SUB.name}. The student is on the chapter page for Chapter ${chNo(ch)}: ${CHAPTERS[ch]}, and has a doubt from this chapter.`, '', SUB.id);
+    app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + chNo(ch) + ' practice')));
   }
 
   /* ---------- reference: two-page cheat sheet per chapter ---------- */
   let refCh = 0;
   const refSrc = (ch, pg) => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`;
   function renderReference() {
+    if (!SUB.sheets) return renderNotes();
     if (!refCh) {
       app.innerHTML = `<h1>Reference</h1>
         <p class="mute">A two-page cheat sheet for every chapter: formulas, diagrams, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
-        <div class="grid">${CHAPTERS.map((n, ch) => ch ? `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${ch}</span><br><b>${esc(n)}</b></button>` : '').join('')}</div>
+        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${ch}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>
         <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all 28 pages ready without internet (about 12 MB), save them now while you are online.</p>
         <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>`;
       app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
@@ -266,6 +303,23 @@
     app.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.go; render(); window.scrollTo(0, 0); }));
   }
 
+  /* Subjects without picture sheets show the topic notes of each chapter instead */
+  function renderNotes() {
+    const notes = ch => [...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q, true)).join('');
+    if (!refCh) {
+      app.innerHTML = `<h1>Reference</h1>
+        <p class="mute">Quick notes for every chapter of ${SUB.name}: the idea, the syntax to remember, the common trap. Use them for a fast look before a mission or the night before a test.</p>
+        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>`;
+      app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
+      return;
+    }
+    const ch = refCh;
+    app.innerHTML = `<p class="row"><button class="btn" id="refback">← All chapters</button><button class="btn primary" id="refprac">Practise this chapter</button></p>
+      <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>${notes(ch) || '<p class="mute">Notes for this chapter are on the way.</p>'}`;
+    $('#refback').addEventListener('click', () => { refCh = 0; render(); window.scrollTo(0, 0); });
+    $('#refprac').addEventListener('click', () => { view = 'chapters'; renderChapter(ch); window.scrollTo(0, 0); });
+  }
+
   /* ---------- session player ---------- */
   function startSession(items, title, opts) {
     if (guardian) return toast('This is the read-only guardian view. Practice is switched off here.');
@@ -279,19 +333,19 @@
     if (!session) return nav('home');
     if (session.i >= session.items.length) return renderSummary();
     const it = session.items[session.i], q = BYID[it.id], v = q.gen(SZ.rng(it.seed));
-    const type = q.type === 'order' ? 'order' : v.opts ? 'mcq' : 'num';
+    const type = q.type === 'order' ? 'order' : v.opts ? 'mcq' : v.out !== undefined ? 'text' : 'num';
     const st = { q, it, v, type, hints: 0, tries: 0, sol: false, t0: Date.now(), formulaOk: null, done: false };
     const prog = session.items.map((x, j) => `<i class="${j < session.i ? (session.results[j] && session.results[j].correct ? 'done' : 'miss') : j === session.i ? 'now' : ''}"></i>`).join('');
     app.innerHTML = `<div class="player">
       <div class="row" style="justify-content:space-between"><b>${esc(session.title)}</b><span class="small mute">${session.i + 1} of ${session.items.length}</span></div>
       <div class="progress">${prog}</div>
-      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + q.ch + ' · ' + esc(q.topic) + ' · ' + esc(it.why)}</p>
+      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)}</p>
       <div class="qtext">${v.text}</div>
       <div id="work"></div>
       <div id="hints"></div>
       <div id="fb"></div>
       <div class="row" id="ctl"></div></div>`;
-    if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else playOrder(st);
+    if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else if (type === 'text') playText(st); else playOrder(st);
   }
 
   function hintButton(st, onHint) {
@@ -374,6 +428,30 @@
     });
   }
 
+  /* Typed answer: the output of a program, a query result or a short line of code. Checked by fixed rules. */
+  const normOut = s => String(s).replace(/\r/g, '').replace(/"/g, "'").split('\n').map(l => l.trim().replace(/\s+/g, ' ').replace(/\s*([,:()\[\]{}=<>])\s*/g, '$1')).join('\n').replace(/^\n+|\n+$/g, '');
+  function playText(st) {
+    const v = st.v, w = $('#work'), multi = String(v.out).includes('\n');
+    w.innerHTML = `<form class="answer textans" id="ans">${multi ? `<textarea id="val" rows="${Math.min(8, String(v.out).split('\n').length + 1)}" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your answer"></textarea>` : '<input id="val" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your answer">'}
+      <button class="btn primary" type="submit">Check</button></form>
+      <p class="kbd">${esc(v.note || (multi ? 'Type the output exactly, one line of output per line.' : 'Type the answer exactly as it would appear.'))} Extra spaces are ignored${v.ci ? ', and so are capital letters' : ', capital letters count'}.</p>`;
+    hintButton(st);
+    const want = [v.out].concat(v.alts || []).map(normOut);
+    $('#ans').addEventListener('submit', e => {
+      e.preventDefault(); if (st.done) return;
+      const g = normOut($('#val').value);
+      if (!g) return toast('Type your answer first');
+      st.tries++;
+      const low = x => x.toLowerCase();
+      if (want.includes(g) || (v.ci && want.map(low).includes(low(g)))) return finish(st, { correct: true, partial: 1 });
+      const trap = (v.traps || []).find(t => normOut(t.o) === g || (v.ci && low(normOut(t.o)) === low(g)));
+      const error = trap ? trap.mc : want.map(low).includes(low(g)) ? 'Capital and small letters' : want.some(x => x.replace(/\s/g, '') === g.replace(/\s/g, '')) ? 'Spaces or line breaks in the output' : (v.err || 'Tracing slip');
+      st.lastError = error;
+      if (st.tries === 1 && !st.sol && !session.test) return feedback(false, `Not quite. <b>${trap ? 'Likely gap' : 'Possible cause'}:</b> ${esc(error)}. Try once more, or take a hint.`, true);
+      finish(st, { correct: false, error, given: g });
+    });
+  }
+
   function playOrder(st) {
     const v = st.v, w = $('#work');
     const shuffled = SZ.rng(st.it.seed + 11).shuffle(v.steps.map((t, i) => ({ t, i })));
@@ -417,8 +495,9 @@
     S.attempts.push(a);
     /* Formula selection is its own skill */
     if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
-    S.srs[key] = SZ.srsUpdate(S.srs[key], a, now, examMs());
-    if (st.formulaOk !== null) { const fk = q.ch + ':' + q.leaf + ':selection'; S.srs[fk] = SZ.srsUpdate(S.srs[fk], { correct: st.formulaOk }, now, examMs()); }
+    const exam = examFor(subOf(q.ch));
+    S.srs[key] = SZ.srsUpdate(S.srs[key], a, now, exam);
+    if (st.formulaOk !== null) { const fk = q.ch + ':' + q.leaf + ':selection'; S.srs[fk] = SZ.srsUpdate(S.srs[fk], { correct: st.formulaOk }, now, exam); }
     /* Mistake notebook */
     const mk = S.mistakes[q.id];
     if (!a.correct || a.solutionViewed) {
@@ -434,15 +513,15 @@
     const ms = leafState(key), d = ms.m - (session.m0[key] != null ? session.m0[key] : ms.m);
     session.m0[key] = ms.m;
     const v = st.v;
-    feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back with new numbers.'}
+    feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back in a new version.'}
       <p style="margin-top:8px">${v.sol}</p>
       <p class="small"><span class="delta">${esc(q.topic)} · ${esc(q.skill)}: ${ms.m} (${ms.band})${d ? ` ${d > 0 ? '+' : ''}${d}` : ''}</span><br><span class="mute">${esc(ms.why)}. Next review ${nextReview(S.srs[key])}.</span></p>
       ${a.correct && !a.hints ? '' : reviewCard(q, !a.correct)}
       ${tutorBox()}`);
-    bindTutor(() => `Chapter ${q.ch}: ${CHAPTERS[q.ch]}. Topic: ${q.topic}.
+    bindTutor(() => `Subject: ${subOf(q.ch).name}. Chapter ${chNo(q.ch)}: ${CHAPTERS[q.ch]}. Topic: ${q.topic}.
 Question shown to the student: ${plain(v.text)}
 The app's worked solution: ${plain(v.sol)}
-Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but needed help' : '') : 'answered incorrectly'}.${a.error ? ' The app thinks the likely gap is: ' + a.error + '.' : ''}`, a.correct ? '' : 'Explain my mistake');
+Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but needed help' : '') : 'answered incorrectly'}.${a.error ? ' The app thinks the likely gap is: ' + a.error + '.' : ''}`, a.correct ? '' : 'Explain my mistake', subOf(q.ch).id);
     $('#ctl').innerHTML = `<button class="btn primary" id="next">${session.i + 1 < session.items.length ? 'Next' : 'Finish'}</button>`;
     $('#next').addEventListener('click', () => { session.i++; renderPlay(); window.scrollTo(0, 0); });
     $('#next').focus();
@@ -472,24 +551,24 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
 
   /* ---------- notebook ---------- */
   function renderNotebook() {
-    const list = Object.values(S.mistakes).sort((a, b) => (a.status === 'closed') - (b.status === 'closed') || b.t - a.t);
+    const list = MIS().sort((a, b) => (a.status === 'closed') - (b.status === 'closed') || b.t - a.t);
     const open = list.filter(m => m.status !== 'closed');
     app.innerHTML = `<h1>Mistake notebook</h1>
       <p class="mute">Every miss lands here. Solve the same type twice on your own, with new numbers, to close it.</p>
       <div class="row"><button class="btn primary" id="retry" ${open.length ? '' : 'disabled'}>Retry all open (${open.length})</button></div>
       ${testChapters().length ? `<h2>Tests built from your mistakes</h2><p class="mute small">One test per chapter where you have slipped. No hints, one attempt per question, score at the end.</p>
-      <div class="grid">${testChapters().map(x => `<div class="card"><h3>Ch ${x.ch}: ${esc(CHAPTERS[x.ch])}</h3><p class="small mute">${x.n} weak topic${x.n > 1 ? 's' : ''}</p><button class="btn coral" data-test="${x.ch}">Take the test</button></div>`).join('')}</div><h2>All mistakes</h2>` : ''}
+      <div class="grid">${testChapters().map(x => `<div class="card"><h3>Ch ${chNo(x.ch)}: ${esc(CHAPTERS[x.ch])}</h3><p class="small mute">${x.n} weak topic${x.n > 1 ? 's' : ''}</p><button class="btn coral" data-test="${x.ch}">Take the test</button></div>`).join('')}</div><h2>All mistakes</h2>` : ''}
       <div class="scroll" style="margin-top:14px"><table><thead><tr><th>Question type</th><th>Likely gap</th><th>Status</th><th></th></tr></thead><tbody>
-      ${list.map(m => { const q = BYID[m.qid]; if (!q) return ''; return `<tr><td>Ch ${q.ch} · ${esc(q.topic)}<br><span class="small mute">${esc(q.skill)}, missed ${m.count}×</span></td><td>${esc(m.error || 'Needed the solution')}</td><td>${esc(m.status)}</td><td>${m.status !== 'closed' ? `<button class="btn" data-q="${esc(m.qid)}">Retry</button>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="4" class="mute">No mistakes yet.</td></tr>'}
+      ${list.map(m => { const q = BYID[m.qid]; if (!q) return ''; return `<tr><td>Ch ${chNo(q.ch)} · ${esc(q.topic)}<br><span class="small mute">${esc(q.skill)}, missed ${m.count}×</span></td><td>${esc(m.error || 'Needed the solution')}</td><td>${esc(m.status)}</td><td>${m.status !== 'closed' ? `<button class="btn" data-q="${esc(m.qid)}">Retry</button>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="4" class="mute">No mistakes yet.</td></tr>'}
       </tbody></table></div>`;
     $('#retry').addEventListener('click', () => startSession(open.map(m => ({ id: m.qid, seed: (Math.random() * 1e9) | 0, why: 'Mistake notebook retry with new numbers.', bucket: 'notebook' })), 'Mistake notebook'));
-    app.querySelectorAll('[data-test]').forEach(b => b.addEventListener('click', () => startSession(buildTest(+b.dataset.test), 'Ch ' + b.dataset.test + ' test', { test: true })));
+    app.querySelectorAll('[data-test]').forEach(b => b.addEventListener('click', () => startSession(buildTest(+b.dataset.test), 'Ch ' + chNo(+b.dataset.test) + ' test', { test: true })));
     app.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => startSession([{ id: b.dataset.q, seed: (Math.random() * 1e9) | 0, why: 'Mistake notebook retry with new numbers.', bucket: 'notebook' }], 'Mistake notebook')));
   }
 
   /* ---------- progress & parent view ---------- */
   function renderProgress() {
-    const A = S.attempts.filter(a => !a.id.endsWith('f')), now = Date.now();
+    const A = AT().filter(a => !a.id.endsWith('f')), now = Date.now();
     const pct = arr => arr.length ? Math.round(100 * arr.filter(a => a.correct).length / arr.length) + '%' : '–';
     const bySkill = {}; A.forEach(a => (bySkill[a.skill] = bySkill[a.skill] || []).push(a));
     const errs = {}; A.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
@@ -503,7 +582,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const due = LEAVES.filter(l => S.srs[l.key] && S.srs[l.key].due < now + 3 * DAY).length;
     const solo = A.length ? Math.round(100 * A.filter(SZ.independent).length / A.length) : 0;
     const hintDep = A.length ? Math.round(100 * A.filter(a => a.hints || a.solutionViewed).length / A.length) : 0;
-    const report = `Station Zero weekly report for ${S.profile.name}, ${new Date().toDateString()}
+    const report = `Station Zero weekly report for ${S.profile.name}, ${SUB.name}, ${new Date().toDateString()}
 Practice this week: ${new Set(week.map(a => new Date(a.t).toDateString())).size} days, ${mins} minutes, ${week.length} questions (${pct(week)} correct).
 Solved without help: ${solo}%. Hint dependency: ${hintDep}%.
 Retention after 7 days: ${pct(r7)} (${r7.length} checks). After 30 days: ${pct(r30)} (${r30.length} checks).
@@ -513,7 +592,7 @@ Most frequent mistake: ${Object.entries(errs).sort((a, b) => b[1] - a[1]).slice(
 Revisions due in the next 3 days: ${due}.
 Actions: 1) Practise on 4+ days this week. 2) Focus on ${weakest[0] ? weakest[0].l.topic : 'any new chapter'}. 3) Clear the open mistakes in the notebook.
 Mastery scores are practice indicators, not predicted board marks.`;
-    app.innerHTML = `<h1>Progress</h1>
+    app.innerHTML = `<h1>Progress: ${SUB.name}</h1>
       <p class="mute">Mastery uses solo solves, recall after a gap and unfamiliar problems. Lots of easy questions do not raise it. These are practice indicators, not predicted board marks.</p>
       <div class="stats">
         <div class="card"><div class="stat">${A.length}</div><div class="small mute">questions attempted</div></div>
@@ -540,14 +619,14 @@ Mastery scores are practice indicators, not predicted board marks.`;
         <h3 style="margin-top:18px">Backup file</h3>
         <p class="small mute">A backup file is a second safety net and works without an account. Importing merges both histories without losing anything.</p>
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
-        <p style="margin-top:14px"><label>Exam date <input type="date" id="exam" value="${esc(S.profile.exam)}"></label></p>
+        <p style="margin-top:14px"><label>${SUB.name} exam date <input type="date" id="exam" value="${esc(examDate(SUB) || '')}"></label></p>
       </div>`;
     bindHeat();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
     bindSync(); bindTutorSettings();
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
-    $('#exam').addEventListener('change', e => { S.profile.exam = e.target.value; save(); toast('Exam date saved'); });
+    $('#exam').addEventListener('change', e => { S.profile[SUB.examKey] = e.target.value; save(); toast('Exam date saved'); });
   }
 
   /* ---------- AI tutor ---------- */
@@ -568,7 +647,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
       <form id="t-form" class="row"><input type="text" id="t-in" maxlength="500" placeholder="Ask a doubt about this" aria-label="Ask the tutor a doubt"><button class="btn" type="submit">Ask</button></form></div>`;
   }
   /* context(): text describing what the student is looking at. quick: label of a one-tap first question, or ''. */
-  function bindTutor(context, quick) {
+  function bindTutor(context, quick, sub) {
     const form = $('#t-form'); if (!form) return;
     const log = $('#t-log'), msgs = [];
     const send = async text => {
@@ -576,7 +655,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
       $('#t-quick').innerHTML = '';
       log.insertAdjacentHTML('beforeend', `<p class="t-me">${esc(text)}</p><p class="t-ai mute" id="t-wait">Thinking…</p>`);
       msgs.push({ role: 'user', content: msgs.length ? text : context() + '\n\nStudent: ' + text });
-      try { const reply = await TUTOR.ask(msgs); msgs.push({ role: 'assistant', content: reply }); const w = $('#t-wait'); if (w) { w.id = ''; w.className = 't-ai'; w.innerHTML = tutorText(reply); } }
+      try { const reply = await TUTOR.ask(msgs, sub); msgs.push({ role: 'assistant', content: reply }); const w = $('#t-wait'); if (w) { w.id = ''; w.className = 't-ai'; w.innerHTML = tutorText(reply); } }
       catch (e) { msgs.pop(); const w = $('#t-wait'); if (w) { w.id = ''; w.className = 't-ai t-err'; w.textContent = e.message; } }
       delete form.dataset.busy;
     };
@@ -624,8 +703,8 @@ Mastery scores are practice indicators, not predicted board marks.`;
   }
   if (SYNC) {
     SYNC.init({
-      getState: () => S, saveLocal: persist, srsUpdate: SZ.srsUpdate, examMs, toast,
-      onGuardian: (state, at) => { const first = !guardian; guardian = true; guardianAt = at; S = Object.assign(blank(), state || {}); if (first || view === 'setup') view = 'progress'; session = null; render(); },
+      getState: () => S, saveLocal: persist, srsUpdate: srsFor, examMs, toast,
+      onGuardian: (state, at) => { const first = !guardian; guardian = true; guardianAt = at; S = Object.assign(blank(), state || {}); if (first || view === 'setup') view = 'progress'; LEAVES = allLeaves(); session = null; render(); },
       setTutorKey: k => { if (TUTOR && TUTOR.setCloudKey(k)) { if (TUTOR.hasKey()) toast('AI tutor is ready on this device'); if ($('#tutorset')) { $('#tutorset').innerHTML = tutorSettings(); bindTutorSettings(); } } },
       onStatus: () => {
         syncChip();
@@ -652,7 +731,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     const f = e.target.files[0]; if (!f) return;
     f.text().then(txt => {
       const B = JSON.parse(txt); if (!B || !Array.isArray(B.attempts)) throw new Error('bad');
-      const added = SYNC ? SYNC.merge(S, B, SZ.srsUpdate, examMs()) : 0;
+      const added = SYNC ? SYNC.merge(S, B, srsFor, examMs()) : 0;
       save(); toast(`Imported ${added} new attempts`); nav('home');
     }).catch(() => toast('That file is not a Station Zero backup'));
   }

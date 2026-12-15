@@ -18,6 +18,12 @@ How to help:
 
 Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings. Write formulas with ordinary characters and Unicode (for example F = k q₁q₂ / r², ε₀, μ₀, λ, ×10⁻⁶). Short paragraphs, or numbered steps for a derivation or calculation. Keep most replies under 180 words; the student is revising, not reading a textbook.`;
 
+  const SYSTEMS = { phy: SYSTEM, cs: SYSTEM
+    .replace('Class 12 CBSE Physics student', 'Class 12 CBSE Computer Science (code 083) student')
+    .replace('using NCERT notation and SI units', 'using Python 3 and MySQL exactly as the CBSE syllabus does')
+    .replace('Stay on Class 12 Physics and the maths it needs. For anything else, say briefly that you can only help with Physics here.', 'Stay on Class 12 Computer Science: Python, files, stacks, networks, SQL and Python with MySQL. For anything else, say briefly that you can only help with Computer Science here.')
+    .replace('Write formulas with ordinary characters and Unicode (for example F = k q₁q₂ / r², ε₀, μ₀, λ, ×10⁻⁶). Short paragraphs, or numbered steps for a derivation or calculation.', 'Show code on its own lines with plain indentation, at most about 8 lines. Short paragraphs, or numbered steps when tracing a program line by line.') };
+
   const T = {
     hasKey: () => !!localStorage.getItem(KEY),
     setKey: k => { k = (k || '').trim(); localStorage.removeItem(SRC); if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); },
@@ -38,7 +44,7 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
   const bump = () => localStorage.setItem(USE, JSON.stringify({ d: new Date().toDateString(), n: T.usedToday() + 1 }));
 
   /* messages: [{role:'user'|'assistant', content:string}]. Resolves to the reply text; rejects with a message fit to show the student. */
-  T.ask = async function (messages) {
+  T.ask = async function (messages, sub) {
     const key = localStorage.getItem(KEY);
     if (!key) throw new Error('The tutor is not set up on this device yet. Add the key under Progress, Settings.');
     if (T.usedToday() >= DAILY_LIMIT) throw new Error(`Daily tutor limit reached (${DAILY_LIMIT} questions). It resets tomorrow. The review notes and cheat sheets are still here.`);
@@ -52,7 +58,7 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
           'anthropic-beta': 'server-side-fallback-2026-07-01',
           'anthropic-dangerous-direct-browser-access': 'true'
         },
-        body: JSON.stringify({ model: MODEL, max_tokens: 8000, output_config: { effort: 'low' }, fallbacks: 'default', system: SYSTEM, messages })
+        body: JSON.stringify({ model: MODEL, max_tokens: 8000, output_config: { effort: 'low' }, fallbacks: 'default', system: SYSTEMS[sub] || SYSTEM, messages })
       });
     } catch (e) { throw new Error(navigator.onLine === false ? 'The tutor needs an internet connection. Everything else works offline.' : 'Could not reach the tutor. Check the connection and try again.'); }
     if (!res.ok) {
@@ -63,11 +69,11 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
     }
     const data = await res.json();
     bump(); try { T.addSpend(T.cost(data.usage)); } catch (e) {}
-    if (data.stop_reason === 'refusal') throw new Error('The tutor could not answer that one. Try asking it as a Physics question.');
+    if (data.stop_reason === 'refusal') throw new Error('The tutor could not answer that one. Try asking it as a question about the subject.');
     const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
     if (!text) throw new Error('The tutor sent back an empty reply. Try again.');
     return text;
   };
-  T.SYSTEM = SYSTEM; T.MODEL = MODEL;
+  T.SYSTEM = SYSTEM; T.SYSTEMS = SYSTEMS; T.MODEL = MODEL;
   if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.SZTutor = T;
 })(typeof window !== 'undefined' ? window : globalThis);

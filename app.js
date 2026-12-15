@@ -98,6 +98,34 @@
     return { m: Math.round(avg), band, seen: seen.length, total: ls.length };
   }
 
+  /* ---------- adaptive weighting (guardians set the strength) ----------
+     A topic skill he keeps missing comes up more often; one he has answered on his own several times in a row,
+     with good mastery, comes up less. Question types (numericals, graphs, assertion and reason...) are weighted
+     the same way from his recent accuracy. Guardians choose: weak 'off' | 'normal' | 'strong', ease = streak length. */
+  const ADAPT_KEY = 'sz-adapt';
+  let ADAPT = { weak: 'normal', ease: 3 };
+  try { Object.assign(ADAPT, JSON.parse(localStorage.getItem(ADAPT_KEY) || '{}')); } catch (e) {}
+  let AIDX = null, AIDXn = -1;
+  function attIndex() {
+    if (AIDXn === S.attempts.length && AIDX) return AIDX;
+    AIDX = { leaf: {}, type: {} }; AIDXn = S.attempts.length;
+    for (const a of S.attempts) { if (a.skill === 'selection') continue; (AIDX.leaf[a.leaf] = AIDX.leaf[a.leaf] || []).push(a); (AIDX.type[subOf(a.ch).id + ':' + a.skill] = AIDX.type[subOf(a.ch).id + ':' + a.skill] || []).push(a); }
+    return AIDX;
+  }
+  function adaptW(q) {
+    if (ADAPT.weak === 'off') return 1;
+    const strong = ADAPT.weak === 'strong', I = attIndex(), at = I.leaf[leafKey(q)] || [];
+    let w = 1;
+    if (at.length) {
+      const last = at.slice(-ADAPT.ease), m = leafState(leafKey(q)).m;
+      if (last.length >= ADAPT.ease && last.every(a => SZ.independent(a)) && m >= 70) w = strong ? 0.15 : 0.35;
+      else if (m < 60 || at.slice(-5).some(a => !a.correct)) w = strong ? 2.6 : 1.7;
+    }
+    const ty = (I.type[subOf(q.ch).id + ':' + q.skill] || []).slice(-12);
+    if (ty.length >= 4) { const acc = ty.filter(a => a.correct).length / ty.length; if (acc <= 0.5) w *= strong ? 1.8 : 1.4; else if (ty.length >= 8 && acc >= 0.9) w *= strong ? 0.5 : 0.7; }
+    return w;
+  }
+
   /* ---------- session composer ---------- */
   const LEN = { 5: 4, 15: 10, 30: 18, 60: 34 };
   function compose(minutes, opts) {
@@ -112,7 +140,9 @@
     const due = pool.filter(q => st(q).seen && st(q).srs && st(q).srs.due <= now);
     const overdueShare = due.length / n;
     const mix = minutes === 5 ? { review: 1, weak: 0, fresh: 0, mixed: 0, stretch: 0 } : SZ.sessionMix(overdueShare, dToE);
-    const pr = q => { const s = st(q); return SZ.priority({ m: s.m, srs: s.srs, lastT: s.last, examWeight: MARKS[q.ch] / maxMark, centrality: chNo(q.ch) <= SUB.core ? 0.5 : 0.2, recurrence: recurrence(leafKey(q)) }, now); };
+    if (minutes !== 5 && ADAPT.weak === 'off') { mix.fresh += mix.weak; mix.weak = 0; }
+    if (minutes !== 5 && ADAPT.weak === 'strong') { const d = Math.min(0.15, mix.mixed + mix.stretch); mix.weak += d; mix.mixed = Math.max(0, mix.mixed - d / 2); mix.stretch = Math.max(0, mix.stretch - d / 2); }
+    const pr = q => { const s = st(q); return adaptW(q) * SZ.priority({ m: s.m, srs: s.srs, lastT: s.last, examWeight: MARKS[q.ch] / maxMark, centrality: chNo(q.ch) <= SUB.core ? 0.5 : 0.2, recurrence: recurrence(leafKey(q)) }, now); };
     const byPr = arr => arr.slice().sort((a, b) => pr(b) - pr(a));
     const quota = k => Math.round(mix[k] * n);
     const ago = t => { const d = Math.round((now - t) / DAY); return d <= 0 ? 'earlier today' : d === 1 ? 'yesterday' : d + ' days ago'; };
@@ -126,7 +156,7 @@
     c = 0; for (const q of pool.filter(q => (q.diff >= 3 || q.novel) && (!st(q).seen || st(q).m >= 60))) { if (c >= quota('stretch')) break; if (take(q, 'Stretch: a harder or unfamiliar problem to test real mastery.', 'stretch')) c++; }
     /* Fill the rest: new content first, then lowest mastery */
     for (const q of fresh) take(q, 'New topic.', 'fresh');
-    for (const q of pool.slice().sort((a, b) => st(a).m - st(b).m)) take(q, `Practice: mastery ${st(q).m}.`, 'weak');
+    for (const q of pool.slice().sort((a, b) => st(a).m / adaptW(a) - st(b).m / adaptW(b))) take(q, `Practice: mastery ${st(q).m}.`, 'weak');
     return SZ.rng(now ^ 99).shuffle(items).map((it, i) => Object.assign(it, { mixed: it.bucket === 'mixed' || opts.mixed }));
   }
   function recurrence(key) { const at = leafAttempts(key).slice(-10).filter(a => !a.correct && a.error); if (!at.length) return 0; const c = {}; at.forEach(a => c[a.error] = (c[a.error] || 0) + 1); return Math.min(1, (Math.max(...Object.values(c)) - 1) / 3); }
@@ -165,7 +195,7 @@
     const r = SZ.rng(Date.now()), out = [], usedLeaf = {};
     let left = r.shuffle(pool.slice());
     while (out.length < n && left.length) {
-      const w = left.map(q => MOCK_W[relOf(q)] / (1 + 2 * (usedLeaf[q.ch + ':' + q.leaf] || 0)));
+      const w = left.map(q => MOCK_W[relOf(q)] * adaptW(q) / (1 + 2 * (usedLeaf[q.ch + ':' + q.leaf] || 0)));
       let x = Math.random() * w.reduce((a, b) => a + b, 0), i = 0;
       while (i < left.length - 1 && (x -= w[i]) > 0) i++;
       const q = left.splice(i, 1)[0]; usedLeaf[q.ch + ':' + q.leaf] = (usedLeaf[q.ch + ':' + q.leaf] || 0) + 1; out.push(q);
@@ -188,7 +218,7 @@
     const leafN = {}, out = []; let left = pool.filter(q => !used.has(q.id));
     if (left.length < n) left = left.concat(pool.filter(q => used.has(q.id)));
     while (out.length < n && left.length) {
-      const w = left.map(q => MOCK_W[relOf(q)] * (MARKS[q.ch] / perCh[q.ch]) * extra(q) / (1 + 2 * (leafN[q.ch + ':' + q.leaf] || 0)) + 1e-6);
+      const w = left.map(q => MOCK_W[relOf(q)] * adaptW(q) * (MARKS[q.ch] / perCh[q.ch]) * extra(q) / (1 + 2 * (leafN[q.ch + ':' + q.leaf] || 0)) + 1e-6);
       let x = Math.random() * w.reduce((p, c) => p + c, 0), i = 0;
       while (i < left.length - 1 && (x -= w[i]) > 0) i++;
       const q = left.splice(i, 1)[0]; leafN[q.ch + ':' + q.leaf] = (leafN[q.ch + ':' + q.leaf] || 0) + 1; used.add(q.id); out.push(q);
@@ -228,7 +258,7 @@
   function mockHistory(title) {
     const runs = {};
     for (const a of S.attempts) if (a.mode === title && a.sid && a.skill !== 'selection') (runs[a.sid] = runs[a.sid] || []).push(a);
-    return Object.entries(runs).map(([sid, at]) => { const mk = at.some(a => a.mk); return { t: +sid, n: mk ? at.reduce((p, a) => p + (a.mk || 0), 0) : at.length, ok: mk ? at.reduce((p, a) => p + (a.correct ? a.mk || 0 : 0), 0) : at.filter(a => a.correct).length, unit: mk ? ' marks' : '', q: at.length }; }).filter(x => x.q >= 3).sort((a, b) => a.t - b.t);
+    return Object.entries(runs).map(([sid, at]) => { const mk = at.some(a => a.mk); return { t: +sid, n: mk ? at.reduce((p, a) => p + (a.mk || 0), 0) : at.length, ok: mk ? at.reduce((p, a) => p + (a.got != null ? a.got : a.correct ? a.mk || 0 : 0), 0) : at.filter(a => a.correct).length, unit: mk ? ' marks' : '', q: at.length }; }).filter(x => x.q >= 3).sort((a, b) => a.t - b.t);
   }
   function lastResult(title) {
     const h = mockHistory(title), last = h[h.length - 1], best = h.reduce((m, x) => Math.max(m, x.ok / x.n), 0);
@@ -262,6 +292,14 @@
           <p>Last result: ${lastResult(CASEMOCK())}</p>
           <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>
       </div>
+      <details class="card marking"><summary><b>How answers are marked</b> <span class="small mute">the CBSE marking scheme method</span></summary>
+        <p class="small">Station Zero follows the general instructions printed in CBSE's official marking schemes (<a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener">cbse.gov.in marking schemes</a>):</p>
+        <ul class="small"><li>Marks go to value points, in half marks. A correct method in your own words earns the same marks as the model answer.</li>
+        <li>A numerical answer with the right value but a missing or wrong unit loses half a mark, not the whole question.</li>
+        <li>In a multi-mark numerical, the correct formula earns half a mark even when the final value is wrong.</li>
+        <li>In an ordering question, each step in the right place earns its share, rounded down to the half mark.</li>
+        <li>A wrong option in a one mark question scores zero. An error is penalised only once.</li></ul>
+        <p class="small mute">Written derivations, diagrams and programs are marked by an examiner on the real paper, so they are not marked here.</p></details>
       <h2>Chapter mocks</h2>
       <p class="small mute">Ten questions from one chapter, weighted to the topics the board asks most.</p>
       <div class="scroll"><table class="mock"><thead><tr><th>Mock</th><th>Last result</th><th></th></tr></thead><tbody>
@@ -564,7 +602,7 @@
       const o = opts[pick], ok = !!o.ok;
       if (!ok && st.tries === 1 && !st.sol && !session.test) {
         w.querySelectorAll('.opt')[pick].classList.add('wrong');
-        feedback(false, `Not quite. <b>Likely gap:</b> ${esc(o.mc || 'concept')}. Try once more, or take a hint.`, true);
+        feedback(false, `Not quite. <b>Likely gap:</b> ${esc(o.mc || 'concept')}.` + nudge(st), true);
         st.firstError = o.mc; return;
       }
       w.querySelectorAll('.opt').forEach((x, i) => { if (opts[i].ok) x.classList.add('right'); else if (i === pick) x.classList.add('wrong'); });
@@ -610,9 +648,9 @@
       st.lastError = d.error;
       if (st.tries === 1 && !st.sol && !session.test) {
         const msg = valOk ? 'The number is right but the unit is not.' : `Not quite. ${d.conf === 'Likely' ? '<b>Likely cause:</b> ' : '<b>Possible cause:</b> '}${esc(d.error)}.`;
-        return feedback(false, msg + ' Try once more, or take a hint.', true);
+        return feedback(false, msg + nudge(st), true);
       }
-      finish(st, { correct: false, partial: (st.formulaOk ? 0.3 : 0) + (unitOk ? 0.2 : 0), error: d.error, given: g });
+      finish(st, { correct: false, partial: (st.formulaOk ? 0.3 : 0) + (unitOk ? 0.2 : 0), error: d.error, given: g, valOk, unitOk });
     });
   }
 
@@ -635,7 +673,7 @@
       const trap = (v.traps || []).find(t => normOut(t.o) === g || (v.ci && low(normOut(t.o)) === low(g)));
       const error = trap ? trap.mc : want.map(low).includes(low(g)) ? 'Capital and small letters' : want.some(x => x.replace(/\s/g, '') === g.replace(/\s/g, '')) ? 'Spaces or line breaks in the output' : (v.err || 'Tracing slip');
       st.lastError = error;
-      if (st.tries === 1 && !st.sol && !session.test) return feedback(false, `Not quite. <b>${trap ? 'Likely gap' : 'Possible cause'}:</b> ${esc(error)}. Try once more, or take a hint.`, true);
+      if (st.tries === 1 && !st.sol && !session.test) return feedback(false, `Not quite. <b>${trap ? 'Likely gap' : 'Possible cause'}:</b> ${esc(error)}.` + nudge(st), true);
       finish(st, { correct: false, error, given: g });
     });
   }
@@ -661,7 +699,7 @@
       const right = chosen.filter((s, j) => s.i === j).length, ok = right === v.steps.length;
       if (!ok && st.tries === 1 && !st.sol && !session.test) {
         const firstWrong = chosen.findIndex((s, j) => s.i !== j);
-        return feedback(false, `${right} of ${v.steps.length} steps are in place. Step ${firstWrong + 1} is the first one out of order. Try again.`, true);
+        return feedback(false, `${right} of ${v.steps.length} steps are in place. Step ${firstWrong + 1} is the first one out of order.` + nudge(st), true);
       }
       w.querySelectorAll('.chosen .opt').forEach((b, j) => b.classList.add(chosen[j].i === j ? 'right' : 'wrong'));
       finish(st, { correct: ok, partial: right / v.steps.length, error: ok ? null : 'Derivation step order' });
@@ -672,6 +710,31 @@
     const f = $('#fb'); f.innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}">${html}</div>`;
   }
 
+  /* ---------- CBSE value point marking ----------
+     The board marks by value points in steps of half a mark: formula, working and final answer with unit.
+     An error is penalised once only, and a fully correct answer gets full marks. On screen we can see the
+     formula picked (guided step), the final value and the unit, so a numerical of M marks earns:
+     right value and unit = M; right value, wrong unit = M - 1/2; wrong value but right formula = 1/2 (M >= 2).
+     Ordered derivation steps earn their share of M for steps in the right place, rounded down to 1/2. */
+  const half = x => Math.floor(x * 2 + 1e-9) / 2;
+  function valuePoints(st, res, M) {
+    if (!M) return undefined;
+    if (res.correct) return M;
+    if (st.type === 'num') { if (res.valOk && !res.unitOk) return Math.max(0, M - 0.5); return M >= 2 && st.formulaOk ? 0.5 : 0; }
+    if (st.type === 'order') return half(M * (res.partial || 0));
+    return 0;
+  }
+  function answerText(st) {
+    const v = st.v;
+    if (st.type === 'mcq') { const o = v.opts.find(x => x.ok); return o ? o.t : ''; }
+    if (st.type === 'num') return SZ.fmt(v.ans) + (v.unit && v.unit !== 'none' ? ' ' + esc(v.unit) : '');
+    if (st.type === 'text') return `<pre class="code">${esc(v.out)}</pre>`;
+    if (st.type === 'order') return '<ol>' + v.steps.map(t => `<li>${t}</li>`).join('') + '</ol>';
+    return '';
+  }
+  /* First wrong try in practice: show the next hint straight away, so he tries again with a nudge */
+  function nudge(st) { if (session.test || st.sol) return ''; const b = [...document.querySelectorAll('#ctl .btn')].find(x => x.textContent === 'Hint'); if (b && st.hints < (st.v.hints || []).length) { b.click(); return ' Read the hint below and try once more.'; } return ' Try once more.'; }
+
   function finish(st, res) {
     st.done = true;
     const q = st.q, key = leafKey(q), now = Date.now();
@@ -679,7 +742,7 @@
     const seenQ = prevAll.some(a => a.qid === q.id);
     const a = { id: now.toString(36) + Math.random().toString(36).slice(2, 7), t: now, qid: q.id, seed: st.it.seed, leaf: key, ch: q.ch, skill: q.skill, diff: q.diff,
       correct: !!res.correct, partial: res.partial || 0, hints: st.hints, solutionViewed: st.sol, tries: st.tries, ms: now - st.t0,
-      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, mk: st.it.marks || undefined, formulaOk: st.formulaOk };
+      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, mk: st.it.marks || undefined, got: valuePoints(st, res, st.it.marks), formulaOk: st.formulaOk };
     S.attempts.push(a);
     /* Formula selection is its own skill */
     if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
@@ -702,6 +765,8 @@
     session.m0[key] = ms.m;
     const v = st.v;
     feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back in a new version.'}
+      ${a.correct ? '' : `<div class="answer-box"><b>Correct answer:</b> ${answerText(st)}</div><p style="margin:8px 0 0"><b>Explanation.</b></p>`}
+      ${a.mk ? `<p class="small mute">Marks as the board would award them: <b>${a.got} of ${a.mk}</b>${!a.correct && a.got ? ' (value points for the parts you got right)' : ''}.</p>` : ''}
       <p style="margin-top:8px">${v.sol}</p>
       <p class="small"><span class="delta">${esc(q.topic)} · ${esc(q.skill)}: ${ms.m} (${ms.band})${d ? ` ${d > 0 ? '+' : ''}${d}` : ''}</span><br><span class="mute">${esc(ms.why)}. Next review ${nextReview(S.srs[key])}.</span></p>
       ${a.correct && !a.hints ? '' : reviewCard(q, !a.correct)}
@@ -724,8 +789,8 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const missed = [...new Map(r.filter(a => !a.correct).map(a => [BYID[a.qid].ch + ':' + BYID[a.qid].leaf, BYID[a.qid]])).values()];
     const isTest = session.test, isMock = session.mock, score = r.length ? Math.round(100 * ok / r.length) : 0;
     const items = session.items, mkOf = j => (items[j] && items[j].marks) || 0;
-    const got = session.results.reduce((p, a, j) => p + (a && a.correct ? mkOf(j) : 0), 0), outOf = session.results.reduce((p, a, j) => p + (a ? mkOf(j) : 0), 0);
-    const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + (session.results[j].correct ? mkOf(j) : 0), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
+    const gotOf = (a, j) => a ? (a.got != null ? a.got : a.correct ? mkOf(j) : 0) : 0; const got = session.results.reduce((p, a, j) => p + gotOf(a, j), 0), outOf = session.results.reduce((p, a, j) => p + (a ? mkOf(j) : 0), 0);
+    const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + gotOf(session.results[j], j), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
     const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
     app.innerHTML = `<div class="player"><h1>${session.paper ? esc(session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
@@ -941,6 +1006,10 @@ Mastery scores are practice indicators, not predicted board marks.`;
       <h2>Weekly report for parents</h2>
       <pre class="card small" style="white-space:pre-wrap">${esc(report)}</pre>
       <div class="row"><button class="btn" id="copy">Copy report</button></div>
+      <h2>Adaptive practice</h2>
+      <div class="card" id="adaptset">${adaptSettings()}</div>
+      <h2>Study record</h2>
+      ${studyRecord()}
       <h2>Settings and backup</h2>
       <div class="card">
         <h3>Account and sync</h3>
@@ -953,10 +1022,71 @@ Mastery scores are practice indicators, not predicted board marks.`;
       </div>`;
     bindHeat(); bindDashboard();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
-    bindSync(); bindTutorSettings();
+    bindSync(); bindTutorSettings(); bindAdapt();
+    $('#csv').addEventListener('click', exportCSV);
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
     $('#exam').addEventListener('change', e => { S.profile[SUB.examKey] = e.target.value; save(); toast('Exam date saved'); });
+  }
+
+  /* ---------- adaptive settings (guardians edit, the student sees them) ---------- */
+  const WEAK_TEXT = { off: 'Off: every topic comes up at its normal rate', normal: 'Normal: missed topics come up about 1.7 times as often', strong: 'Strong: missed topics come up about 2.6 times as often, and more of each session goes to weak spots' };
+  function adaptSettings() {
+    const when = ADAPT.at ? ' Last changed ' + new Date(ADAPT.at).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) + '.' : '';
+    const how = `<p class="small mute">Topics with recent mistakes, or mastery under 60, come up more often. A topic answered correctly without hints ${ADAPT.ease} times in a row, with mastery of 70 or more, comes up less. Question types work the same way: a type with 50% or less right over the last 12 tries comes up more; one with 90% or more over at least 8 tries comes up less. This applies to practice sessions and Board mocks.</p>`;
+    if (guardian) return `<p class="small">Set by guardians for the student's account.${when}</p>${how}
+      <div class="row"><label>Focus on mistakes <select id="ad-weak">${['off', 'normal', 'strong'].map(k => `<option value="${k}"${ADAPT.weak === k ? ' selected' : ''}>${k[0].toUpperCase() + k.slice(1)}</option>`).join('')}</select></label>
+      <label>Ease off after <select id="ad-ease">${[2, 3, 4, 5].map(n => `<option value="${n}"${ADAPT.ease === n ? ' selected' : ''}>${n} right in a row</option>`).join('')}</select></label>
+      <button class="btn primary" id="ad-save">Save for the student</button></div>
+      <p class="small mute" id="ad-note">${esc(WEAK_TEXT[ADAPT.weak] || '')}</p>`;
+    return `<p class="small"><b>${esc((WEAK_TEXT[ADAPT.weak] || '').split(':')[0])}</b> · ease off after ${ADAPT.ease} right in a row. <span class="mute">Set by a guardian.${when}</span></p>${how}`;
+  }
+  function setAdapt(o) {
+    const n = Object.assign({ weak: 'normal', ease: 3 }, o || {});
+    if (!WEAK_TEXT[n.weak]) n.weak = 'normal';
+    n.ease = Math.min(5, Math.max(2, n.ease | 0 || 3));
+    const changed = JSON.stringify(n) !== JSON.stringify(ADAPT);
+    ADAPT = n; try { localStorage.setItem(ADAPT_KEY, JSON.stringify(ADAPT)); } catch (e) {}
+    if (changed && $('#adaptset') && !document.activeElement.closest('#adaptset')) { $('#adaptset').innerHTML = adaptSettings(); bindAdapt(); }
+  }
+  function bindAdapt() {
+    const b = $('#ad-save'); if (!b) return;
+    $('#ad-weak').addEventListener('change', e => { $('#ad-note').textContent = WEAK_TEXT[e.target.value]; });
+    b.addEventListener('click', async () => {
+      const o = { weak: $('#ad-weak').value, ease: +$('#ad-ease').value };
+      b.disabled = true;
+      const ok = SYNC && SYNC.saveAdapt ? await SYNC.saveAdapt(o) : false;
+      b.disabled = false;
+      if (ok) { setAdapt(Object.assign(o, { at: Date.now() })); toast('Saved. It applies on the student\'s next sync.'); }
+      else toast('Could not save. Check the connection and try again.');
+    });
+  }
+
+  /* ---------- study record: every attempt with its time, for later analysis ---------- */
+  const msOf = a => Math.min(Math.max(+a.ms || 0, 0), 10 * 60000);
+  const hm = ms => { const m = Math.round(ms / 60000); return m >= 60 ? Math.floor(m / 60) + ' h ' + (m % 60) + ' min' : m + ' min'; };
+  function studyRecord() {
+    const rows = Object.values(SUBJECTS).map(sub => {
+      const at = S.attempts.filter(a => subOf(a.ch).id === sub.id && a.skill !== 'selection');
+      const t = at.reduce((x, a) => x + msOf(a), 0), ok = at.filter(a => a.correct).length, own = at.filter(a => SZ.independent(a)).length;
+      return `<tr><td>${esc(sub.name)}</td><td>${at.length}</td><td>${at.length ? Math.round(100 * ok / at.length) + '%' : '-'}</td><td>${at.length ? Math.round(100 * own / at.length) + '%' : '-'}</td><td>${hm(t)}</td><td>${at.length ? Math.round(t / at.length / 1000) + ' s' : '-'}</td></tr>`;
+    }).join('');
+    return `<div class="card"><p class="small mute">Every answer is saved with the time taken, tries, hints used and marks, and syncs to the account. Download the full log as a spreadsheet to study strengths and weaknesses, now or after the boards.</p>
+      <div class="scroll"><table><thead><tr><th>Subject</th><th>Questions</th><th>Right</th><th>Right on his own</th><th>Time</th><th>Per question</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="row"><button class="btn" id="csv">Download study record (CSV)</button></div></div>`;
+  }
+  function exportCSV() {
+    const head = ['time', 'subject', 'chapter', 'chapter_name', 'topic', 'skill', 'question_id', 'difficulty', 'board_relevance', 'mode', 'correct', 'partial', 'tries', 'hints', 'solution_viewed', 'seconds', 'marks_got', 'marks_max', 'error', 'guess', 'low_confidence'];
+    const cell = v => { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    const lines = [head.join(',')];
+    for (const a of S.attempts.slice().sort((x, y) => x.t - y.t)) {
+      const q = BYID[a.qid] || {}, sub = subOf(a.ch);
+      lines.push([new Date(a.t).toISOString(), sub.name, chNo(a.ch), CHAPTERS[a.ch] || '', q.topic || (a.leaf || '').split(':')[1] || '', a.skill, a.qid, a.diff, q.ch ? relOf(q) : '', a.mode || '', a.correct ? 1 : 0, a.partial != null ? a.partial : '', a.tries || 1, a.hints || 0, a.solutionViewed ? 1 : 0, Math.round(msOf(a) / 1000), a.got != null ? a.got : '', a.mk || '', a.error || '', a.guess ? 1 : 0, a.lowConfidence ? 1 : 0].map(cell).join(','));
+    }
+    const url = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv' }));
+    const el = document.createElement('a'); el.href = url; el.download = 'station-zero-study-record-' + new Date().toISOString().slice(0, 10) + '.csv'; el.click();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    toast('Study record downloaded: ' + S.attempts.length + ' answers');
   }
 
   /* ---------- AI tutor ---------- */
@@ -1035,6 +1165,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     SYNC.init({
       getState: () => S, saveLocal: persist, srsUpdate: srsFor, examMs, toast,
       onGuardian: (state, at) => { const first = !guardian; guardian = true; guardianAt = at; S = Object.assign(blank(), state || {}); if (first || view === 'setup') view = 'progress'; LEAVES = allLeaves(); session = null; render(); },
+      setAdapt,
       setTutorKey: k => { if (TUTOR && TUTOR.setCloudKey(k)) { if (TUTOR.hasKey()) toast('AI tutor is ready on this device'); if ($('#tutorset')) { $('#tutorset').innerHTML = tutorSettings(); bindTutorSettings(); } } },
       onStatus: () => {
         syncChip();

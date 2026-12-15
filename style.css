@@ -232,3 +232,11 @@ details.explore[open] summary{margin-bottom:10px}
 .case{background:rgba(127,211,255,.07);border-left:3px solid #7fd3ff;border-radius:8px;padding:10px 12px;margin-bottom:10px}
 .case p{margin:6px 0}
 .case pre.code{font-size:13px;overflow-x:auto}
+
+.answer-box{margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(52,199,123,.12);border-left:3px solid #34c77b}
+.answer-box pre.code{margin:6px 0 0}
+.answer-box ol{margin:6px 0 0 18px}
+.card.marking { margin-top: 16px; }
+.card.marking summary { cursor: pointer; }
+.card.marking ul { padding-left: 20px; margin: 8px 0; }
+#adaptset select { margin-left: 6px; }

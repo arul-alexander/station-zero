@@ -12,6 +12,7 @@
   };
   const DOCS = 'https://firestore.googleapis.com/v1/projects/' + CONFIG.projectId + '/databases/(default)/documents/users/';
   const CONFIG_DOC = 'https://firestore.googleapis.com/v1/projects/' + CONFIG.projectId + '/databases/(default)/documents/config/tutor';
+  const ADAPT_DOC = CONFIG_DOC.replace(/tutor$/, 'adaptive');
   const DIRTY = 'stationzero.dirty', LAST = 'stationzero.lastSync';
 
   /* ---------- merge (pure; also used by backup import and by the tests) ---------- */
@@ -124,6 +125,31 @@
     } catch (e) {}
   }
 
+  /* Guardians set how strongly practice adapts to mistakes. The setting lives in config/adaptive:
+     the student and guardians may read it, only guardians may write it. Failures never affect progress sync. */
+  async function fetchAdapt() {
+    if (!H.setAdapt) return;
+    try {
+      const res = await call(ADAPT_DOC, { method: 'GET' }, await X.user.getIdToken());
+      if (!res.ok) return;
+      const f = (await res.json()).fields || {};
+      const o = {};
+      if (f.weak && typeof f.weak.stringValue === 'string') o.weak = f.weak.stringValue;
+      if (f.ease && f.ease.integerValue != null) o.ease = +f.ease.integerValue;
+      if (f.at && f.at.timestampValue) o.at = Date.parse(f.at.timestampValue);
+      H.setAdapt(o);
+    } catch (e) {}
+  }
+
+  X.saveAdapt = async function (o) {
+    if (!X.user || !X.guardian) return false;
+    const fields = { weak: { stringValue: String(o.weak) }, ease: { integerValue: String(o.ease | 0) }, at: { timestampValue: new Date().toISOString() } };
+    try {
+      const res = await call(ADAPT_DOC, { method: 'PATCH', body: JSON.stringify({ fields }) }, await X.user.getIdToken());
+      return res.ok;
+    } catch (e) { return false; }
+  };
+
   X.syncNow = async function () {
     if (!X.user || !H) return;
     if (busy) { again = true; return; }
@@ -132,6 +158,7 @@
       let added;
       try { added = await once(); } catch (e) { if (!e.conflict) throw e; added = await once(); }
       if (!X.guardian) await fetchTutorKey();
+      await fetchAdapt();
       setStatus(X.guardian ? 'guardian' : 'synced');
       if (added && H.onMerged) H.onMerged(added);
     } catch (e) {

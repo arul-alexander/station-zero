@@ -22,8 +22,10 @@
     <button data-view="home">Today</button>
     <button data-view="chapters">Chapters</button>
     <button data-view="notebook">Mistakes <span id="nb-count" class="pill"></span></button>
+    <button data-view="reference">Reference</button>
     <button data-view="progress">Progress</button>
   </nav>
+  <button id="sync-chip" class="chip" hidden></button>
 </header>
 <main id="app"><p class="loading">Loading…</p></main>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -32,6 +34,9 @@
 <script src="content/c04-08.js"></script>
 <script src="content/c09-14.js"></script>
 <script src="content/reviews.js"></script>
+<script src="vendor/firebase-app-compat.js"></script>
+<script src="vendor/firebase-auth-compat.js"></script>
+<script src="sync.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

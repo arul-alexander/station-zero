@@ -103,3 +103,18 @@ input[type=date],input[type=text]{min-height:46px;padding:8px 12px;border-radius
 .formulas{display:grid;gap:6px;margin:8px 0 12px}
 .formulas div{background:#0a1622;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:17px}
 .hook{background:#2a2414;border:1px solid #6a5420;border-radius:8px;padding:8px 12px}
+
+/* account and sync */
+.chip{background:var(--panel2);color:var(--mute);border:1px solid transparent;border-radius:999px;padding:6px 12px;font-size:13px;min-height:32px}
+.chip[data-s=synced]{color:var(--cyan)}
+.chip[data-s=off]{color:var(--ink);border-color:var(--cyan)}
+.chip[data-s=error],.chip[data-s=offline]{color:var(--coral)}
+.syncnudge{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:16px}
+.syncnudge p{margin:0;flex:1 1 260px}
+
+/* reference sheets */
+.refcard{text-align:left;color:var(--ink);cursor:pointer;font:inherit}
+.refcard:hover{border-color:var(--cyan)}
+.sheet{margin:16px 0}
+.sheet img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+.sheet figcaption{margin-top:6px}

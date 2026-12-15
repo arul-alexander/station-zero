@@ -1,0 +1,140 @@
+/* Station Zero cloud sync.
+   Progress always lives on the device first (localStorage). When the student signs in with Google,
+   the same progress is merged with a private copy in Firestore, so nothing is lost if a device breaks.
+   The database rules allow one approved account only. The values in CONFIG identify the Firebase
+   project and are public by design; they grant no access on their own. */
+(function (root) {
+  const CONFIG = {
+    apiKey: 'AIzaSyD5IvTIvddAaGqumlFF9vcOh04O8ch1C84',
+    authDomain: 'station-zero-c4c3a.firebaseapp.com',
+    projectId: 'station-zero-c4c3a',
+    appId: '1:51547158732:web:f1957cd42a48702e276a69'
+  };
+  const DOCS = 'https://firestore.googleapis.com/v1/projects/' + CONFIG.projectId + '/databases/(default)/documents/users/';
+  const DIRTY = 'stationzero.dirty', LAST = 'stationzero.lastSync';
+
+  /* ---------- merge (pure; also used by backup import and by the tests) ---------- */
+  /* Folds state B into state S without losing anything from either. Returns how many attempts were new. */
+  function merge(S, B, srsUpdate, examMs) {
+    if (!B || !Array.isArray(B.attempts)) throw new Error('bad state');
+    const ids = new Set(S.attempts.map(a => a.id)); let added = 0;
+    for (const a of B.attempts) if (a && a.id && !ids.has(a.id)) { S.attempts.push(a); ids.add(a.id); added++; }
+    if (added) {
+      S.attempts.sort((a, b) => a.t - b.t);
+      /* Rebuild spaced repetition state by replaying the merged log */
+      S.srs = {}; for (const a of S.attempts) S.srs[a.leaf] = srsUpdate(S.srs[a.leaf], a, a.t, examMs);
+    }
+    S.mistakes = S.mistakes || {};
+    for (const [k, m] of Object.entries(B.mistakes || {})) {
+      const cur = S.mistakes[k];
+      if (!cur || m.t > cur.t || (m.t === cur.t && (m.wins || 0) > (cur.wins || 0))) S.mistakes[k] = m;
+    }
+    const byT = (mine, theirs) => (mine || []).concat((theirs || []).filter(s => !(mine || []).some(x => x.t === s.t))).sort((a, b) => a.t - b.t);
+    S.sessions = byT(S.sessions, B.sessions);
+    S.tests = byT(S.tests, B.tests);
+    if (B.profile && (!S.profile || !S.profile.name)) S.profile = B.profile;
+    return added;
+  }
+
+  /* ---------- encoding: gzip + base64 keeps years of practice far below the 1 MiB document limit ---------- */
+  const b64 = bytes => { let s = ''; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(s); };
+  const unb64 = str => Uint8Array.from(atob(str), c => c.charCodeAt(0));
+  async function pipe(bytes, stream) { return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer()); }
+  async function encode(state) {
+    const json = JSON.stringify(state);
+    if (typeof CompressionStream === 'undefined') return { enc: { stringValue: 'json' }, data: { stringValue: json } };
+    return { enc: { stringValue: 'gz' }, data: { bytesValue: b64(await pipe(new TextEncoder().encode(json), new CompressionStream('gzip'))) } };
+  }
+  async function decode(fields) {
+    if (!fields || !fields.data) return null;
+    if (fields.enc && fields.enc.stringValue === 'gz') return JSON.parse(new TextDecoder().decode(await pipe(unb64(fields.data.bytesValue), new DecompressionStream('gzip'))));
+    return JSON.parse(fields.data.stringValue);
+  }
+
+  /* ---------- sync engine ---------- */
+  const X = { merge, encode, decode, user: null, status: 'off', ready: false, error: '' };
+  let H = null, auth = null, busy = false, again = false, timer = null, lastTry = 0;
+
+  const setStatus = (s, err) => { X.status = s; X.error = err || ''; if (H && H.onStatus) H.onStatus(); };
+  X.lastSync = () => +(localStorage.getItem(LAST) || 0);
+  X.markDirty = () => { try { localStorage.setItem(DIRTY, '1'); } catch (e) {} if (X.user) { clearTimeout(timer); timer = setTimeout(X.syncNow, 4000); } };
+
+  async function call(url, opts, token) {
+    return fetch(url, Object.assign({}, opts, { headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' } }));
+  }
+
+  /* Pull, merge, then push only if this device has something the cloud copy does not. */
+  async function once() {
+    const token = await X.user.getIdToken(), url = DOCS + X.user.uid;
+    const res = await call(url, { method: 'GET' }, token);
+    if (res.status === 403) { const e = new Error('denied'); e.denied = true; throw e; }
+    if (!res.ok && res.status !== 404) throw new Error('read ' + res.status);
+    const doc = res.status === 404 ? null : await res.json();
+    const remote = doc ? await decode(doc.fields) : null;
+    const S = H.getState();
+    let added = 0;
+    if (remote) { added = merge(S, remote, H.srsUpdate, H.examMs()); H.saveLocal(); }
+    const dirty = localStorage.getItem(DIRTY) === '1';
+    if (!remote || dirty) {
+      const f = await encode(S);
+      f.v = { integerValue: '1' }; f.n = { integerValue: String(S.attempts.length) }; f.updated = { timestampValue: new Date().toISOString() };
+      /* The precondition makes two devices saving at the same moment retry instead of overwriting each other */
+      const pre = doc ? '?currentDocument.updateTime=' + encodeURIComponent(doc.updateTime) : '?currentDocument.exists=false';
+      const put = await call(url + pre, { method: 'PATCH', body: JSON.stringify({ fields: f }) }, token);
+      if (put.status === 400 || put.status === 409 || put.status === 412) { const e = new Error('conflict'); e.conflict = true; throw e; }
+      if (put.status === 403) { const e = new Error('denied'); e.denied = true; throw e; }
+      if (!put.ok) throw new Error('write ' + put.status);
+    }
+    localStorage.removeItem(DIRTY);
+    localStorage.setItem(LAST, String(Date.now()));
+    return added;
+  }
+
+  X.syncNow = async function () {
+    if (!X.user || !H) return;
+    if (busy) { again = true; return; }
+    busy = true; lastTry = Date.now(); setStatus('syncing');
+    try {
+      let added;
+      try { added = await once(); } catch (e) { if (!e.conflict) throw e; added = await once(); }
+      setStatus('synced');
+      if (added && H.onMerged) H.onMerged(added);
+    } catch (e) {
+      if (e.denied) { H.toast('This Google account is not approved for Station Zero sync.'); await X.signOut(); setStatus('off', 'denied'); }
+      else setStatus(navigator.onLine === false ? 'offline' : 'error', e.message);
+    } finally {
+      busy = false;
+      if (again) { again = false; X.syncNow(); }
+    }
+  };
+
+  X.signIn = async function () {
+    if (!auth) return H && H.toast('Sign-in is not available right now. Check the connection and reload.');
+    const p = new root.firebase.auth.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' });
+    try { await auth.signInWithPopup(p); }
+    catch (e) {
+      if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) return auth.signInWithRedirect(p);
+      if (e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request')) return;
+      H.toast('Sign-in did not complete. Try again.');
+    }
+  };
+  X.signOut = async function () { if (auth) await auth.signOut(); };
+
+  X.init = function (hooks) {
+    H = hooks;
+    try {
+      if (!root.firebase || !root.firebase.auth) return;
+      root.firebase.initializeApp(CONFIG);
+      auth = root.firebase.auth();
+      X.ready = true;
+      auth.onAuthStateChanged(u => {
+        X.user = u || null;
+        if (u) X.syncNow(); else setStatus('off', X.error);
+      });
+      root.addEventListener('online', () => X.syncNow());
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - lastTry > 60000) X.syncNow(); });
+    } catch (e) { X.ready = false; }
+  };
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = X; else root.SZSync = X;
+})(typeof window !== 'undefined' ? window : globalThis);

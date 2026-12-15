@@ -1,4 +1,4 @@
-/* Station Zero revision app UI. Data stays on this device (localStorage) with export/import backups. */
+/* Station Zero revision app UI. Data is saved on this device (localStorage) first, synced to the student's Google account when signed in (sync.js), with export/import backups as a fallback. */
 {
   const $ = s => document.querySelector(s);
   const app = $('#app');
@@ -16,7 +16,9 @@
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || blank(); } catch (e) { S = blank(); }
   S = Object.assign(blank(), S);
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Export a backup now.'); } };
+  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Export a backup now.'); } };
+  const SYNC = window.SZSync || null;
+  const save = () => { persist(); if (SYNC) SYNC.markDirty(); };
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   const examMs = () => S.profile.exam ? Date.parse(S.profile.exam + 'T10:30:00+05:30') : null;
   const daysToExam = () => { const e = examMs(); return e ? Math.ceil((e - Date.now()) / DAY) : null; };
@@ -112,7 +114,7 @@
   /* ---------- views ---------- */
   let view = 'home', session = null;
   function nav(v) { view = v; session = v === 'play' ? session : null; render(); window.scrollTo(0, 0); }
-  document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => nav(b.dataset.view)));
+  document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => { refCh = 0; nav(b.dataset.view); }));
   $('#go-home').addEventListener('click', () => nav('home'));
 
   function render() {
@@ -120,20 +122,22 @@
     const open = Object.values(S.mistakes).filter(m => m.status !== 'closed').length;
     $('#nb-count').textContent = open || '';
     if (!S.profile.name && view !== 'setup') return renderSetup();
-    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, play: renderPlay, setup: renderSetup })[view]();
+    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, play: renderPlay, setup: renderSetup })[view]();
   }
 
   function renderSetup() {
     app.innerHTML = `<div class="card" style="max-width:620px;margin:20px auto">
       <h1>Restore the station, one concept at a time</h1>
-      <p class="mute">Short daily missions that find your weak spots, bring back topics before you forget them, and track every mistake until you beat it. Everything stays on this device.</p>
+      <p class="mute">Short daily missions that find your weak spots, bring back topics before you forget them, and track every mistake until you beat it. Progress is saved on this device, and in your Google account once you sign in.</p>
       <form id="f-setup" class="step">
         <label>Your name<br><input type="text" id="s-name" required maxlength="30" autocomplete="given-name" value="${esc(S.profile.name)}"></label><br><br>
         <label>Physics board exam date<br><input type="date" id="s-exam" value="${esc(S.profile.exam)}"></label>
         <p class="small mute">Default is the CBSE Class 12 Physics paper on 16 Feb 2027. Revision gets packed more tightly as the date gets closer.</p>
         <div class="row"><button class="btn primary" type="submit">Start</button>
         <label class="btn" for="imp0">Restore a backup</label><input type="file" id="imp0" accept="application/json,.json" hidden></div>
+        ${SYNC && SYNC.ready ? `<p class="small mute" style="margin-top:14px">Used Station Zero before? Sign in to bring your progress back.</p><button class="btn" type="button" id="g-in0">${SYNC.user ? 'Restoring your progress…' : 'Sign in with Google'}</button>` : ''}
       </form></div>`;
+    if ($('#g-in0')) $('#g-in0').addEventListener('click', () => SYNC.signIn());
     $('#f-setup').addEventListener('submit', e => { e.preventDefault(); S.profile.name = $('#s-name').value.trim() || 'Engineer'; S.profile.exam = $('#s-exam').value; save(); nav('home'); });
     $('#imp0').addEventListener('change', importFile);
   }
@@ -169,6 +173,7 @@
           ${weak.length ? weak.map(w => `<p class="small"><span class="tag t-${w.band}">${w.m}</span> ${esc(w.l.topic)} <span class="mute">· ${esc(w.l.skill)}</span></p>`).join('') : '<p class="small mute">Nothing yet. Your first mission will fill this in.</p>'}
         </div>
       </section>
+      ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
       <h2>Station map</h2>
       <p class="mute small">Each division is a chapter. It lights up as your mastery grows, not as you rack up questions.</p>
       ${heatmap()}
@@ -181,6 +186,7 @@
     let len = 30;
     app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { len = +b.dataset.len; app.querySelectorAll('[data-len]').forEach(x => x.classList.toggle('sel', x === b)); }));
     $('#start').addEventListener('click', () => startSession(compose(len), 'Daily mission'));
+    if ($('#g-in1')) $('#g-in1').addEventListener('click', () => SYNC.signIn());
     app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
       const m = b.dataset.mode;
       if (m === 'notebook') return nav('notebook');
@@ -208,7 +214,7 @@
     app.innerHTML = `<p><button class="btn" id="back">← All chapters</button></p>
       <h1>Ch ${ch}: ${esc(CHAPTERS[ch])}</h1>
       <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, each with fresh numbers every time.</p>
-      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button></div>
+      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn" id="csheet">Cheat sheet</button></div>
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
       <h2>Skills</h2>
       <div class="scroll"><table><thead><tr><th>Topic</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
@@ -219,7 +225,38 @@
       ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
     $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + ch + ' test', { test: true }));
     $('#back').addEventListener('click', () => nav('chapters'));
+    $('#csheet').addEventListener('click', () => { refCh = ch; nav('reference'); });
     app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + ch + ' practice')));
+  }
+
+  /* ---------- reference: two-page cheat sheet per chapter ---------- */
+  let refCh = 0;
+  const refSrc = (ch, pg) => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`;
+  function renderReference() {
+    if (!refCh) {
+      app.innerHTML = `<h1>Reference</h1>
+        <p class="mute">A two-page cheat sheet for every chapter: formulas, diagrams, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
+        <div class="grid">${CHAPTERS.map((n, ch) => ch ? `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${ch}</span><br><b>${esc(n)}</b></button>` : '').join('')}</div>
+        <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all 28 pages ready without internet (about 12 MB), save them now while you are online.</p>
+        <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>`;
+      app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
+      $('#refall').addEventListener('click', async e => {
+        e.target.disabled = true; let ok = 0, n = 0;
+        for (let ch = 1; ch <= 14; ch++) for (let pg = 1; pg <= 2; pg++) { try { const r = await fetch(refSrc(ch, pg)); if (r.ok) { await r.blob(); ok++; } } catch (x) {} n++; if ($('#refprog')) $('#refprog').textContent = `${n} of 28`; }
+        if ($('#refprog')) $('#refprog').textContent = ok === 28 ? 'All 28 pages saved.' : `${ok} of 28 saved. Check the connection and try again.`;
+        e.target.disabled = false;
+      });
+      return;
+    }
+    const ch = refCh;
+    app.innerHTML = `<p class="row"><button class="btn" id="refback">← All sheets</button>${ch > 1 ? `<button class="btn" data-go="${ch - 1}">← Ch ${ch - 1}</button>` : ''}${ch < 14 ? `<button class="btn" data-go="${ch + 1}">Ch ${ch + 1} →</button>` : ''}<button class="btn primary" id="refprac">Practise this chapter</button></p>
+      <h1>Ch ${ch}: ${esc(CHAPTERS[ch])}</h1>
+      ${ch === 13 ? '<p class="small mute">Note: radioactivity, decay law, half-life and mean life on page 2 are not in the 2026-27 CBSE syllabus. Skip those boxes for the board exam.</p>' : ''}
+      ${[1, 2].map(pg => `<figure class="sheet"><a href="${refSrc(ch, pg)}" target="_blank" rel="noopener"><img src="${refSrc(ch, pg)}" width="1241" height="1754" loading="${pg === 1 ? 'eager' : 'lazy'}" alt="Chapter ${ch} ${esc(CHAPTERS[ch])} cheat sheet, page ${pg} of 2"></a><figcaption class="small mute">Page ${pg} of 2. Tap the sheet to open it full size and zoom.</figcaption></figure>`).join('')}`;
+    app.querySelectorAll('.sheet img').forEach(im => im.addEventListener('error', () => { im.closest('figure').innerHTML = '<p class="card small mute">This page is not saved on this device yet. Open it once while online.</p>'; }));
+    $('#refback').addEventListener('click', () => { refCh = 0; render(); window.scrollTo(0, 0); });
+    $('#refprac').addEventListener('click', () => { view = 'chapters'; renderChapter(ch); window.scrollTo(0, 0); });
+    app.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.go; render(); window.scrollTo(0, 0); }));
   }
 
   /* ---------- session player ---------- */
@@ -484,15 +521,56 @@ Mastery scores are practice indicators, not predicted board marks.`;
       <div class="row"><button class="btn" id="copy">Copy report</button></div>
       <h2>Settings and backup</h2>
       <div class="card">
-        <p class="small mute">Progress is saved on this device only. Export a backup each week, and use it to move between your Windows PC and iPhone. Importing merges both histories without losing anything.</p>
+        <h3>Account and sync</h3>
+        <div id="syncbox">${syncBox()}</div>
+        <h3 style="margin-top:18px">Backup file</h3>
+        <p class="small mute">A backup file is a second safety net and works without an account. Importing merges both histories without losing anything.</p>
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
         <p style="margin-top:14px"><label>Exam date <input type="date" id="exam" value="${esc(S.profile.exam)}"></label></p>
       </div>`;
     bindHeat();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
+    bindSync();
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
     $('#exam').addEventListener('change', e => { S.profile.exam = e.target.value; save(); toast('Exam date saved'); });
+  }
+
+  /* ---------- account and sync ---------- */
+  const SYNC_TEXT = { off: 'Not signed in', syncing: 'Syncing…', synced: 'Synced', offline: 'Offline. Saved on this device, will sync when back online', error: 'Sync did not finish. Saved on this device, will retry' };
+  function syncBox() {
+    if (!SYNC || !SYNC.ready) return '<p class="small mute">Sign-in is not available in this copy of the app. Progress is saved on this device; use the backup file below.</p>';
+    if (!SYNC.user) return `<p class="small mute">Sign in with Google so progress is saved to your account as well as this device. It then follows you between the Windows PC and the iPhone, and survives a lost or reset device.</p>
+      <div class="row"><button class="btn primary" id="g-in">Sign in with Google</button></div>`;
+    const last = SYNC.lastSync();
+    return `<p class="small">Signed in as <b>${esc(SYNC.user.email || '')}</b></p>
+      <p class="small mute">${esc(SYNC_TEXT[SYNC.status] || '')}${last ? ' · last synced ' + new Date(last).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''}</p>
+      <div class="row"><button class="btn" id="g-sync">Sync now</button><button class="btn" id="g-out">Sign out</button></div>`;
+  }
+  function bindSync() {
+    const on = (id, fn) => { const b = $(id); if (b) b.addEventListener('click', fn); };
+    on('#g-in', () => SYNC.signIn()); on('#g-sync', () => SYNC.syncNow()); on('#g-out', () => SYNC.signOut());
+  }
+  function syncChip() {
+    const c = $('#sync-chip'); if (!c) return;
+    if (!SYNC || !SYNC.ready) { c.hidden = true; return; }
+    c.hidden = false; c.dataset.s = SYNC.user ? SYNC.status : 'off';
+    c.textContent = SYNC.user ? ({ syncing: 'Syncing', synced: 'Synced', offline: 'Offline', error: 'Not synced' })[SYNC.status] || 'Signed in' : 'Sign in';
+    c.title = SYNC.user ? SYNC_TEXT[SYNC.status] || '' : 'Sign in with Google to keep progress safe';
+  }
+  if (SYNC) {
+    SYNC.init({
+      getState: () => S, saveLocal: persist, srsUpdate: SZ.srsUpdate, examMs, toast,
+      onStatus: () => {
+        syncChip();
+        const box = $('#syncbox'); if (box) { box.innerHTML = syncBox(); bindSync(); }
+        if ((view === 'home' && $('#g-in1') && SYNC.user) || $('#g-in0')) render();
+      },
+      /* New history arrived from another device: refresh the screen unless a question is on screen */
+      onMerged: n => { toast(`Synced ${n} attempts from your other device`); if (view !== 'play') render(); }
+    });
+    $('#sync-chip').addEventListener('click', () => { if (SYNC.user) nav('progress'); else SYNC.signIn(); });
+    syncChip();
   }
 
   function exportFile() {
@@ -508,14 +586,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     const f = e.target.files[0]; if (!f) return;
     f.text().then(txt => {
       const B = JSON.parse(txt); if (!B || !Array.isArray(B.attempts)) throw new Error('bad');
-      const ids = new Set(S.attempts.map(a => a.id)); let added = 0;
-      for (const a of B.attempts) if (!ids.has(a.id)) { S.attempts.push(a); added++; }
-      S.attempts.sort((a, b) => a.t - b.t);
-      /* Rebuild spaced repetition state by replaying the merged log */
-      S.srs = {}; for (const a of S.attempts) S.srs[a.leaf] = SZ.srsUpdate(S.srs[a.leaf], a, a.t, examMs());
-      for (const [k, m] of Object.entries(B.mistakes || {})) { const cur = S.mistakes[k]; if (!cur || m.t > cur.t) S.mistakes[k] = m; }
-      S.sessions = (S.sessions || []).concat((B.sessions || []).filter(s => !S.sessions.some(x => x.t === s.t))).sort((a, b) => a.t - b.t);
-      if (!S.profile.name && B.profile) S.profile = B.profile;
+      const added = SYNC ? SYNC.merge(S, B, SZ.srsUpdate, examMs()) : 0;
       save(); toast(`Imported ${added} new attempts`); nav('home');
     }).catch(() => toast('That file is not a Station Zero backup'));
   }

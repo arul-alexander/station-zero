@@ -4,7 +4,7 @@
    app's code, the backup file or the cloud sync. Requests go straight from this device to the Claude API. */
 (function (root) {
   const KEY = 'stationzero.aikey', USE = 'stationzero.aiuse', DAILY_LIMIT = 40;
-  const MODEL = 'claude-opus-5-5';
+  const MODEL = 'claude-sonnet-5-5'; /* locked to Sonnet at the account owner's request */
   const SYSTEM = `You are the tutor inside Station Zero, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
 
 How to help:

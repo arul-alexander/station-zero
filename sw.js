@@ -1,5 +1,5 @@
 /* Cache-first service worker so the app opens offline. Bump VERSION on every release. */
-const VERSION = 'sz-v4';
+const VERSION = 'sz-v5';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'engine.js', 'sync.js', 'tutor.js', 'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'content/c01-03.js', 'content/c04-08.js', 'content/c09-14.js', 'content/reviews.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

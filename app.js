@@ -1,0 +1,526 @@
+/* Station Zero revision app UI. Data stays on this device (localStorage) with export/import backups. */
+{
+  const $ = s => document.querySelector(s);
+  const app = $('#app');
+  const DAY = SZ.DAY;
+  const KEY = 'stationzero.v1';
+  const CHAPTERS = ['', 'Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'];
+  /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
+  const MARKS = { 1: 16 / 3, 2: 16 / 3, 3: 16 / 3, 4: 17 / 4, 5: 17 / 4, 6: 17 / 4, 7: 17 / 4, 8: 6, 9: 6, 10: 6, 11: 4, 12: 4, 13: 4, 14: 7 };
+  const maxMark = Math.max(...Object.values(MARKS));
+  const BYID = Object.fromEntries(SZQ.map(q => [q.id, q]));
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  /* ---------- storage ---------- */
+  const blank = () => ({ v: 1, profile: { name: '', exam: '2027-02-16', created: Date.now() }, attempts: [], srs: {}, mistakes: {}, sessions: [], tests: [], guided: true });
+  let S;
+  try { S = JSON.parse(localStorage.getItem(KEY)) || blank(); } catch (e) { S = blank(); }
+  S = Object.assign(blank(), S);
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Export a backup now.'); } };
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  const examMs = () => S.profile.exam ? Date.parse(S.profile.exam + 'T10:30:00+05:30') : null;
+  const daysToExam = () => { const e = examMs(); return e ? Math.ceil((e - Date.now()) / DAY) : null; };
+
+  function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); }
+
+  /* ---------- learning state ---------- */
+  const leafKey = q => q.ch + ':' + q.leaf + ':' + (q.skill || 'concept');
+  function leafAttempts(key) { return S.attempts.filter(a => a.leaf === key); }
+  function leafState(key) {
+    const at = leafAttempts(key);
+    const m = SZ.mastery(at, Date.now());
+    return Object.assign(m, { key, seen: at.length > 0, srs: S.srs[key], last: at.length ? at[at.length - 1].t : null });
+  }
+  function allLeaves() {
+    const map = {};
+    for (const q of SZQ) { const k = leafKey(q); (map[k] = map[k] || { key: k, ch: q.ch, leaf: q.leaf, skill: q.skill, topic: q.topic, qs: [] }).qs.push(q); }
+    return Object.values(map);
+  }
+  const LEAVES = allLeaves();
+  function chapterMastery(ch) {
+    const ls = LEAVES.filter(l => l.ch === ch).map(l => leafState(l.key));
+    const seen = ls.filter(l => l.seen);
+    if (!seen.length) return { m: null, band: 'New', seen: 0, total: ls.length };
+    /* Unseen leaves count at the prior so a chapter cannot look strong from a few leaves */
+    const avg = ls.reduce((s, l) => s + l.m, 0) / ls.length;
+    /* Until half the chapter's skills are tried, show it as started rather than judge it */
+    const band = seen.length * 2 < ls.length ? 'Started' : SZ.band(avg);
+    return { m: Math.round(avg), band, seen: seen.length, total: ls.length };
+  }
+
+  /* ---------- session composer ---------- */
+  const LEN = { 5: 4, 15: 10, 30: 18, 60: 34 };
+  function compose(minutes, opts) {
+    opts = opts || {};
+    const now = Date.now(), n = LEN[minutes] || 10;
+    let pool = SZQ.filter(q => !opts.ch || q.ch === opts.ch).filter(q => !opts.numOnly || q.gen(SZ.rng(1)).ans !== undefined);
+    const used = new Set(), items = [];
+    const take = (q, why, bucket) => { if (!q || used.has(q.id) || items.length >= n) return false; used.add(q.id); items.push({ id: q.id, seed: (Math.random() * 1e9) | 0, why, bucket }); return true; };
+    const states = {};
+    const st = q => states[leafKey(q)] || (states[leafKey(q)] = leafState(leafKey(q)));
+    const dToE = daysToExam();
+    const due = pool.filter(q => st(q).seen && st(q).srs && st(q).srs.due <= now);
+    const overdueShare = due.length / n;
+    const mix = minutes === 5 ? { review: 1, weak: 0, fresh: 0, mixed: 0, stretch: 0 } : SZ.sessionMix(overdueShare, dToE);
+    const pr = q => { const s = st(q); return SZ.priority({ m: s.m, srs: s.srs, lastT: s.last, examWeight: MARKS[q.ch] / maxMark, centrality: q.ch <= 2 ? 0.5 : 0.2, recurrence: recurrence(leafKey(q)) }, now); };
+    const byPr = arr => arr.slice().sort((a, b) => pr(b) - pr(a));
+    const quota = k => Math.round(mix[k] * n);
+    const ago = t => { const d = Math.round((now - t) / DAY); return d <= 0 ? 'earlier today' : d === 1 ? 'yesterday' : d + ' days ago'; };
+
+    let c = 0; for (const q of byPr(due)) { if (c >= quota('review')) break; if (take(q, `Revision due: last seen ${ago(st(q).last)}.`, 'review')) c++; }
+    c = 0; for (const q of byPr(pool.filter(q => st(q).seen && st(q).m < 60))) { if (c >= quota('weak')) break; if (take(q, `Weak spot: mastery ${st(q).m} (${st(q).band}). ${st(q).why}.`, 'weak')) c++; }
+    const fresh = pool.filter(q => !st(q).seen).sort((a, b) => (MARKS[b.ch] - MARKS[a.ch]) || (a.ch - b.ch) || (a.diff - b.diff));
+    c = 0; const chSeen = {};
+    for (const q of fresh) { if (c >= quota('fresh')) break; if ((chSeen[q.ch] = (chSeen[q.ch] || 0) + 1) > 2) continue; if (take(q, 'New topic. Chapters with more board marks come first.', 'fresh')) c++; }
+    c = 0; for (const q of SZ.rng(now).shuffle(pool.filter(q => st(q).seen && st(q).m >= 40))) { if (c >= quota('mixed')) break; if (take(q, 'Mixed practice: no chapter hint. Pick the right principle yourself.', 'mixed')) c++; }
+    c = 0; for (const q of pool.filter(q => (q.diff >= 3 || q.novel) && (!st(q).seen || st(q).m >= 60))) { if (c >= quota('stretch')) break; if (take(q, 'Stretch: a harder or unfamiliar problem to test real mastery.', 'stretch')) c++; }
+    /* Fill the rest: new content first, then lowest mastery */
+    for (const q of fresh) take(q, 'New topic.', 'fresh');
+    for (const q of pool.slice().sort((a, b) => st(a).m - st(b).m)) take(q, `Practice: mastery ${st(q).m}.`, 'weak');
+    return SZ.rng(now ^ 99).shuffle(items).map((it, i) => Object.assign(it, { mixed: it.bucket === 'mixed' || opts.mixed }));
+  }
+  function recurrence(key) { const at = leafAttempts(key).slice(-10).filter(a => !a.correct && a.error); if (!at.length) return 0; const c = {}; at.forEach(a => c[a.error] = (c[a.error] || 0) + 1); return Math.min(1, (Math.max(...Object.values(c)) - 1) / 3); }
+
+  /* ---------- concept reviews ---------- */
+  function reviewCard(q, open) {
+    const r = (window.SZR || {})[q.ch + ':' + q.leaf]; if (!r) return '';
+    return `<details class="review" ${open ? 'open' : ''}><summary>Review: ${esc(r.title)}</summary>
+      <p>${r.idea}</p>
+      <div class="formulas">${r.f.map(x => `<div>${x}</div>`).join('')}</div>
+      <p><b>Common trap.</b> ${r.trap}</p>
+      <p class="hook"><b>Remember.</b> ${r.hook}</p></details>`;
+  }
+
+  /* ---------- tests built from mistakes ---------- */
+  function weakLeafKeys(ch) {
+    const keys = new Set();
+    for (const m of Object.values(S.mistakes)) { const q = BYID[m.qid]; if (q && q.ch === ch && m.status !== 'closed') keys.add(q.ch + ':' + q.leaf); }
+    for (const a of S.attempts) if (a.ch === ch && !a.correct && Date.now() - a.t < 21 * DAY) keys.add(a.leaf.split(':').slice(0, 2).join(':'));
+    for (const l of LEAVES) if (l.ch === ch) { const st = leafState(l.key); if (st.seen && st.m < 60) keys.add(l.ch + ':' + l.leaf); }
+    return keys;
+  }
+  function buildTest(ch) {
+    const keys = weakLeafKeys(ch);
+    const r = SZ.rng(Date.now());
+    let pool = r.shuffle(SZQ.filter(q => q.ch === ch && keys.has(q.ch + ':' + q.leaf)));
+    /* Top up with other questions from the chapter so a test is never tiny */
+    if (pool.length < 8) pool = pool.concat(r.shuffle(SZQ.filter(q => q.ch === ch && !pool.includes(q))).slice(0, 8 - pool.length));
+    return pool.slice(0, 10).map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Test question: no hints, one attempt.', bucket: 'test' }));
+  }
+  function testChapters() { return CHAPTERS.map((n, ch) => ({ ch, n: ch ? weakLeafKeys(ch).size : 0 })).filter(x => x.n > 0).sort((a, b) => b.n - a.n); }
+
+  /* ---------- views ---------- */
+  let view = 'home', session = null;
+  function nav(v) { view = v; session = v === 'play' ? session : null; render(); window.scrollTo(0, 0); }
+  document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => nav(b.dataset.view)));
+  $('#go-home').addEventListener('click', () => nav('home'));
+
+  function render() {
+    document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view));
+    const open = Object.values(S.mistakes).filter(m => m.status !== 'closed').length;
+    $('#nb-count').textContent = open || '';
+    if (!S.profile.name && view !== 'setup') return renderSetup();
+    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, play: renderPlay, setup: renderSetup })[view]();
+  }
+
+  function renderSetup() {
+    app.innerHTML = `<div class="card" style="max-width:620px;margin:20px auto">
+      <h1>Restore the station, one concept at a time</h1>
+      <p class="mute">Short daily missions that find your weak spots, bring back topics before you forget them, and track every mistake until you beat it. Everything stays on this device.</p>
+      <form id="f-setup" class="step">
+        <label>Your name<br><input type="text" id="s-name" required maxlength="30" autocomplete="given-name" value="${esc(S.profile.name)}"></label><br><br>
+        <label>Physics board exam date<br><input type="date" id="s-exam" value="${esc(S.profile.exam)}"></label>
+        <p class="small mute">Default is the CBSE Class 12 Physics paper on 16 Feb 2027. Revision gets packed more tightly as the date gets closer.</p>
+        <div class="row"><button class="btn primary" type="submit">Start</button>
+        <label class="btn" for="imp0">Restore a backup</label><input type="file" id="imp0" accept="application/json,.json" hidden></div>
+      </form></div>`;
+    $('#f-setup').addEventListener('submit', e => { e.preventDefault(); S.profile.name = $('#s-name').value.trim() || 'Engineer'; S.profile.exam = $('#s-exam').value; save(); nav('home'); });
+    $('#imp0').addEventListener('change', importFile);
+  }
+
+  function renderHome() {
+    const d = daysToExam();
+    const now = Date.now();
+    const dueN = LEAVES.filter(l => { const s = S.srs[l.key]; return s && s.due <= now; }).length;
+    const weak = LEAVES.map(l => Object.assign(leafState(l.key), { l })).filter(s => s.seen).sort((a, b) => a.m - b.m).slice(0, 3);
+    const todayN = S.attempts.filter(a => new Date(a.t).toDateString() === new Date().toDateString()).length;
+    const week = S.attempts.filter(a => now - a.t < 7 * DAY);
+    const days = new Set(week.map(a => new Date(a.t).toDateString())).size;
+    app.innerHTML = `
+      <section class="hero">
+        <div class="mission">
+          <p class="mute small">${d != null && d > 0 ? d + ' days to the Physics paper' : 'Exam date not set'}</p>
+          <h1>Today's mission, ${esc(S.profile.name)}</h1>
+          <p>${dueN ? dueN + ' topics are due for revision. ' : ''}${weak.length ? 'Your weakest area right now is ' + esc(weak[0].l.topic) + ' (Ch ' + weak[0].l.ch + ').' : 'Start with a short mission so the station can learn what you know.'}</p>
+          <div class="lengths" role="group" aria-label="Session length">
+            ${[5, 15, 30, 60].map(m => `<button class="btn ${m === 30 ? 'sel' : ''}" data-len="${m}">${m} min</button>`).join('')}
+          </div>
+          <button class="btn coral" id="start">Start mission</button>
+          <p class="small mute" style="margin-top:10px">5 min is revision only. 60 min adds harder mixed problems.</p>
+        </div>
+        <div class="card">
+          <h3>This week</h3>
+          <div class="stats">
+            <div><div class="stat">${days}/4</div><div class="small mute">practice days (target 4)</div></div>
+            <div><div class="stat">${todayN}</div><div class="small mute">questions today</div></div>
+            <div><div class="stat">${week.length ? Math.round(100 * week.filter(a => a.correct && !a.hints).length / week.length) : 0}%</div><div class="small mute">solved without hints</div></div>
+          </div>
+          <h3 style="margin-top:16px">Focus next</h3>
+          ${weak.length ? weak.map(w => `<p class="small"><span class="tag t-${w.band}">${w.m}</span> ${esc(w.l.topic)} <span class="mute">· ${esc(w.l.skill)}</span></p>`).join('') : '<p class="small mute">Nothing yet. Your first mission will fill this in.</p>'}
+        </div>
+      </section>
+      <h2>Station map</h2>
+      <p class="mute small">Each division is a chapter. It lights up as your mastery grows, not as you rack up questions.</p>
+      ${heatmap()}
+      <h2>Other ways to practise</h2>
+      <div class="grid">
+        <div class="card"><h3>Formula Arena</h3><p class="small mute">Numericals only: pick the formula, rearrange, solve, choose the unit.</p><button class="btn" data-mode="formula">Play 15 min</button></div>
+        <div class="card"><h3>Mixed Challenge</h3><p class="small mute">Questions from any chapter, with no chapter label. Builds exam-style recognition.</p><button class="btn" data-mode="mixed">Play 15 min</button></div>
+        <div class="card"><h3>Mistake Notebook</h3><p class="small mute">Beat each past mistake twice with new numbers to close it.</p><button class="btn" data-mode="notebook">Open</button></div>
+      </div>`;
+    let len = 30;
+    app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { len = +b.dataset.len; app.querySelectorAll('[data-len]').forEach(x => x.classList.toggle('sel', x === b)); }));
+    $('#start').addEventListener('click', () => startSession(compose(len), 'Daily mission'));
+    app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
+      const m = b.dataset.mode;
+      if (m === 'notebook') return nav('notebook');
+      if (m === 'formula') startSession(compose(15, { numOnly: true }), 'Formula Arena');
+      if (m === 'mixed') startSession(compose(15, { mixed: true }).map(i => Object.assign(i, { mixed: true })), 'Mixed Challenge');
+    }));
+    bindHeat();
+  }
+
+  function heatmap() {
+    return `<div class="heat">${CHAPTERS.slice(1).map((n, i) => { const c = chapterMastery(i + 1);
+      return `<button class="cell b-${c.band}" data-ch="${i + 1}"><b>Ch ${i + 1}</b><span>${esc(n)}</span><i>${c.m == null ? 'New' : c.band === 'Started' ? c.seen + '/' + c.total + ' tried' : c.m}</i></button>`; }).join('')}</div>`;
+  }
+  function bindHeat() { app.querySelectorAll('[data-ch]').forEach(b => b.addEventListener('click', () => { view = 'chapters'; renderChapter(+b.dataset.ch); })); }
+
+  function renderChapters() {
+    app.innerHTML = `<h1>Chapters</h1><p class="mute">Open any chapter, in any order. Colour shows mastery: red gap, amber emerging, blue developing, green secure.</p>${heatmap()}`;
+    bindHeat();
+  }
+
+  function renderChapter(ch) {
+    document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === 'chapters'));
+    const leaves = LEAVES.filter(l => l.ch === ch).map(l => Object.assign(leafState(l.key), { l }));
+    const c = chapterMastery(ch);
+    app.innerHTML = `<p><button class="btn" id="back">← All chapters</button></p>
+      <h1>Ch ${ch}: ${esc(CHAPTERS[ch])}</h1>
+      <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, each with fresh numbers every time.</p>
+      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button></div>
+      <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
+      <h2>Skills</h2>
+      <div class="scroll"><table><thead><tr><th>Topic</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
+      ${leaves.map(s => `<tr><td>${esc(s.l.topic)}</td><td>${esc(s.l.skill)}</td><td>${s.seen ? `<span class="tag t-${s.band}">${s.m}</span>` : '<span class="mute">New</span>'}</td><td class="small mute">${s.seen ? esc(s.why) : ''}</td></tr>`).join('')}
+      </tbody></table></div>
+      <h2>Review</h2>
+      <p class="mute small">Short notes for every topic in this chapter. Topics you have slipped on are marked.</p>
+      ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
+    $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + ch + ' test', { test: true }));
+    $('#back').addEventListener('click', () => nav('chapters'));
+    app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + ch + ' practice')));
+  }
+
+  /* ---------- session player ---------- */
+  function startSession(items, title, opts) {
+    if (!items.length) return toast('No questions available for this choice yet.');
+    session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test) };
+    items.forEach(it => { const k = leafKey(BYID[it.id]); session.m0[k] = leafState(k).m; });
+    view = 'play'; render(); window.scrollTo(0, 0);
+  }
+
+  function renderPlay() {
+    if (!session) return nav('home');
+    if (session.i >= session.items.length) return renderSummary();
+    const it = session.items[session.i], q = BYID[it.id], v = q.gen(SZ.rng(it.seed));
+    const type = q.type === 'order' ? 'order' : v.opts ? 'mcq' : 'num';
+    const st = { q, it, v, type, hints: 0, tries: 0, sol: false, t0: Date.now(), formulaOk: null, done: false };
+    const prog = session.items.map((x, j) => `<i class="${j < session.i ? (session.results[j] && session.results[j].correct ? 'done' : 'miss') : j === session.i ? 'now' : ''}"></i>`).join('');
+    app.innerHTML = `<div class="player">
+      <div class="row" style="justify-content:space-between"><b>${esc(session.title)}</b><span class="small mute">${session.i + 1} of ${session.items.length}</span></div>
+      <div class="progress">${prog}</div>
+      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + q.ch + ' · ' + esc(q.topic) + ' · ' + esc(it.why)}</p>
+      <div class="qtext">${v.text}</div>
+      <div id="work"></div>
+      <div id="hints"></div>
+      <div id="fb"></div>
+      <div class="row" id="ctl"></div></div>`;
+    if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else playOrder(st);
+  }
+
+  function hintButton(st, onHint) {
+    const v = st.v, ctl = $('#ctl');
+    if (session.test) return;
+    const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Hint';
+    b.addEventListener('click', () => {
+      if (st.done) return;
+      if (st.hints < (v.hints || []).length) { const h = document.createElement('div'); h.className = 'hint'; h.innerHTML = v.hints[st.hints]; $('#hints').appendChild(h); st.hints++; }
+      else { st.sol = true; const h = document.createElement('div'); h.className = 'hint'; h.innerHTML = '<b>Solution.</b> ' + v.sol; $('#hints').appendChild(h); b.disabled = true; }
+      if (st.hints >= (v.hints || []).length) b.textContent = 'Show solution';
+      onHint && onHint();
+    });
+    ctl.appendChild(b);
+  }
+
+  function playMcq(st) {
+    const opts = SZ.rng(st.it.seed + 7).shuffle(st.v.opts);
+    const w = $('#work'); let pick = null;
+    w.innerHTML = `<div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${o.t}</button>`).join('')}</div>`;
+    w.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => { if (st.done) return; pick = +b.dataset.i; w.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b)); sure.disabled = guess.disabled = false; }));
+    const ctl = $('#ctl');
+    ctl.innerHTML = `<button class="btn primary" id="sure" disabled>Check: I'm sure</button><button class="btn" id="guess" disabled>Check: not sure</button>`;
+    const sure = $('#sure'), guess = $('#guess');
+    hintButton(st);
+    const check = low => {
+      st.tries++;
+      const o = opts[pick], ok = !!o.ok;
+      if (!ok && st.tries === 1 && !st.sol && !session.test) {
+        w.querySelectorAll('.opt')[pick].classList.add('wrong');
+        feedback(false, `Not quite. <b>Likely gap:</b> ${esc(o.mc || 'concept')}. Try once more, or take a hint.`, true);
+        st.firstError = o.mc; return;
+      }
+      w.querySelectorAll('.opt').forEach((x, i) => { if (opts[i].ok) x.classList.add('right'); else if (i === pick) x.classList.add('wrong'); });
+      finish(st, { correct: ok, lowConfidence: low, error: ok ? null : (o.mc || st.firstError), guess: ok && low && (Date.now() - st.t0) < 4000 });
+    };
+    sure.addEventListener('click', () => check(false));
+    guess.addEventListener('click', () => check(true));
+  }
+
+  function playNum(st) {
+    const v = st.v, w = $('#work');
+    const fopts = SZ.rng(st.it.seed + 3).shuffle(v.fopts.map((t, i) => ({ t, ok: i === 0 })));
+    const guided = S.guided;
+    const units = SZ.rng(st.it.seed + 5).shuffle(v.units);
+    const noUnit = v.unit === 'none';
+    w.innerHTML = `
+      ${guided ? `<div class="step" id="s1"><h3>Step 1 · Pick the formula</h3><div class="opts">${fopts.map((o, i) => `<button class="opt" data-f="${i}">${o.t}</button>`).join('')}</div></div>` : ''}
+      <div class="step" id="s2" ${guided ? 'hidden' : ''}><h3>${guided ? 'Step 2 · ' : ''}Solve and give the unit</h3>
+        <form class="answer" id="ans"><input id="val" inputmode="decimal" autocomplete="off" placeholder="e.g. 2.5e-3 or 2.5x10^-3" aria-label="Your answer">
+        ${noUnit ? '' : `<select id="unit" aria-label="Unit"><option value="">Unit</option>${units.map(u => `<option>${esc(u)}</option>`).join('')}</select>`}
+        <button class="btn primary" type="submit">Check</button></form>
+        <p class="kbd">Type powers of ten as e, for example 3.2e-19. Answers within about 2% are accepted.</p></div>
+      <p class="small"><label><input type="checkbox" id="guided" ${guided ? 'checked' : ''}> Guided steps</label></p>`;
+    $('#guided').addEventListener('change', e => { S.guided = e.target.checked; save(); });
+    hintButton(st);
+    if (guided) w.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => {
+      if (st.formulaOk !== null) return;
+      const o = fopts[+b.dataset.f]; st.formulaOk = o.ok;
+      w.querySelectorAll('[data-f]').forEach((x, i) => { if (fopts[i].ok) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); });
+      if (!o.ok) feedback(false, 'That formula does not fit. The correct one is marked in green. Use it for step 2.', true);
+      $('#s2').hidden = false; $('#val').focus();
+    }));
+    $('#ans').addEventListener('submit', e => {
+      e.preventDefault(); if (st.done) return;
+      const g = SZ.parseNum($('#val').value);
+      if (!isFinite(g)) return toast('Enter a number, for example 0.025 or 2.5e-2');
+      const u = noUnit ? 'none' : $('#unit').value;
+      if (!u) return toast('Choose a unit');
+      st.tries++;
+      const valOk = SZ.close(g, v.ans, v.tol || 0.02), unitOk = u === v.unit;
+      if (valOk && unitOk) return finish(st, { correct: true, partial: 1 });
+      const d = !valOk ? SZ.diagnose({ formulaPicked: st.formulaOk === false ? false : undefined }, g, { expected: v.ans, tol: v.tol || 0.02 }) : { error: 'Unit error', conf: 'Likely' };
+      st.lastError = d.error;
+      if (st.tries === 1 && !st.sol && !session.test) {
+        const msg = valOk ? 'The number is right but the unit is not.' : `Not quite. ${d.conf === 'Likely' ? '<b>Likely cause:</b> ' : '<b>Possible cause:</b> '}${esc(d.error)}.`;
+        return feedback(false, msg + ' Try once more, or take a hint.', true);
+      }
+      finish(st, { correct: false, partial: (st.formulaOk ? 0.3 : 0) + (unitOk ? 0.2 : 0), error: d.error, given: g });
+    });
+  }
+
+  function playOrder(st) {
+    const v = st.v, w = $('#work');
+    const shuffled = SZ.rng(st.it.seed + 11).shuffle(v.steps.map((t, i) => ({ t, i })));
+    let chosen = [];
+    const draw = () => {
+      w.innerHTML = `<p class="small mute">Tap the steps in the right order. Tap a placed step to remove it.</p>
+        <div class="chosen">${chosen.map((s, j) => `<button class="opt" data-c="${j}">${s.t}</button>`).join('')}</div>
+        <div class="orderlist">${shuffled.filter(s => !chosen.includes(s)).map(s => `<button class="opt" data-s="${s.i}">${s.t}</button>`).join('')}</div>`;
+      w.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { if (st.done) return; chosen.push(shuffled.find(s => s.i === +b.dataset.s)); draw(); }));
+      w.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => { if (st.done) return; chosen.splice(+b.dataset.c, 1); draw(); }));
+      chk.disabled = chosen.length !== v.steps.length;
+    };
+    $('#ctl').innerHTML = '<button class="btn primary" id="chk" disabled>Check order</button>';
+    const chk = $('#chk');
+    hintButton(st);
+    draw();
+    chk.addEventListener('click', () => {
+      st.tries++;
+      const right = chosen.filter((s, j) => s.i === j).length, ok = right === v.steps.length;
+      if (!ok && st.tries === 1 && !st.sol && !session.test) {
+        const firstWrong = chosen.findIndex((s, j) => s.i !== j);
+        return feedback(false, `${right} of ${v.steps.length} steps are in place. Step ${firstWrong + 1} is the first one out of order. Try again.`, true);
+      }
+      w.querySelectorAll('.chosen .opt').forEach((b, j) => b.classList.add(chosen[j].i === j ? 'right' : 'wrong'));
+      finish(st, { correct: ok, partial: right / v.steps.length, error: ok ? null : 'Derivation step order' });
+    });
+  }
+
+  function feedback(ok, html, temp) {
+    const f = $('#fb'); f.innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}">${html}</div>`;
+  }
+
+  function finish(st, res) {
+    st.done = true;
+    const q = st.q, key = leafKey(q), now = Date.now();
+    const prevAll = leafAttempts(key);
+    const seenQ = prevAll.some(a => a.qid === q.id);
+    const a = { id: now.toString(36) + Math.random().toString(36).slice(2, 7), t: now, qid: q.id, seed: st.it.seed, leaf: key, ch: q.ch, skill: q.skill, diff: q.diff,
+      correct: !!res.correct, partial: res.partial || 0, hints: st.hints, solutionViewed: st.sol, tries: st.tries, ms: now - st.t0,
+      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, formulaOk: st.formulaOk };
+    S.attempts.push(a);
+    /* Formula selection is its own skill */
+    if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
+    S.srs[key] = SZ.srsUpdate(S.srs[key], a, now, examMs());
+    if (st.formulaOk !== null) { const fk = q.ch + ':' + q.leaf + ':selection'; S.srs[fk] = SZ.srsUpdate(S.srs[fk], { correct: st.formulaOk }, now, examMs()); }
+    /* Mistake notebook */
+    const mk = S.mistakes[q.id];
+    if (!a.correct || a.solutionViewed) {
+      S.mistakes[q.id] = { qid: q.id, seed: st.it.seed, error: a.error, t: now, status: 'open', wins: 0, count: (mk ? mk.count : 0) + 1 };
+      /* Same-session retry with different numbers, a few items later */
+      if (!session.retried) session.retried = {};
+      if (!session.test && !session.retried[q.id] && session.items.length - session.i > 1) { session.retried[q.id] = 1; session.items.splice(Math.min(session.items.length, session.i + 3), 0, { id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Retry with new numbers after a miss earlier in this session.', bucket: 'retry' }); }
+    } else if (mk && mk.status !== 'closed' && SZ.independent(a)) {
+      mk.wins++; if (mk.wins >= 2) { mk.status = 'closed'; toast('Mistake beaten twice. Closed in your notebook.'); } else mk.status = 'beaten once';
+    }
+    save();
+    session.results[session.i] = a;
+    const ms = leafState(key), d = ms.m - (session.m0[key] != null ? session.m0[key] : ms.m);
+    session.m0[key] = ms.m;
+    const v = st.v;
+    feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back with new numbers.'}
+      <p style="margin-top:8px">${v.sol}</p>
+      <p class="small"><span class="delta">${esc(q.topic)} · ${esc(q.skill)}: ${ms.m} (${ms.band})${d ? ` ${d > 0 ? '+' : ''}${d}` : ''}</span><br><span class="mute">${esc(ms.why)}. Next review ${nextReview(S.srs[key])}.</span></p>
+      ${a.correct && !a.hints ? '' : reviewCard(q, !a.correct)}`);
+    $('#ctl').innerHTML = `<button class="btn primary" id="next">${session.i + 1 < session.items.length ? 'Next' : 'Finish'}</button>`;
+    $('#next').addEventListener('click', () => { session.i++; renderPlay(); window.scrollTo(0, 0); });
+    $('#next').focus();
+  }
+  function nextReview(s) { if (!s) return 'soon'; const d = (s.due - Date.now()) / DAY; return d < 0.05 ? 'later in this session' : d < 1.5 ? 'tomorrow' : 'in ' + Math.round(d) + ' days'; }
+
+  function renderSummary() {
+    const r = session.results.filter(Boolean), ok = r.filter(a => a.correct).length, solo = r.filter(a => SZ.independent(a)).length;
+    const mins = Math.max(1, Math.round((Date.now() - session.start) / 60000));
+    S.sessions.push({ t: session.start, title: session.title, n: r.length, ok, solo, mins }); save();
+    const errs = {}; r.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
+    const missed = [...new Map(r.filter(a => !a.correct).map(a => [BYID[a.qid].ch + ':' + BYID[a.qid].leaf, BYID[a.qid]])).values()];
+    const isTest = session.test, score = r.length ? Math.round(100 * ok / r.length) : 0;
+    if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
+    app.innerHTML = `<div class="player"><h1>${isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+      ${isTest ? `<p class="mute">${score >= 80 ? 'Strong result. These topics will now be spaced further apart.' : score >= 50 ? 'Getting there. Read the reviews below, then retake the test tomorrow.' : 'These topics need another pass. Read the reviews below before you retry.'}</p>` : ''}
+      <div class="stats"><div class="card"><div class="stat">${ok}/${r.length}</div><div class="small mute">correct</div></div>
+      <div class="card"><div class="stat">${solo}</div><div class="small mute">solved on your own</div></div>
+      <div class="card"><div class="stat">${mins}</div><div class="small mute">minutes</div></div></div>
+      ${Object.keys(errs).length ? `<h2>What tripped you up</h2>${Object.entries(errs).sort((a, b) => b[1] - a[1]).map(([e, n]) => `<p>${esc(e)} <span class="mute">× ${n}</span></p>`).join('')}<p class="small mute">These come back with new numbers in the next few days.</p>` : '<p>No mistakes this round. Harder and mixed problems will show up next time.</p>'}
+      ${missed.length ? `<h2>Review before you move on</h2>${missed.map(q => reviewCard(q)).join('')}` : ''}
+      <div class="row" style="margin-top:16px"><button class="btn primary" id="home">Back to the station</button><button class="btn" id="nb">Mistake notebook</button></div></div>`;
+    session = null;
+    $('#home').addEventListener('click', () => nav('home'));
+    $('#nb').addEventListener('click', () => nav('notebook'));
+  }
+
+  /* ---------- notebook ---------- */
+  function renderNotebook() {
+    const list = Object.values(S.mistakes).sort((a, b) => (a.status === 'closed') - (b.status === 'closed') || b.t - a.t);
+    const open = list.filter(m => m.status !== 'closed');
+    app.innerHTML = `<h1>Mistake notebook</h1>
+      <p class="mute">Every miss lands here. Solve the same type twice on your own, with new numbers, to close it.</p>
+      <div class="row"><button class="btn primary" id="retry" ${open.length ? '' : 'disabled'}>Retry all open (${open.length})</button></div>
+      ${testChapters().length ? `<h2>Tests built from your mistakes</h2><p class="mute small">One test per chapter where you have slipped. No hints, one attempt per question, score at the end.</p>
+      <div class="grid">${testChapters().map(x => `<div class="card"><h3>Ch ${x.ch}: ${esc(CHAPTERS[x.ch])}</h3><p class="small mute">${x.n} weak topic${x.n > 1 ? 's' : ''}</p><button class="btn coral" data-test="${x.ch}">Take the test</button></div>`).join('')}</div><h2>All mistakes</h2>` : ''}
+      <div class="scroll" style="margin-top:14px"><table><thead><tr><th>Question type</th><th>Likely gap</th><th>Status</th><th></th></tr></thead><tbody>
+      ${list.map(m => { const q = BYID[m.qid]; if (!q) return ''; return `<tr><td>Ch ${q.ch} · ${esc(q.topic)}<br><span class="small mute">${esc(q.skill)}, missed ${m.count}×</span></td><td>${esc(m.error || 'Needed the solution')}</td><td>${esc(m.status)}</td><td>${m.status !== 'closed' ? `<button class="btn" data-q="${esc(m.qid)}">Retry</button>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="4" class="mute">No mistakes yet.</td></tr>'}
+      </tbody></table></div>`;
+    $('#retry').addEventListener('click', () => startSession(open.map(m => ({ id: m.qid, seed: (Math.random() * 1e9) | 0, why: 'Mistake notebook retry with new numbers.', bucket: 'notebook' })), 'Mistake notebook'));
+    app.querySelectorAll('[data-test]').forEach(b => b.addEventListener('click', () => startSession(buildTest(+b.dataset.test), 'Ch ' + b.dataset.test + ' test', { test: true })));
+    app.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => startSession([{ id: b.dataset.q, seed: (Math.random() * 1e9) | 0, why: 'Mistake notebook retry with new numbers.', bucket: 'notebook' }], 'Mistake notebook')));
+  }
+
+  /* ---------- progress & parent view ---------- */
+  function renderProgress() {
+    const A = S.attempts.filter(a => !a.id.endsWith('f')), now = Date.now();
+    const pct = arr => arr.length ? Math.round(100 * arr.filter(a => a.correct).length / arr.length) + '%' : '–';
+    const bySkill = {}; A.forEach(a => (bySkill[a.skill] = bySkill[a.skill] || []).push(a));
+    const errs = {}; A.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
+    /* Retention: first attempt on a leaf made 7+ / 30+ days after its previous success */
+    const ret = gap => { const out = []; const last = {}; for (const a of A) { if (last[a.leaf] && (a.t - last[a.leaf]) >= gap * DAY) out.push(a); if (a.correct) last[a.leaf] = a.t; } return out; };
+    const r7 = ret(7), r30 = ret(30);
+    const week = A.filter(a => now - a.t < 7 * DAY);
+    const mins = Math.round(week.reduce((s, a) => s + Math.min(a.ms || 0, 10 * 60000), 0) / 60000);
+    const leaves = LEAVES.map(l => Object.assign(leafState(l.key), { l })).filter(s => s.seen);
+    const strong = leaves.slice().sort((a, b) => b.m - a.m).slice(0, 3), weakest = leaves.slice().sort((a, b) => a.m - b.m).slice(0, 3);
+    const due = LEAVES.filter(l => S.srs[l.key] && S.srs[l.key].due < now + 3 * DAY).length;
+    const solo = A.length ? Math.round(100 * A.filter(SZ.independent).length / A.length) : 0;
+    const hintDep = A.length ? Math.round(100 * A.filter(a => a.hints || a.solutionViewed).length / A.length) : 0;
+    const report = `Station Zero weekly report for ${S.profile.name}, ${new Date().toDateString()}
+Practice this week: ${new Set(week.map(a => new Date(a.t).toDateString())).size} days, ${mins} minutes, ${week.length} questions (${pct(week)} correct).
+Solved without help: ${solo}%. Hint dependency: ${hintDep}%.
+Retention after 7 days: ${pct(r7)} (${r7.length} checks). After 30 days: ${pct(r30)} (${r30.length} checks).
+Strongest: ${strong.map(s => s.l.topic + ' (' + s.l.skill + ') ' + s.m).join(', ') || 'none yet'}.
+Weakest: ${weakest.map(s => s.l.topic + ' (' + s.l.skill + ') ' + s.m).join(', ') || 'none yet'}.
+Most frequent mistake: ${Object.entries(errs).sort((a, b) => b[1] - a[1]).slice(0, 1).map(e => e[0] + ' (' + e[1] + ')').join('') || 'none yet'}.
+Revisions due in the next 3 days: ${due}.
+Actions: 1) Practise on 4+ days this week. 2) Focus on ${weakest[0] ? weakest[0].l.topic : 'any new chapter'}. 3) Clear the open mistakes in the notebook.
+Mastery scores are practice indicators, not predicted board marks.`;
+    app.innerHTML = `<h1>Progress</h1>
+      <p class="mute">Mastery uses solo solves, recall after a gap and unfamiliar problems. Lots of easy questions do not raise it. These are practice indicators, not predicted board marks.</p>
+      <div class="stats">
+        <div class="card"><div class="stat">${A.length}</div><div class="small mute">questions attempted</div></div>
+        <div class="card"><div class="stat">${solo}%</div><div class="small mute">solved without help</div></div>
+        <div class="card"><div class="stat">${hintDep}%</div><div class="small mute">needed a hint</div></div>
+        <div class="card"><div class="stat">${pct(r7)}</div><div class="small mute">retention after 7 days</div></div>
+        <div class="card"><div class="stat">${pct(r30)}</div><div class="small mute">retention after 30 days</div></div>
+        <div class="card"><div class="stat">${mins}</div><div class="small mute">minutes this week</div></div>
+      </div>
+      <h2>Chapter heatmap</h2>${heatmap()}
+      <h2>Accuracy by skill</h2>
+      <div class="scroll"><table><thead><tr><th>Skill</th><th>Attempts</th><th>Correct</th></tr></thead><tbody>
+      ${Object.entries(bySkill).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.length}</td><td>${pct(v)}</td></tr>`).join('') || '<tr><td colspan="3" class="mute">No attempts yet.</td></tr>'}</tbody></table></div>
+      <h2>Most frequent mistakes</h2>
+      ${Object.entries(errs).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([e, n]) => `<p>${esc(e)} <span class="mute">× ${n}</span></p>`).join('') || '<p class="mute">None yet.</p>'}
+      <h2>Weekly report for parents</h2>
+      <pre class="card small" style="white-space:pre-wrap">${esc(report)}</pre>
+      <div class="row"><button class="btn" id="copy">Copy report</button></div>
+      <h2>Settings and backup</h2>
+      <div class="card">
+        <p class="small mute">Progress is saved on this device only. Export a backup each week, and use it to move between your Windows PC and iPhone. Importing merges both histories without losing anything.</p>
+        <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
+        <p style="margin-top:14px"><label>Exam date <input type="date" id="exam" value="${esc(S.profile.exam)}"></label></p>
+      </div>`;
+    bindHeat();
+    $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
+    $('#exp').addEventListener('click', exportFile);
+    $('#imp').addEventListener('change', importFile);
+    $('#exam').addEventListener('change', e => { S.profile.exam = e.target.value; save(); toast('Exam date saved'); });
+  }
+
+  function exportFile() {
+    const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
+    const name = `station-zero-${(S.profile.name || 'backup').replace(/\W+/g, '-').toLowerCase()}-${new Date().toISOString().slice(0, 10)}.json`;
+    const file = new File([blob], name, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: 'Station Zero backup' }).catch(() => {}); return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast('Backup saved');
+  }
+  function importFile(e) {
+    const f = e.target.files[0]; if (!f) return;
+    f.text().then(txt => {
+      const B = JSON.parse(txt); if (!B || !Array.isArray(B.attempts)) throw new Error('bad');
+      const ids = new Set(S.attempts.map(a => a.id)); let added = 0;
+      for (const a of B.attempts) if (!ids.has(a.id)) { S.attempts.push(a); added++; }
+      S.attempts.sort((a, b) => a.t - b.t);
+      /* Rebuild spaced repetition state by replaying the merged log */
+      S.srs = {}; for (const a of S.attempts) S.srs[a.leaf] = SZ.srsUpdate(S.srs[a.leaf], a, a.t, examMs());
+      for (const [k, m] of Object.entries(B.mistakes || {})) { const cur = S.mistakes[k]; if (!cur || m.t > cur.t) S.mistakes[k] = m; }
+      S.sessions = (S.sessions || []).concat((B.sessions || []).filter(s => !S.sessions.some(x => x.t === s.t))).sort((a, b) => a.t - b.t);
+      if (!S.profile.name && B.profile) S.profile = B.profile;
+      save(); toast(`Imported ${added} new attempts`); nav('home');
+    }).catch(() => toast('That file is not a Station Zero backup'));
+  }
+
+  /* Offline support */
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  render();
+}

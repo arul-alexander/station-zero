@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Station Zero: Physics revision</title>
+<meta name="claude:search" content="An adaptive Class 12 Physics revision app. The student runs short daily missions of formula, numerical, concept and derivation questions, gets step-by-step feedback, and clears a mistake notebook. Dark sci-fi station theme with a chapter heatmap. A flashcard and quiz trainer with spaced repetition.">
+<meta name="description" content="Adaptive Class 12 Physics revision: formula recall, numericals with step checks, misconceptions, spaced repetition and a mistake notebook. Works offline.">
+<meta name="theme-color" content="#0d1b2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Station Zero">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="go-home" aria-label="Home"><span class="logo" aria-hidden="true"></span>Station Zero</button>
+  <nav>
+    <button data-view="home">Today</button>
+    <button data-view="chapters">Chapters</button>
+    <button data-view="notebook">Mistakes <span id="nb-count" class="pill"></span></button>
+    <button data-view="progress">Progress</button>
+  </nav>
+</header>
+<main id="app"><p class="loading">Loading…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="engine.js"></script>
+<script src="content/c01-03.js"></script>
+<script src="content/c04-08.js"></script>
+<script src="content/c09-14.js"></script>
+<script src="content/reviews.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

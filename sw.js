@@ -1,13 +1,17 @@
-/* Cache-first service worker so the app opens offline. Bump VERSION on every release. */
-const VERSION = 'sz-v8';
+/* Service worker so the app opens offline. App code is fetched fresh when online (saved copy after 3 s or offline); pictures are served from the saved copy first. Bump VERSION on every release. */
+const VERSION = 'sz-v9';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'engine.js', 'sync.js', 'tutor.js', 'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'content/c01-03.js', 'content/c04-08.js', 'content/c09-14.js', 'content/reviews.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   /* Only this site's own files are cached. Sign-in and sync requests go straight to the network. */
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  const heavy = /\/(ref|icons)\//.test(new URL(e.request.url).pathname);
   e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => {
-    const net = fetch(e.request).then(res => { if (res.ok && new URL(e.request.url).origin === location.origin) { const copy = res.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); } return res; }).catch(() => hit);
-    return hit || net;
+    const net = fetch(e.request, heavy ? undefined : { cache: 'no-cache' }).then(res => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); } return res; });
+    if (heavy) { if (hit) net.catch(() => {}); return hit || net; }
+    if (!hit) return net;
+    /* Fresh code when the network answers within 3 seconds, otherwise the saved copy */
+    return Promise.race([net.catch(() => hit), new Promise(r => setTimeout(() => r(hit), 3000))]);
   }));
 });

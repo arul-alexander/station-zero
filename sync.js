@@ -131,7 +131,7 @@
       setStatus(X.guardian ? 'guardian' : 'synced');
       if (added && H.onMerged) H.onMerged(added);
     } catch (e) {
-      if (e.denied) { H.toast('This Google account is not approved for Station Zero sync.'); await X.signOut(); setStatus('off', 'denied'); }
+      if (e.denied) { H.toast(((X.user && X.user.email) || 'This Google account') + ' is not approved for Station Zero. Reload the page once and try again, or pick another account.'); await X.signOut(); setStatus('off', 'denied'); }
       else setStatus(navigator.onLine === false ? 'offline' : 'error', e.message);
     } finally {
       busy = false;

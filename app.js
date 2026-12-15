@@ -8,7 +8,7 @@
      Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
   const SUBJECTS = {
-    phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, core: 2,
+    phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, notes: true, core: 2,
       pages: ch => [1, 2].map(pg => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`), pageW: 1241, pageH: 1754,
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
@@ -255,6 +255,7 @@
     const r = (window.SZR || {})[q.ch + ':' + q.leaf]; if (!r) return '';
     return `<details class="review" ${open ? 'open' : ''}><summary>Review: ${esc(r.title)} ${relTag(q)}</summary>
       <p>${r.idea}</p>
+      ${((window.SZF || {})[q.ch + ':' + q.leaf] || []).map(f => `<figure class="fig">${f.svg}<figcaption>${f.cap}</figcaption></figure>`).join('')}
       <div class="formulas">${r.f.map(x => `<div>${x}</div>`).join('')}</div>
       <p><b>Common trap.</b> ${r.trap}</p>
       <p class="hook"><b>Remember.</b> ${r.hook}</p></details>`;
@@ -290,6 +291,14 @@
   }
   document.querySelectorAll('#subj button').forEach(b => b.addEventListener('click', () => setSubject(b.dataset.sub)));
   function nav(v) { view = v; session = v === 'play' ? session : null; render(); window.scrollTo(0, 0); }
+  /* Tap a diagram to open it large; on a phone it can be panned and pinch zoomed */
+  document.addEventListener('click', e => {
+    const z = document.querySelector('.figzoom'); if (z) { z.remove(); return; }
+    const f = e.target.closest && e.target.closest('figure.fig'); if (!f || e.target.closest('a,button')) return;
+    const d = document.createElement('div'); d.className = 'figzoom'; d.setAttribute('role', 'dialog');
+    d.innerHTML = `<p class="small">Tap anywhere to close</p>${f.querySelector('svg').outerHTML}<p>${f.querySelector('figcaption').innerHTML}</p>`;
+    document.body.appendChild(d);
+  });
   document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => { refCh = 0; nav(b.dataset.view); }));
   $('#go-home').addEventListener('click', () => nav('home'));
 

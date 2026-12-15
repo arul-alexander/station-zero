@@ -9,12 +9,16 @@
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
   const SUBJECTS = {
     phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, core: 2,
+      pages: ch => [1, 2].map(pg => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`), pageW: 1241, pageH: 1754,
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
-    cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: false, core: 2,
+    cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: true, notes: true, core: 2,
+      /* 22 cheat sheet pages cover 14 topics; some pages serve two chapters */
+      sheetMap: { 101: [1, 2, 3, 4], 102: [5, 6], 103: [7], 104: [8, 9], 105: [10], 106: [11], 107: [12], 108: [13, 14, 15, 16], 109: [17], 110: [18, 19], 111: [19, 20], 112: [20, 21], 113: [22] },
+      pages: ch => (SUBJECTS.cs.sheetMap[ch] || []).map(n => `ref/cs-${String(n).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1448,
       chapters: ['Python Revision Tour', 'Functions', 'Exception Handling', 'Text Files', 'Binary Files', 'CSV Files', 'Stack', 'Computer Networks', 'Database Concepts', 'SQL: Tables and Data', 'SQL: Queries and Aggregates', 'SQL: Joins', 'Python with MySQL'],
       /* Unit 1 Python 40 marks, Unit 2 Networks 10, Unit 3 Databases 20 (CBSE 2026-27) */
       marks: [6, 7, 4, 6, 6, 5, 6, 10, 3, 4, 6, 4, 3],
@@ -274,29 +278,31 @@
 
   /* ---------- reference: two-page cheat sheet per chapter ---------- */
   let refCh = 0;
-  const refSrc = (ch, pg) => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`;
+  const allSheets = () => [...new Set(CHS().flatMap(ch => SUB.pages(ch)))];
+  const leafNotes = ch => [...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q, true)).join('');
   function renderReference() {
     if (!SUB.sheets) return renderNotes();
     if (!refCh) {
       app.innerHTML = `<h1>Reference</h1>
-        <p class="mute">A two-page cheat sheet for every chapter: formulas, diagrams, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
-        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${ch}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>
-        <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all 28 pages ready without internet (about 12 MB), save them now while you are online.</p>
+        <p class="mute">Cheat sheets for every chapter of ${SUB.name}: key points, examples, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
+        <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>
+        <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all ${allSheets().length} pages ready without internet (about ${Math.round(allSheets().length * 0.55)} MB), save them now while you are online.</p>
         <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>`;
       app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
       $('#refall').addEventListener('click', async e => {
-        e.target.disabled = true; let ok = 0, n = 0;
-        for (let ch = 1; ch <= 14; ch++) for (let pg = 1; pg <= 2; pg++) { try { const r = await fetch(refSrc(ch, pg)); if (r.ok) { await r.blob(); ok++; } } catch (x) {} n++; if ($('#refprog')) $('#refprog').textContent = `${n} of 28`; }
-        if ($('#refprog')) $('#refprog').textContent = ok === 28 ? 'All 28 pages saved.' : `${ok} of 28 saved. Check the connection and try again.`;
+        e.target.disabled = true; let ok = 0, n = 0; const all = allSheets(), T = all.length;
+        for (const src of all) { try { const r = await fetch(src); if (r.ok) { await r.blob(); ok++; } } catch (x) {} n++; if ($('#refprog')) $('#refprog').textContent = `${n} of ${T}`; }
+        if ($('#refprog')) $('#refprog').textContent = ok === T ? `All ${T} pages saved.` : `${ok} of ${T} saved. Check the connection and try again.`;
         e.target.disabled = false;
       });
       return;
     }
-    const ch = refCh;
-    app.innerHTML = `<p class="row"><button class="btn" id="refback">← All sheets</button>${ch > 1 ? `<button class="btn" data-go="${ch - 1}">← Ch ${ch - 1}</button>` : ''}${ch < 14 ? `<button class="btn" data-go="${ch + 1}">Ch ${ch + 1} →</button>` : ''}<button class="btn primary" id="refprac">Practise this chapter</button></p>
-      <h1>Ch ${ch}: ${esc(CHAPTERS[ch])}</h1>
+    const ch = refCh, list = CHS(), at = list.indexOf(ch), pages = SUB.pages(ch), P = pages.length;
+    app.innerHTML = `<p class="row"><button class="btn" id="refback">← All sheets</button>${at > 0 ? `<button class="btn" data-go="${list[at - 1]}">← Ch ${chNo(list[at - 1])}</button>` : ''}${at < list.length - 1 ? `<button class="btn" data-go="${list[at + 1]}">Ch ${chNo(list[at + 1])} →</button>` : ''}<button class="btn primary" id="refprac">Practise this chapter</button></p>
+      <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>
       ${ch === 13 ? '<p class="small mute">Note: radioactivity, decay law, half-life and mean life on page 2 are not in the 2026-27 CBSE syllabus. Skip those boxes for the board exam.</p>' : ''}
-      ${[1, 2].map(pg => `<figure class="sheet"><a href="${refSrc(ch, pg)}" target="_blank" rel="noopener"><img src="${refSrc(ch, pg)}" width="1241" height="1754" loading="${pg === 1 ? 'eager' : 'lazy'}" alt="Chapter ${ch} ${esc(CHAPTERS[ch])} cheat sheet, page ${pg} of 2"></a><figcaption class="small mute">Page ${pg} of 2. Tap the sheet to open it full size and zoom.</figcaption></figure>`).join('')}`;
+      ${pages.map((src, i) => `<figure class="sheet"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" width="${SUB.pageW}" height="${SUB.pageH}" loading="${i === 0 ? 'eager' : 'lazy'}" alt="Chapter ${chNo(ch)} ${esc(CHAPTERS[ch])} cheat sheet, page ${i + 1} of ${P}"></a><figcaption class="small mute">Page ${i + 1} of ${P}. Tap the sheet to open it full size and zoom.</figcaption></figure>`).join('')}
+      ${SUB.notes && leafNotes(ch) ? `<h2>Quick notes</h2>${leafNotes(ch)}` : ''}`;
     app.querySelectorAll('.sheet img').forEach(im => im.addEventListener('error', () => { im.closest('figure').innerHTML = '<p class="card small mute">This page is not saved on this device yet. Open it once while online.</p>'; }));
     $('#refback').addEventListener('click', () => { refCh = 0; render(); window.scrollTo(0, 0); });
     $('#refprac').addEventListener('click', () => { view = 'chapters'; renderChapter(ch); window.scrollTo(0, 0); });

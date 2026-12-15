@@ -240,3 +240,14 @@ details.explore[open] summary{margin-bottom:10px}
 .card.marking summary { cursor: pointer; }
 .card.marking ul { padding-left: 20px; margin: 8px 0; }
 #adaptset select { margin-left: 6px; }
+.tag.pyq { background: #1f3a66; color: #cfe0ff; }
+.scheme { border: 1px solid var(--line, #ddd); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+.scheme .vp { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-top: 1px solid var(--line, #eee); cursor: pointer; }
+.scheme .vp:first-of-type { border-top: 0; }
+.scheme .vp input { margin-top: 3px; flex: none; width: 18px; height: 18px; }
+.scheme .vp span { flex: 1; }
+.scheme .vp .mk { flex: none; min-width: 28px; text-align: right; }
+.model { white-space: pre-wrap; margin-top: 8px; }
+.pyqcard { margin-top: 16px; }
+/* Long unbroken answers (code output, lists) wrap instead of pushing the page sideways on phones */
+#work, .scheme, .model, .answer-box, .why { overflow-wrap: anywhere; min-width: 0; }

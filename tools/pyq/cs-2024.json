@@ -1,0 +1,1075 @@
+[
+ {
+  "id": "CS02-Y2024-Q01",
+  "mch": 2,
+  "topic": "Parameters and arguments: positional, default, keyword",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q1",
+  "model": "False.\nDefault parameters must come after the positional (non-default) parameters, e.g. def f(a, b=5) is valid but def f(b=5, a) gives SyntaxError: non-default argument follows default argument.",
+  "text": "True or False: in a Python function header, positional parameters must always come after default parameters.",
+  "scheme": [
+   [
+    "False (default parameters must come after positional ones).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q02",
+  "mch": 7,
+  "topic": "SELECT with WHERE, ORDER BY and DISTINCT",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q2",
+  "model": "SELECT DISTINCT removes duplicate rows from the result. UNIQUE is a constraint used while creating a table, DESCRIBE shows a table's structure and NULL is a value. Answer (a) DISTINCT.",
+  "text": "Which keyword, used with SELECT, returns rows without duplicates?",
+  "opts": [
+   "DISTINCT",
+   "DESCRIBE",
+   "UNIQUE",
+   "NULL"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2024-Q03",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q3",
+  "model": "Left to right: 16*5 = 80; 80/4 = 20.0; 20.0*2 = 40.0; 40.0/5 = 8.0; then 8.0 - 8 = 0.0. Answer (c) 0.0.",
+  "text": "What does this statement print?<pre class=\"code\">print(16*5/4*2/5-8)</pre>",
+  "opts": [
+   "-3.33",
+   "6.0",
+   "0.0",
+   "-13.33"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS02-Y2024-Q04",
+  "mch": 2,
+  "topic": "Types of functions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q4",
+  "model": "K=2: randrange(2) gives 0 or 1, so RED or YELLOW. K=1: randrange(1) always gives 0, so RED. GREEN (index 2) can never be printed and the second value must be RED. Only (a) YELLOW#RED# is possible.",
+  "text": "Which output is possible when this code runs?<pre class=\"code\">import random\nSignal = ['RED', 'YELLOW', 'GREEN']\nfor K in range(2, 0, -1) :\n    R = random.randrange(K)\n    print (Signal[R], end = '#')</pre>",
+  "opts": [
+   "YELLOW#RED#",
+   "RED#GREEN#",
+   "GREEN#RED#",
+   "YELLOW#GREEN#"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2024-Q05",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q5",
+  "model": "Cardinality = number of rows (tuples). COUNT(*) counts all rows of the table. sum() and avg() work on values of a column, and sum(*) is invalid. Answer (b).",
+  "text": "Which SQL aggregate function gives the cardinality (number of rows) of a table?",
+  "opts": [
+   "sum()",
+   "count(*)",
+   "avg()",
+   "sum(*)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS06-Y2024-Q06",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q6",
+  "model": "SMTP (Simple Mail Transfer Protocol) is the protocol for email. PPP is for point-to-point links, HTTP for web pages and FTP for file transfer. Answer (d).",
+  "text": "Which protocol is used to send email over a network?",
+  "opts": [
+   "PPP",
+   "HTTP",
+   "FTP",
+   "SMTP"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS01-Y2024-Q07",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q7",
+  "model": "dict() creates an empty dictionary, {} is an empty dictionary and [] is an empty list. dict{} is a syntax error because a function must be called with parentheses. Answer (d).",
+  "text": "Which Python statement is invalid?",
+  "opts": [
+   "d = dict()",
+   "e = {}",
+   "f = []",
+   "g = dict{}"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS01-Y2024-Q08",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q8",
+  "model": "myStr[:4] = 'MISS' (indices 0-3). myStr[-5:] = the last 5 characters = 'SIPPI'. Joined with '#': MISS#SIPPI. Answer (b).",
+  "text": "What does this code print?<pre class=\"code\">myStr=\"MISSISSIPPI\"\nprint(myStr[:4]+\"#\"+myStr[-5:])</pre>",
+  "opts": [
+   "MISSI#SIPPI",
+   "MISS#SIPPI",
+   "MISS#IPPIS",
+   "MISSI#IPPIS"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2024-Q09",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q9",
+  "model": "\"15\" + 3 tries to add a string and an integer, which raises TypeError: can only concatenate str (not \"int\") to str. \"A\"*3 gives AAA, 5*3 gives 15 and \"15\"+\"13\" gives 1513. Answer (c).",
+  "text": "Which statement raises an error?",
+  "opts": [
+   "print(\"A\"*3)",
+   "print(5*3)",
+   "print(\"15\" + 3)",
+   "print(\"15\" + \"13\")"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2024-Q10",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q10",
+  "model": "L = ['G20', 'Presidency@2023']. L[::-2] starts from the last element and steps back by 2, so it takes only index 1: ['Presidency@2023']. A slice of a list is a list. Answer (b).",
+  "text": "What does this code print?<pre class=\"code\">event=\"G20 Presidency@2023\"\nL=event.split(' ')\nprint(L[::-2])</pre>",
+  "opts": [
+   "'G20'",
+   "['Presidency@2023']",
+   "['G20']",
+   "'Presidency@2023'"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS06-Y2024-Q11",
+  "mch": 6,
+  "topic": "Data communication terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q11",
+  "model": "Bandwidth is the range of frequencies a channel can carry, measured in Hertz (Hz), e.g. KHz, MHz. KB is a unit of storage, a bit is a unit of data and Km is a distance. Answer (c) Hz.",
+  "text": "In which unit is network bandwidth measured?",
+  "opts": [
+   "KB",
+   "Bit",
+   "Hz",
+   "Km"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS02-Y2024-Q12",
+  "mch": 2,
+  "topic": "Scope: local, global and the LEGB rule",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q12",
+  "model": "convert(10) works on its local parameter a (10 + 20 = 30 locally) and returns nothing. The global a remains 20, so print(a) prints 20. Answer (b).",
+  "text": "What does this code print?<pre class=\"code\">a=20\ndef convert(a):\n    b=20\n    a=a+b\n\nconvert(10)\nprint(a)</pre>",
+  "opts": [
+   "10",
+   "20",
+   "30",
+   "Error"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS03-Y2024-Q13",
+  "mch": 3,
+  "topic": "try and except: multiple, generic and order",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q13",
+  "model": "False.\nThe exception name is optional. A bare except: clause (without any exception name) catches all exceptions.",
+  "text": "True or False: when handling exceptions in Python, the except clause must always name an exception.",
+  "scheme": [
+   [
+    "False.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q14",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q14",
+  "model": "DROP, CREATE and ALTER define or change the structure (DDL). UPDATE changes data in rows, so it is a DML command. Answer (c).",
+  "text": "Which of these is NOT a DDL command?",
+  "opts": [
+   "DROP",
+   "CREATE",
+   "UPDATE",
+   "ALTER"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS06-Y2024-Q15",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q15",
+  "model": "Protocol. A protocol is the agreed set of rules (format, timing, error handling) that both sides follow, e.g. TCP/IP, HTTP, FTP.",
+  "text": "Fill in the blank: a ________ is the set of rules that communicating devices follow so that data is exchanged reliably over a network.",
+  "scheme": [
+   [
+    "Protocol.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q16",
+  "mch": 4,
+  "topic": "File pointer: seek and tell",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q16",
+  "model": "seek(offset, whence) accepts whence = 0 (from beginning), 1 (from current position) or 2 (from end). -1 is not a valid reference point, so F.seek(0,-1) raises ValueError. Answer (c).",
+  "text": "After F = open('CONTENT.TXT'), which statement is invalid?",
+  "opts": [
+   "F.seek(1,0)",
+   "F.seek(0,1)",
+   "F.seek(0,-1)",
+   "F.seek(0,2)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS04-Y2024-Q17",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q17",
+  "model": "A is true: a CSV file is a plain text file with delimiter-separated fields. R is also true: writerow() writes one row. But R does not explain what a CSV file is. Answer (b).",
+  "text": "Assertion (A): A CSV file is a human-readable text file in which each line holds fields separated by a comma or another delimiter.<br>Reason (R): The writerow() method writes one row to a CSV file.",
+  "opts": [
+   "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+   "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2024-Q18",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q18",
+  "model": "\"HELLO\".sort() raises AttributeError: 'str' object has no attribute 'sort', so A is true. The reason is exactly R: strings have no sort() method (only lists do; sorted() works on any iterable). Answer (a).",
+  "text": "Assertion (A): \"HELLO\".sort() raises an error in Python.<br>Reason (R): Strings have no sort() method.",
+  "opts": [
+   "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+   "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS06-Y2024-Q19a",
+  "mch": 6,
+  "topic": "Data communication terms",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q19 (A)",
+  "model": "(i) XML: eXtensible Markup Language; PPP: Point-to-Point Protocol.\n(ii) In circuit switching a dedicated physical path is set up between sender and receiver before communication and is reserved for the whole session (e.g. a telephone call). In packet switching no dedicated path is set up: data is broken into packets that travel independently, possibly by different routes, and are reassembled at the destination (e.g. the Internet).",
+  "text": "(i) Give the full forms of XML and PPP.<br>(ii) State one difference between circuit switching and packet switching.",
+  "scheme": [
+   [
+    "(i) XML: eXtensible Markup Language.",
+    0.5
+   ],
+   [
+    "(i) PPP: Point-to-Point Protocol.",
+    0.5
+   ],
+   [
+    "(ii) Circuit switching sets up a dedicated path before any data is sent.",
+    0.5
+   ],
+   [
+    "(ii) Packet switching splits data into packets that travel separately and are put back together at the destination.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2024-Q19b",
+  "mch": 6,
+  "topic": "Introduction to web services",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q19 (B)",
+  "model": "(i) Web hosting is a service that stores a website's files on a web server connected to the Internet, so that the website can be accessed by users anywhere through its domain name.\n(ii) Google Chrome, Mozilla Firefox (also Microsoft Edge, Safari, Opera).",
+  "text": "(i) What is web hosting?<br>(ii) Name two web browsers.",
+  "scheme": [
+   [
+    "(i) A service that stores a website on a server so it can be reached on the Internet.",
+    1
+   ],
+   [
+    "(ii) Any two: Chrome, Edge, Safari, Firefox, Opera.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q20",
+  "mch": 1,
+  "topic": "Flow of control: if, for, while, break, continue",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q20",
+  "model": "def EvenOdd():                              # colon added\n    for i in range(5):\n        num=int(input(\"Enter a number\"))   # missing ) added\n        if num%2==0:                        # / changed to %\n            print(\"Even\")\n        else:\n            print(\"Odd\")                    # indented under else\nEvenOdd()",
+  "text": "This function should read five numbers and say whether each is even or odd. Rewrite it with all syntax and logic errors fixed, and underline the corrections.<pre class=\"code\">def EvenOdd()\n    for i in range(5):\n        num=int(input(\"Enter a number\")\n        if num/2==0:\n            print(\"Even\")\n        else:\n        print(\"Odd\")\nEvenOdd()</pre>",
+  "scheme": [
+   [
+    "Colon added after def EvenOdd().",
+    0.5
+   ],
+   [
+    "Missing ) added in int(input(...)).",
+    0.5
+   ],
+   [
+    "num/2==0 changed to num%2==0.",
+    0.5
+   ],
+   [
+    "print(\"Odd\") indented under else.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q21a",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q21 (A)",
+  "model": "def showGrades(S):\n    for name in S:\n        avg = sum(S[name]) / 3\n        if avg &gt;= 90:\n            grade = 'A'\n        elif avg &gt;= 60:\n            grade = 'B'\n        else:\n            grade = 'C'\n        print(name, '-', grade)\n\n(AMIT: 242/3 = 80.67 -&gt; B; NAGMA: 150/3 = 50 -&gt; C; DAVID: 270/3 = 90 -&gt; A)",
+  "text": "Write a function showGrades(S), where S is a dictionary of Name: [Eng, Math, Science]. Print each student's grade from the average of the three marks: 90 or more is A, 60 to below 90 is B, below 60 is C.<br>Example: S = {\"AMIT\":[92,86,64], \"NAGMA\":[65,42,43], \"DAVID\":[92,90,88]} prints<br>AMIT - B<br>NAGMA - C<br>DAVID - A",
+  "scheme": [
+   [
+    "Loop over the students in the dictionary.",
+    0.5
+   ],
+   [
+    "Average worked out and graded with the >= 90 and >= 60 checks.",
+    1
+   ],
+   [
+    "Grades printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q21b",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q21 (B)",
+  "model": "def Puzzle(W, N):\n    result = ''\n    for i in range(len(W)):\n        if (i + 1) % N == 0:\n            result = result + '_'\n        else:\n            result = result + W[i]\n    return result\n\n(Puzzle(\"TELEVISION\", 3) returns 'TE_EV_SI_N' and Puzzle(\"TELEVISION\", 4) returns 'TEL_VIS_ON'.)",
+  "text": "Write a function Puzzle(W, N) that returns the word W with every Nth letter replaced by an underscore.<br>Example: Puzzle(\"TELEVISION\", 3) returns \"TE_EV_SI_N\" and Puzzle(\"TELEVISION\", 4) returns \"TEL_VIS_ON\".",
+  "scheme": [
+   [
+    "Loop over the characters (or every Nth one).",
+    0.5
+   ],
+   [
+    "Every Nth character replaced with '_'.",
+    1
+   ],
+   [
+    "New string returned.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q22",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q22",
+  "model": "HIMALAYA#8\nALPS#4\nWorking: lengths are HIMALAYA 8, NILGIRI 7, ALASKA 6, ALPS 4. Only 8 and 4 are divisible by 4, so D = {'HIMALAYA': 8, 'ALPS': 4}. sep='#' joins key and value.",
+  "text": "What does this code print?<pre class=\"code\">LS=[\"HIMALAYA\", \"NILGIRI\", \"ALASKA\", \"ALPS\"]\nD={}\nfor S in LS :\n    if len(S)%4 == 0:\n        D[S] = len(S)\nfor K in D :\n    print(K,D[K], sep = \"#\")</pre>",
+  "scheme": [
+   [
+    "HIMALAYA#8",
+    1
+   ],
+   [
+    "ALPS#4 (½ lost if the values are right but the separator or line breaks are wrong)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q23a",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q23 (A)",
+  "model": "(i) Students.pop(\"NISHA\")\n(del Students[\"NISHA\"] also removes it, but pop() is the built-in method.)\n(ii) print(message.count(\"is\"))\n(\"This is his book\" contains 'is' in This, is and his: 3.)",
+  "text": "Using only built-in functions or methods, write one statement for each task:<br>(i) remove the key \"NISHA\" from the dictionary Students (so {\"ANITA\":90, \"NISHA\":76, \"ASHA\":92} becomes {\"ANITA\":90, \"ASHA\":92});<br>(ii) print how many times \"is\" occurs in the string message (for \"This is his book\" the answer is 3).",
+  "scheme": [
+   [
+    "(i) Students.pop(\"NISHA\") or del Students[\"NISHA\"]",
+    1
+   ],
+   [
+    "(ii) print(message.count(\"is\"))",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q23b",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q23 (B)",
+  "model": "L = list(subject)\nL.pop()\n(or del L[-1])",
+  "text": "The tuple subject holds subject names. Write Python statements to turn it into a list and then remove the last element.",
+  "scheme": [
+   [
+    "subject = list(subject)",
+    1
+   ],
+   [
+    "subject.pop() (or del subject[-1])",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q24a",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q24 (A)",
+  "model": "ALTER TABLE Sports ADD Category VARCHAR(20);\nINSERT INTO Sports VALUES ('G42', 'Above 18', 'Chess', 'Senior');",
+  "text": "Ms. Veda made a MySQL table Sports with columns Game_id, P_Age and G_name. She now needs a column Category. Write the command to add it, then the command to insert this record: Game_id G42, P_Age Above 18, G_name Chess, Category Senior.",
+  "scheme": [
+   [
+    "ALTER TABLE Sports",
+    0.5
+   ],
+   [
+    "ADD Category VARCHAR(10);",
+    0.5
+   ],
+   [
+    "INSERT INTO Sports",
+    0.5
+   ],
+   [
+    "VALUES ('G42', 'Above 18', 'Chess', 'Senior');",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q24b",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q24 (B)",
+  "model": "(i) USE Exam;\n    SHOW TABLES;\n(ii) DESC Term1;   (or DESCRIBE Term1;)",
+  "text": "Write SQL commands to:<br>(i) list the tables in the database Exam;<br>(ii) show the structure of the table Term1.",
+  "scheme": [
+   [
+    "(i) USE Exam; SHOW TABLES;",
+    1
+   ],
+   [
+    "(ii) DESCRIBE Term1; (or DESC Term1;)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2024-Q25",
+  "mch": 2,
+  "topic": "Parameters and arguments: positional, default, keyword",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q25",
+  "model": "300 # 100\n300 @ 200\n210 # 200\n300 @ 210\nWorking: callon(100, 200): b = 100, a = 200; b = 300, a = 300 - 200 = 100; prints 300 # 100 and returns 300, so x = 300 (y stays 200).\ncallon(200): b = 200, a = 10 (default); b = 210, a = 200; prints 210 # 200 and returns 210, so y = 210.",
+  "text": "What does this code print?<pre class=\"code\">def callon(b=20,a=10):\n    b=b+a\n    a=b-a\n    print(b,\"#\",a)\n    return b\nx=100\ny=200\nx=callon(x,y)\nprint(x,\"@\",y)\ny=callon(y)\nprint(x,\"@\",y)</pre>",
+  "scheme": [
+   [
+    "300 # 100",
+    0.5
+   ],
+   [
+    "300 @ 200",
+    0.5
+   ],
+   [
+    "210 # 200",
+    0.5
+   ],
+   [
+    "300 @ 210",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2024-Q26",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q26",
+  "model": "R*A*C*E*C*A*R*\nC#a#r#\nR*A*D*A*R*\nWorking: 'RACECAR' is a palindrome, so its uppercase letters are printed with '*'. 'CAR' is not a palindrome, so the original word 'Car' is printed with '#'. 'RADAR' is a palindrome, printed in uppercase with '*'. print() inside the loop ends each line.",
+  "text": "What does this code print?<pre class=\"code\">S=\"Racecar Car Radar\"\nL=S.split()\nfor W in L :\n    x=W.upper()\n    if x==x[::-1]:\n        for I in x:\n            print(I,end=\"*\")\n    else:\n        for I in W:\n            print(I,end=\"#\")\n    print()</pre>",
+  "scheme": [
+   [
+    "R*A*C*E*C*A*R*",
+    1
+   ],
+   [
+    "C#a#r#",
+    1
+   ],
+   [
+    "R*A*D*A*R*",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q27",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q27",
+  "model": "(i)\nITEM   | SUM(QTY)\nRICE   | 48\nPULSES | 29\nWHEAT  | 80\n\n(ii)\nITEM  | QTY\nRICE  | 25\nWHEAT | 28\n\n(iii)\nORDNO | ORDATE\n1004  | 2023-12-25\n1007  | 2024-04-30",
+  "text": "Give the output of these queries on the table ORDERS below.<br>(i) SELECT ITEM, SUM(QTY) FROM ORDERS GROUP BY ITEM;<br>(ii) SELECT ITEM, QTY FROM ORDERS WHERE ORDATE BETWEEN '2023-11-01' AND '2023-12-31';<br>(iii) SELECT ORDNO, ORDATE FROM ORDERS WHERE ITEM = 'WHEAT' AND RATE>=60;<pre class=\"code\">ORDERS\nORDNO | ITEM   | QTY | RATE | ORDATE\n1001  | RICE   | 23  | 120  | 2023-09-10\n1002  | PULSES | 13  | 120  | 2023-10-18\n1003  | RICE   | 25  | 110  | 2023-11-17\n1004  | WHEAT  | 28  | 65   | 2023-12-25\n1005  | PULSES | 16  | 110  | 2024-01-15\n1006  | WHEAT  | 27  | 55   | 2024-04-15\n1007  | WHEAT  | 25  | 60   | 2024-04-30</pre>",
+  "scheme": [
+   [
+    "(i) RICE 48, PULSES 29, WHEAT 80",
+    1
+   ],
+   [
+    "(ii) RICE 25, WHEAT 28",
+    1
+   ],
+   [
+    "(iii) 1004 2023-12-25, 1007 2024-04-30",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q28a",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q28 (A)",
+  "model": "def showInLines():\n    f = open(\"STORY.TXT\", \"r\")\n    data = f.read()\n    f.close()\n    data = data.replace('\\n', ' ')\n    sentence = ''\n    for ch in data:\n        sentence = sentence + ch\n        if ch in '.?!':\n            print(sentence.strip())\n            sentence = ''\n    if sentence.strip() != '':\n        print(sentence.strip())",
+  "text": "Write a function showInLines() that reads STORY.TXT and prints each sentence on its own line. A sentence ends with ., ? or !.<br>Example file:<br>Our parents told us that we must eat vegetables to be<br>healthy. And it turns out, our parents were right! So,<br>what else did our parents tell?<br>Output:<br>Our parents told us that we must eat vegetables to be healthy.<br>And it turns out, our parents were right!<br>So, what else did our parents tell?",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Contents read.",
+    0.5
+   ],
+   [
+    "Loop over the characters.",
+    0.5
+   ],
+   [
+    "Check for . ? or !",
+    0.5
+   ],
+   [
+    "Ordinary characters printed without a new line (line breaks in the file replaced by spaces).",
+    0.5
+   ],
+   [
+    "Sentence end printed followed by a new line.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q28b",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q28 (B)",
+  "model": "def c_words():\n    f = open(\"Words.txt\", \"r\")\n    data = f.read()\n    f.close()\n    upper = 0\n    lower = 0\n    for ch in data:\n        if ch.isupper():\n            upper += 1\n        elif ch.islower():\n            lower += 1\n    print(\"Uppercase alphabets:\", upper)\n    print(\"Lowercase alphabets:\", lower)",
+  "text": "Write a function c_words() that counts and prints, separately, the number of uppercase and lowercase letters in the text file Words.txt.",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Contents read.",
+    0.5
+   ],
+   [
+    "Loop over the characters.",
+    0.5
+   ],
+   [
+    "Uppercase letters counted (isupper()).",
+    0.5
+   ],
+   [
+    "Lowercase letters counted (islower()).",
+    0.5
+   ],
+   [
+    "Both counts printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q29",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q29",
+  "model": "(i) ALTER TABLE Projects ADD PRIMARY KEY (P_id);\n(ii) UPDATE Projects SET Language = 'Python' WHERE P_id = 'P002';\n(iii) DROP TABLE Projects;",
+  "text": "Using the table Projects below, write SQL to:<br>(i) make P_id the primary key of the existing table;<br>(ii) change the language of project P002 to Python;<br>(iii) remove the table Projects and all its data from the database.<pre class=\"code\">Table : Projects\nP_id | Pname                    | Language | Startdate  | Enddate\nP001 | School Management System | Python   | 2023-01-12 | 2023-04-03\nP002 | Hotel Management System  | C++      | 2022-12-01 | 2023-02-02\nP003 | Blood Bank               | Python   | 2023-02-11 | 2023-03-02\nP004 | Payroll Management System| Python   | 2023-03-12 | 2023-06-02</pre>",
+  "scheme": [
+   [
+    "(i) ALTER TABLE Projects",
+    0.5
+   ],
+   [
+    "(i) ADD PRIMARY KEY (P_id);",
+    0.5
+   ],
+   [
+    "(ii) UPDATE Projects SET Language = 'Python'",
+    0.5
+   ],
+   [
+    "(ii) WHERE P_id = 'P002';",
+    0.5
+   ],
+   [
+    "(iii) DROP TABLE Projects;",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2024-Q30",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q30",
+  "model": "Nums = [213, 10025, 167, 254923, 14, 1297653, 31498, 386, 92765]\nBigNums = []\n\ndef PushBig():\n    for n in Nums:\n        if len(str(n)) &gt;= 5:       # or n &gt;= 10000\n            BigNums.append(n)\n\ndef PopBig():\n    while len(BigNums) &gt; 0:\n        print(BigNums.pop())\n    print(\"Stack Empty\")",
+  "text": "The list Nums holds random integers. Using a stack BigNums, write:<br>(i) PushBig(): pushes every number in Nums that has 5 or more digits;<br>(ii) PopBig(): pops and prints each number, then prints \"Stack Empty\" when none are left.<br>Example: Nums = [213,10025,167,254923,14,1297653,31498,386,92765] gives BigNums = [10025, 254923, 1297653, 31498, 92765], and PopBig() prints<br>92765<br>31498<br>1297653<br>254923<br>10025<br>Stack Empty",
+  "scheme": [
+   [
+    "PushBig(): loop over Nums.",
+    0.5
+   ],
+   [
+    "PushBig(): digit check, len(str(n)) >= 5.",
+    0.5
+   ],
+   [
+    "PushBig(): number pushed onto BigNums.",
+    0.5
+   ],
+   [
+    "PopBig(): loop while the stack has items.",
+    0.5
+   ],
+   [
+    "PopBig(): prints 'Stack Empty' when empty.",
+    0.5
+   ],
+   [
+    "PopBig(): pops and prints each number.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2024-Q31",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q31",
+  "model": "(i) SELECT s_name, stop_name FROM Admin, Transport WHERE Admin.S_id = Transport.s_id;\n(ii) SELECT COUNT(*) FROM Admin WHERE s_type IS NULL;\n(iii) SELECT * FROM Admin WHERE s_name LIKE 'V%';\n(iv) SELECT S_id, Address FROM Admin ORDER BY s_name;",
+  "text": "Using the tables Admin and Transport below, write SQL to:<br>(i) show each student's name with their stop name;<br>(ii) count the students whose s_type is unknown;<br>(iii) show all details of students whose name begins with 'V';<br>(iv) show student id and address from Admin, sorted by student name.<pre class=\"code\">Table : Admin\nS_id | s_name   | Address   | s_type\nS001 | Sandhya  | Rohini    | Day Boarder\nS002 | Vedanshi | Rohtak    | Day Scholar\nS003 | Vibhu    | Raj Nagar | NULL\nS004 | Atharva  | Rampur    | Day Boarder\n\nTable : Transport\ns_id | Bus_no | stop_name\nS002 | TSS10  | Sarai Kale Khan\nS004 | TSS12  | Sainik Vihar\nS005 | TSS10  | Kamla Nagar</pre>",
+  "scheme": [
+   [
+    "(i) SELECT s_name, stop_name FROM Admin, Transport",
+    0.5
+   ],
+   [
+    "(i) WHERE Admin.S_id = Transport.s_id;",
+    0.5
+   ],
+   [
+    "(ii) SELECT COUNT(*) FROM Admin",
+    0.5
+   ],
+   [
+    "(ii) WHERE s_type IS NULL;",
+    0.5
+   ],
+   [
+    "(iii) SELECT * FROM Admin",
+    0.5
+   ],
+   [
+    "(iii) WHERE s_name LIKE 'V%';",
+    0.5
+   ],
+   [
+    "(iv) SELECT S_id, Address FROM Admin",
+    0.5
+   ],
+   [
+    "(iv) ORDER BY s_name;",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q32",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q32",
+  "model": "import csv\n\ndef Add_Device():\n    pid = int(input(\"Enter device ID: \"))\n    pname = input(\"Enter device name: \")\n    price = int(input(\"Enter price: \"))\n    f = open(\"Peripheral.csv\", \"a\", newline='')\n    w = csv.writer(f)\n    w.writerow([pid, pname, price])\n    f.close()\n\ndef Count_Device():\n    f = open(\"Peripheral.csv\", \"r\", newline='')\n    r = csv.reader(f)\n    count = 0\n    for rec in r:\n        if int(rec[2]) &lt; 1000:\n            count += 1\n    f.close()\n    print(\"Devices with price less than 1000:\", count)",
+  "text": "Sangeeta keeps details of computer peripherals in Peripheral.csv, each row being [P_id, P_name, Price] (integer ID, name, integer price). Write:<br>Add_Device(): reads one record from the user and adds it to Peripheral.csv;<br>Count_Device(): counts and prints how many devices cost less than 1000.",
+  "scheme": [
+   [
+    "Add_Device(): file opened in append mode.",
+    0.5
+   ],
+   [
+    "Add_Device(): record read from the user.",
+    0.5
+   ],
+   [
+    "Add_Device(): record written with writerow().",
+    0.5
+   ],
+   [
+    "Count_Device(): file opened for reading.",
+    0.5
+   ],
+   [
+    "Count_Device(): csv.reader used.",
+    0.5
+   ],
+   [
+    "Count_Device(): loop over rows.",
+    0.5
+   ],
+   [
+    "Count_Device(): int(price) < 1000 checked and counted.",
+    0.5
+   ],
+   [
+    "Count_Device(): count printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2024-Q33",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q33",
+  "model": "(i) Star layout with Vajra (the server location) at the centre:\nVajra - Trishula (350 m)\nVajra - Sudershana (300 m)\n(this also uses the least total cable, 650 m).\n(ii) Vajra, because it has the maximum number of computers (120), so most of the traffic stays local (80-20 rule).\n(iii) Optical fibre cable (fast, high bandwidth, low loss over long distances).\n(iv) Switch (a hub is also possible).\n(v) Repeater, installed on the long links (Vajra-Trishula and Vajra-Sudershana, both well over 100 m) to regenerate the signal.",
+  "text": "An event company with its main office in Bengaluru is opening a Chennai division at three sites: Vajra, Trishula and Sudershana.<br>Distances: Vajra to Trishula 350 m; Trishula to Sudershana 415 m; Sudershana to Vajra 300 m; Bengaluru to Chennai 2000 km.<br>Computers: Vajra 120; Sudershana 75; Trishula 65; Bengaluru 250.<br>(i) Draw an efficient cable layout for the Chennai sites.<br>(ii) Which Chennai site should hold the server? Why?<br>(iii) Which fast wired medium should link Bengaluru with Chennai?<br>(iv) Which device should connect the computers within each Chennai site?<br>(v) Data is being lost between the Chennai sites. Which device would regenerate the signal and cut the loss?",
+  "scheme": [
+   [
+    "(i) A valid layout, for example Vajra linked to both Trishula and Sudershana.",
+    1
+   ],
+   [
+    "(ii) Vajra.",
+    0.5
+   ],
+   [
+    "(ii) It has the most computers.",
+    0.5
+   ],
+   [
+    "(iii) Optical fibre.",
+    1
+   ],
+   [
+    "(iv) Switch (or hub).",
+    1
+   ],
+   [
+    "(v) Repeater.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q34a",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q34 (A)",
+  "model": "(i) 'w' (write) mode creates the file if it does not exist and, if it exists, erases its contents; writing starts from the beginning. 'a' (append) mode also creates the file if needed, but keeps the existing contents and adds new data at the end.\n(ii)\nimport pickle\n\ndef Copy_new():\n    f1 = open(\"items.dat\", \"rb\")\n    f2 = open(\"new_items.dat\", \"wb\")\n    try:\n        while True:\n            rec = pickle.load(f1)\n            for item_id in rec:\n                if rec[item_id][1] &gt; 1000:\n                    pickle.dump(rec, f2)\n    except EOFError:\n        f1.close()\n        f2.close()",
+  "text": "(i) How do the file modes 'w' and 'a' differ? (2)<br>(ii) The binary file items.dat holds records of the form {item_id: [item_name, amount]}. Write a function Copy_new() that copies every record with amount above 1000 into new_items.dat. (3)",
+  "scheme": [
+   [
+    "(i) 'w' creates the file or wipes any existing contents, writing from the start.",
+    1
+   ],
+   [
+    "(i) 'a' creates the file if needed but keeps existing contents, writing at the end.",
+    1
+   ],
+   [
+    "(ii) items.dat opened with 'rb'.",
+    0.5
+   ],
+   [
+    "(ii) new_items.dat opened with 'wb'.",
+    0.5
+   ],
+   [
+    "(ii) Records read with pickle.load().",
+    0.5
+   ],
+   [
+    "(ii) Loop until EOFError.",
+    0.5
+   ],
+   [
+    "(ii) Amount > 1000 checked.",
+    0.5
+   ],
+   [
+    "(ii) Matching records written with pickle.dump().",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2024-Q34b",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q34 (B)",
+  "model": "(i) With the with statement the file is closed automatically when the block ends, even if an error occurs, so we do not need to call close() and data is not lost.\nSyntax:\nwith open(\"filename\", \"mode\") as fileobject:\n    statements\n(ii)\nimport pickle\n\ndef disp_Detail():\n    with open(\"EMP.DAT\", \"rb\") as f:\n        try:\n            while True:\n                rec = pickle.load(f)\n                if rec[2] &lt; 25000:\n                    print(rec)\n        except EOFError:\n            pass",
+  "text": "(i) What is the benefit of opening a file with a with statement? Give its syntax. (2)<br>(ii) The binary file EMP.DAT holds records [Emp_Id, Name, Salary]. Write a function disp_Detail() that prints the details of employees earning less than 25000. (3)",
+  "scheme": [
+   [
+    "(i) The file is closed automatically when the block ends.",
+    1
+   ],
+   [
+    "(i) with open(file_name, mode) as file_object:",
+    1
+   ],
+   [
+    "(ii) EMP.DAT opened with 'rb'.",
+    0.5
+   ],
+   [
+    "(ii) Records read with pickle.load().",
+    1
+   ],
+   [
+    "(ii) Loop until EOFError.",
+    0.5
+   ],
+   [
+    "(ii) Salary < 25000 checked.",
+    0.5
+   ],
+   [
+    "(ii) Matching records printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2024-Q35a",
+  "mch": 8,
+  "topic": "The complete board program",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q35 (A)",
+  "model": "(i) The Cartesian product of two tables combines every row of the first table with every row of the second table. Its degree is the sum of the degrees and its cardinality is the product of the cardinalities of the two tables.\n(ii)\nimport mysql.connector\ncon = mysql.connector.connect(host=\"localhost\", user=\"admin\",\n                              passwd=\"Shopping\", database=\"Keeper\")\ncur = con.cursor()\ncur.execute(\"UPDATE shop SET Qty = 20 WHERE Item_code = 111\")\ncon.commit()\nprint(cur.rowcount, \"record(s) updated\")\ncon.close()",
+  "text": "(i) What is a Cartesian product of two relations? (1)<br>(ii) Sunil needs a Python program that sets Qty to 20 for the item with Item_code 111 in the table shop of the MySQL database Keeper. The table has Item_code (int), Item_name (string), Qty (int) and Price (int). Connect as user admin, password Shopping, host localhost. (4)",
+  "scheme": [
+   [
+    "(i) Every row of one table joined with every row of the other (all pairs of rows).",
+    1
+   ],
+   [
+    "(ii) import mysql.connector",
+    0.5
+   ],
+   [
+    "(ii) connect(host='localhost', user='admin', passwd='Shopping', database='Keeper')",
+    1
+   ],
+   [
+    "(ii) Cursor created.",
+    0.5
+   ],
+   [
+    "(ii) UPDATE shop SET Qty = 20 WHERE Item_code = 111",
+    1
+   ],
+   [
+    "(ii) Query run with execute() and saved with commit().",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2024-Q35b",
+  "mch": 8,
+  "topic": "fetchone, fetchmany, fetchall and rowcount",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 91",
+  "pq": "Q35 (B)",
+  "model": "(i) Any two: SQL is a non-procedural, English-like language that is easy to learn; it can create and modify database structure (DDL) as well as insert, update, delete and query data (DML); it works with almost all relational database systems (portable); it can apply constraints to keep data correct.\n(ii)\nimport mysql.connector\ncon = mysql.connector.connect(host=\"localhost\", user=\"root\",\n                              passwd=\"airplane\", database=\"Travel\")\ncur = con.cursor()\ncur.execute(\"SELECT * FROM flight\")\nrecords = cur.fetchall()\nfor row in records:\n    print(row)\ncon.close()",
+  "text": "(i) Give two features of SQL. (1)<br>(ii) Sumit needs Python code to display every record of the table flight in the MySQL database Travel. The table has F_code, F_name, Source and Destination (all strings). Connect as user root, password airplane, host localhost. (4)",
+  "scheme": [
+   [
+    "(i) Any two: it is case-insensitive, statements end with a semicolon, it fetches only the data asked for, it includes DDL and DML commands.",
+    1
+   ],
+   [
+    "(ii) import mysql.connector",
+    0.5
+   ],
+   [
+    "(ii) connect(host='localhost', user='root', passwd='airplane', database='Travel')",
+    1
+   ],
+   [
+    "(ii) cursor.execute(\"SELECT * FROM flight\")",
+    1
+   ],
+   [
+    "(ii) rows = cursor.fetchall()",
+    0.5
+   ],
+   [
+    "(ii) Loop printing each row.",
+    1
+   ]
+  ]
+ }
+]

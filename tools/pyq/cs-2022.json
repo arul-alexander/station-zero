@@ -1,0 +1,462 @@
+[
+ {
+  "id": "CS05-Y2022-Q01",
+  "mch": 5,
+  "topic": "Stack and the LIFO principle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q1",
+  "model": "A stack follows LIFO (Last In, First Out) order: the element inserted last is removed first.\nThe list method pop() removes the last element of a list-implemented stack.\nExample:\nstack = [10, 20, 30]\nitem = stack.pop()\nprint(item)    # 30\nprint(stack)   # [10, 20]",
+  "text": "A stack is a linear data structure in which operations happen in a fixed order. What is that order? Which Python list method removes the last element of a list used as a stack? Show it with a short Python example.",
+  "scheme": [
+   [
+    "Order: LIFO, last in first out (FILO also accepted).",
+    1
+   ],
+   [
+    "Method: pop() (or pop(-1)).",
+    0.5
+   ],
+   [
+    "Example: L = [10, 20, 30, 40]; L.pop()",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2022-Q02",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q2",
+  "model": "(i) VoIP: Voice over Internet Protocol\nPPP: Point-to-Point Protocol\n(ii) PAN (Personal Area Network), because Bluetooth connects a person's own devices over a very short range (a few metres).",
+  "text": "(i) Write the full forms of VoIP and PPP.<br>(ii) Riya sends photos from her phone to her laptop over Bluetooth. Which kind of network (PAN, LAN, MAN or WAN) does this make?",
+  "scheme": [
+   [
+    "(i) VoIP: Voice over Internet Protocol.",
+    0.5
+   ],
+   [
+    "(i) PPP: Point to Point Protocol.",
+    0.5
+   ],
+   [
+    "(ii) PAN (Personal Area Network).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q03",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q3",
+  "model": "Attribute: a column of a relation (table); it represents one property of the entity, e.g. Name, Age or Gender in a STUDENT table.\nDomain: the set of all permissible (allowed) values from which an attribute takes its values, e.g. the domain of Gender is {'M', 'F'} and the domain of Age might be whole numbers from 5 to 20.",
+  "text": "In the relational data model, how is an attribute different from a domain?",
+  "scheme": [
+   [
+    "Attribute: a column (field) of a relation.",
+    1
+   ],
+   [
+    "Domain: the set of allowed values an attribute can take (for example, the attribute Class may have the domain {X, XII}).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2022-Q04",
+  "mch": 8,
+  "topic": "fetchone, fetchmany, fetchall and rowcount",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q4",
+  "model": "M1002#Pratik\nM1004#Rakesh\nThe query returns the three GYM rows: M1001 Amina, M1002 Pratik, M1004 Rakesh. The first fetchone() (before the loop) reads Amina's row, which is never printed. The loop then calls fetchone() twice, getting Pratik and then Rakesh, and prints M_ID and NAME separated by #.",
+  "text": "The table MEMBER is stored in the MySQL database CLUB. The connector library is already imported and DB is an open connection to the database. What does this code print?<pre class=\"code\">MYCUR = DB.cursor()\nMYCUR.execute(\"USE CLUB\")\nMYCUR.execute(\"SELECT * FROM MEMBER WHERE ACTIVITY='GYM'\")\nR = MYCUR.fetchone()\nfor i in range(2):\n    R = MYCUR.fetchone()\n    print(R[0], R[1], sep=\"#\")</pre><pre class=\"code\">Table: MEMBER\nM_ID  | NAME   | ACTIVITY\nM1001 | Amina  | GYM\nM1002 | Pratik | GYM\nM1003 | Simon  | SWIMMING\nM1004 | Rakesh | GYM\nM1005 | Avneet | SWIMMING</pre>",
+  "scheme": [
+   [
+    "First line: M1002#Pratik",
+    1
+   ],
+   [
+    "Second line: M1004#Rakesh (½ lost for a missing #, both on one line, or any extra line).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q05",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q5",
+  "model": "(a)\n    Name     | Age\n    Harjot   | 55\n    Srikanth | 43\n(b)\n    City    | COUNT(*)\n    Delhi   | 2\n    Mumbai  | 2\n    Kolkata | 1\n(c)\n    City\n    Delhi\n    Mumbai\n    Kolkata\n(d)\n    MAX(Dose1) | MIN(Dose2)\n    2022-01-01 | 2021-07-20\n(Gazala is over 40 but her Dose2 is NULL, so she is excluded in (a); MIN ignores the NULL values in (d).)",
+  "text": "Give the output of queries (a) to (d) on the table VACCINATION_DATA below.<br>(a) SELECT Name, Age FROM VACCINATION_DATA WHERE Dose2 IS NOT NULL AND Age > 40;<br>(b) SELECT City, COUNT(*) FROM VACCINATION_DATA GROUP BY City;<br>(c) SELECT DISTINCT City FROM VACCINATION_DATA;<br>(d) SELECT MAX(Dose1), MIN(Dose2) FROM VACCINATION_DATA;<pre class=\"code\">TABLE: VACCINATION_DATA\nVID | Name     | Age | Dose1      | Dose2      | City\n101 | Jenny    | 27  | 2021-12-25 | 2022-01-31 | Delhi\n102 | Harjot   | 55  | 2021-07-14 | 2021-10-14 | Mumbai\n103 | Srikanth | 43  | 2021-04-18 | 2021-07-20 | Delhi\n104 | Gazala   | 75  | 2021-07-31 | NULL       | Kolkata\n105 | Shiksha  | 32  | 2022-01-01 | NULL       | Mumbai</pre>",
+  "scheme": [
+   [
+    "(a) Harjot 55 and Srikanth 43.",
+    0.5
+   ],
+   [
+    "(b) Delhi 2, Mumbai 2, Kolkata 1.",
+    0.5
+   ],
+   [
+    "(c) Delhi, Mumbai, Kolkata.",
+    0.5
+   ],
+   [
+    "(d) 2022-01-01 and 2021-07-20 (headings and row order ignored).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q06",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q6",
+  "model": "(a)\n    DNAME   | PNAME\n    AMITABH | NOOR\n    ANIKET  | ANNIE\n    AMITABH | HARMEET\n(b)\n    PNAME   | ADMDATE    | FEES\n    NOOR    | 2021-12-25 | 1500\n    HARMEET | 2019-12-20 | 1500\nThe join is on the common column DNO. PRAKASH has DNO NULL, so he matches no doctor. In (b) only D1 (fees 1500) qualifies, because ANIKET's fees are 1000, which is not &gt; 1000.",
+  "text": "The tables DOCTOR and PATIENT below are in the same database. Give the output of:<br>(a) SELECT DNAME, PNAME FROM DOCTOR NATURAL JOIN PATIENT;<br>(b) SELECT PNAME, ADMDATE, FEES FROM PATIENT P, DOCTOR D WHERE D.DNO = P.DNO AND FEES > 1000;<pre class=\"code\">Table: DOCTOR\nDNO | DNAME   | FEES\nD1  | AMITABH | 1500\nD2  | ANIKET  | 1000\nD3  | NIKHIL  | 1500\nD4  | ANJANA  | 1500\n\nTable: PATIENT\nPNO | PNAME   | ADMDATE    | DNO\nP1  | NOOR    | 2021-12-25 | D1\nP2  | ANNIE   | 2021-11-20 | D2\nP3  | PRAKASH | 2020-12-10 | NULL\nP4  | HARMEET | 2019-12-20 | D1</pre>",
+  "scheme": [
+   [
+    "(a) AMITABH NOOR; ANIKET ANNIE; AMITABH HARMEET (½ lost for any extra row).",
+    1
+   ],
+   [
+    "(b) NOOR 2021-12-25 1500; HARMEET 2019-12-20 1500 (½ lost for any extra row).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q07a",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q7",
+  "model": "Candidate key: an attribute or set of attributes that can uniquely identify each tuple in a relation. A table can have more than one candidate key.\nPrimary key: the one candidate key selected by the designer to uniquely identify the tuples; it cannot be NULL or repeated. A table has only one primary key.\nExample: in STUDENT(AdmNo, AadharNo, Name), AdmNo and AadharNo are both candidate keys; if AdmNo is chosen as the primary key, AadharNo becomes an alternate key.",
+  "text": "How does a candidate key differ from a primary key in a relational database?",
+  "scheme": [
+   [
+    "Candidate key: any attribute or set of attributes that can identify each row uniquely; a table can have several.",
+    1
+   ],
+   [
+    "Primary key: the one candidate key picked to identify rows (a clear example showing the difference also earns full marks).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q07b",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q7 (OR)",
+  "model": "(a) PNO, because it is unique for every player and is the identifying code (names could repeat in future).\n(b) Degree is the number of attributes (columns) in a relation. The degree of PLAYER is 3 (PNO, NAME, SCORE).",
+  "text": "Look at the table PLAYER below.<br>(a) Which column is best suited to be the primary key?<br>(b) What is meant by the degree of a relation? What is the degree of PLAYER?<pre class=\"code\">Table: PLAYER\nPNO | NAME      | SCORE\nP1  | RISHABH   | 52\nP2  | HUSSAIN   | 45\nP3  | ARNOLD    | 23\nP4  | ARNAV     | 18\nP5  | GURSHARAN | 42</pre>",
+  "scheme": [
+   [
+    "(a) PNO.",
+    1
+   ],
+   [
+    "(b) Degree: the number of columns (attributes) in a relation.",
+    0.5
+   ],
+   [
+    "(b) PLAYER has degree 3.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2022-Q08a",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q8",
+  "model": "def PushNV(N):\n    for word in N:\n        for ch in word:\n            if ch in 'aeiouAEIOU':\n                break\n        else:\n            NoVowel.append(word)\n\nAll = []\nNoVowel = []\nfor i in range(5):\n    All.append(input('Enter a word: '))\nPushNV(All)\nwhile True:\n    if NoVowel == []:\n        print('EmptyStack')\n        break\n    else:\n        print(NoVowel.pop(), end=' ')\n\n(The for-else runs the else part only when the inner loop finishes without break, i.e. when the word has no vowel.)",
+  "text": "Write a function PushNV(N) that takes a list of strings N and pushes every string containing no vowels onto a list named NoVowel.<br>Then write a program that reads 5 words from the user into a list All, calls PushNV() to build the stack NoVowel from All, and then pops and prints each word until the stack is empty, finally printing \"EmptyStack\".<br>Example: if All is ['DRY', 'LIKE', 'RHYTHM', 'WORK', 'GYM'], NoVowel becomes ['DRY', 'RHYTHM', 'GYM'] and the output is<br>GYM RHYTHM DRY EmptyStack",
+  "scheme": [
+   [
+    "Vowel check is correct (case may be ignored).",
+    0.5
+   ],
+   [
+    "Words without vowels are pushed onto NoVowel.",
+    0.5
+   ],
+   [
+    "Five words are read from the user.",
+    0.5
+   ],
+   [
+    "The five words are stored in All.",
+    0.5
+   ],
+   [
+    "Words are popped from NoVowel and printed.",
+    0.5
+   ],
+   [
+    "An empty-stack check prints EmptyStack.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2022-Q08b",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q8 (OR)",
+  "model": "def Push3_5(N):\n    for x in N:\n        if x % 3 == 0 or x % 5 == 0:\n            Only3_5.append(x)\n\nNUM = []\nOnly3_5 = []\nfor i in range(5):\n    NUM.append(int(input('Enter an integer: ')))\nPush3_5(NUM)\nwhile True:\n    if Only3_5 == []:\n        print('StackEmpty')\n        break\n    else:\n        print(Only3_5.pop(), end=' ')",
+  "text": "Write a function Push3_5(N) that takes a list of integers N and pushes every number divisible by 3 or by 5 onto a list named Only3_5.<br>Then write a program that reads 5 integers into a list NUM, calls Push3_5() to build the stack Only3_5, and then pops and prints each number until the stack is empty, finally printing \"StackEmpty\".<br>Example: if NUM is [10, 6, 14, 18, 30], Only3_5 becomes [10, 6, 18, 30] and the output is<br>30 18 6 10 StackEmpty",
+  "scheme": [
+   [
+    "Divisibility by 3 or 5 is tested correctly.",
+    0.5
+   ],
+   [
+    "Matching numbers are pushed onto Only3_5.",
+    0.5
+   ],
+   [
+    "Five integers are read from the user.",
+    0.5
+   ],
+   [
+    "They are stored in NUM.",
+    0.5
+   ],
+   [
+    "Numbers are popped from Only3_5 and printed.",
+    0.5
+   ],
+   [
+    "An empty-stack check prints StackEmpty.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q09",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q9",
+  "model": "(i) ALTER TABLE ITEMS DROP COLUMN DISCOUNT;\n(ii) DDL: CREATE, DROP\n    DML: UPDATE, INSERT",
+  "text": "(i) A table ITEMS has the columns INO, INAME, QUANTITY, PRICE, DISCOUNT. Write the SQL command to delete the column DISCOUNT. (1)<br>(ii) Sort these commands into DDL and DML: CREATE, UPDATE, INSERT, DROP. (2)",
+  "scheme": [
+   [
+    "(i) ALTER TABLE ITEMS",
+    0.5
+   ],
+   [
+    "(i) DROP COLUMN DISCOUNT; (or DROP DISCOUNT)",
+    0.5
+   ],
+   [
+    "(ii) DDL: CREATE",
+    0.5
+   ],
+   [
+    "(ii) DDL: DROP",
+    0.5
+   ],
+   [
+    "(ii) DML: INSERT",
+    0.5
+   ],
+   [
+    "(ii) DML: UPDATE",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q10",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q10",
+  "model": "(a) USE LIBRARY;\n(b) SHOW TABLES;\n(c) DESCRIBE BOOKS;   (or DESC BOOKS;)",
+  "text": "Rohan is learning MySQL. Write the commands to:<br>(a) open the database LIBRARY;<br>(b) list all tables in the open database;<br>(c) show the structure of the table BOOKS in LIBRARY.",
+  "scheme": [
+   [
+    "(a) USE LIBRARY;",
+    1
+   ],
+   [
+    "(b) SHOW TABLES;",
+    1
+   ],
+   [
+    "(c) DESCRIBE BOOKS; (or DESC BOOKS;)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2022-Q11",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q11",
+  "model": "(a) UPDATE FLIGHT SET FARE = 6000 WHERE FNO = 'F104';\n(b) SELECT GENDER, COUNT(*) FROM PASSENGER GROUP BY GENDER;\n(c) SELECT NAME, FARE, F_DATE FROM PASSENGER P, FLIGHT F WHERE P.FNO = F.FNO AND START = 'DELHI';\n(d) DELETE FROM FLIGHT WHERE END = 'MUMBAI';\n(Result of (c) on the given data: Nita, 5500, 2021-12-10; result of (b): MALE 2, FEMALE 2.)",
+  "text": "Using the tables PASSENGER and FLIGHT below, write SQL queries to:<br>(a) set the fare of flight F104 to 6000;<br>(b) show how many passengers are MALE and how many are FEMALE;<br>(c) show NAME, FARE and F_DATE of every passenger whose flight starts from DELHI;<br>(d) delete the flights that end at MUMBAI.<pre class=\"code\">Table: PASSENGER\nPNO  | NAME   | GENDER | FNO\n1001 | Suresh | MALE   | F101\n1002 | Anita  | FEMALE | F104\n1003 | Harjas | MALE   | F102\n1004 | Nita   | FEMALE | F103\n\nTable: FLIGHT\nFNO  | START   | END       | F_DATE     | FARE\nF101 | MUMBAI  | CHENNAI   | 2021-12-25 | 4500\nF102 | MUMBAI  | BENGALURU | 2021-11-20 | 4000\nF103 | DELHI   | CHENNAI   | 2021-12-10 | 5500\nF104 | KOLKATA | MUMBAI    | 2021-12-20 | 4500\nF105 | DELHI   | BENGALURU | 2021-01-15 | 5000</pre>",
+  "scheme": [
+   [
+    "(a) UPDATE FLIGHT",
+    0.5
+   ],
+   [
+    "(a) SET FARE = 6000 WHERE FNO = 'F104';",
+    0.5
+   ],
+   [
+    "(b) SELECT GENDER, COUNT(*) FROM PASSENGER",
+    0.5
+   ],
+   [
+    "(b) GROUP BY GENDER;",
+    0.5
+   ],
+   [
+    "(c) SELECT NAME, FARE, F_DATE FROM PASSENGER, FLIGHT (or a NATURAL JOIN)",
+    0.5
+   ],
+   [
+    "(c) WHERE PASSENGER.FNO = FLIGHT.FNO AND START = 'DELHI';",
+    0.5
+   ],
+   [
+    "(d) DELETE FROM FLIGHT",
+    0.5
+   ],
+   [
+    "(d) WHERE END = 'MUMBAI';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2022-Q12a",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q12",
+  "model": "(i) Bus topology: all nodes are connected to a single common cable (backbone) with terminators at both ends; data travels along the backbone to every node.\nTree topology: a hierarchical combination of star networks connected to a bus backbone; groups of nodes hang off branches like a tree.\nAdvantage of bus: needs the least cable, so it is cheap and easy to set up for a small network.\nAdvantage of tree: easy to expand by adding new branches, and a fault in one branch does not stop the rest of the network.\n(ii) A web browser is application software used to access, retrieve and display web pages (HTML documents) from web servers on the World Wide Web, using their URLs. Examples: Google Chrome, Mozilla Firefox (also Microsoft Edge, Safari).",
+  "text": "(i) Give one difference between bus and tree topology, and one advantage of each. (2)<br>(ii) What is a web browser? Name two popular ones. (2)",
+  "scheme": [
+   [
+    "(i) A correct difference (for example: bus uses one backbone cable that all nodes share; tree joins groups of star networks in a hierarchy).",
+    1
+   ],
+   [
+    "(i) Bus advantage, for example cheap and needs little cable.",
+    0.5
+   ],
+   [
+    "(i) Tree advantage, for example easy to expand level by level.",
+    0.5
+   ],
+   [
+    "(ii) Software used to open and view web pages.",
+    1
+   ],
+   [
+    "(ii) Any two: Chrome, Edge, Firefox, Safari, Opera.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2022-Q12b",
+  "mch": 6,
+  "topic": "Introduction to web services",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q12 (OR)",
+  "model": "(i) HTML (HyperText Markup Language) is used to display data and design the structure of web pages; it has predefined tags (e.g. &lt;p&gt;, &lt;h1&gt;) and is not case sensitive.\nXML (eXtensible Markup Language) is used to store and transport data; its tags are user-defined (e.g. &lt;student&gt;), it is case sensitive and every tag must be closed.\n(ii) A web browser is application software used to access, retrieve and display web pages (HTML documents) from web servers on the World Wide Web, using their URLs. Examples: Google Chrome, Mozilla Firefox (also Microsoft Edge, Safari).",
+  "text": "(i) How is HTML different from XML? (2)<br>(ii) What is a web browser? Name two popular ones. (2)",
+  "scheme": [
+   [
+    "(i) HTML: predefined tags used to display web pages (one clear difference earns the full 2 marks).",
+    1
+   ],
+   [
+    "(i) XML: user-defined tags used to describe and store data.",
+    1
+   ],
+   [
+    "(ii) Software used to open and view web pages.",
+    1
+   ],
+   [
+    "(ii) Any two: Chrome, Edge, Firefox, Safari, Opera.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2022-Q13",
+  "mch": 6,
+  "topic": "Network devices",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2022 (Term 2) · 91",
+  "pq": "Q13",
+  "model": "(a) (iii) REPEATER: it regenerates (refreshes) the weakened signal on the long cable runs between blocks (all inter-block distances are over 100 m).\n(b) (i) SWITCH, to connect all the computers within each block.\n(c) (iv) VoIP (Voice over Internet Protocol), which carries live voice/video calls over the Internet.\n(d) Star layout with the ADMIN block (255 computers, the best place for the server) at the centre: ADMIN to SALES (300 m) and ADMIN to ACCOUNTS (350 m).\n(A layout using the least cable, ADMIN to SALES (300 m) and SALES to ACCOUNTS (175 m), total 475 m, is also acceptable.)",
+  "text": "A company with its head office in Texas, USA is linking it to its Mumbai branch. The Mumbai branch has three blocks some distance apart: ADMIN, SALES and ACCOUNTS.<br>Distances: ADMIN to SALES 300 m; SALES to ACCOUNTS 175 m; ADMIN to ACCOUNTS 350 m; Mumbai to Texas 14000 km.<br>Computers: ADMIN 255; ACCOUNTS 75; SALES 30; Texas 90.<br>(a) Data is being lost when it travels between blocks. Which device, placed along the cable, regenerates the signal and passes it on? (i) Modem (ii) Ethernet card (iii) Repeater (iv) Hub<br>(b) Which device should connect all the computers inside each block? (i) Switch (ii) Modem (iii) Repeater (iv) Router<br>(c) Which protocol or service best supports live voice calls between Mumbai and Texas staff? (i) FTP (ii) PPP (iii) SMTP (iv) VoIP<br>(d) Draw an efficient block-to-block cable layout for the Mumbai branch.",
+  "scheme": [
+   [
+    "(a) (iii) Repeater.",
+    1
+   ],
+   [
+    "(b) (i) Switch.",
+    1
+   ],
+   [
+    "(c) (iv) VoIP.",
+    1
+   ],
+   [
+    "(d) A sensible layout, for example ADMIN linked to SALES, and SALES linked to ACCOUNTS (shortest total cable) or ADMIN as hub linked to both.",
+    1
+   ]
+  ]
+ }
+]

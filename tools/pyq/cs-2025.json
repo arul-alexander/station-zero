@@ -1,0 +1,1150 @@
+[
+ {
+  "id": "CS01-Y2025-Q01",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q1",
+  "model": "False.\nA Python list can hold elements of different data types, e.g. L = [10, 'Ravi', 85.5, True] is a valid list.",
+  "text": "True or False: all elements of a Python list must be of the same data type.",
+  "scheme": [
+   [
+    "False.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2025-Q02",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q2",
+  "model": "3**2 is evaluated first = 9. Then % and * have equal precedence and go left to right: 14 % 9 = 5, then 5 * 4 = 20. Answer (C) 20.",
+  "text": "What does this statement print?<pre class=\"code\">print(14%3**2*4)</pre>",
+  "opts": [
+   "16",
+   "64",
+   "20",
+   "256"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2025-Q03",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q3",
+  "model": "\"Olympic2024\" contains a lowercase 'c' but no uppercase 'C'. index() raises ValueError: substring not found when the substring is absent (find() would return -1). Answer (D) ValueError.",
+  "text": "What does this code produce?<pre class=\"code\">game=\"Olympic2024\"\nprint(game.index(\"C\"))</pre>",
+  "opts": [
+   "0",
+   "6",
+   "-1",
+   "ValueError"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS01-Y2025-Q04",
+  "mch": 1,
+  "topic": "Tokens: keywords, identifiers, literals",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q4",
+  "model": "global, def and with are Python keywords, so they cannot be identifiers. Break (capital B) is not a keyword because Python is case-sensitive, so it is a valid identifier. Answer (B).",
+  "text": "Which of these is a valid identifier?",
+  "opts": [
+   "global",
+   "Break",
+   "def",
+   "with"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS02-Y2025-Q05",
+  "mch": 2,
+  "topic": "Parameters and arguments: positional, default, keyword",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q5",
+  "model": "In a function call a positional argument cannot follow a keyword argument. In print(\"A\",sep=\"*\",10) the positional value 10 comes after sep=\"*\", which is a SyntaxError. The other three are valid. Answer (B).",
+  "text": "Which Python statement is invalid?",
+  "opts": [
+   "print(\"A\",10,end=\"*\")",
+   "print(\"A\",sep=\"*\",10)",
+   "print(\"A\",10,sep=\"*\")",
+   "print(\"A\"*10)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2025-Q06",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q6",
+  "model": "L[::-1] returns a new list with the elements in reverse order; each string element stays unchanged. ['TIC', 'TAC'] becomes ['TAC', 'TIC']. Answer (D).",
+  "text": "What does this code print?<pre class=\"code\">L=['TIC', 'TAC']\nprint(L[::-1])</pre>",
+  "opts": [
+   "['CIT', 'CAT']",
+   "['TIC', 'TAC']",
+   "['CAT', 'CIT']",
+   "['TAC', 'TIC']"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS01-Y2025-Q07",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q7",
+  "model": "The identity operator is returns True when both operands refer to the same object (same memory location). is not returns the opposite; and/or are logical operators. Answer (A) is.",
+  "text": "Which operator gives True when the names on both sides refer to the same object in memory?",
+  "opts": [
+   "is",
+   "is not",
+   "and",
+   "or"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2025-Q08",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q8",
+  "model": "for I in D iterates over the keys of the dictionary only, so I takes 'S01' and 'S02'. Each is printed followed by '#': S01#S02#. Answer (A).",
+  "text": "What does this code print?<pre class=\"code\">D={'S01':95, 'S02':96 }\nfor I in D :\n    print(I,end='#')</pre>",
+  "opts": [
+   "S01#S02#",
+   "95#96#",
+   "S01,95#S02,96#",
+   "S01#95#S02#96#"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2025-Q09",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q9",
+  "model": "The UNIQUE constraint ensures that no two rows have the same value in that column. DISTINCT is a SELECT keyword, NOT NULL only forbids empty values, and HAVING is a clause for groups. Answer (A).",
+  "text": "Which constraint, set when a table is created, stops duplicate values being entered in a column?",
+  "opts": [
+   "UNIQUE",
+   "DISTINCT",
+   "NOT NULL",
+   "HAVING"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS02-Y2025-Q10",
+  "mch": 2,
+  "topic": "Scope: local, global and the LEGB rule",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q10",
+  "model": "Change(N) receives 15; N=N+10 makes the local N = 25 and prints 25$$ (no newline). The global N is unchanged, so print(N) prints 15. Output: 25$$15. Answer (A).",
+  "text": "What does this code print?<pre class=\"code\">def Change(N):\n    N=N+10\n    print(N,end='$$')\nN=15\nChange(N)\nprint(N)</pre>",
+  "opts": [
+   "25$$15",
+   "15$$25",
+   "25$$25",
+   "2525$$"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS03-Y2025-Q11",
+  "mch": 3,
+  "topic": "else and finally: what runs when",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q11",
+  "model": "N is the string '5', so 'WORD' + N is valid string concatenation and prints WORD5# without an exception; except is skipped. finally always runs and prints OVER. Output: WORD5#OVER. Answer (B).",
+  "text": "What does this code print?<pre class=\"code\">N='5'\ntry:\n    print('WORD' + N, end='#')\nexcept:\n    print('ERROR',end='#')\nfinally:\n    print('OVER')</pre>",
+  "opts": [
+   "ERROR#",
+   "WORD5#OVER",
+   "WORD5#",
+   "ERROR#OVER"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2025-Q12",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q12",
+  "model": "dict() creates and returns a dictionary. keys(), values() and items() return view objects (dict_keys, dict_values, dict_items), not dictionaries. Answer (A).",
+  "text": "Which built-in function or method returns a dictionary?",
+  "opts": [
+   "dict()",
+   "keys()",
+   "values()",
+   "items()"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2025-Q13",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q13",
+  "model": "UPDATE modifies data in existing rows, so it is DML. CREATE, ALTER and DROP define or change table structure, so they are DDL. Answer (A).",
+  "text": "Which of these is a DML command?",
+  "opts": [
+   "UPDATE",
+   "CREATE",
+   "ALTER",
+   "DROP"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2025-Q14",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q14",
+  "model": "COUNT(column) counts the non-NULL values in that column. len(), number() and num() are not SQL aggregate functions. Answer (B) count().",
+  "text": "Which SQL aggregate function counts the values in a column, skipping NULLs?",
+  "opts": [
+   "len()",
+   "count()",
+   "number()",
+   "num()"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS07-Y2025-Q15",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q15",
+  "model": "Numeric values (INT, FLOAT, DECIMAL) are written without quotes. CHAR and VARCHAR values and DATE values are enclosed in quotes, e.g. 'Ravi', '2025-03-01'. Answer (C) FLOAT.",
+  "text": "In MySQL, values of which type are written without quotation marks?",
+  "opts": [
+   "DATE",
+   "VARCHAR",
+   "FLOAT",
+   "CHAR"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS07-Y2025-Q16",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q16",
+  "model": "True.\nIn a Cartesian product the number of rows is multiplied (6 × 5 = 30) and the number of columns is added (3 + 2 = 5).",
+  "text": "True or False: if table A has 6 rows and 3 columns and table B has 5 rows and 2 columns, their Cartesian product has 30 rows and 5 columns.",
+  "scheme": [
+   [
+    "True.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2025-Q17",
+  "mch": 6,
+  "topic": "Network devices",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q17",
+  "model": "A repeater receives a weakened signal, regenerates (amplifies) it and retransmits it so it can travel further. Answer (C) Repeater.",
+  "text": "Which device regenerates a weak signal and sends it onward?",
+  "opts": [
+   "Hub",
+   "Ethernet card",
+   "Repeater",
+   "Modem"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS06-Y2025-Q18",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q18",
+  "model": "VoIP (Voice over Internet Protocol) carries voice calls over the internet. PPP is a point-to-point link protocol, FTP transfers files and HTTP transfers web pages. Answer (D).",
+  "text": "Which protocol is used for phone calls over the Internet?",
+  "opts": [
+   "PPP",
+   "FTP",
+   "HTTP",
+   "VoIP"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS06-Y2025-Q19",
+  "mch": 6,
+  "topic": "Evolution of networking",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q19",
+  "model": "ARPANET: Advanced Research Projects Agency Network.",
+  "text": "Give the full form of ARPANET.",
+  "scheme": [
+   [
+    "Advanced Research Projects Agency Network.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2025-Q20",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q20",
+  "model": "A is true: 'rb' opens the file for reading only, so pickle.dump() (a write) raises an error (io.UnsupportedOperation). R is false: pickle.dump() writes an object to a binary file; pickle.load() reads. Answer (C).",
+  "text": "Assertion (A): Calling pickle.dump() on a binary file opened in 'rb' mode gives an error.<br>Reason (R): pickle.dump() is used to read from a binary file.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false, but Reason (R) is true."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS07-Y2025-Q21",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q21",
+  "model": "A is true: a SELECT can use more than one table (Cartesian product, equi-join, natural join). R is also true: a foreign key links a column of one table to the primary key of another. However, retrieving data from several tables does not depend on a foreign key being defined (a join can use any matching columns, and a Cartesian product needs no relationship at all), so R is not the explanation of A. Answer (B). (Some answer keys accept (A); see note.)",
+  "text": "Assertion (A): In MySQL, a query can fetch records from more than one table.<br>Reason (R): A foreign key links two tables together.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false, but Reason (R) is true."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS02-Y2025-Q22",
+  "mch": 2,
+  "topic": "Returning values",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q22",
+  "model": "The return statement ends the execution of a function and sends a value (or values) back to the place from where the function was called. If no value is given (or there is no return statement), the function returns None.\nExample:\ndef square(n):\n    return n * n\nresult = square(5)\nprint(result)        # 25\nHere return n * n sends 25 back to the caller, where it is stored in result.",
+  "text": "What does a return statement do in a function? Explain with an example.",
+  "scheme": [
+   [
+    "It ends the function and sends a value back to the caller.",
+    1
+   ],
+   [
+    "Example: def Add(A, B): return A + B, then print(Add(5, 3)) prints 8.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2025-Q23",
+  "mch": 1,
+  "topic": "Data types, mutability and type conversion",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q23",
+  "model": "(i) Syntax error - code that breaks the grammar of Python, e.g.\nprint(\"Hello\"        # closing bracket missing\nor\nif x &gt; 5              # colon missing\n(ii) Implicit type conversion - Python converts a type automatically, e.g.\na = 10        # int\nb = 2.5       # float\nc = a + b     # a is converted to float automatically; c = 12.5 (float)",
+  "text": "Give one Python example of each:<br>(i) a syntax error;<br>(ii) implicit type conversion.",
+  "scheme": [
+   [
+    "(i) For example print(2 ; 5) or a missing colon after if.",
+    1
+   ],
+   [
+    "(ii) For example x = 10; y = 20.5; print(x + y) gives 30.5 (int converted to float automatically).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2025-Q24a",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q24 (i)(a), (ii)(a)",
+  "model": "(i) print(D.get(\"Raj\"))        # displays 55\n(ii) D1.update(D)\n(D1 becomes {'Aditi': 30, 'Amit': 90, 'Raj': 55, 'Suman': 40, 'Raman': 60}; the existing key 'Raj' gets D's value 55.)",
+  "text": "D = {\"Suman\":40, \"Raj\":55, \"Raman\":60} and D1 = {\"Aditi\":30, \"Amit\":90, \"Raj\":20}. Using built-in functions or methods only, write a statement to:<br>(i) get the value stored for the key \"Raj\" in D;<br>(ii) add all the key-value pairs of D to D1.",
+  "scheme": [
+   [
+    "(i) D.get(\"Raj\") (or D[\"Raj\"])",
+    1
+   ],
+   [
+    "(ii) D1.update(D)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2025-Q24b",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q24 (i)(b), (ii)(b)",
+  "model": "(i) print(len(D1))        # 3\n(ii) D1.pop(\"Amit\")\n(or del D1[\"Amit\"]; D1 becomes {'Aditi': 30, 'Raj': 20})",
+  "text": "D = {\"Suman\":40, \"Raj\":55, \"Raman\":60} and D1 = {\"Aditi\":30, \"Amit\":90, \"Raj\":20}. Using built-in functions or methods only, write a statement to:<br>(i) show the number of items in D1;<br>(ii) remove the item with key \"Amit\" from D1.",
+  "scheme": [
+   [
+    "(i) len(D1)",
+    1
+   ],
+   [
+    "(ii) D1.pop(\"Amit\") (or del D1[\"Amit\"])",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2025-Q25",
+  "mch": 2,
+  "topic": "Types of functions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q25",
+  "model": "(A) Spade#Diamond#\nJustification: randint(a,b) includes both ends.\ni=0: randint(1,2) gives index 1 or 2: Spade or Club.\ni=1: randint(1,3) gives index 1, 2 or 3: Spade, Club or Diamond.\nHeart (index 0) can never be printed, so (B) and (D) are impossible; Diamond cannot come first, so (C) is impossible. Only (A) Spade#Diamond# is possible.",
+  "text": "Which output is possible when this code runs?<br>(A) Spade#Diamond#<br>(B) Spade#Heart#<br>(C) Diamond#Club#<br>(D) Heart#Spade#<pre class=\"code\">import random\nCards=[\"Heart\",\"Spade\",\"Club\",\"Diamond\"]\nfor i in range(2):\n    print(Cards[random.randint(1,i+2)],end=\"#\")</pre>",
+  "scheme": [
+   [
+    "(A) Spade#Diamond#",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2025-Q26",
+  "mch": 2,
+  "topic": "Defining and calling a function; flow of execution",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q26",
+  "model": "def Sum(N):                    # colon added\n    S=0                        # S initialised\n    for I in range(1,N+1):     # range(N) -&gt; range(1,N+1)\n        S=S+I\n    return S\nprint(Sum(10))                 # missing ) added\n(Output: 55)",
+  "text": "This function should return the sum of the integers from 1 to N. Rewrite it with all syntax and logic errors fixed, and underline the corrections.<pre class=\"code\">def Sum(N)\n    for I in range(N):\n        S=S+I\n    return S\nprint(Sum(10)</pre>",
+  "scheme": [
+   [
+    "Colon added after def Sum(N).",
+    0.5
+   ],
+   [
+    "S = 0 set before the loop.",
+    0.5
+   ],
+   [
+    "Loop range corrected to range(1, N+1).",
+    0.5
+   ],
+   [
+    "Closing ) added to print(Sum(10)).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q27a",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q27 (i)(a), (ii)(a)",
+  "model": "(i) EMPNO should be the primary key, because every employee has a unique identification number that is never empty, while names (and departments, salaries) can repeat.\n(ii) ALTER TABLE EMPLOYEES MODIFY BASICSAL DECIMAL(7,2);\n(7 digits in all with 2 after the decimal point allows 99999.99; FLOAT(7,2) is also accepted.)",
+  "text": "Nisha keeps staff data in the table EMPLOYEES with columns EMPNO (employee number), NAME, DEPARTMENT and BASICSAL (basic salary). Two employees may share a name.<br>(i) Which column should be the primary key? Why?<br>(ii) Write the command to resize BASICSAL so it can hold values up to 99999.99.",
+  "scheme": [
+   [
+    "(i) EMPNO.",
+    0.5
+   ],
+   [
+    "(i) Every employee has a different number and it is never empty, while names can repeat.",
+    0.5
+   ],
+   [
+    "(ii) ALTER TABLE EMPLOYEES",
+    0.5
+   ],
+   [
+    "(ii) MODIFY BASICSAL DECIMAL(7,2);",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q27b",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q27 (i)(b), (ii)(b)",
+  "model": "(i) NOT NULL constraint (it forbids empty/NULL values but allows duplicates, unlike UNIQUE or PRIMARY KEY).\n(ii) DROP TABLE EMPLOYEES;",
+  "text": "Nisha keeps staff data in the table EMPLOYEES with columns EMPNO (employee number), NAME, DEPARTMENT and BASICSAL (basic salary). Two employees may share a name.<br>(i) Which constraint on NAME would stop it being left empty while still allowing repeated names?<br>(ii) Write the command to delete the table EMPLOYEES.",
+  "scheme": [
+   [
+    "(i) NOT NULL.",
+    1
+   ],
+   [
+    "(ii) DROP TABLE EMPLOYEES;",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2025-Q28a",
+  "mch": 6,
+  "topic": "Introduction to web services",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q28 (A)",
+  "model": "URL: Uniform Resource Locator.\nA URL is the complete address of a resource (web page, image, file) on the World Wide Web. It tells the browser the protocol to use, the domain name of the server and the path of the resource, e.g. https://www.cbse.gov.in/index.html (protocol https, domain www.cbse.gov.in, file index.html).",
+  "text": "Give the full form of URL and explain what it is.",
+  "scheme": [
+   [
+    "Uniform Resource Locator.",
+    1
+   ],
+   [
+    "The unique address of a resource (such as a web page) on the Internet.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2025-Q28b",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q28 (B)",
+  "model": "PPP: Point-to-Point Protocol.\nUse: PPP is used to establish a direct connection between two nodes (e.g. a user's computer/modem and the Internet Service Provider over a telephone line). It handles authentication and carries data packets over that point-to-point link.",
+  "text": "Give the full form of PPP and state what it is used for.",
+  "scheme": [
+   [
+    "Point-to-Point Protocol.",
+    1
+   ],
+   [
+    "It sets up a direct, dedicated link between two communicating devices.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2025-Q29a",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q29 (A)",
+  "model": "def ShowVoteLines():\n    f = open(\"Elections.txt\", \"r\")\n    for line in f:\n        words = line.split()\n        if 'vote' in words:\n            print(line, end='')\n    f.close()\n\n(Checking words, not 'vote' in line, so that lines with only 'votes' or 'voting' are not displayed.)",
+  "text": "Write a function that prints every line of the text file Elections.txt that contains the word 'vote'.<br>Example file:<br>In an election many people vote to choose their representative.<br>The candidate getting the maximum share of votes stands elected.<br>Normally, one person has to vote once.<br>The process of voting may vary with time and region.<br>Output:<br>In an election many people vote to choose their representative.<br>Normally, one person has to vote once.",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Lines read in a loop.",
+    0.5
+   ],
+   [
+    "Each line split into words.",
+    0.5
+   ],
+   [
+    "Check that 'vote' is one of the words (so 'votes' and 'voting' do not count).",
+    1
+   ],
+   [
+    "Matching line printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2025-Q29b",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q29 (B)",
+  "model": "def VowelWords():\n    f = open(\"Report.txt\", \"r\")\n    words = f.read().split()\n    for w in words:\n        if w[0] in 'aeiouAEIOU' and w[-1] in 'aeiouAEIOU':\n            print(w, end=' ')\n    f.close()\n\n(For the sample file the output is: Once a a awesome able)",
+  "text": "Write a function that prints, separated by spaces, every word in Report.txt that both begins and ends with a vowel.<br>Example file:<br>Once there was a wise man in a village.<br>He was an awesome story-teller.<br>He was able to keep people anchored while listening to him.<br>Output:<br>Once a a awesome able",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Contents read in a loop.",
+    0.5
+   ],
+   [
+    "Each word taken in turn.",
+    0.5
+   ],
+   [
+    "Check that the first and last letters are vowels, in either case.",
+    1
+   ],
+   [
+    "Matching words printed with a space between them.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2025-Q30a",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q30 (A)",
+  "model": "def push_Clr(ClrStack, new_Clr):\n    ClrStack.append(new_Clr)\n\ndef pop_Clr(ClrStack):\n    if len(ClrStack) == 0:\n        print(\"Underflow\")\n    else:\n        return ClrStack.pop()\n\ndef isEmpty(ClrStack):\n    if len(ClrStack) == 0:\n        return True\n    else:\n        return False",
+  "text": "The stack ClrStack holds colour records as tuples (ColorName, RED, GREEN, BLUE), for example ('Yellow', 237, 250, 68). Write:<br>(i) push_Clr(ClrStack, new_Clr): pushes the new record;<br>(ii) pop_Clr(ClrStack): pops and returns the top record, or prints \"Underflow\" if the stack is empty;<br>(iii) isEmpty(ClrStack): returns True if the stack is empty, otherwise False.",
+  "scheme": [
+   [
+    "(i) push_Clr appends new_Clr to ClrStack.",
+    1
+   ],
+   [
+    "(ii) Empty check that prints 'Underflow'.",
+    0.5
+   ],
+   [
+    "(ii) Top record popped and returned.",
+    0.5
+   ],
+   [
+    "(iii) Empty check (len(ClrStack) == 0).",
+    0.5
+   ],
+   [
+    "(iii) Returns True or False.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2025-Q30b",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q30 (B)",
+  "model": "def push_trail(N, myStack):\n    for x in N[-5:]:\n        myStack.append(x)\n\ndef pop_one(myStack):\n    if len(myStack) == 0:\n        print('Stack Underflow')\n        return None\n    return myStack.pop()\n\ndef display_all(myStack):\n    if len(myStack) == 0:\n        print('Empty Stack')\n    else:\n        for i in range(len(myStack)-1, -1, -1):\n            print(myStack[i])",
+  "text": "Write:<br>(i) push_trail(N, myStack): pushes the last 5 elements of list N onto the stack myStack (for N = [1,2,3,4,5,6,7] the stack becomes [3,4,5,6,7]; N has at least 5 elements);<br>(ii) pop_one(myStack): pops and returns one element, or prints 'Stack Underflow' and returns None if empty;<br>(iii) display_all(myStack): prints all elements without removing them, or 'Empty Stack' if there are none.",
+  "scheme": [
+   [
+    "(i) Last five elements of N pushed in order.",
+    1
+   ],
+   [
+    "(ii) Empty check printing 'Stack Underflow' and returning None.",
+    0.5
+   ],
+   [
+    "(ii) Element popped and returned.",
+    0.5
+   ],
+   [
+    "(iii) Empty check printing 'Empty Stack'.",
+    0.5
+   ],
+   [
+    "(iii) Elements printed without being removed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2025-Q31a",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q31 (A)",
+  "model": "The new string is: g0n2Ge\nWorking: count 0, 'G' -&gt; even -&gt; 'g'; count 1, 'e' -&gt; odd -&gt; str(0) = '0'; count 2, 'n' -&gt; even -&gt; 'n'; count 3, 'X' -&gt; odd -&gt; str(2) = '2'. newstr = 'g0n2', then + mystr[:2] = 'Ge' gives 'g0n2Ge'. print() puts one space between its two arguments.",
+  "text": "What does this code print?<pre class=\"code\">def ExamOn(mystr) :\n    newstr = \"\"\n    count = 0\n    for i in mystr:\n        if count%2 != 0:\n            newstr = newstr + str(count-1)\n        else:\n            newstr = newstr + i.lower()\n        count += 1\n    newstr = newstr + mystr[:2]\n    print(\"The new string is:\", newstr)\nExamOn(\"GenX\")</pre>",
+  "scheme": [
+   [
+    "g",
+    0.5
+   ],
+   [
+    "0",
+    0.5
+   ],
+   [
+    "n",
+    0.5
+   ],
+   [
+    "2",
+    0.5
+   ],
+   [
+    "G",
+    0.5
+   ],
+   [
+    "e, so the output is: The new string is: g0n2Ge",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2025-Q31b",
+  "mch": 2,
+  "topic": "Passing mutable and immutable objects",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q31 (B)",
+  "model": "[1, 2, 3]\n['ONE', 'TWO', 'THREE']\n{1: 'ONE', 2: 'TWO', 3: 'THREE'}\nWorking: L1 and L2 are global lists; append() changes them in place, so no global statement is needed. items() gives the key-value pairs in insertion order. D itself is not changed.",
+  "text": "What does this code print? (The two append() lines are the body of the for loop.)<pre class=\"code\">def Change(X):\n    for K,V in X.items():\n        L1.append(K)\n        L2.append(V)\nD={1:\"ONE\",2:\"TWO\",3:\"THREE\"}\nL1=[]\nL2=[]\nChange(D)\nprint(L1)\nprint(L2)\nprint(D)</pre>",
+  "scheme": [
+   [
+    "[1, 2, 3]",
+    1
+   ],
+   [
+    "['ONE', 'TWO', 'THREE']",
+    1
+   ],
+   [
+    "{1: 'ONE', 2: 'TWO', 3: 'THREE'}",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q32a",
+  "mch": 7,
+  "topic": "SELECT with WHERE, ORDER BY and DISTINCT",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q32 (A)",
+  "model": "(i) SELECT WNAME, WAGE FROM WORKER WHERE WAGE BETWEEN 800 AND 1500;\n(ii) SELECT * FROM WORKER WHERE SITEID IS NULL;\n(iii) SELECT WNAME, WAGE, HOURS FROM WORKER WHERE TYPE = 'Skilled';\n(iv) UPDATE WORKER SET WAGE = 1200 WHERE TYPE = 'Semiskilled';",
+  "text": "Suman keeps construction-site data in the table WORKER below.<br>Write SQL to:<br>(i) show names and wages of workers whose wage is from 800 to 1500;<br>(ii) show the records of workers whose SITEID is unknown;<br>(iii) show WNAME, WAGE and HOURS of the 'Skilled' workers;<br>(iv) set the wage of every 'Semiskilled' worker to 1200.<pre class=\"code\">WORKER\nWID | WNAME    | WAGE | HOURS | TYPE        | SITEID\nW01 | Ahmed J  | 1500 | 200   | Unskilled   | 103\nW11 | Naveen S | 520  | 100   | Skilled     | 101\nW02 | Jacob B  | 780  | 95    | Unskilled   | 101\nW15 | Nihal K  | 560  | 110   | Semiskilled | NULL\nW10 | Anju S   | 1200 | 130   | Skilled     | 103</pre>",
+  "scheme": [
+   [
+    "(i) SELECT WNAME, WAGE FROM WORKER",
+    0.5
+   ],
+   [
+    "(i) WHERE WAGE BETWEEN 800 AND 1500;",
+    0.5
+   ],
+   [
+    "(ii) SELECT * FROM WORKER",
+    0.5
+   ],
+   [
+    "(ii) WHERE SITEID IS NULL;",
+    0.5
+   ],
+   [
+    "(iii) SELECT WNAME, WAGE, HOURS FROM WORKER",
+    0.5
+   ],
+   [
+    "(iii) WHERE TYPE = 'Skilled';",
+    0.5
+   ],
+   [
+    "(iv) UPDATE WORKER SET WAGE = 1200",
+    0.5
+   ],
+   [
+    "(iv) WHERE TYPE = 'Semiskilled';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q32b",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q32 (B)",
+  "model": "(i)\nWNAME   | WAGE*HOURS\nAhmed J | 300000\nAnju S  | 156000\n\n(ii)\nCOUNT(DISTINCT TYPE)\n3\n\n(iii)\nMAX(WAGE) | MIN(WAGE) | TYPE\n1500      | 780       | Unskilled\n1200      | 520       | Skilled\n560       | 560       | Semiskilled\n(rows may appear in any order)\n\n(iv)\nWNAME   | SITEID\nJacob B | 101\nAhmed J | 103",
+  "text": "Suman keeps construction-site data in the table WORKER below.<br>Give the output of:<br>(i) SELECT WNAME, WAGE*HOURS FROM WORKER WHERE SITEID = 103;<br>(ii) SELECT COUNT(DISTINCT TYPE) FROM WORKER;<br>(iii) SELECT MAX(WAGE), MIN(WAGE), TYPE FROM WORKER GROUP BY TYPE;<br>(iv) SELECT WNAME, SITEID FROM WORKER WHERE TYPE='Unskilled' ORDER BY HOURS;<pre class=\"code\">WORKER\nWID | WNAME    | WAGE | HOURS | TYPE        | SITEID\nW01 | Ahmed J  | 1500 | 200   | Unskilled   | 103\nW11 | Naveen S | 520  | 100   | Skilled     | 101\nW02 | Jacob B  | 780  | 95    | Unskilled   | 101\nW15 | Nihal K  | 560  | 110   | Semiskilled | NULL\nW10 | Anju S   | 1200 | 130   | Skilled     | 103</pre>",
+  "scheme": [
+   [
+    "(i) Ahmed J 300000; Anju S 156000",
+    1
+   ],
+   [
+    "(ii) 3",
+    1
+   ],
+   [
+    "(iii) 1500 780 Unskilled; 1200 520 Skilled; 560 560 Semiskilled",
+    1
+   ],
+   [
+    "(iv) Jacob B 101; Ahmed J 103",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2025-Q33",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q33",
+  "model": "import csv\n\ndef read_data():\n    f = open(\"p_record.csv\", \"r\", newline='')\n    reader = csv.reader(f)\n    for rec in reader:\n        if rec[1] == 'Cancer':\n            print(rec)\n    f.close()\n\ndef count_rec():\n    f = open(\"p_record.csv\", \"r\", newline='')\n    reader = csv.reader(f)\n    count = 0\n    for rec in reader:\n        count += 1\n    f.close()\n    return count",
+  "text": "The CSV file p_record.csv holds hospital patient records: [name, disease, days admitted, amount], for example [\"Gunjan\", \"Jaundice\", 4, 15000]. Write:<br>(i) read_data(): reads the file and prints the details of every patient with 'Cancer';<br>(ii) count_rec(): counts and returns the number of records in the file.",
+  "scheme": [
+   [
+    "(i) File opened for reading.",
+    0.5
+   ],
+   [
+    "(i) csv.reader used.",
+    0.5
+   ],
+   [
+    "(i) Loop over the records.",
+    0.5
+   ],
+   [
+    "(i) Records with disease 'Cancer' printed.",
+    0.5
+   ],
+   [
+    "(ii) File opened for reading.",
+    0.5
+   ],
+   [
+    "(ii) csv.reader used.",
+    0.5
+   ],
+   [
+    "(ii) Records counted and the count returned.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q34a",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q34 (i)-(iii), (iv)(a)",
+  "model": "(i) SELECT * FROM Articles ORDER BY Price DESC;\n(ii) SELECT * FROM Articles WHERE YEAR(DOC) = 2020;\n(or WHERE DOC BETWEEN '2020-01-01' AND '2020-12-31')\n(iii) DESC Artists;\n(iv) SELECT Name FROM Artists, Articles WHERE Artists.A_Code = Articles.A_Code AND Article = 'Painting';",
+  "text": "You work for an art gallery that keeps its artworks in the table Articles and its artists in the table Artists (sample rows below; the real tables are larger; DOC is the date the work was created). Write SQL to:<br>(i) show every record of Articles, most expensive first;<br>(ii) show the artworks created in 2020;<br>(iii) show the structure of Artists;<br>(iv) show the names of artists whose artwork is a Painting, using an equi-join.<pre class=\"code\">Table : Articles\nCode  | A_Code | Article   | DOC        | Price\nPL001 | A0001  | Painting  | 2018-10-19 | 20000\nSC028 | A0004  | Sculpture | 2021-01-15 | 16000\nQL005 | A0003  | Quilling  | 2024-04-24 | 3000\n\nTable : Artists\nA_Code | Name    | Phone    | Email          | DOB\nA0001  | Roy     | 595923   | r@CrAG.com     | 1986-10-12\nA0002  | Ghosh   | 1122334  | ghosh@CrAG.com | 1972-02-05\nA0003  | Gargi   | 121212   | Gargi@CrAG.com | 1996-03-22\nA0004  | Mustafa | 33333333 | Mf@CrAg.com    | 2000-01-01</pre>",
+  "scheme": [
+   [
+    "(i) SELECT * FROM Articles",
+    0.5
+   ],
+   [
+    "(i) ORDER BY Price DESC;",
+    0.5
+   ],
+   [
+    "(ii) SELECT * FROM Articles",
+    0.5
+   ],
+   [
+    "(ii) WHERE DOC LIKE '2020%';",
+    0.5
+   ],
+   [
+    "(iii) DESC",
+    0.5
+   ],
+   [
+    "(iii) Artists;",
+    0.5
+   ],
+   [
+    "(iv) SELECT Name FROM Articles A1, Artists A2",
+    0.5
+   ],
+   [
+    "(iv) WHERE A1.A_Code = A2.A_Code AND Article = 'Painting';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2025-Q34b",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q34 (i)-(iii), (iv)(b)",
+  "model": "(i) SELECT * FROM Articles ORDER BY Price DESC;\n(ii) SELECT * FROM Articles WHERE YEAR(DOC) = 2020;\n(or WHERE DOC BETWEEN '2020-01-01' AND '2020-12-31')\n(iii) DESC Artists;\n(iv) SELECT Name FROM Artists NATURAL JOIN Articles WHERE Article = 'Painting';",
+  "text": "You work for an art gallery that keeps its artworks in the table Articles and its artists in the table Artists (sample rows below; the real tables are larger; DOC is the date the work was created). Write SQL to:<br>(i) show every record of Articles, most expensive first;<br>(ii) show the artworks created in 2020;<br>(iii) show the structure of Artists;<br>(iv) show the names of artists whose artwork is a Painting, using a natural join.<pre class=\"code\">Table : Articles\nCode  | A_Code | Article   | DOC        | Price\nPL001 | A0001  | Painting  | 2018-10-19 | 20000\nSC028 | A0004  | Sculpture | 2021-01-15 | 16000\nQL005 | A0003  | Quilling  | 2024-04-24 | 3000\n\nTable : Artists\nA_Code | Name    | Phone    | Email          | DOB\nA0001  | Roy     | 595923   | r@CrAG.com     | 1986-10-12\nA0002  | Ghosh   | 1122334  | ghosh@CrAG.com | 1972-02-05\nA0003  | Gargi   | 121212   | Gargi@CrAG.com | 1996-03-22\nA0004  | Mustafa | 33333333 | Mf@CrAg.com    | 2000-01-01</pre>",
+  "scheme": [
+   [
+    "(i) SELECT * FROM Articles",
+    0.5
+   ],
+   [
+    "(i) ORDER BY Price DESC;",
+    0.5
+   ],
+   [
+    "(ii) SELECT * FROM Articles",
+    0.5
+   ],
+   [
+    "(ii) WHERE DOC LIKE '2020%';",
+    0.5
+   ],
+   [
+    "(iii) DESC",
+    0.5
+   ],
+   [
+    "(iii) Artists;",
+    0.5
+   ],
+   [
+    "(iv) SELECT Name FROM Articles NATURAL JOIN Artists",
+    0.5
+   ],
+   [
+    "(iv) WHERE Article = 'Painting';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2025-Q35",
+  "mch": 8,
+  "topic": "The complete board program",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q35",
+  "model": "import mysql.connector\n\ndef Delete_Theatre():\n    con = mysql.connector.connect(host=\"localhost\", user=\"root\",\n                                  passwd=\"Ex2025\", database=\"CINEMA\")\n    cur = con.cursor()\n    tid = input(\"Enter Th_ID to delete: \")\n    cur.execute(\"DELETE FROM THEATRE WHERE Th_ID = %s\", (tid,))\n    con.commit()\n    print(cur.rowcount, \"record(s) deleted\")\n    con.close()",
+  "text": "The table THEATRE in the database CINEMA has the structure below. Write a function Delete_Theatre() that reads a Th_ID from the user and permanently deletes that record. Connect with host localhost, user root, password Ex2025.<pre class=\"code\">THEATRE\nField    | Type\nTh_ID    | char(5)\nName     | varchar(15)\nCity     | varchar(15)\nLocation | varchar(15)\nSeats    | int</pre>",
+  "scheme": [
+   [
+    "import mysql.connector and connect(host='localhost', user='root', passwd='Ex2025', database='CINEMA')",
+    1
+   ],
+   [
+    "Cursor created.",
+    1
+   ],
+   [
+    "DELETE FROM THEATRE WHERE Th_ID = '...' built with the value entered.",
+    1
+   ],
+   [
+    "Query run with execute().",
+    0.5
+   ],
+   [
+    "Change saved with commit().",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2025-Q36",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q36",
+  "model": "import pickle\n\ndef Create():\n    f = open(\"PASSENGERS.DAT\", \"wb\")\n    while True:\n        pnr = input(\"PNR: \")\n        name = input(\"Name: \")\n        brd = input(\"Boarding station: \")\n        dest = input(\"Destination: \")\n        fare = float(input(\"Fare: \"))\n        pickle.dump([pnr, name, brd, dest, fare], f)\n        ch = input(\"More records (y/n)? \")\n        if ch.lower() != 'y':\n            break\n    f.close()\n\ndef SearchDestn(D):\n    f = open(\"PASSENGERS.DAT\", \"rb\")\n    try:\n        while True:\n            rec = pickle.load(f)\n            if rec[3] == D:\n                print(rec)\n    except EOFError:\n        f.close()\n\ndef UpdateFare():\n    records = []\n    f = open(\"PASSENGERS.DAT\", \"rb\")\n    try:\n        while True:\n            rec = pickle.load(f)\n            rec[4] = rec[4] * 1.05\n            records.append(rec)\n    except EOFError:\n        f.close()\n    f = open(\"PASSENGERS.DAT\", \"wb\")\n    for rec in records:\n        pickle.dump(rec, f)\n    f.close()",
+  "text": "The binary file PASSENGERS.DAT holds records [PNR, PName, BRDSTN, DESTN, FARE]: passenger number, name, boarding station, destination (all strings) and fare (float). Write:<br>(i) Create(): reads passenger data and writes it to PASSENGERS.DAT;<br>(ii) SearchDestn(D): prints the passengers whose DESTN equals D;<br>(iii) UpdateFare(): raises every fare by 5% and writes the updated records back to PASSENGERS.DAT.",
+  "scheme": [
+   [
+    "(i) File opened with 'wb'.",
+    0.5
+   ],
+   [
+    "(i) Data read from the user and written with pickle.dump().",
+    0.5
+   ],
+   [
+    "(ii) File opened with 'rb'.",
+    0.5
+   ],
+   [
+    "(ii) Each record read with pickle.load().",
+    0.5
+   ],
+   [
+    "(ii) DESTN == D checked.",
+    0.5
+   ],
+   [
+    "(ii) Matching passengers printed.",
+    0.5
+   ],
+   [
+    "(iii) File opened for reading (and later writing).",
+    0.5
+   ],
+   [
+    "(iii) All records read.",
+    0.5
+   ],
+   [
+    "(iii) Each fare multiplied by 1.05.",
+    0.5
+   ],
+   [
+    "(iii) Updated records written back to the file.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2025-Q37a",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q37 (i)-(iv), (v)(a)",
+  "model": "(i) PSYCHIATRY block, because it has the maximum number of computers (40), so most of the traffic stays local (80-20 rule).\n(ii) Switch (a hub is also possible, but a switch is preferred).\n(iii) Star layout with the server block PSYCHIATRY at the centre:\nPSYCHIATRY - ADMIN (65 m)\nPSYCHIATRY - ICU (50 m)\nPSYCHIATRY - PSYCHOLOGY (100 m)\n(A layout with the least total cable, e.g. PSYCHIATRY-ICU 50 m, ICU-PSYCHOLOGY 50 m, ADMIN-ICU 65 m, is also acceptable.)\n(iv) In the PSYCHIATRY block (the server block), so that internet traffic enters where the server and most computers are.\n(v) Telnet (remote login protocol).",
+  "text": "A counselling NGO with its head office in Nagpur is opening a centre in Vijayawada with four blocks: ADMIN, PSYCHIATRY, PSYCHOLOGY and ICU.<br>Distances: ADMIN to each of the other three 65 m; PSYCHIATRY to PSYCHOLOGY 100 m; PSYCHIATRY to ICU 50 m; PSYCHOLOGY to ICU 50 m; Nagpur to Vijayawada 700 km.<br>Computers: ADMIN 16; PSYCHIATRY 40; PSYCHOLOGY 19; ICU 20.<br>(i) Where in the Vijayawada centre should the server go? Why?<br>(ii) Which device should connect the computers inside each block?<br>(iii) Draw an efficient cable layout between the blocks.<br>(iv) Where should the router that gives the centre Internet access be placed?<br>(v) The Nagpur manager wants to log in remotely to a computer in the ADMIN block. Which protocol is used?",
+  "scheme": [
+   [
+    "(i) PSYCHIATRY, which has the most computers (ADMIN, being central, is also accepted with that reason).",
+    1
+   ],
+   [
+    "(ii) Switch (or hub).",
+    1
+   ],
+   [
+    "(iii) A valid efficient layout, for example ADMIN linked to the other three blocks.",
+    1
+   ],
+   [
+    "(iv) In the block that holds the server.",
+    1
+   ],
+   [
+    "(v) Telnet (or SSH).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2025-Q37b",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 91",
+  "pq": "Q37 (i)-(iv), (v)(b)",
+  "model": "(i) PSYCHIATRY block, because it has the maximum number of computers (40), so most of the traffic stays local (80-20 rule).\n(ii) Switch (a hub is also possible, but a switch is preferred).\n(iii) Star layout with the server block PSYCHIATRY at the centre:\nPSYCHIATRY - ADMIN (65 m)\nPSYCHIATRY - ICU (50 m)\nPSYCHIATRY - PSYCHOLOGY (100 m)\n(A layout with the least total cable, e.g. PSYCHIATRY-ICU 50 m, ICU-PSYCHOLOGY 50 m, ADMIN-ICU 65 m, is also acceptable.)\n(iv) In the PSYCHIATRY block (the server block), so that internet traffic enters where the server and most computers are.\n(v) LAN (Local Area Network), since all the blocks are within one campus (distances up to 100 m).",
+  "text": "A counselling NGO with its head office in Nagpur is opening a centre in Vijayawada with four blocks: ADMIN, PSYCHIATRY, PSYCHOLOGY and ICU.<br>Distances: ADMIN to each of the other three 65 m; PSYCHIATRY to PSYCHOLOGY 100 m; PSYCHIATRY to ICU 50 m; PSYCHOLOGY to ICU 50 m; Nagpur to Vijayawada 700 km.<br>Computers: ADMIN 16; PSYCHIATRY 40; PSYCHOLOGY 19; ICU 20.<br>(i) Where in the Vijayawada centre should the server go? Why?<br>(ii) Which device should connect the computers inside each block?<br>(iii) Draw an efficient cable layout between the blocks.<br>(iv) Where should the router that gives the centre Internet access be placed?<br>(v) Which type of network (PAN, LAN, MAN or WAN) links the computers of the Vijayawada centre?",
+  "scheme": [
+   [
+    "(i) PSYCHIATRY, which has the most computers (ADMIN, being central, is also accepted with that reason).",
+    1
+   ],
+   [
+    "(ii) Switch (or hub).",
+    1
+   ],
+   [
+    "(iii) A valid efficient layout, for example ADMIN linked to the other three blocks.",
+    1
+   ],
+   [
+    "(iv) In the block that holds the server.",
+    1
+   ],
+   [
+    "(v) LAN.",
+    1
+   ]
+  ]
+ }
+]

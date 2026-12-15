@@ -1,0 +1,748 @@
+[
+ {
+  "id": "C04-Y2018-Q01",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q1",
+  "model": "The frequency of revolution of a charged particle in a uniform magnetic field is ν = qB/(2πm), independent of its speed. The proton and electron have charges of equal magnitude, but the electron's mass is much smaller (about 1/1836 of the proton's). Hence the electron moves in its circular path with the higher frequency.",
+  "text": "An electron and a proton moving along parallel lines enter a uniform magnetic field at right angles to their motion. Which one goes round its circle with the higher frequency?",
+  "scheme": [
+   [
+    "The electron (frequency qB/2πm is larger for the smaller mass). Writing only ν ∝ q/m earns ½.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2018-Q02",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q2",
+  "model": "(a) Water purification: ultraviolet (UV) radiation, which kills germs.\n(b) Eye surgery: ultraviolet radiation (UV lasers are used in LASIK eye surgery).",
+  "text": "Which electromagnetic radiation is used (a) to purify water and (b) in eye surgery?",
+  "scheme": [
+   [
+    "(a) Ultraviolet.",
+    0.5
+   ],
+   [
+    "(b) Ultraviolet (or laser light).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2018-Q03",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q3",
+  "model": "Plot photoelectric current (y-axis) against applied (collector) potential (x-axis). Both curves start from the same point on the negative voltage axis, the stopping potential -V_0 (same for both because the frequency is the same). Each curve rises with increasing potential and then levels off at a saturation current. The curve with the larger saturation current corresponds to the radiation of higher intensity (I_2 &gt; I_1), since saturation current is proportional to intensity.",
+  "text": "Two beams of the same frequency but different intensity fall on a photosensitive surface. Sketch photocurrent against applied voltage for both, and mark the curve for the more intense beam.",
+  "scheme": [
+   [
+    "Both curves meet the voltage axis at the same point (same stopping potential).",
+    0.5
+   ],
+   [
+    "The curve with the higher saturation current is marked as the more intense beam (this ½ is lost if the curves start from different points).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2018-Q04",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q4",
+  "model": "The daughter (product) nucleus has the higher binding energy per nucleon. Energy is released in the fusion because the nucleons in the product nucleus are more tightly bound than in the parent nuclei; the increase in total binding energy appears as released energy.",
+  "text": "Four nuclei of an element fuse into one heavier nucleus and energy is released. Which has the larger binding energy per nucleon, the original nuclei or the product?",
+  "scheme": [
+   [
+    "The product (daughter) nucleus.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2018-Q06",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q6",
+  "model": "In a series connection the same current I flows through both bulbs. Power dissipated P = I^2 R, so P ∝ R.\nP_P/P_Q = I^2 R_P/(I^2 R_Q) = R_P/R_Q = 1/2.\nRatio of power dissipation P_P : P_Q = 1 : 2.",
+  "text": "Bulbs P and Q have resistances in the ratio 1 : 2 and are joined in series to a battery. Find the ratio of the power used in them.",
+  "scheme": [
+   [
+    "P = I^2R.",
+    0.5
+   ],
+   [
+    "In series, both bulbs carry the same current.",
+    0.5
+   ],
+   [
+    "P1/P2 = R1/R2.",
+    0.5
+   ],
+   [
+    "= 1 : 2.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2018-Q07a",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q7",
+  "model": "Since like terminals are joined, going round the single loop the two emfs act in opposite directions. Net emf = 200 V - 10 V = 190 V.\nTotal resistance in the loop = 38 Ω (the 10 V cell has negligible internal resistance).\nCurrent I = 190/38 = 5 A.\nThe current is driven by the 200 V battery; it flows into the 10 V cell at its positive terminal (charging it).",
+  "text": "A 10 V cell with no internal resistance is joined in parallel with a 200 V battery of internal resistance 38 Ω (positive terminals together, negative terminals together), forming a single loop. Find the current in the loop.",
+  "scheme": [
+   [
+    "Kirchhoff's loop rule: 200 − 38i − 10 = 0 (the cells oppose each other, net emf 190 V).",
+    1
+   ],
+   [
+    "i = 190/38 = 5 A.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2018-Q08",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q8",
+  "model": "(a) Infrared waves are readily absorbed by water molecules present in most substances. The absorbed energy increases the thermal (vibrational) motion of the molecules, so the temperature of the substance rises. Because of this marked heating effect infrared waves are called heat waves. (Hot bodies also emit mainly in the infrared.)\n(b) An electromagnetic wave carries not only energy but also momentum. If a wave delivers energy U to a surface (complete absorption), it also delivers momentum p = U/c. As momentum is transferred to the surface, the wave exerts a force on it, i.e. radiation pressure. This is the meaning of the statement that electromagnetic waves transport momentum.",
+  "text": "(a) Why are infrared waves called heat waves?<br>(b) What does it mean to say that electromagnetic waves carry momentum?",
+  "scheme": [
+   [
+    "(a) Water and other molecules in most materials absorb infrared readily, which increases their thermal motion (only 'they produce heat' earns ½).",
+    1
+   ],
+   [
+    "(b) The waves can set charges moving and keep them moving, so they carry momentum; they exert radiation pressure on surfaces they strike.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2018-Q09",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q9",
+  "model": "Energy of each photon:\nE = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(412.5 × 10^-9) J = 4.82 × 10^-19 J\nIn eV: 4.82 × 10^-19/1.6 × 10^-19 ≈ 3.01 eV.\nPhotoelectric emission occurs only if the photon energy is at least equal to the work function of the metal.\nNa (1.92 eV) and K (2.15 eV): work function &lt; 3.01 eV, so they show photoelectric emission.\nCa (3.20 eV) and Mo (4.17 eV): work function &gt; 3.01 eV, so no emission.",
+  "text": "Light of wavelength 412.5 nm falls on each of these metals (work function in eV): sodium 1.92, potassium 2.15, calcium 3.20, molybdenum 4.17. Which metals emit photoelectrons, and why?",
+  "scheme": [
+   [
+    "Photon energy E = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(412.5 × 10^-9 × 1.6 × 10^-19) eV.",
+    0.5
+   ],
+   [
+    "E ≈ 3.01 eV.",
+    0.5
+   ],
+   [
+    "Only sodium and potassium emit.",
+    0.5
+   ],
+   [
+    "Their work functions are below the photon energy; the others are above it.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2018-Q11a",
+  "mch": 1,
+  "topic": "Superposition and forces between multiple charges",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q11",
+  "model": "Let k = 1/(4πε_0). Consider the Q at the top-left corner.\n(a) The two q charges at the adjacent corners are each at distance a. Each exerts a force of magnitude kQq/a^2, one along the top side and one along the left side, at 90° to each other. Their resultant is √2 kQq/a^2, directed along the diagonal (away from the square's centre for like signs).\nThe other Q at the opposite corner is at distance √2 a and exerts kQ^2/(√2 a)^2 = kQ^2/(2a^2) along the same diagonal.\nResultant force on Q:\nF = √2 kQq/a^2 + kQ^2/(2a^2) = (1/4πε_0)(Q/a^2)(√2 q + Q/2),\ndirected along the diagonal, away from the other Q (if Q and q have the same sign; a negative value of the bracket term means the force points towards the centre).\n(b) There are six pairs: four sides (each a Q-q pair at distance a) and two diagonals (Q-Q and q-q, each at distance √2 a).\nU = k[4Qq/a + Q^2/(√2 a) + q^2/(√2 a)] = (1/4πε_0 a)[4Qq + (Q^2 + q^2)/√2].",
+  "text": "Charges Q, q, Q, q sit at the corners of a square of side a, so the two Q charges are at opposite corners and so are the two q charges. Find (a) the net force on one charge Q and (b) the electrostatic potential energy of the arrangement.",
+  "scheme": [
+   [
+    "(a) Force from the other Q: Q^2/[4πε0(a√2)^2] = Q^2/(8πε0a^2), along the diagonal.",
+    0.5
+   ],
+   [
+    "(a) Forces from the two q charges: qQ/(4πε0a^2) each, along the two sides.",
+    0.5
+   ],
+   [
+    "(a) Their resultant: √2 qQ/(4πε0a^2), along the diagonal.",
+    0.5
+   ],
+   [
+    "(a) Net force = (1/4πε0)(Q/a^2)(Q/2 + √2 q), along the diagonal away from the other Q.",
+    0.5
+   ],
+   [
+    "(b) U = (1/4πε0)[4qQ/a + q^2/(a√2) + Q^2/(a√2)].",
+    0.5
+   ],
+   [
+    "(b) U = [4qQ + (q^2 + Q^2)/√2]/(4πε0a).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2018-Q11b",
+  "mch": 1,
+  "topic": "Superposition and forces between multiple charges",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q11 (OR)",
+  "model": "Let k = 1/(4πε_0).\n(a) Force on q at A due to -4q at B: attractive, magnitude F1 = k(q)(4q)/l^2 = 4kq^2/l^2, directed from A towards B.\nForce on q due to 2q at C: repulsive, magnitude F2 = k(q)(2q)/l^2 = 2kq^2/l^2, directed along CA produced (away from C).\nThe direction A→B and the direction C→A make an angle of 120° with each other.\nF = √(F1^2 + F2^2 + 2F1F2 cos 120°) = (kq^2/l^2)√(16 + 4 - 2 × 4 × 2 × 1/2) = (kq^2/l^2)√12\nF = 2√3 kq^2/l^2 = 2√3 q^2/(4πε_0 l^2) ≈ 3.46 q^2/(4πε_0 l^2).\n(b) Potential energy of the system:\nU = (k/l)[q(-4q) + q(2q) + (-4q)(2q)] = (kq^2/l)(-4 + 2 - 8) = -10 kq^2/l.\nWork done to separate the charges to infinity = U_final - U_initial = 0 - (-10kq^2/l) = 10kq^2/l = 10q^2/(4πε_0 l).",
+  "text": "(a) Charges q, −4q and 2q are at the corners A, B and C of an equilateral triangle of side l. Find the size of the net force on the charge q at A.<br>(b) How much work is needed to separate all three charges to infinity?",
+  "scheme": [
+   [
+    "(a) F1 = 4q^2/(4πε0l^2) towards B; F2 = 2q^2/(4πε0l^2) away from C; angle between them 120°.",
+    0.5
+   ],
+   [
+    "(a) F = √(F1^2 + F2^2 + 2F1F2 cos 120°).",
+    0.5
+   ],
+   [
+    "(a) = (q^2/4πε0l^2)√(16 + 4 − 8).",
+    0.5
+   ],
+   [
+    "(a) F = 2√3 q^2/(4πε0l^2).",
+    0.5
+   ],
+   [
+    "(b) U = (q^2/4πε0l)(−4 + 2 − 8) = −10q^2/(4πε0l).",
+    0.5
+   ],
+   [
+    "(b) Work needed = 10q^2/(4πε0l) = 5q^2/(2πε0l).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2018-Q12",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q12",
+  "model": "(a) Conductivity of a material is the reciprocal of its resistivity, σ = 1/ρ; it measures how easily the material conducts electric current. SI unit: siemens per metre (S m^-1) = Ω^-1 m^-1 (mho m^-1).\n(b) In an electric field E each free electron has acceleration a = -eE/m. Between collisions an electron acquires velocity -eEt/m; averaging over all electrons (random initial velocities average to zero, average time between collisions = relaxation time τ):\ndrift velocity v_d = -eEτ/m, magnitude eEτ/m.\nIn a wire of cross-section A with n free electrons per unit volume, the charge crossing a section per unit time is I = neAv_d = neA(eEτ/m) = (ne^2τ/m) A E.\nWith E = V/l: I = (ne^2τA/(ml)) V, so R = V/I = ml/(ne^2τA). Comparing with R = ρl/A gives ρ = m/(ne^2τ).\nConductivity σ = 1/ρ = ne^2τ/m.\nCurrent density j = I/A = (ne^2τ/m) E, i.e. j = σE (vector form of Ohm's law; j is along E).",
+  "text": "(a) What is the conductivity of a metal wire? Give its SI unit.<br>(b) Using the free electron model, express conductivity in terms of electron number density and relaxation time, and from it get the relation between current density and electric field.",
+  "scheme": [
+   [
+    "(a) σ = 1/ρ, the reciprocal of resistivity.",
+    0.5
+   ],
+   [
+    "(a) S m^-1 (Ω^-1 m^-1).",
+    0.5
+   ],
+   [
+    "(b) Acceleration of an electron a = −eE/m.",
+    0.5
+   ],
+   [
+    "(b) Drift velocity v_d = −eEτ/m.",
+    0.5
+   ],
+   [
+    "(b) I = neA v_d, so j = (ne^2τ/m)E and σ = ne^2τ/m.",
+    0.5
+   ],
+   [
+    "(b) j = σE.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C05-Y2018-Q13",
+  "mch": 5,
+  "topic": "Torque and potential energy of a magnetic dipole in a uniform field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q13",
+  "model": "Work done in turning a magnetic dipole from θ1 to θ2 in a uniform field: W = U(θ2) - U(θ1) = mB(cos θ1 - cos θ2), with mB = 6 × 0.44 = 2.64 J.\n(a)(i) θ1 = 60°, θ2 = 90°: W = 2.64 × (0.5 - 0) = 1.32 J.\n(ii) θ1 = 60°, θ2 = 180°: W = 2.64 × (0.5 - (-1)) = 2.64 × 1.5 = 3.96 J.\n(b) Torque τ = mB sin θ. For θ = 180°, sin 180° = 0, so τ = 0 (the magnet is in unstable equilibrium).",
+  "text": "A bar magnet of magnetic moment 6 J/T makes 60° with a uniform field of 0.44 T. Find (a) the work needed to turn it until its moment is (i) perpendicular to the field and (ii) opposite to the field, and (b) the torque on it in position (ii).",
+  "scheme": [
+   [
+    "(a) W = mB(cos θ1 − cos θ2).",
+    0.5
+   ],
+   [
+    "(a)(i) 60° to 90°: W = ½mB = 1.32 J.",
+    0.5
+   ],
+   [
+    "(a)(ii) 60° to 180°: W = mB(½ + 1) = (3/2)mB.",
+    0.5
+   ],
+   [
+    "(a)(ii) W = 1.5 × 6 × 0.44 = 3.96 J.",
+    0.5
+   ],
+   [
+    "(b) τ = mB sin θ.",
+    0.5
+   ],
+   [
+    "(b) At 180°, τ = 0 (moment and field antiparallel).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2018-Q16",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q16",
+  "model": "(a) Intensity ∝ (amplitude)^2. Let the intensities be I1 = I and I2 = I/2. Then a1 ∝ √I and a2 ∝ √(I/2), so a2/a1 = 1/√2.\nI_max ∝ (a1 + a2)^2 and I_min ∝ (a1 - a2)^2.\nI_max/I_min = (1 + 1/√2)^2/(1 - 1/√2)^2 = ((√2 + 1)/(√2 - 1))^2 = (√2 + 1)^4 = (3 + 2√2)^2 = 17 + 12√2 ≈ 34.\nSo I_max : I_min ≈ 34 : 1.\n(b) With white light, the central fringe (zero path difference for all wavelengths) is white. Since fringe width ∝ λ, the fringes of different colours do not coincide away from the centre: on either side a few coloured fringes are seen, with the edge nearer the centre bluish/violet and the outer edge red. After a few fringes, the colours overlap so much that the screen appears uniformly illuminated (white).",
+  "text": "(a) In Young's double slit experiment one slit is covered with glass so only half as much light intensity gets through it. Find the ratio of maximum to minimum intensity in the fringes.<br>(b) What fringes would you see with white light instead of single-colour light?",
+  "scheme": [
+   [
+    "(a) I2/I1 = 1/2, so the amplitude ratio a2/a1 = 1/√2.",
+    0.5
+   ],
+   [
+    "(a) I_max/I_min = [(a1 + a2)/(a1 − a2)]^2.",
+    0.5
+   ],
+   [
+    "(a) = [(√2 + 1)/(√2 − 1)]^2.",
+    0.5
+   ],
+   [
+    "(a) ≈ 34.",
+    0.5
+   ],
+   [
+    "(b) The central fringe is white; a few coloured fringes appear on each side, after which the pattern fades out.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2018-Q17",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q17",
+  "model": "When the needle's image coincides with the needle, the rays from the needle, after refraction, fall normally on the plane mirror and retrace their path. This happens when the needle is at the focus of the lens system. So:\nWithout liquid: y = f1, the focal length of the glass lens.\nWith liquid: x = F, the focal length of the combination of the glass lens and the liquid lens.\nGlass lens (symmetric, R1 = +R, R2 = -R): 1/f1 = (1.5 - 1)(1/R + 1/R) = 1/R, so f1 = R = y.\nThe liquid fills the space between the lower face of the lens and the mirror, forming a plano-concave lens with R1 = -R (the curved face in contact with the lens) and R2 = ∞:\n1/f2 = (μ - 1)(-1/R - 1/∞) = -(μ - 1)/R = -(μ - 1)/y.\nCombination: 1/F = 1/f1 + 1/f2\n1/x = 1/y - (μ - 1)/y\n(μ - 1)/y = 1/y - 1/x\nμ - 1 = 1 - y/x\nμ = 2 - y/x.",
+  "text": "An equi-convex glass lens (radius of curvature R, refractive index 1.5) rests on a thin layer of liquid lying on a plane mirror. A needle on the lens axis is moved until its real inverted image coincides with the needle, at distance x from the lens. With the liquid removed, the distance is y. Find the liquid's refractive index in terms of x and y.",
+  "scheme": [
+   [
+    "When the image coincides with the needle, the needle is at the focus of the system; with liquid, the system is the glass lens plus a plano-concave liquid lens.",
+    0.5
+   ],
+   [
+    "1/f = (μ − 1)(1/R1 − 1/R2).",
+    0.5
+   ],
+   [
+    "Lenses in contact: 1/f = 1/f1 + 1/f2.",
+    0.5
+   ],
+   [
+    "Glass alone: 1/y = 0.5 × (2/R) = 1/R.",
+    0.5
+   ],
+   [
+    "With liquid: 1/x = (μl − 1)(−1/R) + 1/y = (2 − μl)/y.",
+    0.5
+   ],
+   [
+    "μl = (2x − y)/x.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2018-Q18",
+  "mch": 12,
+  "topic": "Bohr's postulates",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q18",
+  "model": "(a) Bohr's postulate: an electron revolves around the nucleus only in those orbits for which its angular momentum is an integral multiple of h/2π, i.e. mvr = nh/(2π), n = 1, 2, 3, .... In these stationary orbits the electron does not radiate energy.\nde Broglie's explanation: the electron in an orbit behaves as a wave of wavelength λ = h/(mv). A stable orbit is one in which this wave forms a standing wave, i.e. the circumference contains a whole number of wavelengths: 2πr_n = nλ = nh/(mv). Hence mvr_n = nh/(2π), which is exactly Bohr's quantisation condition. Only such orbits are stable; in others the wave would interfere destructively with itself.\n(b) E_n = -13.6/n^2 eV. E_1 = -13.6 eV and E_4 = -13.6/16 = -0.85 eV.\nEnergy absorbed: ΔE = E_4 - E_1 = 12.75 eV = 12.75 × 1.6 × 10^-19 J = 2.04 × 10^-18 J.\nFrequency ν = ΔE/h = 2.04 × 10^-18/6.63 × 10^-34 ≈ 3.08 × 10^15 Hz.",
+  "text": "(a) State Bohr's postulate for the stable orbits of hydrogen. How does de Broglie's idea explain why these orbits are stable?<br>(b) A hydrogen atom in its ground state absorbs a photon and goes to the n = 4 level. Estimate the photon's frequency.",
+  "scheme": [
+   [
+    "(a) The electron moves only in orbits where its angular momentum is a whole-number multiple of h/2π.",
+    0.5
+   ],
+   [
+    "(a) With λ = h/mv, a stable orbit fits a whole number of wavelengths: 2πr = nλ, giving mvr = nh/2π.",
+    0.5
+   ],
+   [
+    "(a) The electron forms a standing wave in such orbits, so they are stable.",
+    0.5
+   ],
+   [
+    "(b) E4 = −13.6/16 eV.",
+    0.5
+   ],
+   [
+    "(b) Energy absorbed = (15/16) × 13.6 eV = (15/16) × 13.6 × 1.6 × 10^-19 J.",
+    0.5
+   ],
+   [
+    "(b) ν = E/h ≈ 3.1 × 10^15 Hz.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2018-Q23",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q23",
+  "model": "(a) The device is a transformer (step-up to raise, step-down to lower the voltage). One cause of power dissipation: eddy currents induced in the iron core heat it (others: joule heating in the copper windings, hysteresis loss in the core, flux leakage).\n(b) Power to be transmitted is P = VI and the power lost as heat in the line of resistance R is I^2R = P^2R/V^2. Alternating voltage can be stepped up easily and efficiently by a transformer, which is not possible for dc. Transmitting the same power at a much higher voltage means a much smaller current and so a much smaller I^2R loss.\nExample: suppose 1 MW is sent through a line of resistance 10 Ω. At 10 kV the current is 100 A and the loss is 100^2 × 10 = 100 kW (10% of the power). Stepped up to 100 kV, the current is 10 A and the loss is 10^2 × 10 = 1 kW, a hundred times smaller. At the city the voltage is stepped down again for use.\n(c) Values shown by the teachers: concern for the students' learning, use of experiential (field-trip) teaching, sense of responsibility. Values shown by Meena: curiosity / inquisitiveness, attentiveness, eagerness to learn (scientific temper).",
+  "text": "On a school trip to a power station about 200 km from the city, a teacher explains that electricity reaches the city as high-voltage ac and is stepped down before use, which cuts losses. A student, Meena, keeps asking how ac can be raised or lowered in voltage.<br>(a) Name the device that changes an ac voltage, and give one reason it wastes some power.<br>(b) Explain, with an example, why sending power over long distances as ac at high voltage wastes less than sending dc.<br>(c) Name two values shown by the teacher and two shown by Meena.",
+  "scheme": [
+   [
+    "(a) Transformer.",
+    0.5
+   ],
+   [
+    "(a) Any one loss: heating of the windings, flux leakage, eddy currents, hysteresis.",
+    0.5
+   ],
+   [
+    "(b) ac can be stepped up to high voltage, which lowers the line current and so the I^2R loss sharply; dc cannot be stepped up this way.",
+    1
+   ],
+   [
+    "(c) Teacher: first value (for example, caring or willing to share knowledge).",
+    0.5
+   ],
+   [
+    "(c) Teacher: second value.",
+    0.5
+   ],
+   [
+    "(c) Student: first value (for example, curiosity or scientific temper).",
+    0.5
+   ],
+   [
+    "(c) Student: second value.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2018-Q24a",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q24",
+  "model": "(a) Electric flux through a surface is the surface integral of the electric field over it, Φ = ∫ E·dS (for a uniform field over a flat area, Φ = EA cos θ). It is proportional to the number of field lines crossing the surface. Electric flux is a scalar quantity. SI unit N m^2 C^-1 (or V m).\nFlux through the square: the charge is at distance d/2 above the centre of the square of side d. Imagine a cube of side d with the charge at its centre; the given square is one face of this cube (the centre of the cube is d/2 from each face).\nBy Gauss's law, the total flux through the closed cube is Φ_total = q/ε_0.\nThe charge is symmetrically placed with respect to all six faces, so the flux through each face is the same.\nFlux through the square = (1/6)(q/ε_0) = q/(6ε_0).\n(b) Now the charge is at distance d from the centre of a square of side 2d. Again we can imagine a cube of side 2d with the charge at its centre, the square being one of its faces. The total flux through this cube is still q/ε_0, so the flux through the square is still q/(6ε_0). The electric flux is unaffected.",
+  "text": "(a) Define electric flux. Is it a scalar or a vector?<br>A point charge q is held d/2 directly above the centre of a square of side d. Use Gauss's law to find the flux through the square.<br>(b) The charge is moved to a height d above the centre and the side of the square is doubled. What happens to the flux? Explain.",
+  "scheme": [
+   [
+    "(a) φ = ∫E·dS, the surface integral of the field over the area.",
+    1
+   ],
+   [
+    "(a) Scalar.",
+    0.5
+   ],
+   [
+    "(a) Imagine a cube of side d centred on q; the square is one of its six faces.",
+    0.5
+   ],
+   [
+    "(a) Total flux through the cube = q/ε0.",
+    0.5
+   ],
+   [
+    "(a) By symmetry, flux through the square = q/(6ε0).",
+    0.5
+   ],
+   [
+    "(b) It is now one face of a cube of side 2d centred on the same charge, so the flux is still q/(6ε0) (1 mark lost for 'no change' without a reason).",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2018-Q24b",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q24 (OR)",
+  "model": "(a) Consider an infinitely long straight wire with uniform linear charge density λ. By symmetry the field is radial (perpendicular to the wire) and its magnitude is the same at all points at the same distance r from the wire.\nChoose a Gaussian surface: a cylinder of radius r and length l coaxial with the wire.\nFlux through the two flat end faces is zero, since E is parallel to them. Through the curved surface E is normal to the surface and constant in magnitude:\nΦ = E × 2πrl.\nCharge enclosed = λl. By Gauss's law: E × 2πrl = λl/ε_0\nE = λ/(2πε_0 r), directed radially outward for positive λ (inward for negative λ). In vector form E = (λ/(2πε_0 r)) n̂, where n̂ is the radial unit vector.\n(b) Since E ∝ 1/r, the graph of E against r is a rectangular hyperbola: E is very large near the wire and decreases steadily as r increases, approaching zero at large r.\n(c) Work done by the electric field on charge q moving from r1 to r2:\nW_field = ∫ from r1 to r2 of qE dr = (qλ/2πε_0) ∫ dr/r = (qλ/2πε_0) ln(r2/r1).\nThe work done by an external agent in moving the charge slowly from r1 to r2 is the negative of this: W_ext = q(V(r2) - V(r1)) = -(qλ/2πε_0) ln(r2/r1). (For q and λ of the same sign, the field does positive work as q moves away from the line.)",
+  "text": "(a) Use Gauss's law to find the field E of an infinitely long straight line of charge with charge density λ.<br>(b) Sketch E against perpendicular distance r from the line.<br>(c) Find the work done in moving a charge q from distance r1 to r2 (r2 > r1).",
+  "scheme": [
+   [
+    "(a) Figure: a coaxial cylindrical Gaussian surface of radius r and length l.",
+    0.5
+   ],
+   [
+    "(a) The field is radial, so no flux passes through the flat ends.",
+    0.5
+   ],
+   [
+    "(a) Flux through the curved surface = E × 2πrl.",
+    0.5
+   ],
+   [
+    "(a) Charge enclosed = λl, so flux = λl/ε0.",
+    0.5
+   ],
+   [
+    "(a) E = λ/(2πε0r).",
+    0.5
+   ],
+   [
+    "(a) Directed radially outward from the line (for positive λ).",
+    0.5
+   ],
+   [
+    "(b) E falls off as 1/r.",
+    1
+   ],
+   [
+    "(c) dW = qE dr = qλ dr/(2πε0r).",
+    0.5
+   ],
+   [
+    "(c) W = (qλ/2πε0) ln(r2/r1).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2018-Q25a",
+  "mch": 6,
+  "topic": "AC generator",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q25",
+  "model": "(a) Principle: An ac generator works on electromagnetic induction. When a coil is rotated in a magnetic field, the magnetic flux linked with it changes continuously, so an emf is induced in it.\nConstruction and working: A rectangular coil (armature) of N turns is mounted on an axle between the poles of a strong magnet. The ends of the coil are connected to two slip rings which rotate with the coil; two fixed carbon brushes press against the slip rings and connect the coil to the external load. When the coil is rotated (by a turbine), the angle between the field and the normal to the coil changes, so the flux linked changes and an emf is induced. Its direction reverses every half rotation, so an alternating current flows in the external circuit.\nExpression: Let the normal to the coil make angle θ = ωt with B at time t. Flux linkage Φ = NBA cos ωt.\nε = -dΦ/dt = NBAω sin ωt = ε_0 sin ωt, where ε_0 = NBAω is the peak emf. The emf varies sinusoidally with frequency ω/2π.\n(b) For a horizontal aeroplane, the wings cut the vertical component of the Earth's field.\ntan δ = B_V/B_H, so B_V = B_H tan 30° = 5 × 10^-4 × 0.577 = 2.89 × 10^-4 T.\nv = 900 km/h = 900 × 1000/3600 = 250 m/s; l = 20 m.\nPotential difference ε = B_V l v = 2.89 × 10^-4 × 20 × 250 ≈ 1.44 V.",
+  "text": "(a) State the principle of an ac generator and explain its working with a labelled diagram. Derive the emf in a coil of N turns, each of area A, spinning at steady angular speed ω in a field B perpendicular to the axis of rotation.<br>(b) A plane flies horizontally from west to east at 900 km/h. Its wing span is 20 m. The horizontal component of the Earth's field is 5 × 10^-4 T and the angle of dip is 30°. Find the potential difference between the wing tips.",
+  "scheme": [
+   [
+    "(a) Principle: electromagnetic induction; a changing flux through a coil induces an emf.",
+    0.5
+   ],
+   [
+    "(a) As the coil turns, the area facing the field (A cos θ) keeps changing, so the flux and emf change.",
+    0.5
+   ],
+   [
+    "(a) Labelled diagram: coil, axle, magnet poles, slip rings, brushes.",
+    1
+   ],
+   [
+    "(a) Angle between B and the area vector at time t: θ = ωt.",
+    0.5
+   ],
+   [
+    "(a) Φ = NBA cos ωt and e = −dΦ/dt.",
+    0.5
+   ],
+   [
+    "(a) e = NBAω sin ωt.",
+    0.5
+   ],
+   [
+    "(b) e = Blv with v = 900 km/h = 250 m/s and l = 20 m.",
+    0.5
+   ],
+   [
+    "(b) Vertical component B_V = B_H tan 30°.",
+    0.5
+   ],
+   [
+    "(b) e = 5 × 10^-4 × tan 30° × 20 × 250 ≈ 1.44 V.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2018-Q25b",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q25 (OR)",
+  "model": "(a) The current leads the voltage by π/2, which is the behaviour of a pure capacitor. So X is a capacitor. Its reactance (capacitive reactance) is X_C = 1/(ωC) = 1/(2πνC); I_0 = V_0/X_C.\n(b) Over one cycle: V = V_0 sin ωt starts at zero, rises to V_0 at T/4, returns to zero at T/2, reaches -V_0 at 3T/4 and zero at T. I = I_0 sin(ωt + π/2) = I_0 cos ωt starts at its maximum I_0 at t = 0, is zero at T/4, -I_0 at T/2, zero at 3T/4 and I_0 at T. The current curve is shifted a quarter period ahead (to the left) of the voltage curve.\n(c) X_C = 1/(2πνC) is inversely proportional to frequency. It is very large at low frequency (infinite for dc, ν = 0) and decreases as the frequency increases. The graph of X_C against ν is a rectangular hyperbola.\n(d) Phasor diagram: the voltage phasor of length V_0 makes angle ωt with the horizontal axis; the current phasor of length I_0 is 90° ahead of it (anticlockwise). Both rotate anticlockwise with angular speed ω; their projections on the vertical axis give the instantaneous values.",
+  "text": "A component X is connected to an ac supply V = V0 sin ωt, and the current through it is I = I0 sin(ωt + π/2).<br>(a) What is X? Write its reactance.<br>(b) Sketch voltage and current against time over one cycle.<br>(c) How does its reactance change with frequency? Show this on a graph.<br>(d) Draw its phasor diagram.",
+  "scheme": [
+   [
+    "(a) A capacitor.",
+    0.5
+   ],
+   [
+    "(a) X_C = 1/(ωC) = 1/(2πfC).",
+    0.5
+   ],
+   [
+    "(b) Voltage against time over one cycle.",
+    0.5
+   ],
+   [
+    "(b) Current against time, leading the voltage by π/2.",
+    0.5
+   ],
+   [
+    "(c) X_C is inversely proportional to frequency.",
+    1
+   ],
+   [
+    "(c) Graph of X_C against f: a falling hyperbola-like curve.",
+    1
+   ],
+   [
+    "(d) Current phasor 90° ahead of the voltage phasor.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2018-Q26a",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q26",
+  "model": "(a) Place the object AB between the focus F and the centre of curvature C of a concave mirror. A ray from B parallel to the principal axis is reflected through F; a ray from B passing through F (or through C) is reflected parallel to the axis (or back along itself). The reflected rays meet beyond C at B'. The image A'B' is real, inverted and magnified, formed beyond C.\n(b) Mirror formula: Let a ray from B parallel to the axis strike the mirror at M and pass through F after reflection; another ray from B strikes the pole P and reflects according to the law of reflection. Let MP be treated as a straight line perpendicular to the axis (small aperture).\nTriangles A'B'F and MPF are similar: B'A'/PM = B'F/FP. Since PM = AB: B'A'/BA = B'F/FP ... (1)\nTriangles A'B'P and ABP are similar (angle of incidence = angle of reflection): B'A'/BA = B'P/BP ... (2)\nFrom (1) and (2): B'F/FP = B'P/BP, i.e. (B'P - FP)/FP = B'P/BP.\nUsing the Cartesian sign convention: B'P = -v, FP = -f, BP = -u:\n(-v + f)/(-f) = (-v)/(-u) =&gt; (v - f)/f = v/u =&gt; v/f - 1 = v/u.\nDividing by v: 1/f - 1/v = 1/u, so 1/v + 1/u = 1/f (mirror formula).\nLinear magnification m = h'/h = A'B'/AB = -v/u.\n(c) Advantages of a reflecting telescope:\n1. A mirror has no chromatic aberration, since reflection does not depend on wavelength.\n2. Spherical aberration can be removed by using a paraboloidal mirror.\n3. A large mirror is much lighter and cheaper than a lens of the same aperture and can be supported over its whole back surface, so very large apertures are possible, giving high light-gathering power and resolving power.",
+  "text": "(a) Draw a ray diagram for a concave mirror forming a real, inverted, enlarged image.<br>(b) Derive the mirror formula and write the linear magnification.<br>(c) Give two advantages of a reflecting telescope over a refracting one.",
+  "scheme": [
+   [
+    "(a) Object between F and C; real, inverted, enlarged image beyond C.",
+    1
+   ],
+   [
+    "(b) Similar triangles at the pole: BA/B′A′ = PA/PA′.",
+    0.5
+   ],
+   [
+    "(b) Similar triangles at the focus: BA/B′A′ = PF/(PA′ − PF).",
+    0.5
+   ],
+   [
+    "(b) So PA/PA′ = PF/(PA′ − PF).",
+    0.5
+   ],
+   [
+    "(b) New Cartesian signs: PA = −u, PA′ = −v, PF = −f.",
+    0.5
+   ],
+   [
+    "(b) Simplifying gives 1/f = 1/v + 1/u.",
+    0.5
+   ],
+   [
+    "(b) m = −v/u = h_i/h_o.",
+    0.5
+   ],
+   [
+    "(c) One advantage: no chromatic aberration, easier mechanical support, larger resolving power, or less spherical aberration with a parabolic mirror.",
+    0.5
+   ],
+   [
+    "(c) A second, different advantage.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2018-Q26b",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 55/1",
+  "pq": "Q26 (OR)",
+  "model": "(a) A wavefront is the locus of all points of a medium that vibrate in the same phase at a given instant.\nVerification of reflection: A plane wavefront AB is incident on a plane mirror MN at angle i, A touching the surface first. Let the disturbance from B reach C on the mirror in time t, so BC = vt. In the same time, the secondary wavelet from A spreads out to a hemisphere of radius AE = vt (same medium). The tangent CE drawn from C to this wavelet is the reflected wavefront, at angle r to the mirror.\nIn right triangles ABC and AEC (right angles at B and E), AC is common and BC = AE = vt, so the triangles are congruent. Hence angle BAC = angle ECA, i.e. i = r. The incident ray, reflected ray and normal lie in the same plane. Thus the laws of reflection are verified.\n(b) The angular width of the central maximum is 2λ/a and its linear width on the screen is 2λD/a. If the slit width a is doubled, the size (width) of the central band is halved. At the same time twice as much light passes through the slit, and it is concentrated in a band of half the width, so the central band becomes brighter; the intensity of the central maximum increases (about four times, since the amplitude at the centre doubles).\n(c) Light waves diffracted from the edge of the small circular obstacle travel to the centre of its geometrical shadow. Every point on the circular edge is at the same distance from the centre of the shadow, so these waves arrive there in phase and interfere constructively. Hence a bright spot is seen at the centre of the shadow of the obstacle.",
+  "text": "(a) What is a wavefront? Use Huygens' principle to prove the laws of reflection at a plane surface.<br>(b) The width of the slit in a single slit diffraction experiment is doubled. How do the width and intensity of the central bright band change? Explain.<br>(c) A tiny round obstacle placed in light from a distant source shows a bright spot at the centre of its shadow. Why?",
+  "scheme": [
+   [
+    "(a) A surface on which all points vibrate in the same phase.",
+    0.5
+   ],
+   [
+    "(a) Diagram: incident wavefront AB and reflected wavefront CE at surface MN.",
+    1
+   ],
+   [
+    "(a) BC = vτ and AE = vτ.",
+    0.5
+   ],
+   [
+    "(a) Triangles AEC and ABC are congruent, so i = r.",
+    0.5
+   ],
+   [
+    "(b) The central band becomes half as wide.",
+    0.5
+   ],
+   [
+    "(b) Because its width is 2λD/a.",
+    0.5
+   ],
+   [
+    "(b) Its intensity increases.",
+    0.5
+   ],
+   [
+    "(b) More light enters the wider slit and falls on a smaller area (about four times the intensity).",
+    0.5
+   ],
+   [
+    "(c) Light diffracts around the edge of the obstacle and the waves meet in phase at the centre of the shadow.",
+    0.5
+   ]
+  ]
+ }
+]

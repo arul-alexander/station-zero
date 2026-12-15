@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "C01-Y2025-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q1",
+  "model": "The slope of F against 1/r^2 is k q_a q_b. The (q_1, q_2) line is steeper, so |q_1 q_2| &gt; |q_2 q_3|, giving |q_1| &gt; |q_3|. With q_2 the least in magnitude, q_2 &lt; q_3 &lt; q_1. (The signs show q_1 is positive and q_3 negative.)",
+  "text": "A graph plots the Coulomb force F against 1/r^2 for two pairs of point charges, (q_1, q_2) and (q_2, q_3). Both lines pass through the origin. The (q_1, q_2) line is steep with F positive; the (q_2, q_3) line has F negative and a smaller slope. If q_2 is positive and the smallest in magnitude, how do the magnitudes compare?",
+  "opts": [
+   "q_2 &lt; q_3 &lt; q_1",
+   "q_3 &lt; q_1 &lt; q_2",
+   "q_1 &lt; q_2 &lt; q_3",
+   "q_2 &lt; q_1 &lt; q_3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-Q02",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q2",
+  "model": "R = ρL/A. For Q, L becomes L/2 and A becomes 4A, so R_Q = ρ(L/2)/(4A) = (1/8) ρL/A = R/8.",
+  "text": "Wires P and Q are of the same material. Q is half as long as P and has twice its diameter. If P has resistance R, what is the resistance of Q?",
+  "opts": [
+   "R",
+   "R/2",
+   "R/8",
+   "2R"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2025-Q03",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q3",
+  "model": "F = I l × B = 0.5 × 0.01 î × (0.4 ĵ + 0.6 k̂) × 10^-3 T = 5 × 10^-3 × (0.4 k̂ - 0.6 ĵ) × 10^-3 N = (-3ĵ + 2k̂) × 10^-6 N = (-3ĵ + 2k̂) μN.",
+  "text": "A 1 cm piece of wire along the x-axis carries 0.5 A in the +x direction. The field B = (0.4 mT) ĵ + (0.6 mT) k̂ is then switched on. What force acts on the piece?",
+  "opts": [
+   "(2ĵ + 3k̂) mN",
+   "(−3ĵ + 2k̂) μN",
+   "(6ĵ + 4k̂) mN",
+   "(−4ĵ + 6k̂) μN"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2025-Q04",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q4",
+  "model": "q = N ΔΦ/R = N B A/R = (100 × 0.090 × 0.05)/1.5 = 0.45/1.5 = 0.30 C.",
+  "text": "A 100-turn coil, each turn of area 0.05 m^2, has total resistance 1.5 Ω. It is suddenly placed in a 90 mT field with its axis along the field. How much charge flows round the coil?",
+  "opts": [
+   "3.0 mC",
+   "0.30 C",
+   "0.45 C",
+   "1.5 C"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2025-Q05",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q5",
+  "model": "N^2 = L l/(μ_0 π r^2) = (0.016 × 0.81)/(4π × 10^-7 × π × 4 × 10^-4) = 0.01296/(1.579 × 10^-9) ≈ 8.21 × 10^6, so N ≈ 2865, i.e. about 2866 turns.",
+  "text": "An air-cored solenoid must have inductance 0.016 H, length 0.81 m and radius 0.02 m. About how many turns does it need?",
+  "opts": [
+   "2592",
+   "2866",
+   "2976",
+   "3140"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C07-Y2025-Q06",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q6",
+  "model": "Average power = V_rms I_rms cos φ = (v_0/√2)(i_0/√2) cos φ = (i_0 v_0/2) cos φ.",
+  "text": "A voltage v = v_0 sin ωt drives a current i = i_0 sin(ωt + φ) in a circuit. What is the average power over one cycle?",
+  "opts": [
+   "zero",
+   "i_0 v_0 cos φ",
+   "i_0 v_0/2",
+   "(i_0 v_0/2) cos φ"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2025-Q07",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q7",
+  "model": "P has the shortest wavelength and highest energy: X-rays. Q has the longest wavelength and lowest energy: microwaves. R lies between: UV radiation. So P, Q, R are X-rays, microwaves, UV radiation.",
+  "text": "A graph of photon energy against wavelength falls steeply and then levels off. Point P is at a short wavelength and high energy, R at a middle wavelength and energy, and Q at a long wavelength and very low energy. P, Q and R could be, in that order:",
+  "opts": [
+   "X-rays, microwaves, UV radiation",
+   "X-rays, UV radiation, microwaves",
+   "UV radiation, microwaves, X-rays",
+   "microwaves, UV radiation, X-rays"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C09-Y2025-Q08",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q8",
+  "model": "Apparent depth = real depth/n = H/(4/3) = 3H/4. The coin appears raised by H/4.",
+  "text": "A coin lies at the bottom of a beaker filled with water (refractive index 4/3) to height H. Seen from almost directly above, how deep does the coin appear?",
+  "opts": [
+   "H/4",
+   "3H/4",
+   "H",
+   "4H/3"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2025-Q09",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q9",
+  "model": "From eV_0 = hν - φ_0, V_0 = (h/e)ν - φ_0/e, so the slope m = h/e. Hence e = h/m.",
+  "text": "In a photoelectric experiment the stopping potential V_0 is plotted against the frequency ν of the light, giving a straight line of slope m. With h as Planck's constant, the electron charge is",
+  "opts": [
+   "mh",
+   "m/h",
+   "h/m",
+   "1/(mh)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2025-Q10",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q10",
+  "model": "λ = h/(mv). With the same v, λ ∝ 1/m. Since m_e &lt; m_p &lt; m_d, λ_e &gt; λ_p &gt; λ_d.",
+  "text": "An electron, a proton and a deuteron all move at the same speed. Their de Broglie wavelengths are λ_e, λ_p and λ_d. Which relation is correct?",
+  "opts": [
+   "λ_d &gt; λ_p &gt; λ_e",
+   "λ_e &gt; λ_p &gt; λ_d",
+   "λ_p &gt; λ_e &gt; λ_d",
+   "λ_e = λ_p = λ_d"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C13-Y2025-Q11",
+  "mch": 13,
+  "topic": "The binding energy per nucleon curve",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q11",
+  "model": "B.E./A rises rapidly for light nuclei, reaches a broad maximum of about 8.75 MeV near A = 56, and then falls slowly to about 7.6 MeV at A = 238. Only option (A) has this shape.",
+  "text": "Which description matches the graph of binding energy per nucleon against mass number A?",
+  "opts": [
+   "It rises steeply for small A, has a broad maximum near A = 56, then falls slowly for larger A",
+   "It rises steeply for small A and then stays flat from A = 56 onwards",
+   "It has a symmetric peak at A = 80 and levels off lower on both sides",
+   "It rises to a sharp peak at A = 80, falls to a minimum and rises again"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C14-Y2025-Q12",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q12",
+  "model": "In forward bias the applied voltage opposes the barrier potential, so the effective barrier height falls to V_0 - V, and majority carriers pushed towards the junction reduce the width of the depletion layer. Both decrease.",
+  "text": "What happens when a p-n junction diode is forward biased?",
+  "opts": [
+   "The barrier height and the depletion width both increase.",
+   "The barrier height increases and the depletion width decreases.",
+   "The barrier height and the depletion width both decrease.",
+   "The barrier height decreases and the depletion width increases."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2025-Q13",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q13",
+  "model": "When the magnet approaches, the induced current makes the near face of the coil a like pole, which repels the magnet (Lenz's law). With many turns and a closed circuit the induced current and the opposing force are large, so the magnet is hard to push. Both are true and R explains A.",
+  "text": "Assertion (A): When the circuit of a coil with many turns is closed, pushing a magnet into the coil is hard.<br>Reason (R): The current induced in a closed coil by a moving magnet flows in a direction that opposes its cause.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2025-Q14",
+  "mch": 4,
+  "topic": "Moving coil galvanometer",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q14",
+  "model": "In a radial field the torque is NIAB at every position, and at equilibrium NIAB = kφ, so φ = (NAB/k) I ∝ I. The radial field is exactly what makes the deflection proportional to current, so R correctly explains A.",
+  "text": "Assertion (A): A galvanometer's deflection is directly proportional to the current through it.<br>Reason (R): The galvanometer coil hangs in a uniform radial magnetic field.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C14-Y2025-Q15",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q15",
+  "model": "The assertion is true: physically joining two slabs leaves surface roughness and gaps much larger than the interatomic spacing, so the crystal lattice is discontinuous and carriers cannot flow as in a junction. The reason is false: in p-type n_h &gt;&gt; n_e and in n-type n_e &gt;&gt; n_h (the statement has them reversed).",
+  "text": "Assertion (A): A p-n junction diode cannot be made by simply pressing a p-type slab against an n-type slab.<br>Reason (R): A p-type semiconductor has n_e ≫ n_h, while an n-type one has n_h ≫ n_e.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2025-Q16",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q16",
+  "model": "The potential energy U = -ke^2/r is negative (attraction between the electron and proton), so A is false. The total energy E = -ke^2/2r = -13.6/n^2 eV is also negative for a bound electron, so R is false.",
+  "text": "Assertion (A): An electron in any stationary orbit of the hydrogen atom has positive potential energy.<br>Reason (R): A charged particle always has positive total energy.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2025-Q17",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q17",
+  "model": "Terminal voltage V = E - Ir.\nCase 1: 5 = E - 2r. Case 2: 4 = E - 4r.\nSubtracting: 1 = 2r, so r = 0.5 Ω.\nThen E = 5 + 2 × 0.5 = 6 V.",
+  "text": "A battery with emf E and internal resistance r feeds a rheostat. With 2 A flowing, the rheostat voltage is 5 V; with 4 A flowing, it is 4 V. Find E and r.",
+  "scheme": [
+   [
+    "Using E = V + Ir for the first reading: E = 5 + 2r",
+    0.5
+   ],
+   [
+    "For the second reading: E = 4 + 4r",
+    0.5
+   ],
+   [
+    "Solving: E = 6 V",
+    0.5
+   ],
+   [
+    "r = 0.5 Ω",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-Q18a",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q18",
+  "model": "For the first minimum of single-slit diffraction: a sinθ = λ.\na = λ/sinθ = (600 × 10^-9 m)/(0.5) = 1.2 × 10^-6 m = 1.2 μm.",
+  "text": "Light of wavelength 600 nm falls on a single slit. The first minimum of the diffraction pattern is at θ = 30°. Find the slit width.",
+  "scheme": [
+   [
+    "Minimum condition a sin θ = nλ, with n = 1 for the first minimum",
+    1
+   ],
+   [
+    "Values: a sin 30° = 600 × 10^-9 m, so a/2 = 600 × 10^-9 m",
+    0.5
+   ],
+   [
+    "a = 1.2 × 10^-6 m",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-Q18b",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q18 (OR)",
+  "model": "Phase difference: φ = (2π/λ) × path difference = (2π/λ)(λ/8) = π/4.\nResultant intensity for two waves of equal intensity I_0: I = I_0 + I_0 + 2I_0 cos φ = 2I_0(1 + cos φ) = 4I_0 cos^2(φ/2).\nI = 2I_0(1 + cos 45°) = 2I_0(1 + 1/√2) = (2 + √2) I_0 ≈ 3.41 I_0.",
+  "text": "In a double-slit experiment two waves, each of intensity I_0, meet at a point on the screen where the path difference is λ/8. Find the resulting intensity there.",
+  "scheme": [
+   [
+    "Phase difference = (2π/λ) × path difference",
+    0.5
+   ],
+   [
+    "Δφ = (2π/λ)(λ/8) = π/4",
+    0.5
+   ],
+   [
+    "I = I_0 + I_0 + 2√(I_0 I_0) cos(π/4), or I = 4I_0 cos^2(Δφ/2)",
+    0.5
+   ],
+   [
+    "I = I_0(2 + √2) ≈ 3.41 I_0",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-Q19",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q19",
+  "model": "The ray grazes along the curved surface, so it meets that surface at the critical angle C: sin C = 1/n = √3/2, C = 60°.\nThe curved surface is parallel to the axis, so the angle of refraction r at the end face satisfies r + C = 90°, giving r = 30°.\nSnell's law at the end face: sinθ = n sin r = (2/√3) × sin 30° = (2/√3)(1/2) = 1/√3.\nθ = sin^-1(1/√3) ≈ 35.3°.",
+  "text": "A solid transparent rod (refractive index 2/√3) is in air. A ray strikes its flat end at angle θ to the axis, refracts, and then just grazes along the curved side of the rod. Find θ.",
+  "scheme": [
+   [
+    "Critical angle at the side: sin θ_c = 1/(2/√3) = √3/2, so θ_c = 60°",
+    0.5
+   ],
+   [
+    "Angle of refraction at the end face: r = 90° − θ_c = 30°",
+    0.5
+   ],
+   [
+    "Snell's law at the end face: sin θ/sin 30° = 2/√3",
+    0.5
+   ],
+   [
+    "sin θ = 1/√3, so θ = sin^-1(1/√3)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-Q20",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q20",
+  "model": "From mvr = nh/2π and mv^2/r = e^2/(4πε_0 r^2):\nv_n = e^2/(2ε_0 n h), so v_n ∝ 1/n.\nr_n = n^2 h^2 ε_0/(π m e^2), so r_n ∝ n^2.\nTime period T_n = 2π r_n/v_n = 2π × [n^2 h^2 ε_0/(π m e^2)] × [2ε_0 n h/e^2] = 4 ε_0^2 n^3 h^3/(m e^4).\nHence T_n ∝ n^3.",
+  "text": "Show that in Bohr's model of hydrogen the time for one revolution in the n^th orbit is proportional to n^3.",
+  "scheme": [
+   [
+    "T = 2πr/v",
+    0.5
+   ],
+   [
+    "Quantisation mvr = nh/2π gives v = nh/(2πmr)",
+    0.5
+   ],
+   [
+    "So T = 4π^2 m r^2/(nh)",
+    0.5
+   ],
+   [
+    "With r ∝ n^2 (r = n^2h^2/(4π^2 m k e^2)), T ∝ n^3 (or: r ∝ n^2 and v ∝ 1/n, so T ∝ n^3)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2025-Q21",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q21",
+  "model": "Number of dopant atoms per m^3 = (5 × 10^28)/(5 × 10^7) = 1 × 10^21 m^-3.\nEach trivalent acceptor atom creates one hole, so holes created = 1 × 10^21 m^-3.\n1 m^3 = 10^6 cm^3, so holes per cm^3 = 10^21/10^6 = 1 × 10^15 cm^-3.\nExample of dopant: aluminium (or indium or gallium; any trivalent acceptor such as boron).",
+  "text": "A p-type silicon sample has on average one dopant atom for every 5 × 10^7 silicon atoms. Silicon atoms number 5 × 10^28 per m^3. How many holes per cubic centimetre does the doping create? Name one suitable dopant.",
+  "scheme": [
+   [
+    "Holes = 5 × 10^28/(5 × 10^7) = 10^21 per m^3 = 10^15 per cm^3",
+    1
+   ],
+   [
+    "One trivalent dopant, such as aluminium, indium or gallium",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-Q22a",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q22",
+  "model": "(i) E_eq = (E_1 r_2 + E_2 r_1)/(r_1 + r_2) = (3 × 0.4 + 6 × 0.2)/(0.2 + 0.4) = (1.2 + 1.2)/0.6 = 4 V.\n(ii) r_eq = r_1 r_2/(r_1 + r_2) = (0.2 × 0.4)/0.6 = 0.08/0.6 = 2/15 Ω ≈ 0.133 Ω.\n(iii) I = E_eq/(R + r_eq) = 4/(4 + 2/15) = 4/(62/15) = 60/62 ≈ 0.97 A.",
+  "text": "Batteries of 3 V and 6 V, with internal resistances 0.2 Ω and 0.4 Ω, are joined in parallel and connected to a 4 Ω resistor. Find (i) the equivalent emf, (ii) the equivalent internal resistance and (iii) the current drawn.",
+  "scheme": [
+   [
+    "(i) E_eq = (E_1 r_2 + E_2 r_1)/(r_1 + r_2)",
+    0.5
+   ],
+   [
+    "E_eq = (3 × 0.4 + 6 × 0.2)/0.6 = 4 V",
+    0.5
+   ],
+   [
+    "(ii) r_eq = r_1 r_2/(r_1 + r_2)",
+    0.5
+   ],
+   [
+    "r_eq = 0.08/0.6 ≈ 0.133 Ω",
+    0.5
+   ],
+   [
+    "(iii) I = E_eq/(R + r_eq)",
+    0.5
+   ],
+   [
+    "I = 4/4.13 ≈ 0.97 A (the official scheme prints 0.9 A)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-Q22b",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q22 (OR)",
+  "model": "(i) (1) On stretching, the volume Al stays constant. If length becomes 2l, area becomes A/2. R' = ρ(2l)/(A/2) = 4ρl/A = 4R.\n(2) Drift velocity v_d = eEτ/m, where the field inside the conductor is E = V/length. The ideal cell keeps V = E (emf) the same, while the length doubles, so the field halves. Hence v_d' = v_d/2. (Check: I = neAv_d; current falls to 1/4 since R' = 4R, area halves, so v_d falls to 1/2.)\n(ii) No. The free electrons move randomly in all directions with high thermal speeds (about 10^5 m/s) and collide with the ions. The applied field only superposes a small average (drift) velocity, about 10^-4 m/s, from lower to higher potential. It is the average motion, not the motion of every electron, that is in this direction.",
+  "text": "(i) A conductor of length l is connected to an ideal cell of emf E. Still connected, it is slowly stretched to length 2l. Find how (1) the final resistance R' compares with R and (2) the final drift velocity v_d' compares with v_d.<br>(ii) If electrons drift from lower to higher potential, are all the free electrons moving in the same direction?",
+  "scheme": [
+   [
+    "(i) Volume is unchanged, so the area halves; R = ρl/A",
+    0.5
+   ],
+   [
+    "R' = ρ(2l)/(A/2) = 4R",
+    0.5
+   ],
+   [
+    "v_d = eEτ/m = eVτ/(ml)",
+    0.5
+   ],
+   [
+    "v_d'/v_d = l/2l = 1/2",
+    0.5
+   ],
+   [
+    "(ii) No: free electrons still move randomly in all directions; only their average drift is towards higher potential",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-Q23",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q23",
+  "model": "Consider a circular loop of radius R carrying current I, and a point P on its axis at distance x from the centre O.\nTake a current element I dl on the loop. Its distance from P is r = sqrt(x^2 + R^2), and dl is perpendicular to r. By the Biot-Savart law, dB = (μ_0/4π) I dl sin90°/r^2 = (μ_0/4π) I dl/(x^2 + R^2), perpendicular to the plane containing dl and r.\nResolve dB into a component along the axis (dB cosθ) and one perpendicular to the axis (dB sinθ), where cosθ = R/sqrt(x^2 + R^2). The diametrically opposite element gives an equal perpendicular component in the opposite direction, so all perpendicular components cancel. Axial components add:\nB = ∫ dB cosθ = (μ_0 I/4π) × R/(x^2 + R^2)^(3/2) × ∫ dl = (μ_0 I/4π) × R × 2πR/(x^2 + R^2)^(3/2).\nB = μ_0 I R^2/(2(x^2 + R^2)^(3/2)), directed along the axis (right-hand thumb rule). For N turns multiply by N.\nAt the centre, x = 0: B = μ_0 I R^2/(2R^3) = μ_0 I/(2R).",
+  "text": "Use the Biot-Savart law to derive the magnetic field on the axis of a circular loop carrying current, and from it the field at the centre.",
+  "scheme": [
+   [
+    "Labelled diagram: loop of radius R, element dl, point P on the axis at distance x, dB and its components",
+    0.5
+   ],
+   [
+    "Biot-Savart law: dB = (μ_0/4π) I |dl × r|/r^3",
+    0.5
+   ],
+   [
+    "With r^2 = x^2 + R^2 and dl ⟂ r: dB = (μ_0/4π) I dl/(x^2 + R^2)",
+    0.5
+   ],
+   [
+    "Components across the axis cancel; along the axis dB_x = dB cos θ with cos θ = R/(R^2 + x^2)^(1/2)",
+    0.5
+   ],
+   [
+    "Summing round the loop: B = μ_0 I R^2/[2(x^2 + R^2)^(3/2)] along the axis",
+    0.5
+   ],
+   [
+    "At the centre (x = 0): B = μ_0 I/(2R)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2025-Q24",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q24",
+  "model": "(a) As the current in the coil grows, a back emf ε = L di/dt opposes it. To drive current i against it in time dt, the source does work dW = ε i dt = L i (di/dt) dt = L i di.\nTotal work to build the current from 0 to I: W = ∫_0^I L i di = (1/2) L I^2. This work is stored as magnetic energy U = (1/2) L I^2.\n(b) For a long air-filled solenoid of cross-section A, length l and n turns per unit length: L = μ_0 n^2 A l and B = μ_0 n I, so I = B/(μ_0 n).\nU = (1/2) L I^2 = (1/2)(μ_0 n^2 A l)(B/(μ_0 n))^2 = B^2 A l/(2μ_0).\nThe field is confined to the volume A l, so the energy density u_B = U/(A l) = B^2/(2μ_0).",
+  "text": "(a) Show that the work needed to build up a current I in a coil of inductance L is ½ L I^2.<br>(b) Using a long air-cored solenoid, show that the energy stored per unit volume in a magnetic field B is B^2/(2μ_0).",
+  "scheme": [
+   [
+    "(a) Back emf of the coil: |ε| = L dI/dt",
+    0.5
+   ],
+   [
+    "Work done per unit time: dW/dt = |ε| I",
+    0.5
+   ],
+   [
+    "W = ∫ L I dI from 0 to I = ½ L I^2",
+    0.5
+   ],
+   [
+    "(b) U = ½ L I^2 with I = B/(nμ_0)",
+    0.5
+   ],
+   [
+    "With L = μ_0 n^2 A l: U = ½ (μ_0 n^2 A l)(B^2/(μ_0^2 n^2))",
+    0.5
+   ],
+   [
+    "Dividing by the volume A l: u = B^2/(2μ_0)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2025-Q25",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q25",
+  "model": "(a) Let the charge on the plates be q at any instant and the plate area A. The field between the plates is E = q/(ε_0 A), so the electric flux through the gap is Φ_E = EA = q/ε_0.\nDisplacement current in the gap: I_d = ε_0 dΦ_E/dt = ε_0 × (1/ε_0) dq/dt = dq/dt.\nThe conduction current in the connecting wires is I_c = dq/dt.\nIn the wires there is no changing electric field, so I_d = 0 and total current = I_c. In the gap there is no flow of charge, so I_c = 0 and total current = I_d = dq/dt = I_c. Hence I_c + I_d has the same value at every point of the circuit.\n(b) Yes, Kirchhoff's junction rule holds at each plate if the displacement current is counted. The conduction current I_c flowing into a plate equals the displacement current I_d flowing out of it across the gap, so the total current into the plate equals the total current out of it. If only conduction current were counted, the rule would appear to fail at the plates (charge accumulates there).",
+  "text": "(a) A parallel plate capacitor is being charged by an ac source. Show that the conduction current I_c plus the displacement current I_d is the same everywhere in the circuit.<br>(b) Does Kirchhoff's junction rule hold at each plate of the capacitor? Explain.",
+  "scheme": [
+   [
+    "(a) Outside the capacitor I_d = 0, so the total current is I_c",
+    0.5
+   ],
+   [
+    "Between the plates I_c = 0",
+    0.5
+   ],
+   [
+    "There the current is I_d = ε_0 dΦ_E/dt = ε_0 d(EA)/dt",
+    0.5
+   ],
+   [
+    "= ε_0 d/dt(Q/ε_0) = dQ/dt = I_c, so I_c + I_d is the same everywhere",
+    0.5
+   ],
+   [
+    "(b) Yes: the conduction current reaching a plate equals the displacement current between the plates, so current is continuous at the plate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-Q26",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q26",
+  "model": "(a) Each photon gives all its energy hν to one electron. Electrons are bound with different energies and lie at different depths; electrons from inside lose part of their energy in collisions before escaping. Only the electrons at the surface, needing just the work function φ_0, come out with the maximum kinetic energy hν - φ_0; the others have less. So the kinetic energies range from zero to K_max.\n(b) The saturation current corresponds to all the emitted photoelectrons reaching the collector. The number of photoelectrons emitted per second is proportional to the number of photons falling per second, which is proportional to the intensity. Hence higher intensity gives a larger saturation current.\n(c) Photon energy E = hc/λ decreases as λ increases. Emission needs E ≥ φ_0. At the threshold wavelength λ_0 = hc/φ_0 the photon energy just equals the work function; for λ &gt; λ_0 no photon has enough energy to free an electron, whatever the intensity, so emission stops.",
+  "text": "Explain each of these:<br>(a) When single-frequency light falls on a metal, the photoelectrons do not all come out with the same kinetic energy.<br>(b) The saturation current changes when the intensity changes.<br>(c) As the wavelength of the light is increased at constant intensity, emission stops at some wavelength for a given metal.",
+  "scheme": [
+   [
+    "(a) Electrons bound more tightly lose more energy escaping, so emitted electrons have a range of kinetic energies",
+    1
+   ],
+   [
+    "(b) The number of electrons emitted per second, and so the saturation current, is proportional to the intensity",
+    1
+   ],
+   [
+    "(c) Longer wavelength means lower frequency and lower photon energy hν; beyond the threshold wavelength λ_0 (ν &lt; ν_0) no electron is emitted",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2025-Q27",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q27",
+  "model": "(a) Mass defect Δm: the difference between the sum of the masses of the nucleons (Z m_p + N m_n) and the actual mass of the nucleus M. Binding energy: the energy needed to separate a nucleus completely into its free nucleons, equal to the energy released when it is formed: E_b = Δm c^2.\nFission and B.E./A: heavy nuclei (A ≈ 240) have B.E./A ≈ 7.6 MeV, while medium nuclei (A ≈ 120) have about 8.5 MeV. When a heavy nucleus splits into two medium nuclei, the nucleons become more tightly bound; the increase of about 0.9 MeV per nucleon over about 240 nucleons releases roughly 200 MeV per fission.\n(b) m_p + m_n = 1.007277 + 1.008665 = 2.015942 u.\nΔm = 2.015942 - 2.013553 = 0.002389 u.\nEnergy equivalence: E = 0.002389 × 931.5 MeV ≈ 2.225 MeV (the binding energy of the deuteron, ≈ 2.23 MeV).",
+  "text": "(a) Define the mass defect and the binding energy of a nucleus. Explain fission using binding energy per nucleon.<br>(b) A deuteron (one proton and one neutron) has mass 2.013553 u. Find its mass defect in u and the equivalent energy in MeV. (m_p = 1.007277 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c^2)",
+  "scheme": [
+   [
+    "(a) Mass defect: the total mass of the separate nucleons minus the mass of the nucleus",
+    0.5
+   ],
+   [
+    "Binding energy: the energy needed to pull the nucleus apart into separate nucleons",
+    0.5
+   ],
+   [
+    "Fission: a heavy nucleus splits into lighter ones with higher binding energy per nucleon, so energy is released",
+    0.5
+   ],
+   [
+    "(b) Δm = (1.007277 + 1.008665) − 2.013553",
+    0.5
+   ],
+   [
+    "Δm = 0.002389 u",
+    0.5
+   ],
+   [
+    "E = 0.002389 × 931.5 ≈ 2.22 MeV",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2025-Q28",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q28",
+  "model": "(a) Circuit (in words): a battery connected through a rheostat (potential divider) supplies a variable voltage to the diode. For forward bias, the p-side is connected to the positive terminal, a milliammeter is in series with the diode and a voltmeter across it. For reverse bias, the battery connections are reversed (p-side to the negative terminal) and a microammeter replaces the milliammeter.\n(b) Characteristic (in words): current on the y-axis (mA above, μA below), voltage on the x-axis. In forward bias the current stays very small until the threshold (cut-in) voltage, about 0.7 V for Si (0.2 V for Ge), then rises steeply (non-linearly). In reverse bias a very small current (μA) flows, almost independent of voltage, until the breakdown voltage, where the reverse current rises sharply.\n(c) Information from the characteristics:\n1. The threshold (knee) voltage of the diode.\n2. The dynamic resistance r_d = ΔV/ΔI, which is low in forward bias and very high in reverse bias, showing the diode conducts mainly in one direction (useful for rectification).\n(Also: the reverse breakdown voltage.)",
+  "text": "(a) Draw the circuits used to study the V-I characteristics of a p-n junction diode.<br>(b) Sketch the characteristics.<br>(c) State two things these characteristics tell you.",
+  "scheme": [
+   [
+    "(a) Forward bias circuit: battery and rheostat, diode forward biased, milliammeter in series, voltmeter across the diode",
+    0.5
+   ],
+   [
+    "Reverse bias circuit: battery reversed, microammeter in series",
+    0.5
+   ],
+   [
+    "(b) Correct curves: forward current rises sharply after the knee voltage; reverse current is tiny until breakdown, then rises sharply",
+    1
+   ],
+   [
+    "(c) Any two: knee voltage; reverse saturation current; breakdown voltage; low resistance in forward bias; very high resistance in reverse bias",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-Q29",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q29",
+  "model": "(i) (B). Final charge Q = CV = 500 × 10^-6 F × 10 V = 5 × 10^-3 C = 5 mC.\n(ii) (A). Closing S_2 and opening S_1 connects the charged capacitor across R alone; it discharges completely, so the final charge is zero.\n(iii) (D). RC has the dimensions of time (RC = 20 × 10^3 × 500 × 10^-6 = 10 s here): [M^0 L^0 T A^0].\n(iv) (A). i = dq/dt = (Q/RC) e^(-t/RC) = (V/R) e^(-t/RC). V/R = 10/(20 × 10^3) = 0.5 mA and RC = 10 s, so at t = 5 s, i = 0.5 e^(-0.5) mA = 1/(2√e) mA ≈ 0.30 mA.\nOR (iv) (B). Initial current i_0 = V/R = 10/(20 × 10^3) A = 0.5 mA.",
+  "text": "Case study: A capacitor C, a resistor R and an ideal battery V form an RC series circuit. Key S_1 puts the battery in the loop with R and C; key S_2 instead joins R and C directly, leaving the battery out.<br>With S_1 closed and S_2 open, charge flows onto the capacitor and its voltage q/C rises until it equals the battery voltage, when Q = VC. While charging, q = Q[1 − e^(−t/RC)], and the current is found by differentiating this.<br>Take R = 20 kΩ, C = 500 μF and V = 10 V.<br>(i) The final charge with S_1 closed and S_2 open is: (A) 5 μC (B) 5 mC (C) 25 mC (D) 0.1 C<br>(ii) After a long time with S_1 closed, S_1 is opened and S_2 closed. The final charge on the capacitor is: (A) zero (B) 5 mC (C) 2.5 mC (D) 5 μC<br>(iii) The dimensions of RC are: (A) [M L^2 T^-3 A^-2] (B) [M^0 L^0 T^-1 A^0] (C) [M^-1 L^-2 T^4 A^2] (D) [M^0 L^0 T A^0]<br>(iv) With S_1 closed and S_2 open, the current in the resistor after 5 s is: (A) 1/(2√e) mA (B) √e mA (C) 1/√e mA (D) 1/(2e) mA<br>OR<br>(iv) With S_1 closed and S_2 open, the current at the start of charging is: (A) 5 mA (B) 0.5 mA (C) 2 mA (D) 1 mA",
+  "scheme": [
+   [
+    "(i) B: 5 mC",
+    1
+   ],
+   [
+    "(ii) A: zero",
+    1
+   ],
+   [
+    "(iii) D: [M^0 L^0 T A^0]",
+    1
+   ],
+   [
+    "(iv) A: 1/(2√e) mA (the board gave this mark to everyone who attempted the question); or for the OR part, B: 0.5 mA",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-Q30",
+  "mch": 9,
+  "topic": "Thin lens formula and magnification",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q30",
+  "model": "(i) (C). A real image formed by a convex lens is inverted: every point (x, y) of the object, measured from the axis, goes to (-x, -y) scaled. So the arrow points down and the ball moves to the opposite (left) end of the line.\n(ii) (A) is the incorrect statement. A convex mirror always forms a virtual, erect, diminished image, so its magnification is always positive. The other statements are correct.\n(iii) (B). Cutting perpendicular to the principal axis gives two plano-convex lenses, each with one curved surface: 1/f' = (n - 1)(1/R), while the original lens had 1/f = (n - 1)(2/R) (equi-convex), so f' = 2f.\nOR (iii) (B). u = -20 cm; the screen is 50 cm from the object, so v = +30 cm. 1/f = 1/v - 1/u = 1/30 + 1/20 = 5/60, so f = 12 cm.\n(iv) (C). With u = -(f + X_1) and v = f + X_2 in 1/v - 1/u = 1/f, simplifying gives X_1 X_2 = f^2 (Newton's formula), so f = sqrt(X_1 X_2).",
+  "text": "Case study: A thin lens is a transparent material bounded by two surfaces, at least one spherical. Applying the single-surface refraction formula to each surface in turn gives the lens maker's formula and then the lens formula. A lens has a first and a second focal point, one on each side.<br>(i) A glass plate carries a painted upward arrow crossed by a horizontal line with a ball at its right-hand end. A convex lens forms a real image of the plate on a screen. The image shows: (A) arrow up, ball on the right (B) arrow up, line tilted, ball lower left (C) arrow down, ball on the left (D) arrow down, line tilted, ball upper right<br>(ii) Which statement is NOT correct? (A) A convex mirror always gives negative magnification. (B) Every virtual image formed by a mirror has positive magnification. (C) A concave lens always gives positive magnification. (D) Real inverted images always have negative magnification.<br>(iii) A convex lens of focal length f is cut into two equal halves perpendicular to its principal axis. Each half has focal length: (A) f (B) 2f (C) f/2 (D) f/4<br>OR<br>(iii) In (i) the object is 20 cm from the lens and the screen is 50 cm from the object. The focal length is: (A) 10 cm (B) 12 cm (C) 16 cm (D) 20 cm<br>(iv) An object is X_1 from the first focal point of a biconvex lens and its image is X_2 from the second focal point. The focal length is: (A) X_1 X_2 (B) √(X_1 + X_2) (C) √(X_1 X_2) (D) √(X_2/X_1)",
+  "scheme": [
+   [
+    "(i) C",
+    1
+   ],
+   [
+    "(ii) A: the statement about the convex mirror is the incorrect one",
+    1
+   ],
+   [
+    "(iii) B: 2f; or for the OR part, B: 12 cm",
+    1
+   ],
+   [
+    "(iv) C: √(X_1 X_2)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-Q31a",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q31",
+  "model": "(i) The external field E = (A/r^2) r̂ corresponds to the potential V(r) = A/r (since E = -dV/dr). Both charges are at distance r = 3 cm = 0.03 m from the origin, so V = (3 × 10^5)/0.03 = 1 × 10^7 V at each charge.\nThe mutual potential energy of the two charges is not changed by switching on the field. The change in electrostatic energy is the energy of the charges in the external field:\nΔU = q_1 V(r_1) + q_2 V(r_2) = (5 × 10^-6 - 1 × 10^-6) × 10^7 = 4 × 10^-6 × 10^7 = 40 J.\n(For reference, the mutual energy is k q_1 q_2/r_12 = 9 × 10^9 × 5 × 10^-6 × (-1 × 10^-6)/0.06 = -0.75 J, unchanged.)\n(ii) (1) C = Q/V = (80 × 10^-6)/16 = 5 × 10^-6 F = 5 μF.\n(2) With a dielectric of K = 3, C' = KC = 15 μF. The charge stays 80 μC, so V' = Q/C' = (80 × 10^-6)/(15 × 10^-6) = 16/3 ≈ 5.33 V.\n(3) No. The capacitance depends only on the geometry (size, shape and separation of the conductors) and on the medium between them. Doubling the charge doubles the potential difference to 32 V, so C = Q/V = 160 μC/32 V = 5 μF is unchanged.",
+  "text": "(i) Charges of 5 μC and −1 μC sit at (−3 cm, 0, 0) and (3 cm, 0, 0). An external field E = (A/r^2) r̂ with A = 3 × 10^5 V m is switched on. Find the change in the electrostatic energy of the system caused by this field.<br>(ii) Two conductors in air carry +80 μC and −80 μC, giving a potential difference of 16 V between them.<br>(1) Find their capacitance.<br>(2) If the air is replaced by a dielectric of constant 3, what is the new potential difference?<br>(3) If the charges become +160 μC and −160 μC, does the capacitance change? Why?",
+  "scheme": [
+   [
+    "(i) The field gives V = 3 × 10^5/r; without the field the energy is just kq_1q_2/r_12",
+    0.5
+   ],
+   [
+    "With the field the extra energy is q_1V(r_1) + q_2V(r_2), so ΔU = q_1V(r_1) + q_2V(r_2)",
+    0.5
+   ],
+   [
+    "ΔU = (5 × 10^-6 × 3 × 10^5)/(3 × 10^-2) − (1 × 10^-6 × 3 × 10^5)/(3 × 10^-2)",
+    0.5
+   ],
+   [
+    "ΔU = 40 J",
+    0.5
+   ],
+   [
+    "(ii)(1) C = Q/V = 80 μC/16 V = 5 μF",
+    1
+   ],
+   [
+    "(2) C' = KC = 15 μF",
+    0.5
+   ],
+   [
+    "V' = Q/C' = 80/15 ≈ 5.33 V",
+    0.5
+   ],
+   [
+    "(3) No",
+    0.5
+   ],
+   [
+    "Capacitance depends only on the geometry and the medium, not on the charge",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-Q31b",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q31 (OR)",
+  "model": "(i) At a distance 3R (outside the shell), by Gauss's law each shell-and-ball system acts like a point charge equal to the total charge enclosed.\nA: +6q + (-2q) = +4q. B: -4q + 8q = +4q. C: 14q + (-10q) = +4q.\nE = (1/4πε_0)(4q)/(3R)^2 = 4q/(36πε_0 R^2) for each, so E_A : E_B : E_C = 1 : 1 : 1 (all equal, directed radially outward).\n(ii) Charges: -6 μC at B and +6 μC at D, with DB = 10 cm. C is 5 cm from B and 5 cm from D; A is 5 cm from B and 15 cm from D.\nV_C = 9 × 10^9 × [(-6 × 10^-6)/0.05 + (6 × 10^-6)/0.05] = 0.\nV_A = 9 × 10^9 × [(-6 × 10^-6)/0.05 + (6 × 10^-6)/0.15] = 9 × 10^9 × 6 × 10^-6 × (-20 + 6.667) = 5.4 × 10^4 × (-13.33) = -7.2 × 10^5 V.\nWork done (by an external agent) in moving q = +5 μC from C to A: W = q(V_A - V_C) = 5 × 10^-6 × (-7.2 × 10^5 - 0) = -3.6 J.\nSo the external agent does -3.6 J of work; equivalently the electric field does +3.6 J of work on the charge. The path (along the circumference) does not matter, since the electrostatic field is conservative.",
+  "text": "(i) Metal shells A, B and C each have radius R and a concentric metal ball of radius R/10 inside. The shells carry +6q, −4q and 14q; the balls inside them carry −2q, +8q and −10q. Compare the fields due to A, B and C at 3R from their centres.<br>(ii) Points D, C, B and A lie on a line in that order, 5 cm apart. A charge −6 μC sits at B, the centre of a semicircle of radius 5 cm joining C to A, and +6 μC sits at D. Find the work done in moving a +5 μC charge from C to A along the semicircle.",
+  "scheme": [
+   [
+    "(i) Each shell-and-ball system has total charge +4q",
+    1
+   ],
+   [
+    "E = kQ/r^2 = k(4q)/(9R^2)",
+    0.5
+   ],
+   [
+    "So E_A = E_B = E_C",
+    0.5
+   ],
+   [
+    "(ii) V_C = k(6 × 10^-6)/(0.05) − k(6 × 10^-6)/(0.05) = 0",
+    1
+   ],
+   [
+    "V_A = k(6 × 10^-6)/(0.15) − k(6 × 10^-6)/(0.05)",
+    0.5
+   ],
+   [
+    "V_A = −7.2 × 10^5 V",
+    0.5
+   ],
+   [
+    "W = q(V_A − V_C)",
+    0.5
+   ],
+   [
+    "W = 5 × 10^-6 × (−7.2 × 10^5) = −3.6 J",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-Q32a",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q32",
+  "model": "(i) The magnetic force F = q v × B is perpendicular to v and points towards the centre of curvature of the path. Since the path stays in the plane of the paper, B must be perpendicular to the paper.\nNear P: the proton (moving to the right) curves upward, so the force on it is upward. For F = q v × B with v to the right and F upward, B points into the plane of the paper.\nNear Q: the path is still bending upward (anticlockwise), so the force is upward and B again points into the plane of the paper.\nNear R: the path curves downward (clockwise), so the force is downward and B points out of the plane of the paper.\nRelative magnitude: the speed is constant (the magnetic force does no work) and r = mv/(qB), so B ∝ 1/r. The path is least sharply curved near Q, more sharply near P and most sharply near R. Hence B is small near P, smaller still near Q, and largest near R: B_Q &lt; B_P &lt; B_R.\n(ii) For a loop of radius r carrying current I: B = μ_0 I/(2r), so I = 2Br/μ_0. Area A = πr^2, so r = sqrt(A/π).\nMagnetic moment M = I A = (2Br/μ_0) A = (2BA/μ_0) sqrt(A/π).",
+  "text": "(i) A proton moves in the plane of the paper through a non-uniform magnetic field. It goes straight to P, then curves upward (turning anticlockwise) through Q with a larger radius than at P, then reaches a crest at R where it turns clockwise with a smaller radius than at P. What is the field direction near P, Q and R, and how do the field strengths compare?<br>(ii) A circular loop of area A carrying current produces a field B at its centre. Show that its magnetic moment is (2BA/μ_0)√(A/π).",
+  "scheme": [
+   [
+    "(i) Near P: field into the paper, since the force on the proton is upward",
+    0.5
+   ],
+   [
+    "Near Q: field into the paper, since the force is upward",
+    0.5
+   ],
+   [
+    "Near R: field out of the paper, since the force is downward",
+    0.5
+   ],
+   [
+    "Since r = mv/qB, B ∝ 1/r: B at P is small",
+    0.5
+   ],
+   [
+    "B at Q is smaller than at P",
+    0.5
+   ],
+   [
+    "B at R is larger than at P (B_Q &lt; B_P &lt; B_R)",
+    0.5
+   ],
+   [
+    "(ii) B = μ_0 I/(2r), so I = 2Br/μ_0",
+    0.5
+   ],
+   [
+    "A = πr^2, so r = √(A/π)",
+    0.5
+   ],
+   [
+    "m = IA = (2Br/μ_0)A",
+    0.5
+   ],
+   [
+    "m = (2BA/μ_0)√(A/π)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-Q32b",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q32 (OR)",
+  "model": "(i) Consider a rectangular loop PQRS with sides PQ = RS = a and QR = SP = b, carrying current I in a uniform field B. Let the normal to the loop make angle θ with B, and let the sides of length a be perpendicular to B.\nForces on the sides of length b (QR and SP): they are equal in magnitude, opposite in direction and act along the same line (the axis), so they cancel and give no torque.\nForces on the sides of length a (PQ and RS): each has magnitude F = IaB (since these sides are perpendicular to B). They are equal and opposite but act along different lines, forming a couple. The perpendicular distance between their lines of action is b sinθ.\nTorque τ = F × b sinθ = IaB b sinθ = I A B sinθ, where A = ab.\nFor N turns: τ = NIAB sinθ. In vector form τ = m × B, where m = NIA (directed along the normal by the right-hand rule). The torque is maximum (NIAB) when the plane of the loop is parallel to B and zero when it is perpendicular.\n(ii) (1) KE = (1/2)mv^2 becomes half, so v' = v/√2. Radius r = mv/(qB), so r' = r/√2: the radius decreases by a factor √2.\n(2) Time period T = 2πr/v = 2πm/(qB), which does not depend on v. So the time period remains unchanged.",
+  "text": "(i) Derive the torque on a rectangular current loop hanging in a uniform magnetic field.<br>(ii) A charged particle circles at speed v in a uniform field B. It passes through a lead sheet and loses half its kinetic energy without changing direction. How do (1) the radius of its path and (2) its period change?",
+  "scheme": [
+   [
+    "(i) Diagram of the coil in field B showing the forces on the arms and the angle θ between m and B",
+    0.5
+   ],
+   [
+    "The forces on the arms of length b are each IbB (the forces on the other two arms cancel)",
+    1
+   ],
+   [
+    "They form a couple: τ = IbB (a/2) sin θ × 2 = IabB sin θ",
+    0.5
+   ],
+   [
+    "τ = IAB sin θ",
+    0.5
+   ],
+   [
+    "In vector form τ = m × B with m = IA (an equivalent derivation using the angle with the plane is also accepted)",
+    0.5
+   ],
+   [
+    "(ii)(1) r = mv/(qB) = √(2mK)/(qB), so r ∝ √K",
+    0.5
+   ],
+   [
+    "r' = r/√2",
+    0.5
+   ],
+   [
+    "(2) T = 2πm/(qB)",
+    0.5
+   ],
+   [
+    "T does not depend on the energy, so it is unchanged",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-Q33b",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q33 (OR)",
+  "model": "(i) A wavefront is the locus of all points of a medium that are vibrating in the same phase at a given instant (a surface of constant phase). Rays are normal to the wavefronts.\nDiagram (in words): a plane wavefront (straight line) travels towards a convex lens. The central part of the wavefront passes through the thickest part of the glass and is delayed most, while the edges pass through thin glass. The emerging wavefront is therefore spherical (curved, concave towards the direction of travel) and converges to the focus F of the lens.\n(ii) Ray diagram (in words): parallel rays from the distant source enter the glass sphere, bend towards the axis at the first surface, and bend again at the second surface, converging to a point on the axis beyond the sphere.\nFirst surface (air n_1 = 1 to glass n_2 = 1.5), u = ∞, R = +15 cm:\nn_2/v_1 - n_1/u = (n_2 - n_1)/R gives 1.5/v_1 = 0.5/15, so v_1 = 45 cm from the first surface.\nThe diameter is 30 cm, so this image lies 45 - 30 = 15 cm to the right of the second surface. It acts as a virtual object for the second surface: u = +15 cm.\nSecond surface (glass n_1 = 1.5 to air n_2 = 1), R = -15 cm:\n1/v - 1.5/15 = (1 - 1.5)/(-15) = 1/30, so 1/v = 1/30 + 1/10 = 4/30, v = 7.5 cm.\nThe final real image is formed 7.5 cm beyond the second surface, i.e. 22.5 cm from the centre of the ball, on the side away from the source.",
+  "text": "(i) What is a wavefront? Draw the incident and refracted wavefronts when a plane wave passes through a convex lens.<br>(ii) Light from a distant source falls on a glass sphere (refractive index 1.5) of radius 15 cm. Draw the ray diagram and find where the final image forms.",
+  "scheme": [
+   [
+    "(i) A wavefront is the surface through all points vibrating in the same phase",
+    1
+   ],
+   [
+    "Diagram: plane wavefront in, spherical wavefront out, converging on the focus",
+    1
+   ],
+   [
+    "(ii) Ray diagram of parallel rays through the sphere to the final image",
+    1
+   ],
+   [
+    "First surface (u = ∞, n_1 = 1, n_2 = 1.5, R = 15 cm): n_2/v − n_1/u = (n_2 − n_1)/R",
+    0.5
+   ],
+   [
+    "1.5/v = 0.5/15, so v = 45 cm",
+    0.5
+   ],
+   [
+    "Second surface (object 15 cm beyond it, R = −15 cm): n_1/v − n_2/u = (n_1 − n_2)/R",
+    0.5
+   ],
+   [
+    "1/v − 1.5/15 = (−0.5)/(−15), so v = 7.5 cm beyond the second surface",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-Q33a",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 55/1/1",
+  "pq": "Q33",
+  "model": "(i) (1) Coherent sources are sources that emit light waves of the same frequency (wavelength) with a constant phase difference between them (zero or constant, not changing with time).\nThey are necessary because the intensity at a point depends on the phase difference. If the phase difference stays constant, the positions of maxima and minima stay fixed and a steady (sustained) pattern is seen. If it changes rapidly, maxima and minima shift rapidly and the eye sees only the average uniform intensity (I_1 + I_2).\n(2) In an ordinary source, light is emitted by a very large number of atoms independently and at random; each emission lasts only about 10^-8 s. So the phase of the light from each independent source changes randomly and rapidly, and the phase difference between two independent sources does not stay constant. Hence they are not coherent.\n(ii) d = 0.1 mm = 1 × 10^-4 m, D = 1.20 m, λ = 600 nm = 6 × 10^-7 m.\n(1) Fringe width β = λD/d = (6 × 10^-7 × 1.20)/(1 × 10^-4) = 7.2 × 10^-3 m = 7.2 mm.\n(2) Angular width θ = β/D = λ/d = (6 × 10^-7)/(1 × 10^-4) = 6 × 10^-3 rad. In degrees: 6 × 10^-3 × (180/π) ≈ 0.34°.",
+  "text": "(i) (1) What are coherent sources, and why does a lasting interference pattern need them?<br>(2) Why are two independent light sources not coherent?<br>(ii) Two slits 0.1 mm apart are 1.20 m from a screen and are lit by 600 nm light from a distant source.<br>(1) What is the spacing between neighbouring bright fringes?<br>(2) What is the angular width of the first bright fringe, in degrees?",
+  "scheme": [
+   [
+    "(i)(1) Coherent sources keep a constant phase difference (same frequency, zero or fixed phase difference)",
+    1
+   ],
+   [
+    "A constant phase difference is needed for the bright and dark fringes to stay in place",
+    1
+   ],
+   [
+    "(2) Independent sources emit with randomly changing phase, so their phase difference is not constant",
+    1
+   ],
+   [
+    "(ii)(1) β = λD/d",
+    0.5
+   ],
+   [
+    "β = 600 × 10^-9 × 1.2/(0.1 × 10^-3) = 7.2 mm",
+    0.5
+   ],
+   [
+    "(2) Angular width = λ/d",
+    0.5
+   ],
+   [
+    "= 6 × 10^-3 rad ≈ 0.34° (an answer in radians gets full marks)",
+    0.5
+   ]
+  ]
+ }
+]

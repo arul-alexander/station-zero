@@ -1,0 +1,1159 @@
+[
+ {
+  "id": "CS01-Y2023-Q01",
+  "mch": 1,
+  "topic": "Tokens: keywords, identifiers, literals",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q1",
+  "model": "True. An identifier is the name given to a program element such as a variable, function, class or module.",
+  "text": "True or False: identifiers are the names given to things such as variables and functions in a program.",
+  "scheme": [
+   [
+    "True.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2023-Q02",
+  "mch": 1,
+  "topic": "Tokens: keywords, identifiers, literals",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q2",
+  "model": "return is a Python keyword. The keywords are False and None (capital first letter), so false and none are not keywords, and the keyword is nonlocal without an underscore.",
+  "text": "Which of these is a Python keyword?",
+  "opts": [
+   "false",
+   "return",
+   "non_local",
+   "none"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2023-Q03",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q3",
+  "model": "A tuple is immutable and has no insert() method, so Tup.insert(2,3) raises AttributeError. Indexing, slicing and len() all work on tuples.",
+  "text": "Tup = (10, 20, 30, 50). Which statement raises an error?",
+  "opts": [
+   "print(Tup[0])",
+   "Tup.insert(2,3)",
+   "print(Tup[1:2])",
+   "print(len(Tup))"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2023-Q04",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q4",
+  "model": "Relational operators are evaluated first: 5&lt;10 is True, 12&gt;7 is True, 7&gt;4 is True. Then not True = False, True and True = True, and True or False = True.",
+  "text": "What does Python give for this expression?<br>5<10 and 12>7 or not 7>4",
+  "opts": [
+   "True",
+   "False",
+   "None",
+   "NULL"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2023-Q05",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q5",
+  "model": "partition(\" \") splits at the first space and returns a 3-tuple: (part before, separator, part after) = ('Amrit', ' ', 'Mahotsav @ 75'). Option (b) is a list, which partition never returns, and (c) has only two parts. Official answer (d). Because the paper prints print(a) while the variable is A, CBSE also gave full marks for answering that the code gives an error / no option is correct.",
+  "text": "What does this code print? (The last line prints the tuple A.)<pre class=\"code\">S= \"Amrit Mahotsav @ 75\"\nA=S.partition (\" \")\nprint (A)</pre>",
+  "opts": [
+   "('Amrit Mahotsav','@','75')",
+   "['Amrit','Mahotsav','@','75']",
+   "('Amrit', 'Mahotsav @ 75')",
+   "('Amrit', ' ', 'Mahotsav @ 75')"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS04-Y2023-Q06",
+  "mch": 4,
+  "topic": "Opening and closing files: modes and with",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q6",
+  "model": "In append mode 'a' the file pointer is placed at the end of the file, so new data is added after the existing content. r and r+ start at the beginning, and w truncates the file and starts at 0.",
+  "text": "Which file mode places the file pointer at the end of the file?",
+  "opts": [
+   "r+",
+   "r",
+   "w",
+   "a"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS01-Y2023-Q07",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q7",
+  "model": "list.sort() arranges the elements of the list in ascending order in place (sort(reverse=True) gives descending). arrange(), ascending() and asort() do not exist in Python.",
+  "text": "Which list method puts the elements of a list in ascending order?",
+  "opts": [
+   "sort()",
+   "arrange()",
+   "ascending()",
+   "asort()"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2023-Q08",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q8",
+  "model": "!= is a relational (comparison) operator, so it returns True or False. =, += and *= are assignment operators and do not return a value. Official answer (b). CBSE also gave full marks for answering 'no option / error in question', since an operator by itself returns nothing until it is part of an expression.",
+  "text": "Which operator gives a result of True or False?",
+  "opts": [
+   "+=",
+   "!=",
+   "=",
+   "*="
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2023-Q09",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q9",
+  "model": "Statement 2 raises KeyError because 95 is a value, not a key, and the program stops there, so Statement 2 is the statement that gives the error. (Statement 4 would also be wrong, because dict.pop() needs the key as an argument, but it is never reached; Statement 3 is valid and just updates the value for 'Murugan'.) Official answer (a). CBSE also gave full marks for (d) Statements 2 and 4, and for writing (a) and (c) together; (c) alone got only ½ mark.",
+  "text": "Which statement in this code raises an error?<pre class=\"code\">Stud={\"Murugan\":100, \"Mithu\":95}   # Statement 1\nprint (Stud[95])                   # Statement 2\nStud [\"Murugan\"]=99                # Statement 3\nprint(Stud.pop())                  # Statement 4\nprint(Stud)                        # Statement 5</pre>",
+  "opts": [
+   "Statement 2",
+   "Statement 3",
+   "Statement 4",
+   "Statements 2 and 4"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2023-Q10",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q10",
+  "model": "Cardinality is the number of tuples (rows) in a relation. Degree is the number of attributes (columns), and a domain is the set of allowed values of an attribute.",
+  "text": "The number of rows (tuples) in a relation is called its",
+  "opts": [
+   "attribute",
+   "degree",
+   "domain",
+   "cardinality"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS04-Y2023-Q11",
+  "mch": 4,
+  "topic": "File pointer: seek and tell",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q11",
+  "model": "The default reference_point is 0, meaning the offset is measured from the beginning of the file. 1 means from the current position and 2 from the end of the file.",
+  "text": "seek() is written file_object.seek(offset[, reference_point]). What is the default reference_point?",
+  "opts": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2023-Q12",
+  "mch": 7,
+  "topic": "SELECT with WHERE, ORDER BY and DISTINCT",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q12",
+  "model": "ORDER BY sorts the result on the given column (ascending by default, DESC for descending). WHERE filters rows, HAVING filters groups and DISTINCT removes duplicates.",
+  "text": "Which clause in a SELECT statement sorts the result by a chosen column?",
+  "opts": [
+   "WHERE",
+   "ORDER BY",
+   "HAVING",
+   "DISTINCT"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS06-Y2023-Q13",
+  "mch": 6,
+  "topic": "Transmission media",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q13",
+  "model": "Microwaves are unidirectional line-of-sight waves, so they are used for point-to-point (unicast) links such as radar, satellite and microwave towers. Radio waves spread in all directions (broadcast) and infrared works only over very short distances. Official answer (c) MICROWAVES; CBSE also gave full marks for (d) RADIOWAVES.",
+  "text": "Which medium is used for one-to-one (unicast) links such as radar and satellite communication?",
+  "opts": [
+   "Infrared waves",
+   "Bluetooth",
+   "Microwaves",
+   "Radio waves"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2023-Q14",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q14",
+  "model": "3*5 = 15, 15/3 = 5.0 and 5%2 = 1, so the expression is 4 + 5.0 - 1 = 8.0. The result is a float because / always returns a float.",
+  "text": "What does print(4+3*5/3-5%2) display?",
+  "opts": [
+   "8.5",
+   "8.0",
+   "10.2",
+   "10.0"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2023-Q15",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q15",
+  "model": "The built-in sum() returns the total of all numeric elements, e.g. sum([1, 2, 3]) is 6. count() counts occurrences of a value; total() and add() are not list functions.",
+  "text": "Which built-in function adds up all the elements of a list?",
+  "opts": [
+   "count()",
+   "sum()",
+   "total()",
+   "add()"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS08-Y2023-Q16",
+  "mch": 8,
+  "topic": "fetchone, fetchmany, fetchall and rowcount",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q16",
+  "model": "fetchall() returns a list in which each row of the result set is a tuple, e.g. [('E101', 'Ravi', 50000, 'Delhi'), ...]. fetchone() returns a single tuple (or None).",
+  "text": "The cursor method fetchall() returns the result rows as a",
+  "opts": [
+   "tuple of lists",
+   "list of tuples",
+   "list of strings",
+   "tuple of strings"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS02-Y2023-Q17",
+  "mch": 2,
+  "topic": "Types of functions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q17",
+  "model": "(A) is true: a module's functions are available only after the module is imported. (R) is also true: Python allows the import statement anywhere, as long as it runs before the function is used. But R only says where import may be written; it does not explain why the import is needed, so the answer is (b). (Official answer (b); CBSE gave ½ mark for (a).)",
+  "text": "Assertion (A): A module must be imported before its functions can be used.<br>Reason (R): An import statement may appear anywhere in a program, as long as it comes before the module's functions are used.",
+  "opts": [
+   "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+   "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS05-Y2023-Q18",
+  "mch": 5,
+  "topic": "Stack and the LIFO principle",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q18",
+  "model": "(A) is true: the last element pushed is the first one popped (LIFO). CBSE's key treats (R) as false: a stack is defined by pushing and popping at one end (the top), not by list positions. 'The index after the last existing element' describes only one way of storing a stack in a list; with insert(0, x), for example, the top would be at index 0. So the official answer is (c) (A) is true but (R) is false. CBSE also gave full marks for (b) and for (a).",
+  "text": "Assertion (A): A stack works on the LIFO principle.<br>Reason (R): Each newly pushed element is placed just after the last element already in the stack.",
+  "opts": [
+   "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+   "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2023-Q19",
+  "mch": 1,
+  "topic": "Flow of control: if, for, while, break, continue",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q19",
+  "model": "def max_num (L) :\n    max=L[0]\n    for a in L :\n        if a &gt; max:\n            max=a\n    return max\nCorrections (underline in the answer book): L(0) changed to L[0]; colon added after if a &gt; max; max=a indented inside the if block.",
+  "text": "Atharva's function should return the largest value in a list, but it has syntax errors. Rewrite it correctly and underline your corrections.<pre class=\"code\">def max_num (L) :\n    max=L(0)\n    for a in L :\n      if a &gt; max\n      max=a\n    return max</pre>",
+  "scheme": [
+   [
+    "L(0) corrected to L[0].",
+    0.5
+   ],
+   [
+    "Colon added after if a > max.",
+    0.5
+   ],
+   [
+    "max = a indented inside the if block.",
+    0.5
+   ],
+   [
+    "Corrections underlined.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2023-Q20a",
+  "mch": 6,
+  "topic": "Transmission media",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q20",
+  "model": "Wired (guided) transmission: data is carried along a physical cable that links the devices, e.g. twisted pair cable, coaxial cable, optical fibre. It is more secure and less affected by interference, but devices cannot move freely and cabling is costly over long distances.\nWireless (unguided) transmission: data is carried through air or space as electromagnetic waves with no physical connection, e.g. radio waves, microwaves, infrared. It allows mobility and is easy to set up over difficult terrain, but is less secure and more prone to interference.",
+  "text": "How is wired transmission different from wireless transmission?",
+  "scheme": [
+   [
+    "Wired (guided): devices linked by a physical cable such as twisted pair, coaxial or optical fibre (one clear difference earns full marks).",
+    1
+   ],
+   [
+    "Wireless (unguided): data travels through the air as electromagnetic waves, for example Bluetooth, microwaves, infrared, radio.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2023-Q20b",
+  "mch": 6,
+  "topic": "Introduction to web services",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q20 (OR)",
+  "model": "A URL (Uniform Resource Locator) is the complete address of a specific resource on the web; it includes the protocol, the domain name and the path, e.g. https://www.cbse.gov.in/cbsenew/question-paper.html.\nA domain name is only the human-readable name that identifies the website (server) and maps to its IP address; it is a part of the URL, e.g. www.cbse.gov.in (cbse.gov.in) in the URL above.",
+  "text": "Using an example, explain how a URL differs from a domain name.",
+  "scheme": [
+   [
+    "A URL is the full address of a particular web page or resource; a domain name is only the name of the site with its top-level domain.",
+    1
+   ],
+   [
+    "Example: URL https://www.ncert.nic.in/textbook/textbook.htm, domain name ncert.nic.in (a correct contrasting example alone earns full marks).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2023-Q21",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q21",
+  "model": "(a) ['Rajat', 'Rajan', 'Ashish']\nThe slice starts at index -1 ('Rajat') and moves backwards by 1, stopping before index -4 ('Ankit'), so it takes indices -1, -2, -3.\n(b) 1\nindex() returns the position of the first occurrence of 20 in tup1, which is index 1 (the 20 inside the nested tuple is not an element of tup1 itself).",
+  "text": "(a) Listofnames = [\"Aman\",\"Ankit\",\"Ashish\",\"Rajan\",\"Rajat\"]. What does print(Listofnames[-1:-4:-1]) display?<br>(b) tup1 = (10,20,30,(10,20,30),40). What does print(tup1.index(20)) display?",
+  "scheme": [
+   [
+    "(a) ['Rajat', 'Rajan', 'Ashish'] (½ if the names are right but the order is wrong).",
+    1
+   ],
+   [
+    "(b) 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q22",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q22",
+  "model": "A table may have more than one attribute (or set of attributes) that can uniquely identify each row; these are its candidate keys. One candidate key is chosen as the primary key, and the remaining candidate keys are called alternate keys.\nExample: in STUDENT(AdmNo, RollNo, AadharNo, Name), both AdmNo and AadharNo are unique for every student, so both are candidate keys. If AdmNo is chosen as the primary key, AadharNo is an alternate key.",
+  "text": "What is an alternate key in a relational database? Give a suitable example.",
+  "scheme": [
+   [
+    "Alternate keys are the candidate keys that were not chosen as the primary key.",
+    1
+   ],
+   [
+    "Example: RegNo and AadhaarNo are both candidate keys; if RegNo is the primary key, AadhaarNo is an alternate key.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2023-Q23",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q23",
+  "model": "(a) (i) HTML: HyperText Markup Language\n(ii) TCP: Transmission Control Protocol\n(b) A protocol is a set of rules that govern data communication. Protocols are needed so that different devices (with different hardware and software) can communicate: they fix the format of data, how it is addressed and sent, the speed and sequence of transmission, and how errors are detected and corrected. Without common protocols the sender and receiver could not understand each other.",
+  "text": "(a) Give the full forms of (i) HTML and (ii) TCP.<br>(b) Why are protocols needed?",
+  "scheme": [
+   [
+    "(a)(i) HyperText Markup Language.",
+    0.5
+   ],
+   [
+    "(a)(ii) Transmission Control Protocol.",
+    0.5
+   ],
+   [
+    "(b) They are the agreed rules that let different computers communicate and exchange data correctly.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2023-Q24a",
+  "mch": 2,
+  "topic": "Passing mutable and immutable objects",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q24",
+  "model": "['CSCS', 'HINDIHINDI', 'PHYSICSPHYSICS', 'CHEMISTRYCHEMISTRY', 'MATHSMATHS']\nlen(lst) is the length of the list (5), not of a word, so the condition len(lst)&gt;4 is True for every i from 0 to 4 and each string is joined to itself. A list is mutable and passed by reference, so the changes made inside short_sub appear in subject.",
+  "text": "What does this code print?<pre class=\"code\">def short_sub (lst,n) :\n    for i in range (0,n) :\n        if len (lst)&gt;4:\n            lst [i]=lst [i]+lst[i]\n        else:\n            lst[i]=lst[i]\nsubject=['CS','HINDI','PHYSICS','CHEMISTRY','MATHS']\nshort_sub(subject,5)\nprint(subject)</pre>",
+  "scheme": [
+   [
+    "['CSCS', 'HINDIHINDI', 'PHYSICSPHYSICS', 'CHEMISTRYCHEMISTRY', 'MATHSMATHS']",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2023-Q24b",
+  "mch": 2,
+  "topic": "Scope: local, global and the LEGB rule",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q24 (OR)",
+  "model": "65#70@\nThe global a is 30, which is even, so each call adds 30 to its argument: call(35) returns 65 and call(40) returns 70. The global x=20 is not used, because x inside call is the parameter. end=\"#\" and end=\"@\" keep both values on one line.",
+  "text": "What does this code print?<pre class=\"code\">a =30\ndef call (x) :\n    global a\n    if a%2==0:\n        x+=a\n    else:\n        x-=a\n    return x\nx=20\nprint(call(35),end=\"#\")\nprint(call(40),end= \"@\")</pre>",
+  "scheme": [
+   [
+    "65",
+    0.5
+   ],
+   [
+    "#",
+    0.5
+   ],
+   [
+    "70",
+    0.5
+   ],
+   [
+    "@  (so the output is 65#70@)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q25a",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q25",
+  "model": "CHAR(n) is a fixed-length data type: every value occupies n characters, and shorter values are padded with spaces. E.g. Name CHAR(10) storing 'Ravi' still uses 10 characters.\nVARCHAR(n) is a variable-length data type: it stores only the characters actually entered, up to a maximum of n. E.g. Name VARCHAR(10) storing 'Ravi' uses only 4 characters (plus a small length overhead).\nCHAR suits values of fixed size (e.g. Gender CHAR(1), PIN code); VARCHAR saves space for values of varying length (names, addresses).",
+  "text": "Using examples, explain how the SQL types CHAR and VARCHAR differ.",
+  "scheme": [
+   [
+    "CHAR is fixed length: CHAR(20) holding 'India' still takes 20 characters of space.",
+    1
+   ],
+   [
+    "VARCHAR is variable length: VARCHAR(20) holding 'India' takes only 5.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q25b",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q25 (OR)",
+  "model": "DDL (Data Definition Language) commands: CREATE, ALTER (also DROP).\nDML (Data Manipulation Language) commands: INSERT, UPDATE (also DELETE, SELECT).",
+  "text": "Name two DDL commands and two DML commands.",
+  "scheme": [
+   [
+    "DDL 1: CREATE (or ALTER, DROP).",
+    0.5
+   ],
+   [
+    "DDL 2: a second DDL command.",
+    0.5
+   ],
+   [
+    "DML 1: INSERT (or UPDATE, DELETE, SELECT).",
+    0.5
+   ],
+   [
+    "DML 2: a second DML command.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q26",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q26",
+  "model": "(a) Rows = 2, Columns = 4.\nThe natural join matches on the common column LOAN_NO: only L-170 (RAVYA) and L-230 (KRISH) appear in both tables (L-171 has no loan). The common column appears once, so the columns are LOAN_NO, B_NAME, AMOUNT, CUST_NAME.\n(b)(i)\n    F_NAME  | CITY\n    SAHIL   | KANPUR\n    VEDA    | KANPUR\n    SAMEER  | ROOP NAGAR\n    MAHIR   | SONIPAT\n    MARY    | DELHI\n    ATHARVA | DELHI\n(States in descending order: UTTAR PRADESH, PUNJAB, HARYANA, DELHI.)\n(ii)\n    CITY\n    KANPUR\n    ROOP NAGAR\n    DELHI\n    SONIPAT\n(iii)\n    F_NAME  | STATE\n    SAHIL   | UTTAR PRADESH\n    MAHIR   | HARYANA\n    ATHARVA | DELHI\n    VEDA    | UTTAR PRADESH\n(L_NAME has 'HA' in the 2nd and 3rd positions: KHAN, SHARMA, BHARDWAJ, SHARMA.)\n(iv)\n    CITY       | COUNT(*)\n    KANPUR     | 2\n    ROOP NAGAR | 1\n    DELHI      | 2\n    SONIPAT    | 1",
+  "text": "(a) For the tables LOAN and BORROWER below, how many rows and columns does their natural join have? (1)<br>(b) Give the output of these queries on the table WORKER below: (2)<br>(i) SELECT F_NAME, CITY FROM WORKER ORDER BY STATE DESC;<br>(ii) SELECT DISTINCT(CITY) FROM WORKER;<br>(iii) SELECT F_NAME, STATE FROM WORKER WHERE L_NAME LIKE '_HA%';<br>(iv) SELECT CITY, COUNT(*) FROM WORKER GROUP BY CITY;<pre class=\"code\">Table: LOAN\nLOAN_NO | B_NAME | AMOUNT\nL-170   | DELHI  | 3000\nL-230   | KANPUR | 4000\n\nTable: BORROWER\nCUST_NAME | LOAN_NO\nJOHN      | L-171\nKRISH     | L-230\nRAVYA     | L-170\n\nTABLE: WORKER\nW_ID | F_NAME  | L_NAME   | CITY       | STATE\n102  | SAHIL   | KHAN     | KANPUR     | UTTAR PRADESH\n104  | SAMEER  | PARIKH   | ROOP NAGAR | PUNJAB\n105  | MARY    | JONES    | DELHI      | DELHI\n106  | MAHIR   | SHARMA   | SONIPAT    | HARYANA\n107  | ATHARVA | BHARDWAJ | DELHI      | DELHI\n108  | VEDA    | SHARMA   | KANPUR     | UTTAR PRADESH</pre>",
+  "scheme": [
+   [
+    "(a) 2 rows.",
+    0.5
+   ],
+   [
+    "(a) 4 columns.",
+    0.5
+   ],
+   [
+    "(b)(i) SAHIL KANPUR, VEDA KANPUR, SAMEER ROOP NAGAR, MAHIR SONIPAT, MARY DELHI, ATHARVA DELHI",
+    0.5
+   ],
+   [
+    "(b)(ii) KANPUR, ROOP NAGAR, DELHI, SONIPAT",
+    0.5
+   ],
+   [
+    "(b)(iii) SAHIL UTTAR PRADESH, MAHIR HARYANA, ATHARVA DELHI, VEDA UTTAR PRADESH",
+    0.5
+   ],
+   [
+    "(b)(iv) KANPUR 2, ROOP NAGAR 1, DELHI 2, SONIPAT 1 (headings, case and row order ignored)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q27a",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q27",
+  "model": "def LongLines():\n    f = open('LINES.TXT', 'r')\n    for line in f:\n        words = line.split()\n        if len(words) &gt;= 10:\n            print(line, end='')\n    f.close()\n\nLongLines()",
+  "text": "Write a function LongLines() that reads the text file LINES.TXT and prints only the lines that contain 10 or more words.<br>Example file:<br>Once upon a time, there was a woodcutter<br>He lived in a little house in a beautiful, green wood.<br>One day, he was merrily chopping some wood.<br>He saw a little girl skipping through the woods, whistling happily.<br>The girl was followed by a big gray wolf.<br>Output:<br>He lived in a little house in a beautiful, green wood.<br>He saw a little girl skipping through the woods, whistling happily.",
+  "scheme": [
+   [
+    "Function header.",
+    0.5
+   ],
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "File read correctly.",
+    0.5
+   ],
+   [
+    "Word count checked: len(line.split()) >= 10.",
+    1
+   ],
+   [
+    "Matching lines printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q27b",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q27 (OR)",
+  "model": "def count_Dwords():\n    f = open('Details.txt', 'r')\n    data = f.read()\n    words = data.split()\n    count = 0\n    for w in words:\n        if w[-1].isdigit():\n            count += 1\n    print('Number of words ending with a digit are', count)\n    f.close()\n\ncount_Dwords()",
+  "text": "Write a function count_Dwords() that counts the words in the text file Details.txt that end with a digit.<br>Example file:<br>On seat2 VIP1 will sit and<br>On seat1 VVIP2 will be sitting<br>Output:<br>Number of words ending with a digit are 4",
+  "scheme": [
+   [
+    "Function header.",
+    0.5
+   ],
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "File read correctly.",
+    0.5
+   ],
+   [
+    "Condition: the last character of the word is a digit (word[-1].isdigit()).",
+    1
+   ],
+   [
+    "Count printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q28",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q28",
+  "model": "(a)(i)\n    MIN(PRICE) | MAX(PRICE)\n    200        | 4300\n(ii)\n    COMPANY  | COUNT(*)\n    LOGITECH | 2\n    CANON    | 2\n(iii)\n    PROD_NAME | QTY_SOLD\n    MOUSE     | 3\n    KEYBOARD  | 2\n    JOYSTICK  | 2\n(iv)\n    PROD_NAME     | COMPANY  | QUARTER\n    MOUSE         | LOGITECH | 2\n    LASER PRINTER | CANON    | 1\n    KEYBOARD      | LOGITECH | 2\n    JOYSTICK      | IBALL    | 1\n(Only P001-P004 appear in SALES, so only those products are joined.)\n(b) SHOW DATABASES;",
+  "text": "(a) Give the output of these queries on the tables COMPUTER and SALES below: (2)<br>(i) SELECT MIN(PRICE), MAX(PRICE) FROM COMPUTER;<br>(ii) SELECT COMPANY, COUNT(*) FROM COMPUTER GROUP BY COMPANY HAVING COUNT(COMPANY) > 1;<br>(iii) SELECT PROD_NAME, QTY_SOLD FROM COMPUTER C, SALES S WHERE C.PROD_ID=S.PROD_ID AND TYPE = 'INPUT';<br>(iv) SELECT PROD_NAME, COMPANY, QUARTER FROM COMPUTER C, SALES S WHERE C.PROD_ID=S.PROD_ID;<br>(b) Write the command that lists all databases. (1)<pre class=\"code\">Table: COMPUTER\nPROD_ID | PROD_NAME       | PRICE | COMPANY  | TYPE\nP001    | MOUSE           | 200   | LOGITECH | INPUT\nP002    | LASER PRINTER   | 4000  | CANON    | OUTPUT\nP003    | KEYBOARD        | 500   | LOGITECH | INPUT\nP004    | JOYSTICK        | 1000  | IBALL    | INPUT\nP005    | SPEAKER         | 1200  | CREATIVE | OUTPUT\nP006    | DESKJET PRINTER | 4300  | CANON    | OUTPUT\n\nTable: SALES\nPROD_ID | QTY_SOLD | QUARTER\nP002    | 4        | 1\nP003    | 2        | 2\nP001    | 3        | 2\nP004    | 2        | 1</pre>",
+  "scheme": [
+   [
+    "(a)(i) 200 4300",
+    0.5
+   ],
+   [
+    "(a)(ii) LOGITECH 2, CANON 2",
+    0.5
+   ],
+   [
+    "(a)(iii) MOUSE 3, KEYBOARD 2, JOYSTICK 2",
+    0.5
+   ],
+   [
+    "(a)(iv) MOUSE LOGITECH 2, LASER PRINTER CANON 1, KEYBOARD LOGITECH 2, JOYSTICK IBALL 1",
+    0.5
+   ],
+   [
+    "(b) SHOW DATABASES;",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2023-Q29",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q29",
+  "model": "def EOReplace(L):\n    for i in range(len(L)):\n        if L[i] % 2 == 0:\n            L[i] = L[i] + 1\n        else:\n            L[i] = L[i] - 1\n    print('L=', L, sep='')\n\nL = [10, 20, 30, 40, 35, 55]\nEOReplace(L)",
+  "text": "Write a function EOReplace(L) that takes a list of numbers and adds 1 to every even number and subtracts 1 from every odd number.<br>Example: L = [10,20,30,40,35,55] becomes [11,21,31,41,34,54]",
+  "scheme": [
+   [
+    "Function header.",
+    0.5
+   ],
+   [
+    "List received as parameter.",
+    0.5
+   ],
+   [
+    "Loop over the indices.",
+    0.5
+   ],
+   [
+    "Even/odd check.",
+    0.5
+   ],
+   [
+    "Even values increased by 1.",
+    0.5
+   ],
+   [
+    "Odd values decreased by 1.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2023-Q30a",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q30",
+  "model": "Hotel = []\n\ndef Push_Cust(Cust):\n    for rec in Cust:\n        if rec[1] == 'Delux':\n            Hotel.append(rec[0])\n\ndef Pop_Cust():\n    while True:\n        if Hotel == []:\n            print('Underflow')\n            break\n        else:\n            print(Hotel.pop())\n\nCust = [['Siddharth', 'Delux'], ['Rahul', 'Standard'], ['Jerry', 'Delux']]\nPush_Cust(Cust)\nPop_Cust()\n\n(The customer records are passed to Push_Cust as a list of [name, room type] lists.)",
+  "text": "Each customer record is a list [Customer_name, Room_Type]. Using a stack named Hotel, write:<br>(i) Push_Cust(): pushes the names of customers staying in 'Delux' rooms;<br>(ii) Pop_Cust(): pops and prints each name, and prints \"Underflow\" when the stack is empty.<br>Example records: [\"Siddharth\", \"Delux\"], [\"Rahul\", \"Standard\"], [\"Jerry\", \"Delux\"]. The stack holds Jerry on top of Siddharth, and the output is:<br>Jerry<br>Siddharth<br>Underflow",
+  "scheme": [
+   [
+    "Push_Cust() header.",
+    0.5
+   ],
+   [
+    "Loop over the records in Push_Cust().",
+    0.5
+   ],
+   [
+    "Room type checked as 'Delux' and the name appended.",
+    0.5
+   ],
+   [
+    "Pop_Cust() header.",
+    0.5
+   ],
+   [
+    "Loop in Pop_Cust() while the stack has items.",
+    0.5
+   ],
+   [
+    "Names popped and printed, then 'Underflow' when empty.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2023-Q30b",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q30 (OR)",
+  "model": "stack = []\n\ndef Push(Vehicle):\n    for car in Vehicle:\n        if Vehicle[car].upper() == 'TATA':\n            stack.append(car)\n\nVehicle = {'Santro': 'Hyundai', 'Nexon': 'TATA', 'Safari': 'Tata'}\nPush(Vehicle)\nfor i in range(len(stack) - 1, -1, -1):\n    print(stack[i])\n\n(The last three lines only display the stack from top to bottom to show the result: Safari, then Nexon.)",
+  "text": "Write a function Push(Vehicle), where Vehicle is a dictionary {car_name: maker}. Push onto a stack the name of every car whose maker is TATA, in any mix of upper and lower case (Tata, TaTa and so on).<br>Example: Vehicle = {\"Santro\":\"Hyundai\",\"Nexon\":\"TATA\",\"Safari\":\"Tata\"} leaves the stack with Safari on top of Nexon.",
+  "scheme": [
+   [
+    "Function header.",
+    0.5
+   ],
+   [
+    "Loop over the dictionary.",
+    0.5
+   ],
+   [
+    "Case-insensitive check, for example maker.upper() == 'TATA'.",
+    1
+   ],
+   [
+    "Car name appended to the stack.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2023-Q31",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q31",
+  "model": "(i) Branch D, because it has the maximum number of computers (115); by the 80-20 rule most traffic stays inside the block, which reduces network traffic and cabling.\n(ii) Star topology with the server in Branch D as the centre: Branch D to Branch C (15 m), Branch D to Branch B (35 m) and Branch D to Branch A (65 m).\n(iii) A switch in each branch, to connect all the computers of that branch (a hub is also acceptable).\n(iv) WAN (Wide Area Network), because Delhi and Kanpur are about 300 km apart, in different cities; a network spanning cities beyond a metropolitan area is a WAN.\n(v) FTP (File Transfer Protocol).",
+  "text": "A Delhi IT firm is networking its four Delhi branches (A, B, C, D) and its Marketing department in Kanpur.<br>Distances: A to B 40 m; A to C 80 m; A to D 65 m; B to C 30 m; B to D 35 m; C to D 15 m; Delhi to Kanpur 300 km.<br>Computers: A 15; B 25; C 40; D 115.<br>(i) Where should the server for the Delhi branches go, and why?<br>(ii) Suggest a cable layout to connect the Delhi branches.<br>(iii) Which device should each branch use to connect its own computers?<br>(iv) Linking Delhi with Kanpur, 300 km away, makes which network: LAN, MAN or WAN? Why?<br>(v) Which protocol would help transfer files between Delhi and Kanpur?",
+  "scheme": [
+   [
+    "(i) Branch D.",
+    0.5
+   ],
+   [
+    "(i) It has the most computers.",
+    0.5
+   ],
+   [
+    "(ii) A valid layout, for example a star centred on Branch D.",
+    1
+   ],
+   [
+    "(iii) Switch (or hub).",
+    1
+   ],
+   [
+    "(iv) WAN.",
+    0.5
+   ],
+   [
+    "(iv) The sites are in different cities, 300 km apart.",
+    0.5
+   ],
+   [
+    "(v) FTP.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2023-Q32a",
+  "mch": 8,
+  "topic": "commit() and close()",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q32",
+  "model": "(a) Option (i) 10#25#15 / 20#25#25.\nfirst = randint(2,5)-1 is 1 to 4; sec = randint(3,6)-2 is 1 to 4; third = randint(1,4) is 1 to 4. So every printed value is M[1] to M[4], i.e. 10, 15, 20 or 25. Option (ii) has 5 (M[0]) and option (iii) has 30 (M[5]), which are impossible; option (iv) ends with #, but sep='#' only goes between values. The loop runs twice (i = 1, 2), so two lines are printed.\n(b)\nimport mysql.connector as mysql                    # Statement 1\ndef delete( ) :\n    mydb=mysql.connect(host=\"localhost\",user=\"root\",\n    passwd=\"root\",database=\"emp\")\n    mycursor=mydb.cursor( )\n    mycursor.execute(\"DELETE FROM employee WHERE E_code='E101'\")   # Statement 2\n    mydb.commit()                                  # Statement 3\n    print (\"Record deleted\")",
+  "text": "(a) Which output(s) could this program produce? (2)<pre class=\"code\">import random\nM=[5,10,15,20,25,30]\nfor i in range(1,3):\n    first=random.randint(2,5)-1\n    sec=random.randint(3,6)-2\n    third=random.randint(1,4)\n    print(M[first],M[sec],M[third],sep=\"#\")</pre>(i) 10#25#15 then 20#25#25<br>(ii) 5#25#20 then 25#20#15<br>(iii) 30#20#20 then 20#25#25<br>(iv) 10#15#25# then 15#20#10#<br>(b) The table employee is in the MySQL database emp, with fields E_code (string), E_name (string), Sal (integer) and City (string). Connect with user root and password root. Complete the function so that it deletes the employee whose E_code is 'E101': Statement 1 imports the library, Statement 2 runs the delete, Statement 3 makes the change permanent. (3)<pre class=\"code\">import ___________ as mysql      # Statement 1\ndef delete( ) :\n    mydb=mysql.connect(host=\"localhost\",user=\"root\",\n    passwd=\"root\",database=\"emp\")\n    mycursor=mydb.cursor( )\n    _________________ # Statement 2\n    _________________ # Statement 3\n    print (\"Record deleted\")</pre>",
+  "scheme": [
+   [
+    "(a) Only option (i) (½ lost for each extra option chosen).",
+    2
+   ],
+   [
+    "(b) Statement 1: import mysql.connector as mysql",
+    1
+   ],
+   [
+    "(b) Statement 2: mycursor.execute(...)",
+    0.5
+   ],
+   [
+    "(b) Query: DELETE FROM employee WHERE E_code='E101'",
+    0.5
+   ],
+   [
+    "(b) Statement 3: mydb",
+    0.5
+   ],
+   [
+    "(b) .commit()",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2023-Q32b",
+  "mch": 8,
+  "topic": "fetchone, fetchmany, fetchall and rowcount",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q32 (OR)",
+  "model": "(a) N1@3\nTrace: count 0, 'N': even, 'N'.lower() is 'n' (a non-empty string, so True), add 'N'. count 1, 'o': odd, add '1'. count 2, '@': even, '@'.lower() is '@' (True), add '@'.upper() = '@'. count 3, '1': odd, add '3'. So newstr = 'N1@3'.\n(b)\nimport mysql.connector as mysql                    # Statement 1\ndef display():\n    mydb=mysql.connect(host=\"localhost\",user=\"root\",\n    passwd=\"root\",database=\"emp\")\n    mycursor=mydb.cursor()\n    mycursor.execute(\"SELECT * FROM employee WHERE City='Delhi'\")   # Statement 2\n    details = mycursor.fetchall()                  # Statement 3\n    for i in details:\n        print (i)",
+  "text": "(a) What does this code print? (2)<pre class=\"code\">def makenew(mystr):\n    newstr=\"\"\n    count=0\n    for i in mystr:\n        if count%2!=0:\n            newstr=newstr+str(count)\n        else:\n            if i.lower():\n                newstr=newstr+i.upper()\n            else:\n                newstr=newstr+i\n        count+=1\n    print(newstr)\nmakenew(\"No@1\")</pre>(b) The table employee is in the MySQL database emp, with fields E_code (string), E_name (string), Sal (integer) and City (string). Connect with user root and password root. Complete the function so that it shows only employees from Delhi: Statement 1 imports the library, Statement 2 runs the query, Statement 3 reads all the matching rows into details. (3)<pre class=\"code\">import ___________ as mysql      # Statement 1\ndef display():\n    mydb=mysql.connect(host=\"localhost\",user=\"root\",\n    passwd=\"root\",database=\"emp\")\n    mycursor=mydb.cursor()\n    ____________________ # Statement 2\n    details = __________ # Statement 3\n    for i in details:\n        print (i)</pre>",
+  "scheme": [
+   [
+    "(a) N",
+    0.5
+   ],
+   [
+    "(a) 1",
+    0.5
+   ],
+   [
+    "(a) @",
+    0.5
+   ],
+   [
+    "(a) 3, so the output is N1@3",
+    0.5
+   ],
+   [
+    "(b) Statement 1: import mysql.connector as mysql",
+    1
+   ],
+   [
+    "(b) Statement 2: mycursor.execute(...)",
+    0.5
+   ],
+   [
+    "(b) Query: SELECT * FROM employee WHERE City='Delhi'",
+    0.5
+   ],
+   [
+    "(b) Statement 3: mycursor",
+    0.5
+   ],
+   [
+    "(b) .fetchall()",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q33a",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q33",
+  "model": "Difference: a CSV file stores tabular data as records whose fields are separated by commas (a delimiter), so it can be opened in a spreadsheet and read field by field with the csv module; a plain text file stores free-form text as lines of characters with no field structure.\n\nimport csv\n\ndef COURIER_ADD():\n    f = open('courier.csv', 'a', newline='')\n    w = csv.writer(f)\n    cid = input('Enter Courier ID: ')\n    s_name = input('Enter Sender name: ')\n    Source = input('Enter Source address: ')\n    destination = input('Enter Destination address: ')\n    w.writerow([cid, s_name, Source, destination])\n    f.close()\n\ndef COURIER_SEARCH():\n    f = open('courier.csv', 'r', newline='')\n    r = csv.reader(f)\n    dest = input('Enter destination to search: ')\n    for rec in r:\n        if rec[3] == dest:\n            print(rec)\n    f.close()\n\nCOURIER_ADD()\nCOURIER_SEARCH()",
+  "text": "Give one difference between a CSV file and a text file.<br>Write a program that defines and calls:<br>(i) COURIER_ADD(): reads a courier record from the user and appends it to courier.csv as a list [cid, s_name, Source, destination] (courier ID, sender name, source and destination);<br>(ii) COURIER_SEARCH(): reads a destination and prints every courier record going there.",
+  "scheme": [
+   [
+    "One difference, for example: CSV stores comma-separated values that open in a spreadsheet and are handled with the csv module; a plain text file needs no module and is read in a text editor.",
+    1
+   ],
+   [
+    "csv module imported.",
+    0.5
+   ],
+   [
+    "courier.csv opened in append mode ('a') in COURIER_ADD().",
+    0.5
+   ],
+   [
+    "Values read from the user.",
+    0.5
+   ],
+   [
+    "writerow() used correctly.",
+    0.5
+   ],
+   [
+    "File opened in read mode ('r') in COURIER_SEARCH().",
+    0.5
+   ],
+   [
+    "csv.reader used correctly.",
+    0.5
+   ],
+   [
+    "Records with the matching destination printed.",
+    0.5
+   ],
+   [
+    "Both functions called.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q33b",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q33 (OR)",
+  "model": "Closing a file flushes any data still held in the buffer to the disk (so nothing written is lost), breaks the link between the file object and the file, and frees the system resources used by the open file; it also lets the file be opened safely by other programs.\n\nimport csv\n\ndef Add_Book():\n    f = open('Book.csv', 'a', newline='')\n    w = csv.writer(f)\n    book_ID = input('Enter Book ID: ')\n    B_name = input('Enter Book name: ')\n    pub = input('Enter Publisher: ')\n    w.writerow([book_ID, B_name, pub])\n    f.close()\n\ndef Search_Book():\n    f = open('Book.csv', 'r', newline='')\n    r = csv.reader(f)\n    p = input('Enter publisher name: ')\n    count = 0\n    for rec in r:\n        if rec[2] == p:\n            count += 1\n    print('Number of books published by', p, 'are', count)\n    f.close()\n\nAdd_Book()\nSearch_Book()",
+  "text": "Why should a file be closed before the program ends?<br>Write a program that defines and calls:<br>(i) Add_Book(): reads book details and appends them to Book.csv as a list [book_ID, B_name, pub] (ID, title, publisher);<br>(ii) Search_Book(): reads a publisher name and prints how many books that publisher has.",
+  "scheme": [
+   [
+    "Closing flushes any data still in the buffer to the file and frees the file.",
+    1
+   ],
+   [
+    "csv module imported.",
+    0.5
+   ],
+   [
+    "Book.csv opened in append mode ('a') in Add_Book().",
+    0.5
+   ],
+   [
+    "Values read from the user.",
+    0.5
+   ],
+   [
+    "writerow() used correctly.",
+    0.5
+   ],
+   [
+    "File opened in read mode ('r') in Search_Book().",
+    0.5
+   ],
+   [
+    "csv.reader used correctly.",
+    0.5
+   ],
+   [
+    "Count of the publisher's books printed.",
+    0.5
+   ],
+   [
+    "Both functions called.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q34a",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q34",
+  "model": "(i) LABNO and LAB_NAME (both have a different value in every row; INCHARGE, CAPACITY and FLOOR have repeated values).\n(ii) Degree = 5 (columns), Cardinality = 5 (rows).\n(iii)(a) INSERT INTO LAB VALUES ('L006', 'PHYSICS', 'Ravi', 25, 'II');\n(b) UPDATE LAB SET CAPACITY = CAPACITY + 10 WHERE FLOOR = 'I';",
+  "text": "Mr. Rahul, the school's estate manager, keeps details of the labs in the table LAB below.<br>(i) Which columns could be candidate keys? (1)<br>(ii) Give the degree and cardinality of the table. (1)<br>(iii) Write statements to: (2)<br>(a) add a new row with suitable data;<br>(b) raise the capacity of every lab on floor 'I' by 10.<pre class=\"code\">Table: LAB\nLABNO | LAB_NAME  | INCHARGE | CAPACITY | FLOOR\nL001  | CHEMISTRY | Daisy    | 20       | I\nL002  | BIOLOGY   | Venky    | 20       | II\nL003  | MATH      | Preeti   | 15       | I\nL004  | LANGUAGE  | Daisy    | 36       | III\nL005  | COMPUTER  | Mary Kom | 37       | II</pre>",
+  "scheme": [
+   [
+    "(i) LABNO and LAB_NAME (½ for only one).",
+    1
+   ],
+   [
+    "(ii) Degree 5.",
+    0.5
+   ],
+   [
+    "(ii) Cardinality 5.",
+    0.5
+   ],
+   [
+    "(iii)(a) INSERT INTO LAB",
+    0.5
+   ],
+   [
+    "(iii)(a) VALUES ('L006','PHYSICS','RAVI',25,'II');",
+    0.5
+   ],
+   [
+    "(iii)(b) UPDATE LAB SET",
+    0.5
+   ],
+   [
+    "(iii)(b) CAPACITY = CAPACITY + 10 WHERE FLOOR = 'I';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2023-Q34b",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q34 (OR)",
+  "model": "(i) LABNO and LAB_NAME (both have a different value in every row; INCHARGE, CAPACITY and FLOOR have repeated values).\n(ii) Degree = 5 (columns), Cardinality = 5 (rows).\n(iii)(a) ALTER TABLE LAB ADD PRIMARY KEY (LABNO);\n(b) DROP TABLE LAB;",
+  "text": "Mr. Rahul, the school's estate manager, keeps details of the labs in the table LAB below.<br>(i) Which columns could be candidate keys? (1)<br>(ii) Give the degree and cardinality of the table. (1)<br>(iii) Write statements to: (2)<br>(a) make LABNO the primary key;<br>(b) delete the table LAB.<pre class=\"code\">Table: LAB\nLABNO | LAB_NAME  | INCHARGE | CAPACITY | FLOOR\nL001  | CHEMISTRY | Daisy    | 20       | I\nL002  | BIOLOGY   | Venky    | 20       | II\nL003  | MATH      | Preeti   | 15       | I\nL004  | LANGUAGE  | Daisy    | 36       | III\nL005  | COMPUTER  | Mary Kom | 37       | II</pre>",
+  "scheme": [
+   [
+    "(i) LABNO and LAB_NAME (½ for only one).",
+    1
+   ],
+   [
+    "(ii) Degree 5.",
+    0.5
+   ],
+   [
+    "(ii) Cardinality 5.",
+    0.5
+   ],
+   [
+    "(iii)(a) ALTER TABLE LAB",
+    0.5
+   ],
+   [
+    "(iii)(a) ADD PRIMARY KEY (LABNO);",
+    0.5
+   ],
+   [
+    "(iii)(b) DROP TABLE LAB;",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q35a",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q35",
+  "model": "(i) bin_file = open('Cust_file.dat', 'wb')   ('ab' is also acceptable to keep earlier records)\n(ii) if qty &lt; 10:\n(iii) Statement 3: pickle.dump(c_detail, bin_file)\n     Statement 4: break\n\nCompleted program:\nimport pickle\ndef write_bin():\n    bin_file=open('Cust_file.dat','wb')          #Statement 1\n    while True:\n        c_no=int(input(\"enter customer number\"))\n        c_name=input(\"enter customer name\")\n        qty=int(input(\"enter qty\"))\n        price=int(input(\"enter price\"))\n        if qty&lt;10:                               #Statement 2\n            print(\"Quantity less than 10..Cannot SAVE\")\n        else:\n            amt=price * qty\n            c_detail=[c_no,c_name,qty,price,amt]\n            pickle.dump(c_detail,bin_file)       #Statement 3\n            ans=input(\"Do you wish to enter more records y/n\")\n            if ans.lower()=='n':\n                break                            #Statement 4\n    bin_file.close()                             #Statement 5\nwrite_bin()                                      #Statement 6",
+  "text": "Shreyas must write a function write_bin() that creates a binary file Cust_file.dat holding customer records: number (c_no), name (c_name), quantity (qty), price (price) and amount (amt). The function reads number, name, quantity and price. If the quantity is under 10 it prints 'Quantity less than 10..Cannot SAVE'; otherwise it works out amt = price * qty and writes the record as a list to the file.<br>(i) Write Statement 1, which opens Cust_file.dat for writing. (1)<br>(ii) Write Statement 2, which checks whether the quantity is under 10. (1)<br>(iii) Write Statement 3, which writes the record to the binary file, and Statement 4, which stops the loop when the user wants no more records. (2)<pre class=\"code\">import pickle\ndef write_bin():\n    bin_file=_______             #Statement 1\n    while True:\n        c_no=int(input(\"enter customer number\"))\n        c_name=input(\"enter customer name\")\n        qty=int(input(\"enter qty\"))\n        price=int(input(\"enter price\"))\n        if ______                #Statement 2\n            print(\"Quantity less than 10..Cannot SAVE\")\n        else:\n            amt=price * qty\n            c_detail=[c_no,c_name,qty,price,amt]\n            ______               #Statement 3\n            ans=input(\"Do you wish to enter more records y/n\")\n            if ans.lower()=='n':\n                ______           #Statement 4\n    ______                       #Statement 5\n______                           #Statement 6</pre>",
+  "scheme": [
+   [
+    "(i) bin_file = open(\"Cust_file.dat\", \"wb\") ('ab' also accepted)",
+    1
+   ],
+   [
+    "(ii) if qty < 10:",
+    1
+   ],
+   [
+    "(iii) Statement 3: pickle.dump(c_detail, bin_file)",
+    1
+   ],
+   [
+    "(iii) Statement 4: break",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2023-Q35b",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 91",
+  "pq": "Q35 (OR)",
+  "model": "(i) bin_file = open('Cust_file.dat', 'wb')   ('ab' is also acceptable)\n(ii) if qty &lt; 10:\n(iii) Statement 5: bin_file.close()\n     Statement 6: write_bin()\n\nCompleted program:\nimport pickle\ndef write_bin():\n    bin_file=open('Cust_file.dat','wb')          #Statement 1\n    while True:\n        c_no=int(input(\"enter customer number\"))\n        c_name=input(\"enter customer name\")\n        qty=int(input(\"enter qty\"))\n        price=int(input(\"enter price\"))\n        if qty&lt;10:                               #Statement 2\n            print(\"Quantity less than 10..Cannot SAVE\")\n        else:\n            amt=price * qty\n            c_detail=[c_no,c_name,qty,price,amt]\n            pickle.dump(c_detail,bin_file)       #Statement 3\n            ans=input(\"Do you wish to enter more records y/n\")\n            if ans.lower()=='n':\n                break                            #Statement 4\n    bin_file.close()                             #Statement 5\nwrite_bin()                                      #Statement 6",
+  "text": "Shreyas must write a function write_bin() that creates a binary file Cust_file.dat holding customer records: number (c_no), name (c_name), quantity (qty), price (price) and amount (amt). The function reads number, name, quantity and price. If the quantity is under 10 it prints 'Quantity less than 10..Cannot SAVE'; otherwise it works out amt = price * qty and writes the record as a list to the file.<br>(i) Write Statement 1, which opens Cust_file.dat for writing. (1)<br>(ii) Write Statement 2, which checks whether the quantity is under 10. (1)<br>(iii) Write Statement 5, which closes the file, and Statement 6, which calls the function. (2)<pre class=\"code\">import pickle\ndef write_bin():\n    bin_file=_______             #Statement 1\n    while True:\n        c_no=int(input(\"enter customer number\"))\n        c_name=input(\"enter customer name\")\n        qty=int(input(\"enter qty\"))\n        price=int(input(\"enter price\"))\n        if ______                #Statement 2\n            print(\"Quantity less than 10..Cannot SAVE\")\n        else:\n            amt=price * qty\n            c_detail=[c_no,c_name,qty,price,amt]\n            ______               #Statement 3\n            ans=input(\"Do you wish to enter more records y/n\")\n            if ans.lower()=='n':\n                ______           #Statement 4\n    ______                       #Statement 5\n______                           #Statement 6</pre>",
+  "scheme": [
+   [
+    "(i) bin_file = open(\"Cust_file.dat\", \"wb\") ('ab' also accepted)",
+    1
+   ],
+   [
+    "(ii) if qty < 10:",
+    1
+   ],
+   [
+    "(iii) Statement 5: bin_file.close()",
+    1
+   ],
+   [
+    "(iii) Statement 6: write_bin()",
+    1
+   ]
+  ]
+ }
+]

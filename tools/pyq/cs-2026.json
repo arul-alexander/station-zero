@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "CS01-Y2026-Q01",
+  "mch": 1,
+  "topic": "Data types, mutability and type conversion",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q1",
+  "model": "False.\n74 is an integer literal, so type(74) is &lt;class 'int'&gt;, while 74.0 has a decimal point, so type(74.0) is &lt;class 'float'&gt;. The values compare equal (74 == 74.0 is True) but the data types are different.",
+  "text": "True or False: in Python, 74 and 74.0 have the same data type.",
+  "scheme": [
+   [
+    "False (int and float).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q02",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q2",
+  "model": "capitalize() returns a copy with the first character in uppercase and all the remaining characters in lowercase, so 'the Truth' becomes 'The truth'. 'The Truth' would be title(), and 'THE TRUTH' would be upper(). Answer: (A) The truth.",
+  "text": "What does this code print?<pre class=\"code\">s = \"the Truth\"\nprint(s.capitalize())</pre>",
+  "opts": [
+   "The truth",
+   "THE TRUTH",
+   "The Truth",
+   "the Truth"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2026-Q03",
+  "mch": 1,
+  "topic": "Operators and precedence",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q3",
+  "model": "(A) False and True gives False. (B) True and 2 returns the last operand 2 (truthy, but the value is 2, not True). (C) True and True gives True. (D) True and False gives False. Strictly, only (C) 3&gt;1 and 3&gt;2 evaluates to True. CBSE gave the mark for either (C) or (B), since 3&gt;1 and 2 gives the truthy value 2.",
+  "text": "Which expression evaluates to True?",
+  "opts": [
+   "2>3 and 2<3",
+   "3>1 and 2",
+   "3>1 and 3>2",
+   "3>1 and 3<2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2026-Q04",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q4",
+  "model": "partition(sep) splits the string at the first occurrence of sep and returns a 3-tuple (part before, sep, part after). The spaces around 'by' stay in the outer parts. Output: ('War and Peace ', 'by', ' Leo Tolstoy'), option (A).",
+  "text": "What does this code print?<pre class=\"code\">s='War and Peace by Leo Tolstoy'\nprint(s.partition(\"by\"))</pre>",
+  "opts": [
+   "('War and Peace ', 'by', ' Leo Tolstoy')",
+   "['War and Peace ', 'by', ' Leo Tolstoy']",
+   "('War and Peace ', ' Leo Tolstoy')",
+   "['War and Peace ', ' Leo Tolstoy']"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS01-Y2026-Q05",
+  "mch": 1,
+  "topic": "Strings: indexing, slicing and methods",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q5",
+  "model": "mroPo\n\"PythonProgram\" has 13 characters (indices 0-12). The slice [-1:2:-2] starts at index 12 ('m') and moves left in steps of 2, stopping before index 2: indices 12, 10, 8, 6, 4 give 'm', 'r', 'o', 'P', 'o'. Output: mroPo",
+  "text": "What does this statement print?<pre class=\"code\">print(\"PythonProgram\"[-1:2:-2])</pre>",
+  "scheme": [
+   [
+    "Starts with m.",
+    0.5
+   ],
+   [
+    "Then roPo, giving mroPo.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q06",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q6",
+  "model": "tuple('tuple') gives ('t', 'u', 'p', 'l', 'e'). t[2], is the single-element tuple ('p',). t += t2 concatenates the tuples (creating a new tuple), so t becomes ('t', 'u', 'p', 'l', 'e', 'p'). Answer (C).",
+  "text": "What does this code print?<pre class=\"code\">t = tuple('tuple')\nt2 = t[2],\nt += t2\nprint(t)</pre>",
+  "opts": [
+   "('tuple')",
+   "('tuple','p')",
+   "('t', 'u', 'p', 'l', 'e', 'p')",
+   "('t', 'u', 'p', 'l', 'e')"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS01-Y2026-Q07",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q7",
+  "model": "Dictionary keys are unique: assigning to an existing key overwrites its value, so two elements can never share a key. A dictionary is a mapping type (not a sequence), values may repeat, and {1: 1} is perfectly valid. Answer (B).",
+  "text": "Which statement about Python dictionaries is true?",
+  "opts": [
+   "A dictionary is a sequence type.",
+   "A dictionary cannot hold two items with the same key.",
+   "A dictionary cannot hold two items with the same value.",
+   "An item's key and value cannot be equal."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS01-Y2026-Q08",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q8",
+  "model": "L.pop(6) tries to remove index 6, but the last index is 5, so it raises IndexError: pop index out of range. L.pop(1) removes the second element, L.insert(1,6) inserts 6 at index 1, and L.insert(6,1) simply appends 1 at the end. Answer (B).",
+  "text": "L is a list of 6 elements. Which statement raises an exception?",
+  "opts": [
+   "L.pop(1)",
+   "L.pop(6)",
+   "L.insert(1,6)",
+   "L.insert(6,1)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS02-Y2026-Q09",
+  "mch": 2,
+  "topic": "Returning values",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q9",
+  "model": "f1(1,2) prints a+b = 3 followed by end='-' (no newline). f1 has no return statement, so c = None. print(c, sep='*') prints a single value, so sep is not used: None. Full output: 3-None, option (C).",
+  "text": "What does this code print?<pre class=\"code\">def f1(a,b=1):\n    print(a+b,end='-')\nc=f1(1,2)\nprint(c,sep='*')</pre>",
+  "opts": [
+   "3-2",
+   "3-2*",
+   "3-None",
+   "3*None-"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS04-Y2026-Q10",
+  "mch": 4,
+  "topic": "Opening and closing files: modes and with",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q10",
+  "model": "'rb' opens a binary file for reading only. 'a' is append (write) mode, and 'r+' and 'rb+' allow reading and writing. Answer (B) rb.",
+  "text": "f1 = open(\"pqr.dat\", \"____\"). Which mode opens this binary file for reading only?",
+  "opts": [
+   "a",
+   "rb",
+   "r+",
+   "rb+"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS03-Y2026-Q11",
+  "mch": 3,
+  "topic": "Syntax errors and exceptions",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q11",
+  "model": "False.\ntry...except...finally handles exceptions (run-time errors raised by Python). A logical error gives wrong output without raising any exception, so there is nothing for except to catch; it must be found by testing and debugging.",
+  "text": "True or False: logical errors in Python can be handled with try...except...finally.",
+  "scheme": [
+   [
+    "False.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q12",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q12",
+  "model": "Candidate keys that are not chosen as the primary key are alternate keys. With 2 candidate keys and 1 chosen as primary key, 2 - 1 = 1 alternate key. Answer (B).",
+  "text": "A table has two candidate keys and one of them is the primary key. How many alternate keys does it have?",
+  "opts": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS07-Y2026-Q13",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q13",
+  "model": "Degree = number of columns. ALTER TABLE ... ADD/DROP changes the number of columns. DROP TABLE removes the whole table, UPDATE changes values, and DELETE removes rows (changing cardinality, not degree). Answer (B).",
+  "text": "Which SQL command can change the degree (number of columns) of an existing table?",
+  "opts": [
+   "DROP TABLE",
+   "ALTER TABLE",
+   "UPDATE...SET",
+   "DELETE"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS07-Y2026-Q14",
+  "mch": 7,
+  "topic": "SELECT with WHERE, ORDER BY and DISTINCT",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q14",
+  "model": "The query selects only MACHINE_ID and MACHINE_NAME, for rows where QUANTITY &lt;= 100, i.e. less than or equal to 100. Answer (D).",
+  "text": "What does this query return?<pre class=\"code\">SELECT MACHINE_ID, MACHINE_NAME FROM INVENTORY\nWHERE QUANTITY &lt;= 100;</pre>",
+  "opts": [
+   "All columns of INVENTORY where quantity is above 100",
+   "ID and name of machines with quantity below 100",
+   "All columns of INVENTORY where quantity is 100 or more",
+   "ID and name of machines with quantity of 100 or less"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS07-Y2026-Q15",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q15",
+  "model": "Cardinality is the number of tuples. Deleting attributes affects only the degree. Tuples: 2 + 4 = 6, so the cardinality is 6. Answer (C).",
+  "text": "A MySQL table has 2 rows and 3 columns. Two columns are dropped and 4 rows are added. What is its cardinality now?",
+  "opts": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS07-Y2026-Q16",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q16",
+  "model": "MIN() returns the smallest value in a column. MAX() returns the largest, SMALL() is not an SQL function, and LOWER() converts text to lowercase. Answer (A).",
+  "text": "Which SQL aggregate function returns the smallest value in a column?",
+  "opts": [
+   "MIN()",
+   "MAX()",
+   "SMALL()",
+   "LOWER()"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS06-Y2026-Q17",
+  "mch": 6,
+  "topic": "Network devices",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q17",
+  "model": "RJ45 stands for Registered Jack 45, the 8-pin connector used with twisted-pair Ethernet cables. Answer (D).",
+  "text": "What does RJ in RJ45 stand for?",
+  "opts": [
+   "Radio Jockey",
+   "Registered Jockey",
+   "Radio Jack",
+   "Registered Jack"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CS06-Y2026-Q18",
+  "mch": 6,
+  "topic": "Network devices",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q18",
+  "model": "A gateway is the entry and exit point of a network: all traffic leaving or entering passes through it, and it connects networks that may use different protocols. Answer (B) Gateway.",
+  "text": "Which device is the entry and exit point of a network, through which all incoming and outgoing data must pass?",
+  "opts": [
+   "Modem",
+   "Gateway",
+   "Switch",
+   "Repeater"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CS06-Y2026-Q19",
+  "mch": 6,
+  "topic": "Introduction to web services",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q19",
+  "model": "XML: eXtensible Markup Language. It is a markup language for storing and carrying data with user-defined tags (unlike HTML, whose tags are predefined).",
+  "text": "Give the full form of XML.",
+  "scheme": [
+   [
+    "X: eXtensible",
+    0.5
+   ],
+   [
+    "ML: Markup Language",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q20",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q20",
+  "model": "[1,2,3]+'123' raises TypeError: can only concatenate list (not \"str\") to list, so A is true. R states exactly why: + between a list and a string is not allowed. Both true and R explains A. Answer (A).",
+  "text": "Assertion (A): [1,2,3] + '123' is not a valid Python expression.<br>Reason (R): A list cannot be concatenated with a string in Python.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false, but Reason (R) is true."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CS07-Y2026-Q21",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q21",
+  "model": "A is true: a PRIMARY KEY column is UNIQUE and NOT NULL. R is false: the primary key is chosen from the candidate keys, so every candidate key is eligible. Answer (C).",
+  "text": "Assertion (A): A PRIMARY KEY constraint makes every value in the key column(s) unique and not NULL.<br>Reason (R): Candidate keys cannot become the primary key.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false, but Reason (R) is true."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CS02-Y2026-Q22",
+  "mch": 2,
+  "topic": "Parameters and arguments: positional, default, keyword",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q22",
+  "model": "Positional parameters receive values according to their position in the call, and a value must be passed for each of them. A default parameter is given a default value in the function header; if no argument is passed for it, the default value is used, so it is optional in the call. Default parameters must come after all positional parameters in the header.\nExample:\ndef interest(principal, time, rate=0.10):\nHere principal and time are positional parameters and rate is a default parameter (interest(5000, 2) uses rate = 0.10).",
+  "text": "How do default parameters differ from positional parameters in Python? Write a function header that uses both.",
+  "scheme": [
+   [
+    "Default parameters have a preset value used when no argument is passed; positional parameters take their values from the order of the arguments (default ones must come last).",
+    1
+   ],
+   [
+    "Example: def area(length, width=10): where length is positional and width is default.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q23",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q23",
+  "model": "(i) L1 = sorted(L)\n(sorted() returns a new sorted list; L.sort() would change L itself.)\n(ii) ch.isalnum()\n(returns True if ch is a letter or a digit; e.g. print(ch.isalnum()) or if ch.isalpha() or ch.isdigit(): ...)",
+  "text": "Using built-in functions or methods only, write a statement to:<br>(i) make a new list L1 with the elements of L in ascending order, leaving L unchanged;<br>(ii) check whether the character ch is a letter or a digit.",
+  "scheme": [
+   [
+    "(i) L1 = sorted(L)",
+    1
+   ],
+   [
+    "(ii) ch.isalnum()",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q24a",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q24 (i)(a), (ii)(a)",
+  "model": "(i) 'RNo' in D1\n(The in operator checks the keys of a dictionary and gives True/False.)\n(ii) D1.setdefault('RNo', 12)\n(setdefault() inserts 'RNo': 12 only if 'RNo' is absent, and returns the value of 'RNo' in either case.)",
+  "text": "D1 is a Python dictionary.<br>(i) Write an expression that checks whether the key 'RNo' is in D1.<br>(ii) Write one statement, using a built-in method, that adds 'RNo': 12 if the key is missing, and otherwise returns its existing value.",
+  "scheme": [
+   [
+    "(i) 'RNo' in D1",
+    1
+   ],
+   [
+    "(ii) D1.setdefault('RNo', 12)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q24b",
+  "mch": 1,
+  "topic": "Tuples and dictionaries",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q24 (i)(b), (ii)(b)",
+  "model": "(i) 12 in D1.values()\n(values() gives all the values, and in checks whether 12 is one of them.)\n(ii) D1.clear()\n(clear() empties the dictionary; D1 still exists as {}.)",
+  "text": "D1 is a Python dictionary.<br>(i) Write an expression that checks whether any key in D1 has the value 12.<br>(ii) Write one statement that removes every item from D1.",
+  "scheme": [
+   [
+    "(i) 12 in D1.values()",
+    1
+   ],
+   [
+    "(ii) D1.clear()",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2026-Q25",
+  "mch": 2,
+  "topic": "Types of functions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q25",
+  "model": "randrange(i,5) gives an integer from i to 4.\ni=0: j in 0..4, a[j] in 1..5\ni=1: j in 1..4, a[j] in 2..5\ni=2: j in 2..4, a[j] in 3..5\ni=3: j in 3..4, a[j] in 4..5\n(A) 3,4,5,4: all within range - possible. (B) 2,2,4,5 - possible. (C) 4,3,3,5 - possible. (D) 5,1,2,4: the second value 1 is impossible (minimum is 2), and the third value 2 is also impossible (minimum is 3).\nOutput that will NOT be displayed: (D) 5-1-2-4-\nThe for loop runs 4 times (i = 0, 1, 2, 3).",
+  "text": "Which of these outputs can NOT come from the code below? How many times does the for loop run?<br>(A) 3-4-5-4-<br>(B) 2-2-4-5-<br>(C) 4-3-3-5-<br>(D) 5-1-2-4-<pre class=\"code\">import random\na = [1,2,3,4,5,6]\nfor i in range(4):\n    j = random.randrange(i,5)\n    print(a[j],end='-')\nprint()</pre>",
+  "scheme": [
+   [
+    "(D) 5-1-2-4- is not possible.",
+    1
+   ],
+   [
+    "The loop runs 4 times.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS02-Y2026-Q26",
+  "mch": 2,
+  "topic": "Defining and calling a function; flow of execution",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q26",
+  "model": "def CountVowels(s):\n    c=0\n    for ch in s:                 # range(s) -&gt; s\n        if ch in 'aeiouAEIOU':   # check ch in the vowel string\n            c+=1                 # c=+1 -&gt; c+=1\n    return c                     # return(ch) -&gt; return c\nCorrections: (1) for ch in s instead of range(s) (range needs an integer), (2) ch in 'aeiouAEIOU' instead of 'aeiouAEIOU' in ch, (3) c+=1 instead of c=+1 (which assigns +1), (4) return c instead of return(ch).",
+  "text": "This function should return the number of vowels in string s, but it has errors. Rewrite it with all syntax and logic errors fixed, and underline the corrections.<pre class=\"code\">def CountVowels(s):\n    c=0\n    for ch in range(s):\n        if 'aeiouAEIOU' in ch:\n            c=+1\n    return(ch)</pre>",
+  "scheme": [
+   [
+    "for ch in s:",
+    0.5
+   ],
+   [
+    "if ch in 'aeiouAEIOU':",
+    0.5
+   ],
+   [
+    "c += 1",
+    0.5
+   ],
+   [
+    "return c",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q27a",
+  "mch": 7,
+  "topic": "DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q27 (i)(a), (ii)(a)",
+  "model": "(i)\nCREATE TABLE W_STOCK (\n    W_Code CHAR(5) PRIMARY KEY,\n    W_Description VARCHAR(20),\n    B_Qty INTEGER,\n    U_Price FLOAT\n);\n(ii)\nALTER TABLE W_STOCK ADD E_Date DATE;",
+  "text": "Ms. Zoya, production manager at a bottled-water plant, wants a table W_STOCK to track stock, with fields W_Code (item code, CHAR(5)), W_Description (VARCHAR(20)), B_Qty (balance quantity, INTEGER) and U_Price (unit price, FLOAT).<br>(i) Write the command to create W_STOCK with W_Code as the primary key.<br>(ii) Write the command to add a column E_Date of type DATE to the existing table.",
+  "scheme": [
+   [
+    "(i) CREATE TABLE W_STOCK (",
+    0.5
+   ],
+   [
+    "(i) W_Code CHAR(5) PRIMARY KEY, W_Description VARCHAR(20), B_Qty INT, U_Price FLOAT);",
+    0.5
+   ],
+   [
+    "(ii) ALTER TABLE W_STOCK",
+    0.5
+   ],
+   [
+    "(ii) ADD E_Date DATE;",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q27b",
+  "mch": 7,
+  "topic": "Relational model and keys",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q27 (i)(b), (ii)(b)",
+  "model": "(i) No. A primary key must be unique and not NULL for every record. Two or more items can have the same unit price, so U_Price cannot uniquely identify a record and cannot be the primary key (W_Code is the suitable key).\n(ii)\nALTER TABLE W_STOCK DROP COLUMN B_Qty;\n(ALTER TABLE W_STOCK DROP B_Qty; is also correct.)",
+  "text": "Ms. Zoya, production manager at a bottled-water plant, wants a table W_STOCK to track stock, with fields W_Code (item code, CHAR(5)), W_Description (VARCHAR(20)), B_Qty (balance quantity, INTEGER) and U_Price (unit price, FLOAT).<br>(i) Could U_Price be the primary key? Explain.<br>(ii) Write the command to remove the column B_Qty from the existing table.",
+  "scheme": [
+   [
+    "(i) No.",
+    0.5
+   ],
+   [
+    "(i) Prices can repeat (and may be empty), so they cannot identify each row.",
+    0.5
+   ],
+   [
+    "(ii) ALTER TABLE W_STOCK",
+    0.5
+   ],
+   [
+    "(ii) DROP COLUMN B_Qty;",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2026-Q28a",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q28 (A)",
+  "model": "Advantage: Bus topology needs the least cable length of all topologies, so it is cheap and easy to install; new nodes can be added easily to the backbone.\nDisadvantage: If the main cable (backbone) fails, the whole network stops working, and faults are difficult to locate/isolate.",
+  "text": "Give one advantage and one disadvantage of a bus topology.",
+  "scheme": [
+   [
+    "Advantage, for example: needs little cable, so it is cheap and easy to install.",
+    1
+   ],
+   [
+    "Disadvantage, for example: if the backbone cable fails the whole network goes down, and faults are hard to locate.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2026-Q28b",
+  "mch": 6,
+  "topic": "Network protocols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q28 (B)",
+  "model": "A protocol is a set of rules that the communicating devices must follow for successful and reliable data communication over a network (e.g. format of data, how it is sent, acknowledged and received).\nHTTP (HyperText Transfer Protocol) is used to transmit hypertext (web pages) across the web.",
+  "text": "What is a protocol in networking? Which protocol carries hypertext across the web?",
+  "scheme": [
+   [
+    "The set of rules communicating devices follow so data is exchanged reliably.",
+    1
+   ],
+   [
+    "HTTP (HyperText Transfer Protocol) or HTTPS.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2026-Q29a",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q29 (A)",
+  "model": "def CountDigits():\n    f = open(\"Space.txt\", \"r\")\n    data = f.read()\n    count = 0\n    for ch in data:\n        if ch.isdigit():\n            count += 1\n    f.close()\n    return count\n\n(For the sample text the digits are 1969, 400 and 2030: 4 + 3 + 4 = 11.)",
+  "text": "Write a function that counts and returns the number of digit characters in the text file Space.txt.<br>Example file Space.txt:<br>Space exploration has unlocked incredible<br>advancements in technology and science. Since the<br>first moon landing in 1969, space agencies have sent<br>probes to Mars, Jupiter and beyond. The ISS,<br>orbiting Earth at about 400 km, serves as a hub for<br>research. With missions planned for 2030, humanity's<br>cosmic journey continues!<br>For this file the function returns 11.",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Contents read.",
+    0.5
+   ],
+   [
+    "Loop over the characters.",
+    0.5
+   ],
+   [
+    "Digit check with isdigit().",
+    0.5
+   ],
+   [
+    "Counter set to 0 and increased for each digit.",
+    0.5
+   ],
+   [
+    "Count returned.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2026-Q29b",
+  "mch": 4,
+  "topic": "Reading text files: read, readline, readlines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q29 (B)",
+  "model": "def ShowWords():\n    f = open('Space.txt', 'r')\n    words = f.read().split()\n    for w in words:\n        if w.count('e') &gt;= 2:\n            print(w, end=' ')\n    f.close()\n\n(For the sample file this displays: incredible advancements science. agencies serves research.)",
+  "text": "Write a function that prints the words in Space.txt that contain the lowercase letter 'e' at least twice.<br>Example file Space.txt:<br>Space exploration has unlocked incredible<br>advancements in technology and science. Since the<br>first moon landing in 1969, space agencies have sent<br>probes to Mars, Jupiter and beyond. The ISS,<br>orbiting Earth at about 400 km, serves as a hub for<br>research. With missions planned for 2030, humanity's<br>cosmic journey continues!<br>Output:<br>incredible advancements science. agencies serves research.",
+  "scheme": [
+   [
+    "File opened.",
+    0.5
+   ],
+   [
+    "Contents read.",
+    0.5
+   ],
+   [
+    "Loop over the words.",
+    0.5
+   ],
+   [
+    "Check word.count('e') >= 2.",
+    1
+   ],
+   [
+    "Matching words printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2026-Q30a",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q30 (A)",
+  "model": "def push_fruit(FruitStack, Fruit):\n    if Fruit['Price'] &lt; 100:\n        FruitStack.append(Fruit)\n\ndef pop_fruit(FruitStack):\n    if len(FruitStack) == 0:\n        print(\"UNDERFLOW\")\n    else:\n        return FruitStack.pop()\n\ndef display(FruitStack):\n    if len(FruitStack) == 0:\n        print('EMPTY STACK')\n    else:\n        for i in range(len(FruitStack)-1, -1, -1):\n            print(FruitStack[i])",
+  "text": "The stack FruitStack (a list) holds fruit records as dictionaries with keys 'Name', 'Origin', 'Price' and 'Expiry', for example {'Name':'Apple', 'Origin':'France', 'Price':120, 'Expiry':'12-08-2025'}. Write:<br>(i) push_fruit(FruitStack, Fruit): pushes Fruit only if its Price is below 100;<br>(ii) pop_fruit(FruitStack): pops and returns the top record, or prints \"UNDERFLOW\" if the stack is empty;<br>(iii) display(FruitStack): prints all records from the top down, or 'EMPTY STACK' if there are none.",
+  "scheme": [
+   [
+    "(i) Check Fruit['Price'] < 100.",
+    0.5
+   ],
+   [
+    "(i) Record appended to FruitStack.",
+    0.5
+   ],
+   [
+    "(ii) Empty check printing 'UNDERFLOW'.",
+    0.5
+   ],
+   [
+    "(ii) Top record popped and returned.",
+    0.5
+   ],
+   [
+    "(iii) Empty check printing 'EMPTY STACK'.",
+    0.5
+   ],
+   [
+    "(iii) Records printed from the top (reverse order of the list).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS05-Y2026-Q30b",
+  "mch": 5,
+  "topic": "Board-style stack programs",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q30 (B)",
+  "model": "stack = []\nfor i in range(10):\n    n = int(input(\"Enter an integer: \"))\n    if 100 &lt;= n &lt;= 999 and n % 2 == 0:\n        stack.append(n)\nwhile len(stack) &gt; 0:\n    print(stack.pop(), end=' ')\nprint()\n\n(For the sample input the stack is [320, 924, 220, 218] and the output is 218 220 924 320.)",
+  "text": "Write a program that reads 10 integers from the user and pushes every three-digit even number onto a stack. After all input is read, pop and print every number from the stack.<br>Example: inputs 12, 31, 320, 457, 6, 92, 924, 220, 1, 218 give the stack 320, 924, 220, 218 and the output<br>218 220 924 320",
+  "scheme": [
+   [
+    "Empty stack created.",
+    0.5
+   ],
+   [
+    "Ten numbers read in a loop.",
+    0.5
+   ],
+   [
+    "Check: 100 <= n <= 999 and n % 2 == 0.",
+    0.5
+   ],
+   [
+    "Number pushed onto the stack.",
+    0.5
+   ],
+   [
+    "Loop while the stack has items.",
+    0.5
+   ],
+   [
+    "Numbers popped and printed.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q31a",
+  "mch": 1,
+  "topic": "Lists: methods, slicing and aliasing",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q31 (A)",
+  "model": "['4', '2', '-', 'd', 'l', 'o']\nWorking: given[1:-1] = 'old-24Medal'. print(new) is outside the loop, so only the final list is printed.\no, l, d, -, 2, 4 are not in new, so they are appended: ['o','l','d','-','2','4']\n'M' is uppercase: reverse -&gt; ['4','2','-','d','l','o']\n'e' appended -&gt; [..., 'o', 'e']\n'd' is already in new: pop() removes the last element 'e'\n'a' appended, then 'l' is already in new: pop() removes 'a'\nFinal: ['4', '2', '-', 'd', 'l', 'o']",
+  "text": "What does this code print?<pre class=\"code\">def Exam2026(given) :\n    new=[]\n    for ch in given[1:-1]:\n        if ch.isupper():\n            new.reverse()\n        elif ch not in new:\n            new.append(ch)\n        elif ch in new:\n            new.pop()\n    print(new)\nExam2026(\"Gold-24Medals\")</pre>",
+  "scheme": [
+   [
+    "'4'",
+    0.5
+   ],
+   [
+    "'2'",
+    0.5
+   ],
+   [
+    "'-'",
+    0.5
+   ],
+   [
+    "'d'",
+    0.5
+   ],
+   [
+    "'l'",
+    0.5
+   ],
+   [
+    "'o', so the output is ['4', '2', '-', 'd', 'l', 'o']",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS01-Y2026-Q31b",
+  "mch": 1,
+  "topic": "Flow of control: if, for, while, break, continue",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q31 (B)",
+  "model": "1-6-10-13-15-16-\nWorking (given, new):\n123456: new=0 even -&gt; new += 123456%5 = 1 -&gt; 1\n12345: new=1 odd -&gt; new += 5 -&gt; 6\n1234: new=6 even -&gt; new += 1234%5 = 4 -&gt; 10\n123: new=10 even -&gt; new += 123%5 = 3 -&gt; 13\n12: new=13 odd -&gt; new += 2 -&gt; 15\n1: new=15 odd -&gt; new += 1 -&gt; 16\nthen given becomes 0 and the loop stops.",
+  "text": "What does this code print?<pre class=\"code\">def Exam2026(given):\n    new = 0\n    while given:\n        if new % 2:\n            new += given % 10\n        else:\n            new += given % 5\n        print(new, end='-')\n        given //= 10\nExam2026(123456)</pre>",
+  "scheme": [
+   [
+    "1",
+    0.5
+   ],
+   [
+    "6",
+    0.5
+   ],
+   [
+    "10",
+    0.5
+   ],
+   [
+    "13",
+    0.5
+   ],
+   [
+    "15",
+    0.5
+   ],
+   [
+    "16, so the output is 1-6-10-13-15-16-",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q32a",
+  "mch": 7,
+  "topic": "Aggregate functions and GROUP BY",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q32 (A)",
+  "model": "(i) SELECT Type, MAX(Price) FROM STOCK GROUP BY Type;\n(ii) UPDATE STOCK SET Price = Price + 0.5 WHERE Type = 'F';\n(iii) SELECT SUM(Qty * Price) FROM STOCK;\n(iv) SELECT * FROM STOCK WHERE Code LIKE 'A%';",
+  "text": "Abhishek records the packaged milk in his shop in the table STOCK below.<br>Write SQL to:<br>(i) show each Type with its highest Price;<br>(ii) raise the Price by 0.5 for every row of Type 'F';<br>(iii) show the total stock value (sum of Qty × Price);<br>(iv) show every row whose Code begins with 'A'.<pre class=\"code\">STOCK\nCode  | Type | Volume | Qty | Price\nAF0.5 | F    | 0.5    | 300 | 38.00\nMF0.5 | F    | 0.5    | 250 | 36.50\nMT1.0 | T    | 1.0    | 150 | 64.00\nAT1.0 | T    | 1.0    | 100 | 66.00\nPD1.0 | D    | 1.0    | 50  | 52.00\nPT0.5 | T    | 0.5    | 78  | 30.00</pre>",
+  "scheme": [
+   [
+    "(i) SELECT Type, MAX(Price) FROM STOCK",
+    0.5
+   ],
+   [
+    "(i) GROUP BY Type;",
+    0.5
+   ],
+   [
+    "(ii) UPDATE STOCK",
+    0.5
+   ],
+   [
+    "(ii) SET Price = Price + 0.5 WHERE Type = 'F';",
+    0.5
+   ],
+   [
+    "(iii) SELECT ... FROM STOCK",
+    0.5
+   ],
+   [
+    "(iii) SUM(Qty * Price)",
+    0.5
+   ],
+   [
+    "(iv) SELECT * FROM STOCK",
+    0.5
+   ],
+   [
+    "(iv) WHERE Code LIKE 'A%';",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q32b",
+  "mch": 7,
+  "topic": "SELECT with WHERE, ORDER BY and DISTINCT",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q32 (B)",
+  "model": "(i)\nVolume | Qty | Price\n0.5    | 300 | 38.00\n0.5    | 250 | 36.50\n1.0    | 50  | 52.00\n\n(ii)\nCode  | Qty\nAF0.5 | 300\nMF0.5 | 250\nPT0.5 | 78\n(BETWEEN is inclusive, so the price 30.00 is included.)\n\n(iii)\nType\nF\nT\nD\n\n(iv)\nVolume | count(*)\n0.5    | 3\n1.0    | 3",
+  "text": "Abhishek records the packaged milk in his shop in the table STOCK below.<br>Give the output of:<br>(i) SELECT Volume, Qty, Price FROM STOCK WHERE Type IN ('F','D');<br>(ii) SELECT Code, Qty FROM STOCK WHERE Price BETWEEN 30 AND 50;<br>(iii) SELECT DISTINCT Type FROM STOCK;<br>(iv) SELECT Volume, COUNT(*) FROM STOCK GROUP BY Volume;<pre class=\"code\">STOCK\nCode  | Type | Volume | Qty | Price\nAF0.5 | F    | 0.5    | 300 | 38.00\nMF0.5 | F    | 0.5    | 250 | 36.50\nMT1.0 | T    | 1.0    | 150 | 64.00\nAT1.0 | T    | 1.0    | 100 | 66.00\nPD1.0 | D    | 1.0    | 50  | 52.00\nPT0.5 | T    | 0.5    | 78  | 30.00</pre>",
+  "scheme": [
+   [
+    "(i) 0.5 300 38.00 and 0.5 250 36.50",
+    0.5
+   ],
+   [
+    "(i) 1.0 50 52.00",
+    0.5
+   ],
+   [
+    "(ii) AF0.5 300 and MF0.5 250",
+    0.5
+   ],
+   [
+    "(ii) PT0.5 78",
+    0.5
+   ],
+   [
+    "(iii) F and T",
+    0.5
+   ],
+   [
+    "(iii) D",
+    0.5
+   ],
+   [
+    "(iv) 0.5 3",
+    0.5
+   ],
+   [
+    "(iv) 1.0 3",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2026-Q33",
+  "mch": 4,
+  "topic": "CSV files with the csv module",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q33",
+  "model": "import csv\nf1 = open(\"States.csv\", \"r\", newline='')\nf2 = open(\"More.csv\", \"a\", newline='')\nreader = csv.reader(f1)\nwriter = csv.writer(f2)\nnext(reader)                      # skip the header row\nfor row in reader:\n    if int(row[2]) &gt; 10000000:\n        writer.writerow(row)\nf1.close()\nf2.close()",
+  "text": "The CSV file States.csv has a header row, then one row per Indian state: [name, capital, population, official language], for example ['Andhra Pradesh', 'Amaravati', 52221000, 'Telugu']. Write a program that copies every state with population above 10000000 into another CSV file More.csv, without the header row.",
+  "scheme": [
+   [
+    "States.csv opened for reading.",
+    0.5
+   ],
+   [
+    "More.csv opened for writing or appending.",
+    0.5
+   ],
+   [
+    "csv.reader created.",
+    0.5
+   ],
+   [
+    "csv.writer created.",
+    0.5
+   ],
+   [
+    "Header row skipped (next(reader)).",
+    0.5
+   ],
+   [
+    "Loop over the remaining rows.",
+    0.5
+   ],
+   [
+    "Check int(row[2]) > 10000000.",
+    0.5
+   ],
+   [
+    "Matching rows written with writerow().",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q34a",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q34 (i)-(iii), (iv)(a)",
+  "model": "(i) SELECT COUNT(*) FROM LOANS WHERE RoI &gt; 7.0;\n(ii) SELECT C_Name FROM CUSTOMERS, LOANS WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Amt &gt; 1000000;\n(iii) SELECT CUSTOMERS.C_ID, C_Name, Terms FROM CUSTOMERS, LOANS WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Date &gt; '2024-12-31';\n(iv) SELECT * FROM LOANS ORDER BY RoI DESC;",
+  "text": "You manage loans at a finance company and keep two tables, CUSTOMERS and LOANS (sample rows below; the real tables may be larger). Write queries for these reports:<br>(i) the number of loans with RoI above 7.0;<br>(ii) names of customers with a loan amount (L_Amt) above 1000000;<br>(iii) C_ID, C_Name and Terms for loans dated after 31 December 2024;<br>(iv) all loan details, highest RoI first.<pre class=\"code\">Table: CUSTOMERS\nC_ID  | C_Name       | Phone\n00001 | Raj Malhotra | 1234567890\n00003 | David Xavier | 3456789012\n00004 | Damini Iyer  | 3156789012\n00008 | Abdul        | 2345678901\n\nTable: LOANS\nSNo | C_ID  | L_Amt   | L_Date     | Terms | RoI\n1   | 00003 | 200000  | 2025-12-06 | 60    | 7.80\n2   | 00008 | 2500000 | 2023-08-09 | 60    | 9.00\n3   | 00001 | 500000  | 2025-08-13 | 48    | 6.00\n4   | 00003 | 300000  | 2026-12-07 | 36    | 8.00\n5   | 00004 | 600000  | 2026-12-07 | 60    | 6.00</pre>",
+  "scheme": [
+   [
+    "(i) SELECT COUNT(*) FROM LOANS",
+    0.5
+   ],
+   [
+    "(i) WHERE RoI > 7.0;",
+    0.5
+   ],
+   [
+    "(ii) SELECT C_Name FROM CUSTOMERS, LOANS",
+    0.5
+   ],
+   [
+    "(ii) WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Amt > 1000000;",
+    0.5
+   ],
+   [
+    "(iii) SELECT CUSTOMERS.C_ID, C_Name, Terms FROM CUSTOMERS, LOANS",
+    0.5
+   ],
+   [
+    "(iii) WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Date > '2024-12-31';",
+    0.5
+   ],
+   [
+    "(iv) SELECT * FROM LOANS",
+    0.5
+   ],
+   [
+    "(iv) ORDER BY RoI DESC;",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS07-Y2026-Q34b",
+  "mch": 7,
+  "topic": "Joining two tables",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q34 (i)-(iii), (iv)(b)",
+  "model": "(i) SELECT COUNT(*) FROM LOANS WHERE RoI &gt; 7.0;\n(ii) SELECT C_Name FROM CUSTOMERS, LOANS WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Amt &gt; 1000000;\n(iii) SELECT CUSTOMERS.C_ID, C_Name, Terms FROM CUSTOMERS, LOANS WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Date &gt; '2024-12-31';\n(iv) SELECT C_ID, AVG(Terms) FROM LOANS GROUP BY C_ID;",
+  "text": "You manage loans at a finance company and keep two tables, CUSTOMERS and LOANS (sample rows below; the real tables may be larger). Write queries for these reports:<br>(i) the number of loans with RoI above 7.0;<br>(ii) names of customers with a loan amount (L_Amt) above 1000000;<br>(iii) C_ID, C_Name and Terms for loans dated after 31 December 2024;<br>(iv) each C_ID with its average loan term, from LOANS.<pre class=\"code\">Table: CUSTOMERS\nC_ID  | C_Name       | Phone\n00001 | Raj Malhotra | 1234567890\n00003 | David Xavier | 3456789012\n00004 | Damini Iyer  | 3156789012\n00008 | Abdul        | 2345678901\n\nTable: LOANS\nSNo | C_ID  | L_Amt   | L_Date     | Terms | RoI\n1   | 00003 | 200000  | 2025-12-06 | 60    | 7.80\n2   | 00008 | 2500000 | 2023-08-09 | 60    | 9.00\n3   | 00001 | 500000  | 2025-08-13 | 48    | 6.00\n4   | 00003 | 300000  | 2026-12-07 | 36    | 8.00\n5   | 00004 | 600000  | 2026-12-07 | 60    | 6.00</pre>",
+  "scheme": [
+   [
+    "(i) SELECT COUNT(*) FROM LOANS",
+    0.5
+   ],
+   [
+    "(i) WHERE RoI > 7.0;",
+    0.5
+   ],
+   [
+    "(ii) SELECT C_Name FROM CUSTOMERS, LOANS",
+    0.5
+   ],
+   [
+    "(ii) WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Amt > 1000000;",
+    0.5
+   ],
+   [
+    "(iii) SELECT CUSTOMERS.C_ID, C_Name, Terms FROM CUSTOMERS, LOANS",
+    0.5
+   ],
+   [
+    "(iii) WHERE CUSTOMERS.C_ID = LOANS.C_ID AND L_Date > '2024-12-31';",
+    0.5
+   ],
+   [
+    "(iv) SELECT C_ID, AVG(Terms) FROM LOANS",
+    0.5
+   ],
+   [
+    "(iv) GROUP BY C_ID;",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS08-Y2026-Q35",
+  "mch": 8,
+  "topic": "The complete board program",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q35",
+  "model": "import mysql.connector\ncon = mysql.connector.connect(host=\"localhost\", user=\"admin\",\n                              passwd=\"root\", database=\"SCHOOL\")\ncur = con.cursor()\ncur.execute(\"SELECT * FROM Account WHERE Fees &lt; 5000\")\nrecords = cur.fetchall()\nfor row in records:\n    print(row)\ncon.close()",
+  "text": "Peter has a table Account in the MySQL database SCHOOL with fields Stud_id (integer), Sname (string), Class (string) and Fees (float). Write a Python program that shows the students whose fees are below 5000. Connect with user admin, password root, host localhost.",
+  "scheme": [
+   [
+    "import mysql.connector and connect(host='localhost', user='admin', passwd='root', database='SCHOOL')",
+    1
+   ],
+   [
+    "Cursor created.",
+    0.5
+   ],
+   [
+    "Query: SELECT * FROM Account WHERE Fees < 5000",
+    0.5
+   ],
+   [
+    "Query run with execute().",
+    0.5
+   ],
+   [
+    "Rows fetched with fetchall().",
+    0.5
+   ],
+   [
+    "Loop printing each row.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS04-Y2026-Q36",
+  "mch": 4,
+  "topic": "Binary files with pickle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q36",
+  "model": "import pickle\n\ndef Append():\n    rid = int(input(\"Enter ID: \"))\n    name = input(\"Enter Name: \")\n    exp = input(\"Enter Expertise: \")\n    charges = int(input(\"Enter Charges per hour: \"))\n    rec = (rid, name, exp, charges)\n    f = open(\"RESOURCES.DAT\", \"ab\")\n    pickle.dump(rec, f)\n    f.close()\n\ndef Update():\n    records = []\n    f = open(\"RESOURCES.DAT\", \"rb\")\n    try:\n        while True:\n            rec = pickle.load(f)\n            records.append((rec[0], rec[1], rec[2], rec[3] + 500))\n    except EOFError:\n        f.close()\n    f = open(\"RESOURCES.DAT\", \"wb\")\n    for rec in records:\n        pickle.dump(rec, f)\n    f.close()",
+  "text": "A training firm stores its resource persons in the binary file RESOURCES.DAT, one tuple per person: (R_ID, R_Name, R_Expertise, Charges), for example (12, 'P. Velusami', 'Machine Learning', 5000), where Charges is the fee per hour in rupees. Write:<br>(i) Append(): reads one person's details and adds them to RESOURCES.DAT; (2)<br>(ii) Update(): raises every person's Charges by 500. (3)",
+  "scheme": [
+   [
+    "(i) File opened with 'ab'.",
+    0.5
+   ],
+   [
+    "(i) Details read from the user.",
+    0.5
+   ],
+   [
+    "(i) Tuple formed.",
+    0.5
+   ],
+   [
+    "(i) Tuple written with pickle.dump().",
+    0.5
+   ],
+   [
+    "(ii) File opened for reading and then writing (for example 'rb' then 'wb', or 'rb+').",
+    1
+   ],
+   [
+    "(ii) Records read with pickle.load().",
+    0.5
+   ],
+   [
+    "(ii) Loop over the records until EOFError.",
+    0.5
+   ],
+   [
+    "(ii) Charges increased by 500 (a new tuple is needed, since tuples cannot be changed).",
+    0.5
+   ],
+   [
+    "(ii) Updated records written back with pickle.dump().",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2026-Q37a",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q37 (i)-(iv), (v)(a)",
+  "model": "(i) ACADEMIC block, because it has the maximum number of computers (600). Placing the server there keeps most traffic within the block (80-20 rule) and reduces network traffic.\n(ii) Star layout with ACADEMIC (server block) at the centre:\nACADEMIC - ADMIN (60 m)\nACADEMIC - HOSTEL (40 m)\nACADEMIC - SPORTS (120 m)\n(A layout using the shortest total cable, ACADEMIC-HOSTEL 40 m, ACADEMIC-ADMIN 60 m, ADMIN-SPORTS 80 m, is also acceptable.)\n(iii) Twisted pair (Ethernet/UTP) cable and optical fibre cable (coaxial cable is also wired).\n(iv) (A) Radio Waves.\n(v) Voice over Internet Protocol (VoIP).",
+  "text": "An education group with its head office in Hyderabad is building a university campus in Amritsar with four blocks: ADMIN, ACADEMIC, HOSTEL and SPORTS.<br>Distances: ADMIN to ACADEMIC 60 m; ADMIN to HOSTEL 160 m; ADMIN to SPORTS 80 m; ACADEMIC to HOSTEL 40 m; ACADEMIC to SPORTS 120 m; HOSTEL to SPORTS 150 m; Hyderabad to Amritsar 2000 km.<br>Computers: ADMIN 25; ACADEMIC 600; HOSTEL 120; SPORTS 50.<br>(i) Where should the campus server go? Why?<br>(ii) Draw an efficient cable layout between the blocks.<br>(iii) Name two wired media for connecting computers inside a block.<br>(iv) The campus will run its own 24-hour FM radio channel. Which medium does FM use? (A) Radio waves (B) Microwaves (C) Infrared<br>(v) Students will attend many live audio-video classes online. Give the full name of the protocol used for such calls over the Internet.",
+  "scheme": [
+   [
+    "(i) ACADEMIC, which has by far the most computers.",
+    1
+   ],
+   [
+    "(ii) ADMIN, HOSTEL and SPORTS each linked to ACADEMIC (or another minimum-cable layout).",
+    1
+   ],
+   [
+    "(iii) First medium, for example twisted pair (Ethernet) cable.",
+    0.5
+   ],
+   [
+    "(iii) Second medium, for example coaxial or optical fibre cable.",
+    0.5
+   ],
+   [
+    "(iv) (A) Radio waves.",
+    1
+   ],
+   [
+    "(v) Voice over Internet Protocol (VoIP alone earns ½).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CS06-Y2026-Q37b",
+  "mch": 6,
+  "topic": "Topologies and types of networks",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 91",
+  "pq": "Q37 (i)-(iv), (v)(b)",
+  "model": "(i) ACADEMIC block, because it has the maximum number of computers (600). Placing the server there keeps most traffic within the block (80-20 rule) and reduces network traffic.\n(ii) Star layout with ACADEMIC (server block) at the centre:\nACADEMIC - ADMIN (60 m)\nACADEMIC - HOSTEL (40 m)\nACADEMIC - SPORTS (120 m)\n(A layout using the shortest total cable, ACADEMIC-HOSTEL 40 m, ACADEMIC-ADMIN 60 m, ADMIN-SPORTS 80 m, is also acceptable.)\n(iii) Twisted pair (Ethernet/UTP) cable and optical fibre cable (coaxial cable is also wired).\n(iv) (A) Radio Waves.\n(v) In the star layout above, a repeater should be installed between the ACADEMIC and SPORTS blocks, because that cable run is 120 m, more than about 100 m, over which the signal weakens and must be regenerated.",
+  "text": "An education group with its head office in Hyderabad is building a university campus in Amritsar with four blocks: ADMIN, ACADEMIC, HOSTEL and SPORTS.<br>Distances: ADMIN to ACADEMIC 60 m; ADMIN to HOSTEL 160 m; ADMIN to SPORTS 80 m; ACADEMIC to HOSTEL 40 m; ACADEMIC to SPORTS 120 m; HOSTEL to SPORTS 150 m; Hyderabad to Amritsar 2000 km.<br>Computers: ADMIN 25; ACADEMIC 600; HOSTEL 120; SPORTS 50.<br>(i) Where should the campus server go? Why?<br>(ii) Draw an efficient cable layout between the blocks.<br>(iii) Name two wired media for connecting computers inside a block.<br>(iv) The campus will run its own 24-hour FM radio channel. Which medium does FM use? (A) Radio waves (B) Microwaves (C) Infrared<br>(v) Between which blocks should a repeater be fitted? Why?",
+  "scheme": [
+   [
+    "(i) ACADEMIC, which has by far the most computers.",
+    1
+   ],
+   [
+    "(ii) ADMIN, HOSTEL and SPORTS each linked to ACADEMIC (or another minimum-cable layout).",
+    1
+   ],
+   [
+    "(iii) First medium, for example twisted pair (Ethernet) cable.",
+    0.5
+   ],
+   [
+    "(iii) Second medium, for example coaxial or optical fibre cable.",
+    0.5
+   ],
+   [
+    "(iv) (A) Radio waves.",
+    1
+   ],
+   [
+    "(v) Between ACADEMIC and SPORTS, because that cable run is over 100 m.",
+    1
+   ]
+  ]
+ }
+]

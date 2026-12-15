@@ -1,0 +1,428 @@
+[
+ {
+  "id": "C14-Y2022-Q01",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q1",
+  "model": "n-type (T &gt; 0 K): draw the valence band (top E_V) and the conduction band (bottom E_C) separated by the gap E_g. Draw the donor level E_D as a short dashed line just below E_C (about 0.01 eV below for Ge and 0.05 eV for Si). Show most donor electrons already raised into the conduction band, leaving positive donor ions at E_D, and a few thermally generated holes in the valence band.\np-type (T &gt; 0 K): same two bands, with the acceptor level E_A as a short dashed line just above E_V. Show electrons from the valence band occupying E_A (negative acceptor ions) and the holes they leave behind in the valence band, with a few thermally generated electrons in the conduction band.\nSignificance: because E_C - E_D and E_A - E_V are very small compared with E_g, very little energy is needed to ionise the dopant atoms. At room temperature almost every donor gives an electron to the conduction band (n-type, electrons majority carriers) and almost every acceptor takes an electron from the valence band, creating a hole (p-type, holes majority carriers). This is why a tiny amount of doping increases the conductivity greatly.",
+  "text": "Draw the energy band diagrams of n-type and p-type semiconductors at a temperature above 0 K, showing the donor and acceptor levels. What is the importance of these levels?",
+  "scheme": [
+   [
+    "n-type diagram: donor level E_D just below the conduction band (about 0.01 eV)",
+    0.5
+   ],
+   [
+    "p-type diagram: acceptor level E_A just above the valence band (about 0.01–0.05 eV)",
+    0.5
+   ],
+   [
+    "n-type: the small gap lets electrons from the donor level reach the conduction band with thermal energy alone",
+    0.5
+   ],
+   [
+    "p-type: the small gap lets valence electrons reach the acceptor level easily, leaving holes (these levels raise the conductivity)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2022-Q02b",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q2 (b) (OR)",
+  "model": "Axes: photoelectric current on the y-axis, collector (anode) plate potential on the x-axis, with negative (retarding) potentials to the left of the origin.\n(i) Same intensity, frequencies ν1 &lt; ν2 &lt; ν3: all three curves rise and level off at the same saturation current (same intensity gives the same number of photoelectrons per second). On the negative side they meet the potential axis at different stopping potentials, -V01, -V02, -V03, with |V03| &gt; |V02| &gt; |V01|, because the maximum kinetic energy eV0 = hν - φ0 increases with frequency.\n(ii) Same frequency, intensities I1 &lt; I2 &lt; I3: all three curves start from the same point -V0 on the negative potential axis (stopping potential depends only on frequency), but they saturate at different levels, the saturation current being largest for I3 and smallest for I1, since photocurrent is proportional to intensity.",
+  "text": "Sketch photocurrent against collector potential for light of (i) the same intensity but frequencies ν_1 &lt; ν_2 &lt; ν_3 and (ii) the same frequency but intensities I_1 &lt; I_2 &lt; I_3.",
+  "scheme": [
+   [
+    "(i) One saturation current for all three, with the stopping potential larger (more negative) for higher frequency",
+    1
+   ],
+   [
+    "(ii) One stopping potential for all three, with higher saturation current for higher intensity",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2022-Q02a",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q2 (a)",
+  "model": "Graph: plot N (number of α-particles scattered, usually on a log scale) on the y-axis against the scattering angle θ from 0° to 180° on the x-axis. N is very large at small θ and falls off very rapidly as θ increases (N ∝ 1/sin^4(θ/2)); only a very small number appear at large angles, close to 180°.\nConclusions:\n1. Most α-particles go through the gold foil undeflected or with very small deflection, so most of the space inside an atom is empty.\n2. A very small fraction (about 1 in 8000) is deflected by more than 90°, some almost straight back. This needs a very strong repulsive force, so all the positive charge and nearly all the mass of the atom must be concentrated in a very small central region, the nucleus (size about 10^-15 to 10^-14 m).",
+  "text": "Sketch the number N of alpha particles scattered against the scattering angle θ in the Geiger-Marsden experiment. Give two conclusions from it.",
+  "scheme": [
+   [
+    "Graph with N falling steeply as θ increases (labelled axes are enough)",
+    1
+   ],
+   [
+    "First conclusion (for example: most alpha particles go straight through the foil)",
+    0.5
+   ],
+   [
+    "Second conclusion (for example: only a tiny fraction is scattered through large angles, and very few bounce back, so the positive charge is concentrated in a tiny nucleus)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2022-Q03",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q3",
+  "model": "A p-n junction allows current to pass essentially in one direction only:\n1. When forward biased (p-side at higher potential), the potential barrier is lowered, its resistance is very low and a large current (mA) flows once the applied voltage exceeds the threshold (about 0.7 V for Si).\n2. When reverse biased, the barrier is raised, its resistance is very high and only a tiny reverse saturation current (μA) flows, which is negligible (as long as the voltage is below breakdown).\nBecause of this unidirectional conduction, when an alternating voltage is applied the junction conducts only during the half cycles in which it is forward biased, so the output current is in one direction only: this is rectification.",
+  "text": "Which property of a p-n junction makes it useful for rectification?",
+  "scheme": [
+   [
+    "It conducts in one direction only: it conducts when forward biased and blocks current when reverse biased (drawing the two characteristics earns 1 mark)",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2022-Q04",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q4",
+  "model": "Distance of closest approach (r0): the minimum distance between the centre of the nucleus and an α-particle that is moving directly towards it (head-on, impact parameter zero), at which the α-particle momentarily comes to rest and then turns back.\nAt that point all the initial kinetic energy K of the α-particle has been converted into electrostatic potential energy of the α-particle (charge 2e) and the nucleus (charge Ze):\nK = (1/4πε0) (2e)(Ze)/r0, so r0 = 2Ze^2/(4πε0 K).\nThus r0 ∝ 1/K. If the kinetic energy is doubled, K' = 2K, then r0' = r0/2: the distance of closest approach becomes half.",
+  "text": "What is meant by the distance of closest approach? What happens to it for an alpha particle if the particle's kinetic energy is doubled?",
+  "scheme": [
+   [
+    "Definition: the least distance a head-on alpha particle reaches before turning back, where all its kinetic energy has become electrostatic potential energy",
+    1.5
+   ],
+   [
+    "r_0 = 2Ze^2/(4πε_0 K)",
+    0.5
+   ],
+   [
+    "So r_0 ∝ 1/K",
+    0.5
+   ],
+   [
+    "Doubling K halves r_0",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2022-Q05",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q5",
+  "model": "For refraction at a single spherical surface: n2/v - n1/u = (n2 - n1)/R.\nHere n1 = 1 (air), n2 = 1.5 (glass), u = -24 cm. The surface is concave towards the source, so its centre of curvature is on the side of the incident light: R = -60 cm.\n1.5/v - 1/(-24) = (1.5 - 1)/(-60)\n1.5/v + 1/24 = -1/120\n1.5/v = -1/120 - 5/120 = -6/120 = -1/20\nv = -1.5 × 20 = -30 cm.\nThe negative sign shows that the image is formed in air on the same side as the source: it is a virtual (and erect) image, 30 cm from the surface.\nDistance of the image from the point source = 30 cm - 24 cm = 6 cm (the image lies 6 cm farther from the surface than the source).",
+  "text": "A point source in air sits 24 cm in front of a concave spherical glass surface (refractive index 1.5) whose radius of curvature is 60 cm. What kind of image forms, and how far is it from the source?",
+  "scheme": [
+   [
+    "Refraction formula for the surface: n_1/(−u) + n_2/v = (n_2 − n_1)/R",
+    0.5
+   ],
+   [
+    "With n_1 = 1: 1/(−u) + 1.5/v = 0.5/R",
+    0.5
+   ],
+   [
+    "1/24 + 1.5/v = 0.5/(−60), giving v = −30 cm",
+    0.5
+   ],
+   [
+    "Image to source distance = 30 − 24 = 6 cm",
+    0.5
+   ],
+   [
+    "The image is virtual",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2022-Q06",
+  "mch": 13,
+  "topic": "Mass-energy equivalence",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q6",
+  "model": "Mass of reactants = 2.014102 + 3.016049 = 5.030151 u\nMass of products = 4.002603 + 1.008665 = 5.011268 u\nMass defect Δm = 5.030151 - 5.011268 = 0.018883 u\nEnergy released Q = Δm × 931.5 MeV/u = 0.018883 × 931.5 ≈ 17.58 MeV (17.59 MeV if rounded; about 17.6 MeV).\nSince the products are lighter than the reactants, this energy is released (fusion of deuterium and tritium).",
+  "text": "Find the energy released, in MeV, in the reaction <sup>2</sup>H + <sup>3</sup>H → <sup>4</sup>He + n. Masses: <sup>2</sup>H 2.014102 u, <sup>3</sup>H 3.016049 u, <sup>4</sup>He 4.002603 u, neutron 1.008665 u.",
+  "scheme": [
+   [
+    "Mass defect = mass before − mass after",
+    0.5
+   ],
+   [
+    "Δm = (m_D + m_T) − (m_He + m_n)",
+    0.5
+   ],
+   [
+    "Δm = 5.030151 − 5.011268",
+    0.5
+   ],
+   [
+    "Δm = 0.018883 u",
+    0.5
+   ],
+   [
+    "Energy = 0.018883 × 931.5 MeV",
+    0.5
+   ],
+   [
+    "≈ 17.58 MeV",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2022-Q07",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q7",
+  "model": "An optical fibre works on total internal reflection (TIR). TIR occurs when light travels from an optically denser medium to a rarer medium and the angle of incidence at the boundary exceeds the critical angle C (sin C = n2/n1).\nDiagram (described): a long thin glass/quartz fibre consists of a core of refractive index n1 surrounded by a cladding of lower refractive index n2 (n1 &gt; n2). A ray enters one end at a small angle to the axis, strikes the core-cladding boundary at an angle greater than C, is totally reflected, and continues zig-zagging along the core by repeated total internal reflections, even when the fibre is bent, finally emerging at the other end.\nSince no light is refracted out at each reflection, the light (signal) is transmitted with very little loss of intensity.\nUses: (1) transmitting telephone, internet and other communication signals (as light pulses); (2) endoscopy - viewing inside the human body; also in decorative lamps and in transmitting optical images.",
+  "text": "Explain, with a diagram, the effect an optical fibre relies on. Give two uses of optical fibres.",
+  "scheme": [
+   [
+    "Principle: total internal reflection",
+    1
+   ],
+   [
+    "Diagram of light reflected again and again along the core (core of higher index, cladding of lower index)",
+    1
+   ],
+   [
+    "One use (for example endoscopy)",
+    0.5
+   ],
+   [
+    "A second use (for example carrying telephone and internet signals, or light sensors)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2022-Q08b",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q8 (b) (OR)",
+  "model": "Lens maker's formula: P = 1/f = (μ - 1)(1/R1 - 1/R2).\nEquiconvex lens: R1 = +R, R2 = -R, so P1 = (μ1 - 1)(2/R) = 2(μ1 - 1)/R.\nEquiconcave lens: R1 = -R, R2 = +R, so P2 = (μ2 - 1)(-2/R) = -2(μ2 - 1)/R.\n(i) P1 : P2 = 2(μ1 - 1)/R : -2(μ2 - 1)/R, i.e. P1/P2 = -(μ1 - 1)/(μ2 - 1) (magnitudes in the ratio (μ1 - 1) : (μ2 - 1)).\n(ii) For thin lenses in contact, P = P1 + P2 = 2(μ1 - 1)/R - 2(μ2 - 1)/R = 2(μ1 - μ2)/R.\nSince μ2 &gt; μ1, P is negative: the combination acts as a diverging (concave) lens of focal length f = R/[2(μ1 - μ2)] (negative).",
+  "text": "A thin equiconvex lens (radius R, index μ_1) is placed in contact on the same axis with an equiconcave lens of the same radius and index μ_2, where μ_2 &gt; μ_1. Find (i) the ratio of their powers and (ii) the power of the pair and its nature.",
+  "scheme": [
+   [
+    "(i) P = (μ − 1)(1/R_1 − 1/R_2)",
+    0.5
+   ],
+   [
+    "P_1 = (μ_1 − 1)(2/R) and P_2 = −(μ_2 − 1)(2/R)",
+    0.5
+   ],
+   [
+    "P_1/P_2 = (μ_1 − 1)/(1 − μ_2)",
+    0.5
+   ],
+   [
+    "(ii) P = P_1 + P_2",
+    0.5
+   ],
+   [
+    "P = 2(μ_1 − μ_2)/R",
+    0.5
+   ],
+   [
+    "Since μ_2 &gt; μ_1, P is negative: the pair is diverging",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2022-Q08a",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q8 (a)",
+  "model": "Given λ = 600 nm = 6 × 10^-7 m, a = 0.2 mm = 2 × 10^-4 m, D = 1 m.\n(i) Minima: a sinθ = nλ, and for small angles y_n = nλD/a.\nFirst minimum (n = 1): y1 = λD/a = (6 × 10^-7 × 1)/(2 × 10^-4) = 3 × 10^-3 m = 3 mm from the central maximum.\n(ii) Secondary maxima lie approximately midway between minima: a sinθ = (n + 1/2)λ, so y = (2n + 1)λD/(2a).\nSecond maximum (n = 2): y = 5λD/(2a) = 5 × 6 × 10^-7 × 1/(2 × 2 × 10^-4) = 7.5 × 10^-3 m = 7.5 mm from the central maximum.\n(If the first secondary maximum is meant instead, n = 1 gives 3λD/2a = 4.5 mm.)",
+  "text": "A parallel 600 nm beam falls normally on a slit 0.2 mm wide. The pattern is seen on a screen 1 m away. How far from the central maximum are (i) the first minimum and (ii) the second maximum?",
+  "scheme": [
+   [
+    "(i) y = λD/a",
+    0.5
+   ],
+   [
+    "y = 600 × 10^-9 × 1/(0.2 × 10^-3)",
+    0.5
+   ],
+   [
+    "y = 3 mm",
+    0.5
+   ],
+   [
+    "(ii) Secondary maxima at y = (n + ½)λD/a",
+    0.5
+   ],
+   [
+    "For n = 2: y = 5λD/(2a)",
+    0.5
+   ],
+   [
+    "y = 7.5 mm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2022-Q09",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q9",
+  "model": "(i) Energy of each incident photon: E = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(330 × 10^-9) = (1.989 × 10^-25)/(3.3 × 10^-7) ≈ 6.03 × 10^-19 J (≈ 3.77 eV).\n(ii) The minimum energy needed is the work function, φ0 = 3.5 × 10^-19 J.\nBy Einstein's photoelectric equation, K_max = E - φ0 = 6.03 × 10^-19 - 3.5 × 10^-19 ≈ 2.53 × 10^-19 J (≈ 1.58 eV). This is the maximum kinetic energy of the emitted photoelectrons.",
+  "text": "UV light of wavelength 330 nm releases photoelectrons from a metal that needs at least 3.5 × 10^-19 J to free an electron. Find (i) the photon energy and (ii) the kinetic energy of the emitted electrons.",
+  "scheme": [
+   [
+    "(i) E = hc/λ",
+    0.5
+   ],
+   [
+    "E = 6.63 × 10^-34 × 3 × 10^8/(330 × 10^-9)",
+    0.5
+   ],
+   [
+    "E ≈ 6.03 × 10^-19 J",
+    0.5
+   ],
+   [
+    "(ii) K = E − φ_0",
+    0.5
+   ],
+   [
+    "K = (6.03 − 3.5) × 10^-19 J",
+    0.5
+   ],
+   [
+    "K ≈ 2.53 × 10^-19 J",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2022-Q11a",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q11 (a)",
+  "model": "(i) When light falls on the boundary, the charged particles of the second medium are set into forced oscillation at the frequency of the incident light and they re-radiate at that same frequency. Hence the frequency, which is decided by the source, does not change on refraction (energy hν of the photon is also conserved). The speed of light, however, becomes v = c/n in the new medium. Since v = νλ and ν is constant, λ = v/ν changes: the wavelength decreases in a denser medium (λ' = λ/n).\n(ii) λ = c/ν = (3 × 10^8)/(1.0 × 10^11) = 3 × 10^-3 m = 3 mm. This lies in the microwave region (about 1 mm to 0.1 m).\nUses: (1) radar systems used in aircraft navigation; (2) microwave ovens for cooking; also satellite communication and speed guns.",
+  "text": "(i) When light refracts into another medium its frequency stays the same but its wavelength changes. Why?<br>(ii) A radiation has frequency 1.0 × 10^11 Hz. Name it and give two uses.",
+  "scheme": [
+   [
+    "(i) The frequency is set by the source (the medium's charges oscillate at the incoming frequency), while the speed and so the wavelength change: λ_m = λ_0/n",
+    1
+   ],
+   [
+    "(ii) Microwaves (the board also accepted infrared or radio waves)",
+    1
+   ],
+   [
+    "One use of the named radiation (for microwaves: radar, satellite links, microwave ovens)",
+    0.5
+   ],
+   [
+    "A second use",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2022-Q11b",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q11 (b) (OR)",
+  "model": "(i) Ray diagram (described): triangular prism ABC with refracting angle A at the apex. Ray PQ strikes face AB at Q with angle of incidence i, bends towards the normal (angle of refraction r1), travels QR inside the glass, meets face AC at R with angle of incidence r2 and emerges along RS bending away from the normal with angle of emergence e. The normals at Q and R meet at N. Extend PQ forward and SR backward; they meet at M, and the angle between them is the deviation δ.\nIn quadrilateral AQNR, the angles at Q and R are 90° each, so ∠A + ∠QNR = 180°.\nIn triangle QNR, r1 + r2 + ∠QNR = 180°.\nComparing, r1 + r2 = A.\nThe deviation is the sum of the deviations at the two faces: δ = (i - r1) + (e - r2) = (i + e) - (r1 + r2).\nTherefore δ = i + e - A.\n(ii) When the ray passes symmetrically (QR parallel to the base), i = e and r1 = r2 = r = A/2; the deviation is then minimum: δ_m = 2i - A, i.e. i = (A + δ_m)/2. Using n = sin i/sin r, this gives n = sin[(A + δ_m)/2]/sin(A/2).",
+  "text": "(i) A ray PQ strikes one face of a glass prism of angle A at incidence i and leaves the other face at angle e. Draw the path and prove that the deviation is δ = i + e − A.<br>(ii) What is the smallest deviation when the ray passes symmetrically?",
+  "scheme": [
+   [
+    "(i) Ray diagram with i, r_1, r_2, e and δ marked",
+    1
+   ],
+   [
+    "δ = (i − r_1) + (e − r_2) = (i + e) − (r_1 + r_2)",
+    0.5
+   ],
+   [
+    "In the quadrilateral the normals meet so that A + ∠O = 180°, and in the triangle ∠O + r_1 + r_2 = 180°",
+    0.5
+   ],
+   [
+    "So A = r_1 + r_2 and δ = i + e − A",
+    0.5
+   ],
+   [
+    "(ii) Symmetric passage (ray parallel to the base) gives minimum deviation with i = e and r_1 = r_2: δ_m = 2i − A",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2022-Q12",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2022 (Term 2) · 55/1/1",
+  "pq": "Q12 (case study)",
+  "model": "I. (B). Sustained interference needs coherent waves: same frequency and a constant phase difference. y2 = a sin 2ωt and y3 = a sin(2ωt + φ) both have angular frequency 2ω and a fixed phase difference φ.\nII. (C). Path difference λ/4 gives phase difference φ = (2π/λ)(λ/4) = π/2. I = I0 + I0 + 2√(I0 I0) cos(π/2) = 2I0.\nIII. (D). Fringe width β = λD/d ∝ λ. λ_red &gt; λ_orange &gt; λ_green, so ω3 &gt; ω1 &gt; ω2.\nIV. (C). First bright fringe: y1 = λD/d, so λ = y1 d/D = (0.4 × 10^-3 × 0.8 × 10^-3)/0.5 = 6.4 × 10^-7 m = 640 nm.\nV. (C). Angular fringe separation θ = λ/d is independent of D, so it stays constant when the screen is moved away; it decreases when d is increased.",
+  "text": "Case study: The principle of superposition says the resultant displacement at a point is the vector sum of the displacements of the individual waves. Two coherent sources give an interference pattern. Young made two coherent sources from two identical pinholes S_1 and S_2 lit by a single pinhole source of one colour, and saw alternate bright and dark fringes. The fringe spacing depends on the slit separation, the screen distance and the wavelength.<br>I. Of the waves (i) y_1 = a sin ωt, (ii) y_2 = a sin 2ωt, (iii) y_3 = a sin(2ωt + φ), (iv) y_4 = a sin(4ωt + π/2), which pair from S_1 and S_2 can interfere? (A) (i) and (ii) (B) (ii) and (iii) (C) (iii) and (iv) (D) (iv) and (i)<br>II. Two coherent waves, each of intensity I_0, meet with path difference λ/4. The resulting intensity is: (A) zero (B) I_0 (C) 2I_0 (D) 4I_0<br>III. A student does the experiment with orange, green and red light in turn and measures fringe widths ω_1, ω_2 and ω_3. Which is correct? (A) ω_2 &gt; ω_1 &gt; ω_3 (B) ω_1 &gt; ω_2 &gt; ω_3 (C) ω_2 &gt; ω_3 &gt; ω_1 (D) ω_3 &gt; ω_1 &gt; ω_2<br>IV. Slits 0.8 mm apart, screen 50 cm away, first bright fringe 0.4 mm from the centre. The wavelength is: (A) 480 nm (B) 560 nm (C) 640 nm (D) 680 nm<br>V. What happens to the angular separation of the fringes when (i) the screen is moved further away and (ii) the slit separation is increased (fringes still visible)? (A) unchanged in both (B) smaller in both (C) unchanged in (i), smaller in (ii) (D) smaller in (i), unchanged in (ii)",
+  "scheme": [
+   [
+    "I. B: (ii) and (iii), same frequency and a fixed phase difference",
+    1
+   ],
+   [
+    "II. C: 2I_0",
+    1
+   ],
+   [
+    "III. D: ω_3 &gt; ω_1 &gt; ω_2",
+    1
+   ],
+   [
+    "IV. C: 640 nm",
+    1
+   ],
+   [
+    "V. C: unchanged in (i), smaller in (ii)",
+    1
+   ]
+  ]
+ }
+]

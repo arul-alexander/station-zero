@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "C01-Y2024-Q01",
+  "mch": 1,
+  "topic": "Superposition and forces between multiple charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q1",
+  "model": "Every element dl of the ring has a diametrically opposite element of equal charge λdl at the same distance R. Their fields at the centre are equal in magnitude and opposite in direction, so they cancel in pairs. The net field at the centre is zero.",
+  "text": "A thin plastic rod is bent into a ring of radius R and charged uniformly with linear charge density λ. How strong is the electric field at the centre of the ring?",
+  "opts": [
+   "λ/(2ε_0 R)",
+   "zero",
+   "λ/(4πε_0 R)",
+   "λ/(4ε_0 R)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C02-Y2024-Q02",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q2",
+  "model": "In parallel C = 10 × 1 µF = 10 µF = 10^-5 F. U = (1/2) C V^2 = 0.5 × 10^-5 × (100)^2 = 0.05 J = 5.0 × 10^-2 J.",
+  "text": "Ten 1 µF capacitors are joined in parallel across a 100 V supply. How much energy do they store altogether?",
+  "opts": [
+   "10^-2 J",
+   "10^-3 J",
+   "0.5 × 10^-3 J",
+   "5.0 × 10^-2 J"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2024-Q03",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q3",
+  "model": "With no external load, V_AB is the emf of the equivalent cell: E_eq = (E1 r2 + E2 r1)/(r1 + r2) = (12 × 0.5 + 6 × 1)/(1 + 0.5) = 12/1.5 = 8 V. Check: circulating current = (12 - 6)/1.5 = 4 A, so V = 12 - 4 × 1 = 8 V.",
+  "text": "Two branches are connected in parallel between A and B with nothing else attached. One branch is a 12 V cell with a 1 Ω resistor; the other is a 6 V cell with a 0.5 Ω resistor, both cells facing the same way. What is the potential difference between A and B?",
+  "opts": [
+   "6 V",
+   "8 V",
+   "9 V",
+   "12 V"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-Q04",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q4",
+  "model": "In a uniform field the net force on a closed loop is zero, so there is no translation. With B along +z and the current clockwise (seen from +z), the force I dl × B on every element points towards the centre of the loop (e.g. on the top side dl is along +x and x̂ × ẑ = -ŷ). So the loop tends to shrink. (Equivalently, its magnetic moment is antiparallel to B.)",
+  "text": "A loop in the x-y plane carries current I clockwise in a uniform magnetic field along the z-axis. What will the loop tend to do?",
+  "opts": [
+   "move along the x-axis",
+   "move along the y-axis",
+   "shrink",
+   "expand"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2024-Q05",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q5",
+  "model": "F = I L × B = 1.0 × (0.1 ĵ) × (5 ĵ - 8 k̂) mT = 0.1 × (-8)(ĵ × k̂) mN = -0.8 î mN. The component of B along the wire exerts no force.",
+  "text": "A 10 cm wire along the y-axis carries 1.0 A in the +y direction in a field B = (5 mT) ĵ − (8 mT) k̂. What force acts on it?",
+  "opts": [
+   "(0.8 mN) î",
+   "−(0.8 mN) î",
+   "(80 mN) î",
+   "−(80 mN) î"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-Q06",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q6",
+  "model": "Ig = 0.001 I, so S = Ig G/(I - Ig) = 0.001 G/0.999 = G/999. Ammeter resistance = G S/(G + S) = G (G/999)/(1000 G/999) = G/1000 Ω. (Equivalently, the p.d. across it is Ig G, so R = Ig G/I = G/1000.)",
+  "text": "A galvanometer of resistance G Ω is turned into an ammeter reading 0 to I A, with 0.1% of the current I passing through the galvanometer. What is the ammeter's resistance?",
+  "opts": [
+   "G/999 Ω",
+   "G/1000 Ω",
+   "G/1001 Ω",
+   "G/100.1 Ω"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C07-Y2024-Q07",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q7",
+  "model": "X_C = 1/(ωC). With C → 2C and ω → 3ω, X' = 1/(3ω × 2C) = X/6.",
+  "text": "A capacitor C on an ac supply of angular frequency ω has reactance X. If C is doubled and the frequency is tripled, the reactance becomes",
+  "opts": [
+   "X/6",
+   "6X",
+   "(2/3)X",
+   "(3/2)X"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C08-Y2024-Q08",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q8",
+  "model": "Displacement current needs a time-varying electric field (i_d = ε0 dΦ_E/dt). Only in region I does E depend on t; in II, III and IV the field is static (it varies only in space). So displacement current exists only in region I.",
+  "text": "The electric field in four regions is: I: E_x = E_0 sin(kz − ωt); II: E_x = E_0; III: E_x = E_0 sin kz; IV: E_x = E_0 cos kz. In which region is there a displacement current?",
+  "opts": [
+   "I",
+   "IV",
+   "II",
+   "III"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C12-Y2024-Q09",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q9",
+  "model": "All Balmer lines end on nf = 2. The first line (Hα) is 3 → 2, the second line (Hβ) is 4 → 2. So nf = 2 and ni = 4.",
+  "text": "Which electron transition produces the second line of the Balmer series of hydrogen?",
+  "opts": [
+   "n_f = 2, n_i = 3",
+   "n_f = 3, n_i = 4",
+   "n_f = 2, n_i = 4",
+   "n_f = 2, n_i = ∞"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2024-Q10",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q10",
+  "model": "Arsenic is pentavalent. Four of its electrons form covalent bonds with Ge neighbours and the fifth is loosely bound and easily freed, so As acts as a donor and the number of conduction electrons increases (n-type). The lattice is not distorted at such low doping, and the number of holes actually decreases.",
+  "text": "Germanium is doped with arsenic. The doping",
+  "opts": [
+   "distorts the germanium lattice.",
+   "increases the number of conduction electrons.",
+   "increases the number of holes.",
+   "reduces the number of conduction electrons."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2024-Q11",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q11",
+  "model": "K_A = 3.3 - 2.3 = 1.0 eV and K_B = 11.3 - 2.3 = 9.0 eV. Since K = (1/2) m v^2, v_A/v_B = sqrt(K_A/K_B) = sqrt(1/9) = 1/3.",
+  "text": "Beams A and B with photon energies 3.3 eV and 11.3 eV shine in turn on a metal of work function 2.3 eV. What is the ratio of the maximum electron speed for A to that for B?",
+  "opts": [
+   "3",
+   "9",
+   "1/3",
+   "1/9"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2024-Q12",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q12",
+  "model": "The de Broglie wavelength is λ = h/p. Equal wavelengths mean equal momenta. Because the masses differ, their speeds and kinetic energies (p^2/2m) are different.",
+  "text": "A moving electron and a moving proton have the same de Broglie wavelength λ. So they have the same",
+  "opts": [
+   "momentum",
+   "angular momentum",
+   "speed",
+   "energy"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2024-Q13",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q13",
+  "model": "K_max = hν - φ0 depends on frequency, not intensity, so A is false. The photoelectric (saturation) current is proportional to intensity and, above the threshold, does not depend on the wavelength, so R is also false.",
+  "text": "Assertion (A): Brighter light gives photoelectrons more kinetic energy.<br>Reason (R): The photoelectric current depends on the wavelength of the light.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false and Reason (R) is also false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2024-Q14",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q14",
+  "model": "M = N2Φ21/I1 depends on how much of the flux of one coil links the other. When the coils are wound on each other, flux linkage is maximum (nearly complete coupling), so M is maximum. Both statements are true and R explains A.",
+  "text": "Assertion (A): The mutual inductance of two coils is largest when one is wound on top of the other.<br>Reason (R): Flux linkage between two coils is largest when they are wound on each other.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false and Reason (R) is also false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2024-Q15",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q15",
+  "model": "When two parallel wires are connected in series, the current flows in one direction in one wire and back in the opposite direction in the other. Antiparallel currents repel, so the wires move apart. Both statements are true and R is the correct explanation of A.",
+  "text": "Assertion (A): Two long, freely hanging parallel wires joined in series to a battery move apart.<br>Reason (R): Wires carrying currents in opposite directions repel.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false and Reason (R) is also false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C09-Y2024-Q16",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q16",
+  "model": "A plane or convex mirror can form a real image of a virtual object (a beam converging towards a point behind the mirror), so A is false. A virtual image can act as the object for a second optical element and give a real image (e.g. a lens in front of a plane mirror), so R is also false.",
+  "text": "Assertion (A): A plane mirror or a convex mirror can never form a real image.<br>Reason (R): A virtual image cannot act as the object for forming a real image.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Assertion (A) is false and Reason (R) is also false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2024-Q17",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q17",
+  "model": "R_T = R_20 [1 + α (T - 20)].\nFor R_T = 2 R_20: 2 = 1 + α (T - 20), so T - 20 = 1/α = 1/(4.0 × 10^-3) = 250 K (a temperature difference of 250 K = 250°C).\nT = 20 + 250 = 270°C (or 543 K).",
+  "text": "At what temperature does a silver wire have twice the resistance it has at 20°C? Use 20°C as the reference; the temperature coefficient of silver there is 4.0 × 10^-3 K^-1.",
+  "scheme": [
+   [
+    "R = R_0[1 + α(T − T_0)]",
+    0.5
+   ],
+   [
+    "Setting R = 2R_0: 2 = 1 + α(T − T_0)",
+    0.5
+   ],
+   [
+    "T − T_0 = 1/α = 250, so T = 270°C (543 K)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-Q18a",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q18 (a)",
+  "model": "(i) The reflected light travels in air with the same frequency, so λ = c/ν = (3 × 10^8)/(5.0 × 10^14) = 6.0 × 10^-7 m = 600 nm.\n(ii) On refraction the frequency is unchanged but the speed becomes v = c/n, so λ' = v/ν = λ/n = 600 nm/1.5 = 400 nm = 4.0 × 10^-7 m.",
+  "text": "Light of frequency 5.0 × 10^14 Hz goes from air into a medium of refractive index 1.5. Find the wavelength of (i) the reflected light and (ii) the refracted light.",
+  "scheme": [
+   [
+    "(i) Reflected light stays in air: λ = c/ν = 3 × 10^8/5 × 10^14 = 600 nm",
+    1
+   ],
+   [
+    "(ii) In the medium: λ = 600/1.5 = 400 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-Q18b",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q18 (b) (OR)",
+  "model": "Lens maker's formula: 1/f = (n - 1)(1/R1 - 1/R2).\nFor a plano-convex lens, R1 = R (curved face) and R2 = ∞, so 1/f = (n - 1)/R.\nR = (n - 1) f = (1.4 - 1) × 16 cm = 6.4 cm.",
+  "text": "A plano-convex lens of focal length 16 cm is made of material with refractive index 1.4. Find the radius of its curved face.",
+  "scheme": [
+   [
+    "Lens maker's formula with one flat face: 1/16 = (1.4 − 1)(1/R − 1/∞)",
+    1
+   ],
+   [
+    "R = 16 × 0.4 = 6.4 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-Q19",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q19",
+  "model": "Using the Cartesian sign convention: f = R/2 = -20 cm, u = -30 cm.\n(i) 1/v + 1/u = 1/f gives 1/v = 1/f - 1/u = -1/20 + 1/30 = (-3 + 2)/60 = -1/60, so v = -60 cm. The image is 60 cm in front of the mirror (real).\n(ii) m = -v/u = -(-60)/(-30) = -2. The image is real, inverted and twice the size of the object.",
+  "text": "An object stands 30 cm in front of a concave mirror whose radius of curvature is 40 cm. Find (i) where the image forms and (ii) its magnification.",
+  "scheme": [
+   [
+    "(i) 1/v + 1/u = 1/f with u = −30 cm, f = −20 cm",
+    0.5
+   ],
+   [
+    "v = −60 cm",
+    0.5
+   ],
+   [
+    "(ii) m = −v/u = −(−60)/(−30)",
+    0.5
+   ],
+   [
+    "m = −2",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-Q20",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q20",
+  "model": "Neutron: K.E. E = p^2/2m, so p = sqrt(2mE) and λn = h/p = h/sqrt(2mE).\nPhoton of energy E: E = hc/λp, so λp = hc/E.\nRatio: λn/λp = [h/sqrt(2mE)] × [E/(hc)] = E/(c sqrt(2mE)) = (1/c) sqrt(E/(2m)) = sqrt(E/(2mc^2)).",
+  "text": "A neutron of mass m and a photon both have energy E. If λ_n is the neutron's de Broglie wavelength and λ_p the photon's wavelength, find λ_n/λ_p.",
+  "scheme": [
+   [
+    "Photon: λ_p = hc/E",
+    0.5
+   ],
+   [
+    "Neutron: λ_n = h/p = h/√(2mE)",
+    0.5
+   ],
+   [
+    "Ratio = [h/√(2mE)] × [E/(hc)]",
+    0.5
+   ],
+   [
+    "λ_n/λ_p = √(E/(2mc^2))",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-Q21",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q21",
+  "model": "For GaAs (as in the NCERT figure), plot current I on the y-axis against voltage V on the x-axis.\nThe curve starts at the origin and rises as a straight line for small V; this initial linear part is the region where Ohm's law is obeyed (I ∝ V).\nThe current then reaches a maximum, after which it decreases although V keeps increasing; this falling part is the negative-resistance region (dV/dI &lt; 0).\nAt still higher voltages the current increases again.\nMark (a) on the falling part and (b) on the initial linear part.",
+  "text": "Sketch the current-voltage graph for GaAs. Mark on it (a) where the resistance is negative and (b) where Ohm's law holds.",
+  "scheme": [
+   [
+    "Correct graph: current rises from the origin to a peak, falls, then rises again",
+    1
+   ],
+   [
+    "(a) Negative resistance region marked: the falling part after the peak",
+    0.5
+   ],
+   [
+    "(b) Ohmic region marked: the straight part near the origin",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2024-Q22",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q22",
+  "model": "E is along x only, so the four faces parallel to the x-axis have zero flux. Area of each face A = (0.1)^2 = 0.01 m^2.\nLeft face at x = 0.1 m: E = 500 × 0.1 = 50 N/C, directed into the cube, Φ_L = -50 × 0.01 = -0.5 N m^2 C^-1.\nRight face at x = 0.2 m: E = 500 × 0.2 = 100 N/C, directed out of the cube, Φ_R = +100 × 0.01 = +1.0 N m^2 C^-1.\n(a) Net flux Φ = 1.0 - 0.5 = 0.5 N m^2 C^-1.\n(b) By Gauss's law q = ε0 Φ = 8.854 × 10^-12 × 0.5 = 4.427 × 10^-12 C ≈ 4.4 pC.",
+  "text": "A cube of side 0.1 m has edges along the axes, with one face in the plane x = 0.1 m and the opposite face at x = 0.2 m. The field is E = 500x î (E in N/C, x in m). Find (a) the flux through the cube and (b) the charge inside it.",
+  "scheme": [
+   [
+    "(a) Face at x = 0.1 m: φ = −(500 × 0.1)(0.1)^2 = −0.5 N m^2/C",
+    0.5
+   ],
+   [
+    "Face at x = 0.2 m: φ = (500 × 0.2)(0.1)^2 = 1 N m^2/C",
+    0.5
+   ],
+   [
+    "Net flux = 0.5 N m^2/C (other faces have no flux)",
+    1
+   ],
+   [
+    "(b) Gauss's law: q = ε_0 φ",
+    0.5
+   ],
+   [
+    "q = 0.5 ε_0 ≈ 4.4 × 10^-12 C",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-Q23a",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q23 (a)",
+  "model": "Current density j at a point is the current flowing per unit area of cross-section held normal to the direction of current: j = I/A (unit A m^-2). It is a vector, directed along the flow of positive charge (along E in a conductor).\nIn the field E, each electron has acceleration a = -eE/m. Just after a collision its velocity is u_i; after time t_i it is v_i = u_i - eE t_i/m. Averaging over all electrons, the average of u_i is zero (random) and the average of t_i is τ, so the drift velocity is v_d = -eEτ/m.\nIn time Δt, the charge crossing area A is q = n A |v_d| Δt e, so I = n e A |v_d| and j = I/A = n e |v_d|. In vector form, j = n(-e) v_d = n(-e)(-eEτ/m) = (ne^2τ/m) E.\nHence j = αE with α = ne^2τ/m (the conductivity σ).",
+  "text": "What is current density? Is it a scalar or a vector? A field E is kept up in a metal with n electrons (mass m, charge −e) per unit volume and relaxation time τ. Show that j = αE with α = (ne^2/m)τ.",
+  "scheme": [
+   [
+    "Current density: current per unit area normal to the flow (j = I/A)",
+    0.5
+   ],
+   [
+    "It is a vector",
+    0.5
+   ],
+   [
+    "Charge crossing area A in time Δt: IΔt = neA|v_d|Δt",
+    0.5
+   ],
+   [
+    "With |v_d| = eEτ/m: IΔt = (e^2Aτn/m)|E|Δt",
+    0.5
+   ],
+   [
+    "I = |j|A",
+    0.5
+   ],
+   [
+    "So j = (ne^2τ/m)E = αE",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-Q23b",
+  "mch": 3,
+  "topic": "The Wheatstone bridge",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q23 (b) (OR)",
+  "model": "A Wheatstone bridge is an arrangement of four resistances P, Q, R and S connected in a closed quadrilateral ABCD (P in AB, Q in BC, R in AD, S in DC). A cell is connected between A and C and a galvanometer G between B and D. It is used to compare resistances / find an unknown resistance.\nBalance condition: the bridge is balanced when no current flows through the galvanometer (I_g = 0).\nLet I1 flow through P (and then through Q, since I_g = 0) and I2 through R (and then S).\nKirchhoff's loop rule in loop ABDA: -I1 P - I_g G + I2 R = 0; with I_g = 0, I1 P = I2 R. ...(1)\nIn loop BCDB: -I1 Q + I2 S + I_g G = 0; with I_g = 0, I1 Q = I2 S. ...(2)\nDividing (1) by (2): P/Q = R/S.\nThis is the balance condition of the Wheatstone bridge.",
+  "text": "What is a Wheatstone bridge? Derive the condition for it to be balanced.",
+  "scheme": [
+   [
+    "Labelled bridge: four resistors R_1 to R_4 round a loop, cell across one diagonal, galvanometer across the other (a clear description also earns this)",
+    1
+   ],
+   [
+    "Loop rule for one loop: −I_1R_1 + I_2R_2 + I_gG = 0",
+    0.5
+   ],
+   [
+    "Loop rule for the other: I_4R_4 − I_3R_3 − I_gG = 0",
+    0.5
+   ],
+   [
+    "At balance I_g = 0, and the junction rule gives I_1 = I_3, I_2 = I_4",
+    0.5
+   ],
+   [
+    "Hence R_2/R_1 = R_4/R_3",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-Q24",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q24",
+  "model": "(a) K = (1/2) m v^2, with the proton mass m = 1.673 × 10^-27 kg:\nv^2 = 2K/m = 2 × 1.3384 × 10^-14/1.673 × 10^-27 = 1.6 × 10^13 m^2/s^2, so v = 4.0 × 10^6 m/s.\n(b) The velocity (north to south) is perpendicular to B (east), so F = qvB and a = F/m = (q/m) v B = 1.0 × 10^8 × 4.0 × 10^6 × 2.0 × 10^-3 = 8.0 × 10^11 m/s^2 (directed vertically upward at entry, since v × B for south × east points up).\n(c) r = mv/(qB) = v/[(q/m) B] = 4.0 × 10^6/(1.0 × 10^8 × 2.0 × 10^-3) = 20 m.",
+  "text": "A proton with kinetic energy 1.3384 × 10^-14 J travels horizontally from north to south into a uniform 2.0 mT field pointing east. Find (a) its speed, (b) its acceleration and (c) the radius of its path. Take q/m for a proton = 1.0 × 10^8 C/kg.",
+  "scheme": [
+   [
+    "(a) v = √(2K/m)",
+    0.5
+   ],
+   [
+    "v = 4 × 10^6 m/s",
+    0.5
+   ],
+   [
+    "(b) a = qvB/m",
+    0.5
+   ],
+   [
+    "a = 8 × 10^11 m/s^2",
+    0.5
+   ],
+   [
+    "(c) r = mv/(qB)",
+    0.5
+   ],
+   [
+    "r = 20 m",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-Q25",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q25",
+  "model": "Let v = vm sin ωt and the current be i = im sin(ωt + φ), where im = vm/Z, Z = sqrt(R^2 + (X_C - X_L)^2) and tan φ = (X_C - X_L)/R.\nInstantaneous power: p = v i = vm im sin ωt sin(ωt + φ) = (vm im/2)[cos φ - cos(2ωt + φ)].\nOver a complete cycle, the average of cos(2ωt + φ) is zero, so the average power is\nP = (vm im/2) cos φ = (vm/√2)(im/√2) cos φ = V I cos φ,\nwhere V, I are rms values and cos φ = R/Z is the power factor. (Equivalently P = I^2 R.)\nResonance: the current is maximum when Z is minimum, i.e. when X_L = X_C:\nω0 L = 1/(ω0 C), so ω0 = 1/sqrt(LC), or resonant frequency ν0 = 1/(2π sqrt(LC)). At resonance Z = R and cos φ = 1.",
+  "text": "An inductor, a capacitor and a resistor in series are driven by v = v_m sin ωt. Derive the average power used by the circuit, and the resonant frequency.",
+  "scheme": [
+   [
+    "p = vi = v_m sin ωt × i_m sin(ωt + φ)",
+    0.5
+   ],
+   [
+    "p = (v_m i_m/2)[cos φ − cos(2ωt + φ)]",
+    0.5
+   ],
+   [
+    "The cos(2ωt + φ) term averages to zero, so P = (v_m i_m/2) cos φ",
+    0.5
+   ],
+   [
+    "P = V I cos φ in rms values (or I^2 Z cos φ)",
+    0.5
+   ],
+   [
+    "At resonance X_C = X_L: 1/(ωC) = ωL",
+    0.5
+   ],
+   [
+    "ω = 1/√(LC), so ν = 1/(2π√(LC))",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2024-Q26",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q26",
+  "model": "(a) The wavelength radiated is related to the size of the radiating system:\n1. Radio and TV waves (wavelength from about a metre to hundreds of metres) are radiated by antennas and oscillating LC circuits whose size is of the order of metres, comparable to the wavelength.\n2. Gamma rays (wavelength about 10^-14 m or less) are emitted by atomic nuclei, whose size is of the order of 10^-14 to 10^-15 m.\n(Similarly, X-rays and light come from atoms; microwaves are produced in klystrons/magnetrons with cavities of centimetre size.)\n(b)(i) Short-wave radio signals (a few MHz to about 30 MHz) are reflected by the ionosphere back towards the Earth. By repeated reflection between the ionosphere and the ground they can travel very long distances, so they are used for long-distance broadcasts.\n(ii) The Earth's atmosphere is transparent to visible light and to radio waves, so optical and radio telescopes work from the ground. X-rays are strongly absorbed by the atmosphere and do not reach the surface, so X-ray telescopes must be placed in satellites above the atmosphere.",
+  "text": "(a) The wavelength of an electromagnetic wave is often linked to the size of the system that sends it out. Give two examples.<br>(b) (i) Why do long-distance radio broadcasts use short-wave bands?<br>(ii) Why can optical and radio telescopes work on the ground while X-ray astronomy needs satellites?",
+  "scheme": [
+   [
+    "(a) Any two, ½ each: gamma rays (about 10^-14 m) come from nuclei; X-rays from heavy atoms; radio waves from electrons in circuits, with an aerial radiating best at about its own size",
+    1
+   ],
+   [
+    "(b)(i) Short waves are reflected by the ionosphere (the board gave this part to anyone who attempted it)",
+    1
+   ],
+   [
+    "(b)(ii) The atmosphere absorbs X-rays but lets visible light and radio waves through (also given for an attempt)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-Q27",
+  "mch": 12,
+  "topic": "Rutherford's nuclear model and electron orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q27",
+  "model": "Drawbacks of Rutherford's model:\n1. According to classical electromagnetic theory, an electron revolving round the nucleus is accelerated and must radiate energy continuously. Its orbit would shrink and it would spiral into the nucleus, so the atom could not be stable.\n2. As the electron spirals in, its frequency of revolution changes continuously, so the atom would emit a continuous spectrum, whereas atoms actually give line spectra.\nBohr's removal of these difficulties:\n1. Electrons revolve only in certain stationary orbits in which they do not radiate energy.\n2. These orbits are those for which the angular momentum is an integral multiple of h/2π: mvr = nh/2π.\n3. Energy is emitted or absorbed only when an electron jumps from one stationary orbit to another, as a photon of energy hν = Ei - Ef. This explains stability and the discrete line spectrum.\nSpacing of orbits: from mv^2/r = e^2/(4πε0 r^2) and mvr = nh/2π, r_n = n^2 h^2 ε0/(π m e^2) = n^2 r1, with r1 = 0.53 Å.\nSo r1 : r2 : r3 : r4 = 1 : 4 : 9 : 16. The gaps are r2 - r1 = 3r1, r3 - r2 = 5r1, r4 - r3 = 7r1, i.e. r_(n+1) - r_n = (2n + 1) r1, which increases with n. Hence the orbits are not equally spaced.",
+  "text": "What were the weaknesses of Rutherford's model of the atom, and how did Bohr deal with them? Show that Bohr's orbits are not evenly spaced.",
+  "scheme": [
+   [
+    "Weaknesses: an orbiting electron accelerates, should radiate continuously and spiral into the nucleus, so the atom would be unstable; and its spectrum would be continuous, not lines",
+    1
+   ],
+   [
+    "Bohr: electrons move in certain stable orbits without radiating (or any one of his postulates)",
+    1
+   ],
+   [
+    "r_n ∝ n^2, so r_(n+1) − r_n ∝ 2n + 1, which grows with n: the orbits are not equally spaced",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-Q28",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q28",
+  "model": "(a) Properties of a nucleus (any two):\n1. It carries a positive charge Ze and contains almost the whole mass of the atom.\n2. Its radius is very small, R = R0 A^(1/3) with R0 ≈ 1.2 × 10^-15 m.\n3. Nucleons are held together by the strong, short-range, charge-independent nuclear force.\n(b) Practically all the mass of the atom is in the nucleus, but the nuclear radius (~10^-15 m) is about 10^5 times smaller than the atomic radius (~10^-10 m), so its volume is about 10^15 times smaller. The same mass in a far smaller volume gives a far greater density.\n(c) Mass of a nucleus of mass number A ≈ A m, where m is the mass of a nucleon. Volume V = (4/3)π R^3 = (4/3)π R0^3 A.\nDensity ρ = A m/[(4/3)π R0^3 A] = 3m/(4π R0^3).\nThis does not contain A, so nuclear density is the same for all nuclei (≈ 2.3 × 10^17 kg m^-3).",
+  "text": "(a) Give two properties of a nucleus.<br>(b) Why is a nucleus far denser than the atom as a whole?<br>(c) Show that all nuclei have the same density.",
+  "scheme": [
+   [
+    "(a) Any two, ½ each: positively charged; made of protons and neutrons; radius R = R_0A^(1/3); density independent of A",
+    1
+   ],
+   [
+    "(b) Nearly all the atom's mass sits in the tiny nucleus; the rest of the atom is mostly empty space",
+    1
+   ],
+   [
+    "(c) ρ = mA/[(4/3)π R_0^3 A] = m/[(4/3)π R_0^3], which does not depend on A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-Q29",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q29",
+  "model": "(i) (A). By the lens maker's formula with R1 = +R and R2 = -R: P = 1/f = (n - 1)(1/R + 1/R) = 2(n - 1)/R.\n(ii) (D). Cutting perpendicular to the axis gives two plano-convex lenses, each with P' = (n - 1)(1/R - 1/∞) = (n - 1)/R = P/2.\n(iii) (B). Two lenses in contact: P_total = P/2 + P/2 = P.\n(iv)(a) (C). Cutting along the principal axis does not change the radii of curvature, so each half still has power P (only the aperture is halved). Placed in contact one behind the other, P_total = P + P = 2P.\nOR (iv)(b) (A). P = 1/f1 + 1/f2 = 1/0.60 + 1/0.20 = 1.67 + 5.00 = 6.67 D ≈ 6.6 D.",
+  "text": "Case study: A lens is a transparent body bounded by two surfaces, at least one of them spherical. Its focal length depends on the radii of its surfaces and on its refractive index relative to the surroundings. Power is the reciprocal of focal length, and lenses in contact add their powers.<br>(i) A double-convex lens of glass with index n has both faces of radius R. Its power is: (A) 2(n − 1)/R (B) (2n − 1)/R (C) (n − 1)/(2R) (D) (2n − 1)/(2R)<br>(ii) A double-convex lens of power P with equal faces is cut in two perpendicular to its axis. Each piece has power: (A) 2P (B) P (C) 4P (D) P/2<br>(iii) The two pieces are put back together coaxially with their curved faces touching. The combined power is: (A) P/2 (B) P (C) 2P (D) P/4<br>(iv) (a) The same lens is instead cut along its principal axis, and the two halves are placed one behind the other on the same axis, in contact. The combined power is: (A) zero (B) P (C) 2P (D) P/2<br>OR<br>(b) Convex lenses of focal lengths 60 cm and 20 cm are placed in contact on the same axis. The combined power is: (A) 6.6 D (B) 15 D (C) 1/15 D (D) 1/80 D",
+  "scheme": [
+   [
+    "(i) A: 2(n − 1)/R",
+    1
+   ],
+   [
+    "(ii) D: P/2",
+    1
+   ],
+   [
+    "(iii) B: P",
+    1
+   ],
+   [
+    "(iv)(a) C: 2P; or (b) A: 6.6 D",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2024-Q30",
+  "mch": 14,
+  "topic": "Diode as a rectifier",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q30",
+  "model": "(i) (A). The full-wave output is |V0 sin ωt|. Squaring removes the sign, so its mean square equals that of the input and V_rms(out) = V0/√2.\n(ii) (B). Each diode conducts only during the half cycle in which it is forward biased.\n(iii) (C). In the centre-tap circuit, during each half cycle one diode is forward biased and the other reverse biased; the roles swap in the next half cycle.\n(iv)(a) (B). A half-wave rectifier gives one output pulse per input cycle, so the ripple frequency equals the input frequency, 50 Hz.\nOR (iv)(b) (D). With the diode in series (pointing towards RL), it is forward biased only while the input is +5 V, so the output across RL is a +5 V pulse (ideal diode); during the -5 V part the diode is reverse biased and the output is zero.",
+  "text": "Case study: Turning ac into dc is called rectification. A p-n junction has low resistance when forward biased and high resistance when reverse biased, so it conducts only in forward bias. With an ac input it conducts on alternate half cycles. A half-wave rectifier uses one half of each cycle; a full-wave rectifier uses both.<br>(i) The rms input to a full-wave rectifier is V_0/√2. The rms output is: (A) V_0/√2 (B) V_0^2/√2 (C) 2V_0/√2 (D) V_0/(2√2)<br>(ii) In a full-wave rectifier each diode conducts for: (A) the whole cycle (B) half a cycle (C) less than half a cycle (D) only the positive half cycle<br>(iii) In a full-wave rectifier: (A) both diodes are forward biased together (B) both are reverse biased together (C) one is forward and the other reverse biased at any moment (D) both are forward biased in the first half and reverse biased in the second<br>(iv) (a) A 50 Hz supply feeds a half-wave rectifier. The output ripple frequency is: (A) 100 Hz (B) 50 Hz (C) 25 Hz (D) 150 Hz<br>OR<br>(b) A square pulse going from −5 V up to +5 V and back to −5 V is applied through a diode (anode on the input side) to a load R_L. The output across R_L is: (A) one positive pulse of 10 V (B) one negative pulse to −10 V (C) one negative pulse to −5 V (D) one positive pulse of +5 V, zero otherwise",
+  "scheme": [
+   [
+    "(i) A: V_0/√2",
+    1
+   ],
+   [
+    "(ii) B: half a cycle",
+    1
+   ],
+   [
+    "(iii) C: one forward, one reverse biased at a time",
+    1
+   ],
+   [
+    "(iv)(a) B: 50 Hz; or (b) D: a single +5 V pulse",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2024-Q31a",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q31 (a)",
+  "model": "(i) A dipole of moment p in a uniform field E at angle θ experiences a torque τ = pE sin θ tending to align it with E. To rotate it slowly from θ0 to θ against this torque, the external work is\nW = ∫(θ0 to θ) pE sin θ dθ = pE (cos θ0 - cos θ).\nThis work is stored as potential energy. Choosing U = 0 when the dipole is perpendicular to the field (θ0 = 90°):\nU(θ) = -pE cos θ = -p · E.\n(1) U is maximum (= +pE) when θ = 180°, i.e. p is antiparallel to E (unstable equilibrium).\n(2) U is minimum (= -pE) when θ = 0°, i.e. p is parallel to E (stable equilibrium).\n(ii) Dipole moment points from -q to +q: p = q d = (1.0 × 10^-12 C) × (3 × 10^-3 î + 4 × 10^-3 ĵ) m = (3î + 4ĵ) × 10^-15 C m.\nτ = p × E = (3 × 10^-15 î + 4 × 10^-15 ĵ) × (1000 î) = 4 × 10^-12 (ĵ × î) = -4 × 10^-12 k̂ N m.\nThe torque has magnitude 4 × 10^-12 N m and acts along the negative z-direction.",
+  "text": "(i) Derive the potential energy of a dipole p in a uniform external field E. When is it (1) largest and (2) smallest?<br>(ii) A dipole has −1.0 pC at (0, 0) and +1.0 pC at (3 mm, 4 mm) in the x-y plane. A field E = (1000 V/m) î is switched on. Find the torque on the dipole.",
+  "scheme": [
+   [
+    "(i) Work done by an external torque turning the dipole from θ_0 to θ_1: W = ∫ τ dθ",
+    0.5
+   ],
+   [
+    "W = ∫ pE sin θ dθ from θ_0 to θ_1",
+    0.5
+   ],
+   [
+    "W = pE(cos θ_0 − cos θ_1)",
+    0.5
+   ],
+   [
+    "Taking θ_0 = 90° as zero: U(θ) = −pE cos θ = −p · E",
+    0.5
+   ],
+   [
+    "(1) Largest when p is opposite to E (θ = 180°)",
+    0.5
+   ],
+   [
+    "(2) Smallest when p is along E (θ = 0°)",
+    0.5
+   ],
+   [
+    "(ii) τ = pE sin θ",
+    0.5
+   ],
+   [
+    "p = q × separation = 1 × 10^-12 × 5 × 10^-3 C m",
+    0.5
+   ],
+   [
+    "τ = 5 × 10^-15 × 10^3 × 4/5 = 4 × 10^-12 N m",
+    0.5
+   ],
+   [
+    "Direction: along −z",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-Q31b",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q31 (b) (OR)",
+  "model": "(i) With p = p î, the charge +q is at x = +a and -q at x = -a. At a point x on the axis (x &gt; a):\nV = (1/4πε0)[q/(x - a) - q/(x + a)] = (1/4πε0) q(2a)/(x^2 - a^2).\nFor x &gt;&gt; a, a^2 is negligible: V = (1/4πε0) (2qa)/x^2 = (1/4πε0) p/x^2.\nSince p · î = p, V = (1/4πε0) (p · î)/x^2.\n(ii) Initial charges: q = σ × 4πr^2.\nq1 = (2/π × 10^-9) × 4π × (0.01)^2 = 8 × 10^-9 × 10^-4 = 8.0 × 10^-13 C.\nq2 = (2/π × 10^-9) × 4π × (0.03)^2 = 8 × 10^-9 × 9 × 10^-4 = 7.2 × 10^-12 C.\nTotal Q = 0.8 × 10^-12 + 7.2 × 10^-12 = 8.0 × 10^-12 C (conserved).\nWhen connected, charge flows until both are at the same potential: kq1'/r1 = kq2'/r2, so q1'/q2' = r1/r2 = 1/3.\nq1' = Q × r1/(r1 + r2) = 8.0 × 10^-12 × 1/4 = 2.0 × 10^-12 C.\n(q2' = 6.0 × 10^-12 C.)",
+  "text": "(i) A dipole p = p î, made of −q and q a distance 2a apart, lies along the x-axis centred on the origin. Show that its potential at a point x on the axis, with x ≫ a, is (1/4πε_0)(p · î)/x^2.<br>(ii) Two isolated metal spheres S_1 and S_2, of radii 1 cm and 3 cm, both have surface charge density (2/π) × 10^-9 C/m^2. Far apart, they are joined by a thin wire. Find the new charge on S_1.",
+  "scheme": [
+   [
+    "(i) Diagram: the two charges on the x-axis and point P at distance x",
+    0.5
+   ],
+   [
+    "Potential of each charge is q/(4πε_0 r); V = V_+ + V_−",
+    0.5
+   ],
+   [
+    "V = (1/4πε_0)[q/(x − a) − q/(x + a)] = p/[4πε_0(x^2 − a^2)]",
+    0.5
+   ],
+   [
+    "Since p is along x: V = (1/4πε_0)(p · î)/(x^2 − a^2)",
+    0.5
+   ],
+   [
+    "For x ≫ a: V = (1/4πε_0)(p · î)/x^2 (a general-point derivation also earns this)",
+    0.5
+   ],
+   [
+    "(ii) Q_1 = σ × 4πr_1^2 = 8 × 10^-13 C",
+    0.5
+   ],
+   [
+    "Q_2 = σ × 4πr_2^2 = 72 × 10^-13 C",
+    0.5
+   ],
+   [
+    "Once joined they share a common potential and total charge is conserved",
+    0.5
+   ],
+   [
+    "C_1 = (1/9) × 10^-11 F, C_2 = (1/3) × 10^-11 F, so V = 80 × 10^-13/(4/9 × 10^-11) = 1.8 V",
+    0.5
+   ],
+   [
+    "Q_1' = C_1V = 2 × 10^-12 C",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-Q32a",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q32 (a)",
+  "model": "(i) In a series RC circuit the same current i = im sin(ωt + φ) flows through both elements. The voltage across R, of amplitude V_Rm = im R, is in phase with the current; the voltage across C, of amplitude V_Cm = im X_C (X_C = 1/ωC), lags the current by 90°. In the phasor diagram these two phasors are perpendicular, and their vector sum equals the source phasor vm:\nvm^2 = V_Rm^2 + V_Cm^2 = im^2 (R^2 + X_C^2).\nSo im = vm/sqrt(R^2 + X_C^2), and the impedance is Z = sqrt(R^2 + X_C^2) = sqrt(R^2 + 1/(ω^2 C^2)). The current leads the voltage by φ, where tan φ = X_C/R = 1/(ωCR).\n(ii) An (ideal) inductor acts as a conductor for steady direct current. Its reactance X_L = ωL = 2πνL is zero when ν = 0, and with a constant current there is no change of flux, hence no induced back emf, so it offers no opposition.\n(iii) Resistance of the lamp: R = V/I = 110/11 = 10 Ω. For the lamp to draw 11 A from 220 V ac: Z = 220/11 = 20 Ω.\nX_L = sqrt(Z^2 - R^2) = sqrt(400 - 100) = sqrt(300) = 17.32 Ω.\nX_L = 2πνL gives 10√3 = 2π × 50 × L, so L = √3/(10π) H = 17.32/314 ≈ 0.055 H (about 55 mH).",
+  "text": "(i) A resistor and a capacitor in series are fed by v = v_m sin ωt. Derive the impedance.<br>(ii) When does an inductor behave like a plain conductor? Why?<br>(iii) A lamp is designed for 110 V dc at 11 A. To run it on 220 V, 50 Hz ac, a coil is put in series. Find the coil's inductance.",
+  "scheme": [
+   [
+    "(i) Phasor diagram: V_R and V_C at right angles, v_m^2 = v_Rm^2 + v_Cm^2",
+    0.5
+   ],
+   [
+    "v_Rm = i_mR and v_Cm = i_mX_C, so v_m^2 = i_m^2(R^2 + X_C^2)",
+    0.5
+   ],
+   [
+    "i_m = v_m/√(R^2 + X_C^2)",
+    0.5
+   ],
+   [
+    "Z = √(R^2 + X_C^2)",
+    0.5
+   ],
+   [
+    "(ii) With direct current: X_L = 2πνL = 0 because ν = 0 (no changing current, so no induced emf)",
+    1
+   ],
+   [
+    "(iii) Lamp resistance R = 110/11 = 10 Ω",
+    0.5
+   ],
+   [
+    "11 = 220/√(100 + X_L^2)",
+    0.5
+   ],
+   [
+    "√(100 + X_L^2) = 20, so X_L = 10√3 Ω",
+    0.5
+   ],
+   [
+    "L = X_L/(2π × 50) = √3/(10π) ≈ 0.055 H",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-Q32b",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q32 (b) (OR)",
+  "model": "(i) Diagram: a rectangular laminated soft-iron core; the primary coil (fewer turns, Np) wound on one limb is connected to the ac input, and the secondary coil (more turns, Ns) on the other limb (or over the primary) gives the output.\nPrinciple: mutual induction. An alternating current in the primary produces an alternating magnetic flux in the core. The same flux links the secondary, so an alternating emf is induced in it. For an ideal transformer, the emf per turn is the same in both coils: Vs/Vp = Ns/Np. With Ns &gt; Np the output voltage is higher (step-up).\nEnergy losses in a real transformer:\n1. Flux leakage: not all the flux of the primary passes through the secondary (reduced by winding the coils over each other).\n2. Copper loss: heat I^2R produced in the resistance of the windings (reduced by using thick copper wire).\n3. Eddy current loss: the alternating flux induces eddy currents in the iron core, which heat it (reduced by using a laminated core).\n4. Hysteresis loss: energy lost in repeatedly magnetising and demagnetising the core (reduced by using soft iron with low hysteresis loss).\n(ii) No. In a step-up transformer the voltage increases but the current decreases in the same ratio: for an ideal transformer VpIp = VsIs, so the output power equals (in practice is slightly less than) the input power. No energy is created.\n(iii) (1) Vs = Vp × Ns/Np = 90 × 3000/200 = 90 × 15 = 1350 V.\n(2) For an ideal transformer VpIp = VsIs, so Ip = Is × Ns/Np = 2.0 × 15 = 30 A.",
+  "text": "(i) Draw a labelled step-up transformer and explain how it works. Give three reasons a real transformer loses energy.<br>(ii) A step-up transformer raises the voltage. Does this break energy conservation? Explain.<br>(iii) A transformer has 200 primary and 3000 secondary turns, with 90 V on the primary. Find (1) the secondary voltage and (2) the primary current if the secondary current is 2.0 A.",
+  "scheme": [
+   [
+    "(i) Labelled diagram: soft-iron core, primary and secondary coils",
+    1
+   ],
+   [
+    "Principle: mutual induction; the alternating flux from the primary induces an emf in the secondary",
+    0.5
+   ],
+   [
+    "Any three losses, ½ each: flux leakage, resistance of the windings, eddy currents, hysteresis",
+    1.5
+   ],
+   [
+    "(ii) No",
+    0.5
+   ],
+   [
+    "The current falls in the same ratio, so power in equals power out",
+    0.5
+   ],
+   [
+    "(iii)(1) V_s = (3000/200) × 90 = 1350 V",
+    0.5
+   ],
+   [
+    "(2) I_p = (3000/200) × 2 = 30 A",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-Q33a",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q33 (a)",
+  "model": "(i) Plot the angle of deviation δ (y-axis) against the angle of incidence i (x-axis). As i increases, δ first decreases, reaches a minimum value δm, and then increases again, giving a U-shaped curve. The angle of minimum deviation δm is the smallest value of the deviation; at this position the angle of incidence equals the angle of emergence (i = e), r1 = r2 = A/2 and the ray inside the prism passes symmetrically through it.\n(ii) For normal incidence on the first face, i = 0 and r1 = 0. Since r1 + r2 = A, the angle of incidence at the second face is r2 = A. If e is the angle of emergence, the deviation is δ = (i - r1) + (e - r2) = 0 + e - A, so e = A + δ.\nApplying Snell's law at the second face (glass to air): n sin r2 = sin e, so n = sin e/sin r2 = sin(A + δ)/sin A.\n(iii) n = sin[(A + δm)/2]/sin(A/2).\n(1) √2 = sin[(60° + δm)/2]/sin 30°, so sin[(60° + δm)/2] = √2 × 1/2 = 1/√2, giving (60° + δm)/2 = 45° and δm = 30°.\n(2) At minimum deviation i = (A + δm)/2 = (60° + 30°)/2 = 45°.",
+  "text": "(i) Sketch how the angle of deviation of a ray through a prism varies with the angle of incidence, and use it to define minimum deviation.<br>(ii) A ray strikes one face of a prism (angle A) at normal incidence and is deviated by δ. Prove that n = sin(A + δ)/sin A.<br>(iii) A prism of angle 60° has refractive index √2. Find (1) the minimum deviation and (2) the angle of incidence for it.",
+  "scheme": [
+   [
+    "(i) Graph: δ falls to a minimum δ_m as i increases, then rises",
+    1
+   ],
+   [
+    "Minimum deviation: when the angle of incidence equals the angle of emergence (the ray inside runs parallel to the base)",
+    1
+   ],
+   [
+    "(ii) At the second face: n sin r_2 = sin e, with r_2 = A and e = A + δ",
+    0.5
+   ],
+   [
+    "So n sin A = sin(A + δ), giving n = sin(A + δ)/sin A",
+    0.5
+   ],
+   [
+    "(iii)(1) √2 = sin[(60° + δ_m)/2]/sin 30°",
+    0.5
+   ],
+   [
+    "sin[(60° + δ_m)/2] = 1/√2, so δ_m = 30°",
+    0.5
+   ],
+   [
+    "(2) i = (A + δ_m)/2",
+    0.5
+   ],
+   [
+    "i = 45°",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2024-Q33b",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/1/1",
+  "pq": "Q33 (b) (OR)",
+  "model": "(i) Huygens' principle: (1) Every point on a given wavefront acts as a fresh source of secondary wavelets which spread out in all directions with the speed of the wave in that medium. (2) The new wavefront at a later time is the forward envelope (common tangent) of these secondary wavelets.\nConstruction: Let a plane wavefront AB be incident at angle i on a reflecting surface MN, the edge A just touching the surface. Let v be the speed of the wave. In the time τ in which the point B of the wavefront reaches C on the surface (BC = vτ), the secondary wavelet from A spreads to a hemisphere of radius AE = vτ. The tangent plane CE drawn from C to this hemisphere is the reflected wavefront.\nProof: In triangles EAC and BAC, AC is common, AE = BC = vτ, and angles AEC and ABC are both 90°. So the triangles are congruent and angle BAC = angle ECA. Angle BAC equals the angle of incidence i (between the incident wavefront and the surface) and angle ECA equals the angle of reflection r (between the reflected wavefront and the surface). Hence i = r.\n(ii) Two sources are coherent if they emit light of the same frequency (wavelength) and maintain a constant phase difference (zero or constant) with time.\nTwo independent sodium lamps cannot act as coherent sources. Light from a lamp is emitted by a very large number of atoms independently and in random short bursts (about 10^-8 s each), so the phase of each lamp changes randomly and rapidly. The phase difference between the two lamps therefore is not constant, the interference pattern shifts too fast to be seen, and only uniform illumination is observed.\n(iii) Position of the nth bright fringe: y_n = n λ D/d. For coincidence, 4 λ D/d = 5 × (520 nm) D/d, so λ = 5 × 520/4 = 650 nm.",
+  "text": "(i) State Huygens' principle. Construct the reflected wavefront for a plane wave striking a mirror at angle i, and use it to show the angle of reflection equals the angle of incidence.<br>(ii) What are coherent sources? Can two separate sodium lamps be coherent? Explain.<br>(iii) In a double-slit experiment with light of 520 nm and an unknown wavelength λ, the fourth bright fringe of λ falls on the fifth bright fringe of 520 nm light. Find λ.",
+  "scheme": [
+   [
+    "(i) Every point on a wavefront acts as a source of secondary wavelets moving at the wave speed; their forward envelope is the new wavefront",
+    0.5
+   ],
+   [
+    "Construction of the reflected wavefront on the mirror",
+    0.5
+   ],
+   [
+    "Congruent triangles in the construction show ∠i = ∠r",
+    1
+   ],
+   [
+    "(ii) Coherent sources keep a constant phase difference",
+    0.5
+   ],
+   [
+    "No, two separate sodium lamps are not coherent",
+    0.5
+   ],
+   [
+    "Their phase difference changes randomly with time",
+    0.5
+   ],
+   [
+    "(iii) 4λD/d = 5 × 520 × D/d",
+    0.5
+   ],
+   [
+    "λ = (5/4) × 520 = 650 nm",
+    1
+   ]
+  ]
+ }
+]

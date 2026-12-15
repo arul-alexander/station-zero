@@ -14,15 +14,16 @@
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
       areas: [['Electrostatics and current', [1, 2, 3]], ['Magnetism, EMI and AC', [4, 5, 6, 7]], ['EM waves and optics', [8, 9, 10]], ['Modern physics', [11, 12, 13]], ['Semiconductors', [14]]],
-      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units']], ['Application', ['application', 'manipulation', 'selection']], ['Graphs and diagrams', ['graph', 'derivation', 'diagram']], ['Assertion and reason', ['assertion']]],
+      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units']], ['Application', ['application', 'manipulation', 'selection', 'written']], ['Graphs and diagrams', ['graph', 'derivation', 'diagram']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
-    chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', sheets: false, core: 2,
+    chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', sheets: true, notes: true, core: 2,
       chapters: ['Solutions', 'Electrochemistry', 'Chemical Kinetics', 'The d- and f-Block Elements', 'Coordination Compounds', 'Haloalkanes and Haloarenes', 'Alcohols, Phenols and Ethers', 'Aldehydes, Ketones and Carboxylic Acids', 'Amines', 'Biomolecules'],
       /* Unit marks, CBSE 2026-27 (70 marks) */
       marks: [7, 9, 7, 7, 7, 6, 6, 8, 6, 7],
-      pages: () => [],
+      /* ref/chem-NN.jpg from Arul's Chemistry cheat sheet PDF: two pages per chapter, in chapter order */
+      pages: ch => [1, 2].map(pg => `ref/chem-${String(2 * (ch - 200) - 2 + pg).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1536,
       areas: [['Physical chemistry', [201, 202, 203]], ['Inorganic chemistry', [204, 205]], ['Halides, alcohols and ethers', [206, 207]], ['Carbonyls and amines', [208, 209]], ['Biomolecules', [210]]],
       types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units', 'selection']], ['Reactions', ['reaction']], ['Reasoning', ['application']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
@@ -36,7 +37,7 @@
       /* Unit 1 Python 40 marks, Unit 2 Networks 10, Unit 3 Databases 20 (CBSE 2026-27) */
       marks: [6, 7, 4, 6, 6, 5, 6, 10, 3, 4, 6, 4, 3],
       areas: [['Python core', [101, 102, 103]], ['File handling', [104, 105, 106]], ['Stack', [107]], ['Networks', [108]], ['Databases and SQL', [109, 110, 111, 112, 113]]],
-      types: [['Output tracing', ['output']], ['Writing code', ['code']], ['Finding errors', ['debug']], ['SQL queries', ['query']], ['Theory', ['concept', 'recall', 'assertion']]],
+      types: [['Output tracing', ['output']], ['Writing code', ['code', 'written']], ['Finding errors', ['debug']], ['SQL queries', ['query']], ['Theory', ['concept', 'recall', 'assertion']]],
       pattern: [['A', 1, 21], ['B', 2, 7], ['C', 3, 3], ['D', 4, 4], ['E', 5, 2]], paperQ: 37,
       arena: { title: 'Output Arena', text: 'Read the code or the query and type exactly what it gives.', kind: 'text' },
       fresh: 'each with several variants' }
@@ -46,7 +47,8 @@
   const subOf = ch => ch > 200 ? SUBJECTS.chem : ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
   const chNo = ch => ch - subOf(ch).base;
   const maxMark = Math.max(...Object.values(MARKS));
-  const BYID = Object.fromEntries(SZQ.map(q => [q.id, q]));
+  const SZPQ = window.SZPQ || [], PAPERS = window.SZPAPERS || [], SZPAPERS_LINKS = PAPERS.links || {};
+  const BYID = Object.fromEntries(SZQ.concat(SZPQ).map(q => [q.id, q]));
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   /* ---------- storage ---------- */
@@ -165,6 +167,7 @@
   /* ---------- board exam focus ---------- */
   const BOARD = window.SZB || { rel: {}, focus: {}, label: { H: 'High', M: 'Medium', L: 'Low' } };
   const relOf = q => BOARD.rel[q.ch + ':' + q.leaf] || 'M';
+  const pyqTag = q => q.pyq ? `<span class="tag pyq" title="Asked in this CBSE board paper. Reworded in our own words.">${esc(q.pyq.paper)} · ${esc(q.pyq.q)}</span>` : '';
   const relTag = q => `<span class="tag b-${relOf(q)}" title="How often this topic is examined in the board paper (estimate)">Board: ${BOARD.label[relOf(q)]}</span>`;
   const REL_ORDER = { H: 0, M: 1, L: 2 };
   /* ---------- NCERT textbooks: links to the official free PDFs ---------- */
@@ -204,6 +207,26 @@
   }
   const mockTitle = ch => 'Board mock: Ch ' + chNo(ch);
   const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name, CASEMOCK = () => 'Case study practice: ' + SUB.name;
+  /* ---------- past board papers ---------- */
+  const SECOF = { mcq: 'A', ar: 'A', vsa: 'A', sa2: 'B', sa3: 'C', case4: 'D', la5: 'E' };
+  const papersFor = sub => PAPERS.filter(p => p.sub === sub.id).sort((a, b) => b.year - a.year || a.key.localeCompare(b.key));
+  const paperTitle = p => 'Past paper: ' + p.paper;
+  function buildPastPaper(p) { return p.order.map(id => { const q = BYID[id]; return { id, seed: 1, sec: q.pyq.sec, marks: q.pyq.marks, why: 'Question ' + q.pyq.q.replace(/^Q/, '') }; }); }
+  function chapterPyq(ch) { return SZQ.concat(SZPQ).filter(q => q.pyq && q.ch === ch); }
+  function buildPyqPractice(ch, n) {
+    const r = SZ.rng(Date.now() % 1e9), seen = new Set(S.attempts.map(a => a.qid));
+    const all = chapterPyq(ch), fresh = r.shuffle(all.filter(q => !seen.has(q.id))), old = r.shuffle(all.filter(q => seen.has(q.id))).sort((a, b) => adaptW(b) - adaptW(a));
+    return fresh.concat(old).slice(0, n).map(q => ({ id: q.id, seed: 1, why: q.pyq.paper + ' · ' + q.pyq.q + ' · ' + q.pyq.marks + ' mark' + (q.pyq.marks > 1 ? 's' : '') }));
+  }
+  function pyqCard(ch) {
+    const qs = chapterPyq(ch); if (!qs.length) return '';
+    const years = {}; qs.forEach(q => { years[q.pyq.year] = (years[q.pyq.year] || 0) + 1; });
+    return `<div class="card pyqcard"><h3 style="margin-top:0">Asked in past board papers</h3>
+      <p class="small">${qs.length} question${qs.length > 1 ? 's' : ''} from this chapter: ${Object.keys(years).sort().reverse().map(y => `<span class="tag pyq">${y} × ${years[y]}</span>`).join(' ')}</p>
+      <p class="small mute">Reworded in our own words, with the paper and question number so you can check the original. Written answers are self-marked against CBSE's value points.</p>
+      <button class="btn primary" id="pyqgo">Practise past paper questions</button></div>`;
+  }
+
   function buildMock(ch) { return pickMock(SZQ.filter(q => q.ch === ch), 10); }
 
   /* ----- board pattern paper and one mark mock ----- */
@@ -292,6 +315,11 @@
           <p>Last result: ${lastResult(CASEMOCK())}</p>
           <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>
       </div>
+      ${papersFor(SUB).length ? `<h2>Past board papers</h2>
+      <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
+      <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>
+      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < 70 ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
+      </tbody></table></div>` : ''}
       <details class="card marking"><summary><b>How answers are marked</b> <span class="small mute">the CBSE marking scheme method</span></summary>
         <p class="small">Station Zero follows the general instructions printed in CBSE's official marking schemes (<a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener">cbse.gov.in marking schemes</a>):</p>
         <ul class="small"><li>Marks go to value points, in half marks. A correct method in your own words earns the same marks as the model answer.</li>
@@ -313,6 +341,7 @@
     $('#paper').addEventListener('click', () => startSession(buildPaper(selChs()), PAPER(), { test: true, mock: true, paper: true }));
     $('#onemark').addEventListener('click', () => startSession(buildOneMark(selChs()), ONEMARK(), { test: true, mock: true, paper: true }));
     $('#casemock').addEventListener('click', () => startSession(buildCases(selChs(), 2), CASEMOCK(), { test: true, mock: true, paper: true }));
+    app.querySelectorAll('[data-past]').forEach(b => b.addEventListener('click', () => { const p = PAPERS.find(x => x.key === b.dataset.past); startSession(buildPastPaper(p), paperTitle(p), { test: true, mock: true, paper: true }); }));
     app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }); }));
   }
 
@@ -477,6 +506,7 @@
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
       ${ncertLinks(ch)}
       ${focusCard(ch)}
+      ${pyqCard(ch)}
       ${exploreCards(ch)}
       <h2>Skills</h2>
       <div class="scroll"><table><thead><tr><th>Topic</th><th>Board</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
@@ -486,6 +516,7 @@
       <h2>Review</h2>
       <p class="mute small">Short notes for every topic in this chapter. Topics you have slipped on are marked.</p>
       ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
+    if ($('#pyqgo')) $('#pyqgo').addEventListener('click', () => startSession(buildPyqPractice(ch, 8), 'Past paper questions: Ch ' + chNo(ch)));
     $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + chNo(ch) + ' test', { test: true }));
     $('#back').addEventListener('click', () => nav('chapters'));
     $('#cmock').addEventListener('click', () => startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }));
@@ -559,19 +590,19 @@
     if (!session) return nav('home');
     if (session.i >= session.items.length) return renderSummary();
     const it = session.items[session.i], q = BYID[it.id], v = q.gen(SZ.rng(it.seed));
-    const type = q.type === 'order' ? 'order' : v.opts ? 'mcq' : v.out !== undefined ? 'text' : 'num';
+    const type = q.type === 'order' ? 'order' : v.opts ? 'mcq' : v.scheme ? 'self' : v.out !== undefined ? 'text' : 'num';
     const st = { q, it, v, type, hints: 0, tries: 0, sol: false, t0: Date.now(), formulaOk: null, done: false };
     const prog = session.items.map((x, j) => `<i class="${j < session.i ? (session.results[j] && session.results[j].correct ? 'done' : 'miss') : j === session.i ? 'now' : ''}"></i>`).join('');
     app.innerHTML = `<div class="player">
       <div class="row" style="justify-content:space-between"><b>${esc(session.title)}</b><span class="small mute">${session.i + 1} of ${session.items.length}</span></div>
       <div class="progress">${prog}</div>
-      <p class="why">${it.sec ? `<b>Section ${it.sec}</b> · ${it.marks} mark${it.marks > 1 ? 's' : ''} · ${esc(it.why)}` : it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)}</p>
+      <p class="why">${it.sec ? `<b>Section ${it.sec}</b> · ${it.marks} mark${it.marks > 1 ? 's' : ''} · ${esc(it.why)}` : it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)} ${pyqTag(q)}</p>
       <div class="qtext">${v.text}</div>
       <div id="work"></div>
       <div id="hints"></div>
       <div id="fb"></div>
       <div class="row" id="ctl"></div></div>`;
-    if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else if (type === 'text') playText(st); else playOrder(st);
+    if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else if (type === 'self') playSelf(st); else if (type === 'text') playText(st); else playOrder(st);
   }
 
   function hintButton(st, onHint) {
@@ -678,6 +709,30 @@
     });
   }
 
+  /* Written board answer, self-marked the CBSE way: write it on paper, then tick the value points it contains.
+     Marks are the sum of the ticked points, in half marks, exactly as an examiner adds them up. */
+  function playSelf(st) {
+    const v = st.v, w = $('#work'), M = st.q.pyq.marks, mins = Math.round(M * 180 / 70 * 0.9) || 1;
+    w.innerHTML = `<p class="small">Write your answer on paper as you would in the exam, with formula, working, diagram and unit. Allow about ${mins} minute${mins > 1 ? 's' : ''}. Then open the marking scheme and tick each value point your answer has.</p>`;
+    $('#ctl').innerHTML = '<button class="btn primary" id="showms">I have written it: show the marking scheme</button>';
+    $('#showms').addEventListener('click', () => {
+      st.sol = false;
+      w.innerHTML = `<div class="scheme"><p><b>CBSE value points</b> <span class="small mute">Tick only what your answer clearly has. A correct alternative method earns the same marks.</span></p>
+        ${v.scheme.map((p, i) => `<label class="vp"><input type="checkbox" data-vp="${i}"> <span>${p[0]}</span> <b class="mk">${p[1]}</b></label>`).join('')}
+        <p class="small">Your marks: <b id="vpgot">0</b> of ${M}</p></div>
+        <details class="card"><summary><b>Model answer</b></summary><div class="model">${v.sol}</div></details>`;
+      const total = () => v.scheme.reduce((a, p, i) => a + (w.querySelector(`[data-vp="${i}"]`).checked ? p[1] : 0), 0);
+      w.querySelectorAll('[data-vp]').forEach(c => c.addEventListener('change', () => { $('#vpgot').textContent = total(); }));
+      $('#ctl').innerHTML = '<button class="btn primary" id="savems">Save my marks</button>';
+      $('#savems').addEventListener('click', () => {
+        if (st.done) return;
+        const got = Math.min(M, Math.floor(total() * 2 + 1e-9) / 2);
+        st.tries = 1;
+        finish(st, { correct: got >= M, partial: M ? got / M : 0, selfGot: got, error: got >= M ? null : got === 0 ? 'Written answer: no value points' : 'Written answer: missed value points' });
+      });
+    });
+  }
+
   function playOrder(st) {
     const v = st.v, w = $('#work');
     const shuffled = SZ.rng(st.it.seed + 11).shuffle(v.steps.map((t, i) => ({ t, i })));
@@ -719,6 +774,7 @@
   const half = x => Math.floor(x * 2 + 1e-9) / 2;
   function valuePoints(st, res, M) {
     if (!M) return undefined;
+    if (res.selfGot != null) return res.selfGot;
     if (res.correct) return M;
     if (st.type === 'num') { if (res.valOk && !res.unitOk) return Math.max(0, M - 0.5); return M >= 2 && st.formulaOk ? 0.5 : 0; }
     if (st.type === 'order') return half(M * (res.partial || 0));
@@ -742,7 +798,7 @@
     const seenQ = prevAll.some(a => a.qid === q.id);
     const a = { id: now.toString(36) + Math.random().toString(36).slice(2, 7), t: now, qid: q.id, seed: st.it.seed, leaf: key, ch: q.ch, skill: q.skill, diff: q.diff,
       correct: !!res.correct, partial: res.partial || 0, hints: st.hints, solutionViewed: st.sol, tries: st.tries, ms: now - st.t0,
-      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, mk: st.it.marks || undefined, got: valuePoints(st, res, st.it.marks), formulaOk: st.formulaOk };
+      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, mk: st.it.marks || (q.written ? q.pyq.marks : undefined), got: valuePoints(st, res, st.it.marks || (q.written ? q.pyq.marks : undefined)), formulaOk: st.formulaOk };
     S.attempts.push(a);
     /* Formula selection is its own skill */
     if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
@@ -764,6 +820,15 @@
     const ms = leafState(key), d = ms.m - (session.m0[key] != null ? session.m0[key] : ms.m);
     session.m0[key] = ms.m;
     const v = st.v;
+    if (st.type === 'self') {
+      feedback(a.got >= a.mk, `<b>You marked yourself ${a.got} of ${a.mk}.</b> ${a.got >= a.mk ? 'Full marks.' : 'The value points you missed are the ones to practise: they are in your mistake notebook.'}
+        <p class="small mute">Self-marked against the CBSE value points for ${esc(q.pyq.paper)}, ${esc(q.pyq.q)}.</p>
+        <p class="small"><span class="delta">${esc(q.topic)}: ${ms.m} (${ms.band})${d ? ` ${d > 0 ? '+' : ''}${d}` : ''}</span></p>
+        ${a.got >= a.mk ? '' : reviewCard(q, true)}`);
+      $('#ctl').innerHTML = `<button class="btn primary" id="next">${session.i + 1 < session.items.length ? 'Next' : 'Finish'}</button>`;
+      $('#next').addEventListener('click', () => { session.i++; renderPlay(); window.scrollTo(0, 0); });
+      return;
+    }
     feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back in a new version.'}
       ${a.correct ? '' : `<div class="answer-box"><b>Correct answer:</b> ${answerText(st)}</div><p style="margin:8px 0 0"><b>Explanation.</b></p>`}
       ${a.mk ? `<p class="small mute">Marks as the board would award them: <b>${a.got} of ${a.mk}</b>${!a.correct && a.got ? ' (value points for the parts you got right)' : ''}.</p>` : ''}
@@ -793,9 +858,9 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + gotOf(session.results[j], j), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
     const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
-    app.innerHTML = `<div class="player"><h1>${session.paper ? esc(session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+    app.innerHTML = `<div class="player"><h1>${session.paper ? esc(/^Past paper/.test(session.title) ? session.title.replace('Past paper: ', '') : session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
       ${bySec ? `<table class="secs"><tbody>${bySec}</tbody></table>` : ''}
-      ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. These are marks for objective questions answered on screen, not a predicted board mark.</p>` : ''}
+      ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. ${/^Past paper/.test(session.title) ? 'Written answers are self-marked against the CBSE value points. This is practice, not a predicted board mark.' : 'These are marks for objective questions answered on screen, not a predicted board mark.'}</p>` : ''}
       ${isTest ? `<p class="mute">${score >= 80 ? 'Strong result. These topics will now be spaced further apart.' : score >= 50 ? 'Getting there. Read the reviews below, then retake the test tomorrow.' : 'These topics need another pass. Read the reviews below before you retry.'}</p>` : ''}
       <div class="stats"><div class="card"><div class="stat">${ok}/${r.length}</div><div class="small mute">correct</div></div>
       <div class="card"><div class="stat">${solo}</div><div class="small mute">solved on your own</div></div>

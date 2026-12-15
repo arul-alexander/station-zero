@@ -294,7 +294,7 @@
   /* Tap a diagram to open it large; on a phone it can be panned and pinch zoomed */
   document.addEventListener('click', e => {
     const z = document.querySelector('.figzoom'); if (z) { z.remove(); return; }
-    const f = e.target.closest && e.target.closest('figure.fig'); if (!f || e.target.closest('a,button')) return;
+    const f = e.target.closest && e.target.closest('figure.fig:not(.xfig)'); if (!f || e.target.closest('a,button')) return;
     const d = document.createElement('div'); d.className = 'figzoom'; d.setAttribute('role', 'dialog');
     const fc = f.querySelector('figcaption'); d.innerHTML = `<p class="small">Tap anywhere to close</p>${f.querySelector('svg').outerHTML}${fc ? `<p>${fc.innerHTML}</p>` : ''}`;
     document.body.appendChild(d);
@@ -397,6 +397,10 @@
     bindHeat();
   }
 
+  function exploreCards(ch) {
+    const xs = (window.SZX || {})[ch] || []; if (!xs.length) return '';
+    return `<h2>Explore</h2><p class="mute small">Move the sliders and watch the physics change. Open one to start.</p>` + xs.map((x, i) => `<details class="card explore" data-x="${ch}:${i}"><summary><b>${esc(x.title)}</b> <span class="mute small">${esc(x.desc)}</span></summary><div class="xbody"></div></details>`).join('');
+  }
   function renderChapter(ch) {
     document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === 'chapters'));
     const leaves = LEAVES.filter(l => l.ch === ch).map(l => Object.assign(leafState(l.key), { l }));
@@ -407,6 +411,7 @@
       <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn coral" id="cmock">Board mock</button><button class="btn" id="csheet">${SUB.sheets ? 'Cheat sheet' : 'Quick notes'}</button></div>
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
       ${focusCard(ch)}
+      ${exploreCards(ch)}
       <h2>Skills</h2>
       <div class="scroll"><table><thead><tr><th>Topic</th><th>Board</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
       ${leaves.slice().sort((a, b) => REL_ORDER[relOf(a.l)] - REL_ORDER[relOf(b.l)]).map(s => `<tr><td>${esc(s.l.topic)}</td><td><span class="tag b-${relOf(s.l)}">${BOARD.label[relOf(s.l)]}</span></td><td>${esc(s.l.skill)}</td><td>${s.seen ? `<span class="tag t-${s.band}">${s.m}</span>` : '<span class="mute">New</span>'}</td><td class="small mute">${s.seen ? esc(s.why) : ''}</td></tr>`).join('')}
@@ -419,6 +424,7 @@
     $('#back').addEventListener('click', () => nav('chapters'));
     $('#cmock').addEventListener('click', () => startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }));
     $('#csheet').addEventListener('click', () => { refCh = ch; nav('reference'); });
+    app.querySelectorAll('details.explore').forEach(d => d.addEventListener('toggle', () => { if (!d.open || d._m) return; d._m = 1; const [c, i] = d.dataset.x.split(':'); window.SZX[c][+i].mount(d.querySelector('.xbody')); }));
     bindTutor(() => `Subject: ${SUB.name}. The student is on the chapter page for Chapter ${chNo(ch)}: ${CHAPTERS[ch]}, and has a doubt from this chapter.`, '', SUB.id);
     app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + chNo(ch) + ' practice')));
   }

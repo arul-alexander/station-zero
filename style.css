@@ -211,3 +211,15 @@ nav button .narrow{display:none}
   #toast{bottom:calc(76px + env(safe-area-inset-bottom))}
   h1{font-size:clamp(24px,7vw,32px)}
 }
+
+/* interactive explorers */
+details.explore summary{cursor:pointer;line-height:1.5}
+details.explore[open] summary{margin-bottom:10px}
+.xctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 18px;margin:6px 0 10px}
+.xctl label{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.xctl input[type=range]{width:100%;accent-color:#ff7a59;height:28px}
+.xctl select{padding:8px;border-radius:8px;font-size:15px}
+.xfig{cursor:default;margin:6px 0}
+.xfig svg{width:100%;height:auto}
+.xinfo{font-size:14px;line-height:1.6;background:rgba(255,255,255,.05);border-radius:10px;padding:10px 12px}
+@media (max-width:700px){.xctl{grid-template-columns:1fr}}

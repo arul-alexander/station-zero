@@ -1,6 +1,6 @@
 /* Service worker so the app opens offline. App code is fetched fresh when online (saved copy after 3 s or offline); pictures are served from the saved copy first. Bump VERSION on every release. */
-const VERSION = 'sz-v19';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'engine.js', 'sync.js', 'tutor.js', 'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'content/c01-03.js', 'content/c04-08.js', 'content/c09-14.js', 'content/reviews.js', 'content/fig-phy.js', 'content/fig-q-phy.js', 'content/chem-1.js', 'content/chem-2.js', 'content/chem-3.js', 'content/cs-u1.js', 'content/cs-u23.js', 'content/cs-reviews.js', 'content/board.js', 'content/ar.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const VERSION = 'sz-v20';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'engine.js', 'sync.js', 'tutor.js', 'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'content/c01-03.js', 'content/c04-08.js', 'content/c09-14.js', 'content/reviews.js', 'content/fig-phy.js', 'content/fig-q-phy.js', 'content/explore-phy.js', 'content/chem-1.js', 'content/chem-2.js', 'content/chem-3.js', 'content/cs-u1.js', 'content/cs-u23.js', 'content/cs-reviews.js', 'content/board.js', 'content/ar.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

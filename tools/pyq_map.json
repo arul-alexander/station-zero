@@ -1,126 +1,762 @@
 {
- "cs|1|Data types, mutability and type conversion": [101, "mutability"],
- "cs|1|Flow of control: if, for, while, break, continue": [101, "loops"],
- "cs|1|Lists: methods, slicing and aliasing": [101, "list-methods"],
- "cs|1|Operators and precedence": [101, "operators"],
- "cs|1|Strings: indexing, slicing and methods": [101, "str-methods"],
- "cs|1|Tokens: keywords, identifiers, literals": [101, "operators"],
- "cs|1|Tuples and dictionaries": [101, "dict"],
- "cs|2|Defining and calling a function; flow of execution": [102, "define"],
- "cs|2|Parameters and arguments: positional, default, keyword": [102, "default-args"],
- "cs|2|Passing mutable and immutable objects": [102, "mutable-args"],
- "cs|2|Returning values": [102, "return"],
- "cs|2|Scope: local, global and the LEGB rule": [102, "scope"],
- "cs|2|Types of functions": [102, "func-types"],
- "cs|3|Syntax errors and exceptions": [103, "exc-names"],
- "cs|3|else and finally: what runs when": [103, "try-flow"],
- "cs|3|try and except: multiple, generic and order": [103, "except-match"],
- "cs|4|Binary files with pickle": [105, "pickle"],
- "cs|4|CSV files with the csv module": [106, "writer"],
- "cs|4|File pointer: seek and tell": [104, "seek"],
- "cs|4|Opening and closing files: modes and with": [104, "modes"],
- "cs|4|Reading text files: read, readline, readlines": [104, "readline"],
- "cs|5|Board-style stack programs": [107, "stack-func"],
- "cs|5|Stack and the LIFO principle": [107, "stack-ideas"],
- "cs|6|Data communication terms": [108, "terms"],
- "cs|6|Evolution of networking": [108, "evolution"],
- "cs|6|Introduction to web services": [108, "web"],
- "cs|6|Network devices": [108, "devices"],
- "cs|6|Network protocols": [108, "protocols"],
- "cs|6|Topologies and types of networks": [108, "topology"],
- "cs|6|Transmission media": [108, "wired"],
- "cs|7|Aggregate functions and GROUP BY": [111, "group"],
- "cs|7|DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE": [110, "commands"],
- "cs|7|Joining two tables": [112, "join-write"],
- "cs|7|Relational model and keys": [109, "keys"],
- "cs|7|SELECT with WHERE, ORDER BY and DISTINCT": [111, "write"],
- "cs|8|The complete board program": [113, "params"],
- "cs|8|commit() and close()": [113, "commit"],
- "cs|8|fetchone, fetchmany, fetchall and rowcount": [113, "fetch"],
- "phy|10|Coherent sources and superposition": [10, "interference"],
- "phy|10|Diffraction at a single slit": [10, "diffraction"],
- "phy|10|Refraction of plane waves; wavelength in a medium": [10, "huygens"],
- "phy|10|Wavefronts and Huygens principle": [10, "huygens"],
- "phy|10|Young's double-slit experiment and fringe width": [10, "ydse"],
- "phy|11|Einstein's photoelectric equation": [11, "photoelectric"],
- "phy|11|Experimental laws of the photoelectric effect": [11, "photoelectric"],
- "phy|11|Photons: energy and number": [11, "photon"],
- "phy|11|Wavelength of electrons accelerated through a voltage": [11, "debroglie"],
- "phy|11|de Broglie wavelength of matter": [11, "debroglie"],
- "phy|12|Alpha-particle scattering experiment": [12, "rutherford"],
- "phy|12|Bohr's postulates": [12, "bohr-postulates"],
- "phy|12|De Broglie's explanation of quantised orbits": [12, "bohr-postulates"],
- "phy|12|Energy levels, excitation and ionisation": [12, "bohr-energy"],
- "phy|12|Line spectra of hydrogen": [12, "spectra"],
- "phy|12|Radius and speed of Bohr orbits": [12, "bohr-radius"],
- "phy|12|Rutherford's nuclear model and electron orbits": [12, "rutherford"],
- "phy|13|Mass defect and binding energy": [13, "binding"],
- "phy|13|Mass-energy equivalence": [13, "binding"],
- "phy|13|Nuclear energy from fission and fusion": [13, "fission-fusion"],
- "phy|13|Properties of the nuclear force": [13, "nuclear-force"],
- "phy|13|Size and density of the nucleus": [13, "nuclear-size"],
- "phy|13|The binding energy per nucleon curve": [13, "binding"],
- "phy|14|Diode as a rectifier": [14, "rectifier"],
- "phy|14|Diode in forward and reverse bias": [14, "junction"],
- "phy|14|Energy bands in solids": [14, "bands"],
- "phy|14|Extrinsic semiconductors: n-type and p-type": [14, "doping"],
- "phy|14|Formation of a p-n junction": [14, "junction"],
- "phy|14|Intrinsic semiconductors, electrons and holes": [14, "carriers"],
- "phy|1|Applications: wire, plane sheet, spherical shell": [1, "gauss-apps"],
- "phy|1|Coulomb's law": [1, "coulomb"],
- "phy|1|Dipole in a uniform electric field": [1, "dipole-torque"],
- "phy|1|Electric field lines": [1, "field-lines"],
- "phy|1|Field of a dipole on axial and equatorial lines": [1, "dipole-field"],
- "phy|1|Gauss's law": [1, "gauss"],
- "phy|1|Superposition and forces between multiple charges": [1, "coulomb"],
- "phy|2|Capacitance and the parallel plate capacitor": [2, "capacitance"],
- "phy|2|Conductors in electrostatics": [2, "conductors"],
- "phy|2|Electric potential and potential of point charges": [2, "potential"],
- "phy|2|Energy stored in a capacitor": [2, "cap-energy"],
- "phy|2|Equipotential surfaces and the E-V relation": [2, "equipotential"],
- "phy|2|Potential energy of charges and dipoles": [2, "potential-energy"],
- "phy|3|Cells in series and parallel": [3, "emf-internal"],
- "phy|3|Current, drift velocity and mobility": [3, "drift"],
- "phy|3|Electrical energy and power": [3, "power"],
- "phy|3|Emf, internal resistance and terminal voltage": [3, "emf-internal"],
- "phy|3|Kirchhoff's rules": [3, "kirchhoff"],
- "phy|3|Ohm's law and resistivity": [3, "resistivity"],
- "phy|3|Temperature dependence of resistivity": [3, "resistivity"],
- "phy|3|The Wheatstone bridge": [3, "bridge"],
- "phy|4|Ampere's circuital law, straight wire and solenoid": [4, "b-solenoid"],
- "phy|4|Biot-Savart law and the circular loop": [4, "b-loop"],
- "phy|4|Circular and helical motion in a magnetic field": [4, "charge-in-b"],
- "phy|4|Converting a galvanometer into an ammeter or voltmeter": [4, "galvanometer"],
- "phy|4|Force on a current-carrying conductor and between parallel wires": [4, "force-wire"],
- "phy|4|Lorentz force on a moving charge": [4, "charge-in-b"],
- "phy|4|Moving coil galvanometer": [4, "galvanometer"],
- "phy|4|Torque on a current loop; the loop as a magnetic dipole": [4, "loop-torque"],
- "phy|5|Diamagnetic, paramagnetic and ferromagnetic materials": [5, "materials"],
- "phy|5|Magnetic field lines and Gauss's law for magnetism": [5, "magnet-field"],
- "phy|5|Torque and potential energy of a magnetic dipole in a uniform field": [5, "magnet-torque"],
- "phy|6|AC generator": [6, "generator"],
- "phy|6|Faraday's law of induction": [6, "faraday"],
- "phy|6|Lenz's law and conservation of energy": [6, "lenz"],
- "phy|6|Motional emf": [6, "motional"],
- "phy|6|Mutual inductance": [6, "inductance"],
- "phy|6|Self-inductance and energy in an inductor": [6, "inductance"],
- "phy|7|AC through a capacitor": [7, "reactance"],
- "phy|7|Power in AC circuits and power factor": [7, "ac-power"],
- "phy|7|Resonance in a series LCR circuit": [7, "resonance"],
- "phy|7|Series LCR circuit: impedance and phase": [7, "lcr"],
- "phy|7|Transformers": [7, "transformer"],
- "phy|8|Displacement current": [8, "displacement"],
- "phy|8|Nature and sources of electromagnetic waves": [8, "em-basics"],
- "phy|8|Order of the electromagnetic spectrum": [8, "spectrum"],
- "phy|8|Radio waves, microwaves and infrared: production and uses": [8, "spectrum"],
- "phy|8|Speed of EM waves and the relations c = fλ, E0 = c B0": [8, "em-basics"],
- "phy|8|Ultraviolet, X-rays and gamma rays: production and uses": [8, "spectrum"],
- "phy|9|Lens maker's formula": [9, "lensmaker"],
- "phy|9|Microscope and telescope": [9, "instruments"],
- "phy|9|Mirror equation and magnification": [9, "mirror"],
- "phy|9|Power of a lens and lenses in contact": [9, "lens-power"],
- "phy|9|Refraction and Snell's law": [9, "refraction"],
- "phy|9|Refraction through a prism": [9, "prism"],
- "phy|9|Thin lens formula and magnification": [9, "lens"],
- "phy|9|Total internal reflection and critical angle": [9, "tir"]
+ "cs|1|Data types, mutability and type conversion": [
+  101,
+  "mutability"
+ ],
+ "cs|1|Flow of control: if, for, while, break, continue": [
+  101,
+  "loops"
+ ],
+ "cs|1|Lists: methods, slicing and aliasing": [
+  101,
+  "list-methods"
+ ],
+ "cs|1|Operators and precedence": [
+  101,
+  "operators"
+ ],
+ "cs|1|Strings: indexing, slicing and methods": [
+  101,
+  "str-methods"
+ ],
+ "cs|1|Tokens: keywords, identifiers, literals": [
+  101,
+  "operators"
+ ],
+ "cs|1|Tuples and dictionaries": [
+  101,
+  "dict"
+ ],
+ "cs|2|Defining and calling a function; flow of execution": [
+  102,
+  "define"
+ ],
+ "cs|2|Parameters and arguments: positional, default, keyword": [
+  102,
+  "default-args"
+ ],
+ "cs|2|Passing mutable and immutable objects": [
+  102,
+  "mutable-args"
+ ],
+ "cs|2|Returning values": [
+  102,
+  "return"
+ ],
+ "cs|2|Scope: local, global and the LEGB rule": [
+  102,
+  "scope"
+ ],
+ "cs|2|Types of functions": [
+  102,
+  "func-types"
+ ],
+ "cs|3|Syntax errors and exceptions": [
+  103,
+  "exc-names"
+ ],
+ "cs|3|else and finally: what runs when": [
+  103,
+  "try-flow"
+ ],
+ "cs|3|try and except: multiple, generic and order": [
+  103,
+  "except-match"
+ ],
+ "cs|4|Binary files with pickle": [
+  105,
+  "pickle"
+ ],
+ "cs|4|CSV files with the csv module": [
+  106,
+  "writer"
+ ],
+ "cs|4|File pointer: seek and tell": [
+  104,
+  "seek"
+ ],
+ "cs|4|Opening and closing files: modes and with": [
+  104,
+  "modes"
+ ],
+ "cs|4|Reading text files: read, readline, readlines": [
+  104,
+  "readline"
+ ],
+ "cs|5|Board-style stack programs": [
+  107,
+  "stack-func"
+ ],
+ "cs|5|Stack and the LIFO principle": [
+  107,
+  "stack-ideas"
+ ],
+ "cs|6|Data communication terms": [
+  108,
+  "terms"
+ ],
+ "cs|6|Evolution of networking": [
+  108,
+  "evolution"
+ ],
+ "cs|6|Introduction to web services": [
+  108,
+  "web"
+ ],
+ "cs|6|Network devices": [
+  108,
+  "devices"
+ ],
+ "cs|6|Network protocols": [
+  108,
+  "protocols"
+ ],
+ "cs|6|Topologies and types of networks": [
+  108,
+  "topology"
+ ],
+ "cs|6|Transmission media": [
+  108,
+  "wired"
+ ],
+ "cs|7|Aggregate functions and GROUP BY": [
+  111,
+  "group"
+ ],
+ "cs|7|DDL and DML: CREATE, ALTER, INSERT, UPDATE, DELETE": [
+  110,
+  "commands"
+ ],
+ "cs|7|Joining two tables": [
+  112,
+  "join-write"
+ ],
+ "cs|7|Relational model and keys": [
+  109,
+  "keys"
+ ],
+ "cs|7|SELECT with WHERE, ORDER BY and DISTINCT": [
+  111,
+  "write"
+ ],
+ "cs|8|The complete board program": [
+  113,
+  "params"
+ ],
+ "cs|8|commit() and close()": [
+  113,
+  "commit"
+ ],
+ "cs|8|fetchone, fetchmany, fetchall and rowcount": [
+  113,
+  "fetch"
+ ],
+ "phy|10|Coherent sources and superposition": [
+  10,
+  "interference"
+ ],
+ "phy|10|Diffraction at a single slit": [
+  10,
+  "diffraction"
+ ],
+ "phy|10|Refraction of plane waves; wavelength in a medium": [
+  10,
+  "huygens"
+ ],
+ "phy|10|Wavefronts and Huygens principle": [
+  10,
+  "huygens"
+ ],
+ "phy|10|Young's double-slit experiment and fringe width": [
+  10,
+  "ydse"
+ ],
+ "phy|11|Einstein's photoelectric equation": [
+  11,
+  "photoelectric"
+ ],
+ "phy|11|Experimental laws of the photoelectric effect": [
+  11,
+  "photoelectric"
+ ],
+ "phy|11|Photons: energy and number": [
+  11,
+  "photon"
+ ],
+ "phy|11|Wavelength of electrons accelerated through a voltage": [
+  11,
+  "debroglie"
+ ],
+ "phy|11|de Broglie wavelength of matter": [
+  11,
+  "debroglie"
+ ],
+ "phy|12|Alpha-particle scattering experiment": [
+  12,
+  "rutherford"
+ ],
+ "phy|12|Bohr's postulates": [
+  12,
+  "bohr-postulates"
+ ],
+ "phy|12|De Broglie's explanation of quantised orbits": [
+  12,
+  "bohr-postulates"
+ ],
+ "phy|12|Energy levels, excitation and ionisation": [
+  12,
+  "bohr-energy"
+ ],
+ "phy|12|Line spectra of hydrogen": [
+  12,
+  "spectra"
+ ],
+ "phy|12|Radius and speed of Bohr orbits": [
+  12,
+  "bohr-radius"
+ ],
+ "phy|12|Rutherford's nuclear model and electron orbits": [
+  12,
+  "rutherford"
+ ],
+ "phy|13|Mass defect and binding energy": [
+  13,
+  "binding"
+ ],
+ "phy|13|Mass-energy equivalence": [
+  13,
+  "binding"
+ ],
+ "phy|13|Nuclear energy from fission and fusion": [
+  13,
+  "fission-fusion"
+ ],
+ "phy|13|Properties of the nuclear force": [
+  13,
+  "nuclear-force"
+ ],
+ "phy|13|Size and density of the nucleus": [
+  13,
+  "nuclear-size"
+ ],
+ "phy|13|The binding energy per nucleon curve": [
+  13,
+  "binding"
+ ],
+ "phy|14|Diode as a rectifier": [
+  14,
+  "rectifier"
+ ],
+ "phy|14|Diode in forward and reverse bias": [
+  14,
+  "junction"
+ ],
+ "phy|14|Energy bands in solids": [
+  14,
+  "bands"
+ ],
+ "phy|14|Extrinsic semiconductors: n-type and p-type": [
+  14,
+  "doping"
+ ],
+ "phy|14|Formation of a p-n junction": [
+  14,
+  "junction"
+ ],
+ "phy|14|Intrinsic semiconductors, electrons and holes": [
+  14,
+  "carriers"
+ ],
+ "phy|1|Applications: wire, plane sheet, spherical shell": [
+  1,
+  "gauss-apps"
+ ],
+ "phy|1|Coulomb's law": [
+  1,
+  "coulomb"
+ ],
+ "phy|1|Dipole in a uniform electric field": [
+  1,
+  "dipole-torque"
+ ],
+ "phy|1|Electric field lines": [
+  1,
+  "field-lines"
+ ],
+ "phy|1|Field of a dipole on axial and equatorial lines": [
+  1,
+  "dipole-field"
+ ],
+ "phy|1|Gauss's law": [
+  1,
+  "gauss"
+ ],
+ "phy|1|Superposition and forces between multiple charges": [
+  1,
+  "coulomb"
+ ],
+ "phy|2|Capacitance and the parallel plate capacitor": [
+  2,
+  "capacitance"
+ ],
+ "phy|2|Conductors in electrostatics": [
+  2,
+  "conductors"
+ ],
+ "phy|2|Electric potential and potential of point charges": [
+  2,
+  "potential"
+ ],
+ "phy|2|Energy stored in a capacitor": [
+  2,
+  "cap-energy"
+ ],
+ "phy|2|Equipotential surfaces and the E-V relation": [
+  2,
+  "equipotential"
+ ],
+ "phy|2|Potential energy of charges and dipoles": [
+  2,
+  "potential-energy"
+ ],
+ "phy|3|Cells in series and parallel": [
+  3,
+  "emf-internal"
+ ],
+ "phy|3|Current, drift velocity and mobility": [
+  3,
+  "drift"
+ ],
+ "phy|3|Electrical energy and power": [
+  3,
+  "power"
+ ],
+ "phy|3|Emf, internal resistance and terminal voltage": [
+  3,
+  "emf-internal"
+ ],
+ "phy|3|Kirchhoff's rules": [
+  3,
+  "kirchhoff"
+ ],
+ "phy|3|Ohm's law and resistivity": [
+  3,
+  "resistivity"
+ ],
+ "phy|3|Temperature dependence of resistivity": [
+  3,
+  "resistivity"
+ ],
+ "phy|3|The Wheatstone bridge": [
+  3,
+  "bridge"
+ ],
+ "phy|4|Ampere's circuital law, straight wire and solenoid": [
+  4,
+  "b-solenoid"
+ ],
+ "phy|4|Biot-Savart law and the circular loop": [
+  4,
+  "b-loop"
+ ],
+ "phy|4|Circular and helical motion in a magnetic field": [
+  4,
+  "charge-in-b"
+ ],
+ "phy|4|Converting a galvanometer into an ammeter or voltmeter": [
+  4,
+  "galvanometer"
+ ],
+ "phy|4|Force on a current-carrying conductor and between parallel wires": [
+  4,
+  "force-wire"
+ ],
+ "phy|4|Lorentz force on a moving charge": [
+  4,
+  "charge-in-b"
+ ],
+ "phy|4|Moving coil galvanometer": [
+  4,
+  "galvanometer"
+ ],
+ "phy|4|Torque on a current loop; the loop as a magnetic dipole": [
+  4,
+  "loop-torque"
+ ],
+ "phy|5|Diamagnetic, paramagnetic and ferromagnetic materials": [
+  5,
+  "materials"
+ ],
+ "phy|5|Magnetic field lines and Gauss's law for magnetism": [
+  5,
+  "magnet-field"
+ ],
+ "phy|5|Torque and potential energy of a magnetic dipole in a uniform field": [
+  5,
+  "magnet-torque"
+ ],
+ "phy|6|AC generator": [
+  6,
+  "generator"
+ ],
+ "phy|6|Faraday's law of induction": [
+  6,
+  "faraday"
+ ],
+ "phy|6|Lenz's law and conservation of energy": [
+  6,
+  "lenz"
+ ],
+ "phy|6|Motional emf": [
+  6,
+  "motional"
+ ],
+ "phy|6|Mutual inductance": [
+  6,
+  "inductance"
+ ],
+ "phy|6|Self-inductance and energy in an inductor": [
+  6,
+  "inductance"
+ ],
+ "phy|7|AC through a capacitor": [
+  7,
+  "reactance"
+ ],
+ "phy|7|Power in AC circuits and power factor": [
+  7,
+  "ac-power"
+ ],
+ "phy|7|Resonance in a series LCR circuit": [
+  7,
+  "resonance"
+ ],
+ "phy|7|Series LCR circuit: impedance and phase": [
+  7,
+  "lcr"
+ ],
+ "phy|7|Transformers": [
+  7,
+  "transformer"
+ ],
+ "phy|8|Displacement current": [
+  8,
+  "displacement"
+ ],
+ "phy|8|Nature and sources of electromagnetic waves": [
+  8,
+  "em-basics"
+ ],
+ "phy|8|Order of the electromagnetic spectrum": [
+  8,
+  "spectrum"
+ ],
+ "phy|8|Radio waves, microwaves and infrared: production and uses": [
+  8,
+  "spectrum"
+ ],
+ "phy|8|Speed of EM waves and the relations c = fλ, E0 = c B0": [
+  8,
+  "em-basics"
+ ],
+ "phy|8|Ultraviolet, X-rays and gamma rays: production and uses": [
+  8,
+  "spectrum"
+ ],
+ "phy|9|Lens maker's formula": [
+  9,
+  "lensmaker"
+ ],
+ "phy|9|Microscope and telescope": [
+  9,
+  "instruments"
+ ],
+ "phy|9|Mirror equation and magnification": [
+  9,
+  "mirror"
+ ],
+ "phy|9|Power of a lens and lenses in contact": [
+  9,
+  "lens-power"
+ ],
+ "phy|9|Refraction and Snell's law": [
+  9,
+  "refraction"
+ ],
+ "phy|9|Refraction through a prism": [
+  9,
+  "prism"
+ ],
+ "phy|9|Thin lens formula and magnification": [
+  9,
+  "lens"
+ ],
+ "phy|9|Total internal reflection and critical angle": [
+  9,
+  "tir"
+ ],
+ "chem|1|Abnormal molar mass and the van't Hoff factor": [
+  201,
+  "vanthoff"
+ ],
+ "chem|1|Colligative properties: relative lowering of vapour pressure and elevation of boiling point": [
+  201,
+  "elevation"
+ ],
+ "chem|1|Depression of freezing point and osmotic pressure": [
+  201,
+  "depression"
+ ],
+ "chem|1|Solubility and Henry's law": [
+  201,
+  "henry"
+ ],
+ "chem|1|Types of solutions and concentration terms": [
+  201,
+  "molality"
+ ],
+ "chem|1|Vapour pressure and Raoult's law": [
+  201,
+  "raoult"
+ ],
+ "chem|2|Batteries and fuel cells": [
+  202,
+  "batteries"
+ ],
+ "chem|2|Conductivity and molar conductivity": [
+  202,
+  "conductance"
+ ],
+ "chem|2|Electrode potentials, SHE and cell emf": [
+  202,
+  "cell-emf"
+ ],
+ "chem|2|Electrolysis and Faraday's laws": [
+  202,
+  "faraday"
+ ],
+ "chem|2|Galvanic and electrolytic cells; cell notation": [
+  202,
+  "cell-rep"
+ ],
+ "chem|2|Nernst equation, Gibbs energy and equilibrium constant": [
+  202,
+  "nernst"
+ ],
+ "chem|3|Effect of a catalyst": [
+  203,
+  "collision"
+ ],
+ "chem|3|First order reactions and half-life": [
+  203,
+  "first-order"
+ ],
+ "chem|3|Molecularity, mechanism and pseudo first order reactions": [
+  203,
+  "order"
+ ],
+ "chem|3|Rate law, order and rate constant": [
+  203,
+  "order"
+ ],
+ "chem|3|Rate of a reaction": [
+  203,
+  "rate-expr"
+ ],
+ "chem|3|Temperature dependence and the Arrhenius equation": [
+  203,
+  "arrhenius"
+ ],
+ "chem|3|Zero order reactions": [
+  203,
+  "zero-pseudo"
+ ],
+ "chem|4|Actinoids and comparison with lanthanoids": [
+  204,
+  "f-block"
+ ],
+ "chem|4|Catalysis, complexes, interstitial compounds and alloys": [
+  204,
+  "properties"
+ ],
+ "chem|4|Lanthanoids and the lanthanoid contraction": [
+  204,
+  "contraction"
+ ],
+ "chem|4|Magnetic properties and colour": [
+  204,
+  "magnetic"
+ ],
+ "chem|4|Physical properties, radii and ionisation enthalpies": [
+  204,
+  "properties"
+ ],
+ "chem|4|Position and electronic configuration": [
+  204,
+  "config"
+ ],
+ "chem|4|Potassium dichromate and potassium permanganate": [
+  204,
+  "kmno4"
+ ],
+ "chem|5|Crystal field theory, colour and spin": [
+  205,
+  "cft"
+ ],
+ "chem|5|Geometrical and optical isomerism": [
+  205,
+  "isomerism"
+ ],
+ "chem|5|IUPAC nomenclature": [
+  205,
+  "nomenclature"
+ ],
+ "chem|5|Ligands, coordination number and oxidation state": [
+  205,
+  "terms"
+ ],
+ "chem|5|Structural isomerism": [
+  205,
+  "isomerism"
+ ],
+ "chem|5|Valence bond theory and magnetism": [
+  205,
+  "vbt"
+ ],
+ "chem|5|Werner's theory and key terms": [
+  205,
+  "werner"
+ ],
+ "chem|6|Elimination and reactions with metals": [
+  206,
+  "elimination"
+ ],
+ "chem|6|Nucleophilic substitution: SN1 and SN2": [
+  206,
+  "sn"
+ ],
+ "chem|6|Optical isomerism and stereochemistry of substitution": [
+  206,
+  "optical"
+ ],
+ "chem|6|Physical properties": [
+  206,
+  "physical"
+ ],
+ "chem|6|Preparation of haloalkanes and haloarenes": [
+  206,
+  "preparation"
+ ],
+ "chem|6|Reactions of haloarenes": [
+  206,
+  "haloarenes"
+ ],
+ "chem|7|Acidity of alcohols and phenols": [
+  207,
+  "acidity"
+ ],
+ "chem|7|Classification, nomenclature and structure": [
+  207,
+  "physical"
+ ],
+ "chem|7|Ethers: preparation and reactions": [
+  207,
+  "williamson"
+ ],
+ "chem|7|Physical properties: boiling point and solubility": [
+  207,
+  "physical"
+ ],
+ "chem|7|Preparation of alcohols and phenols": [
+  207,
+  "prep-alcohol"
+ ],
+ "chem|7|Reactions of alcohols: Lucas test, dehydration, oxidation": [
+  207,
+  "lucas"
+ ],
+ "chem|7|Reactions of phenol: substitution, Kolbe, Reimer-Tiemann": [
+  207,
+  "phenol-reactions"
+ ],
+ "chem|8|Carbonyl group: structure and nomenclature": [
+  208,
+  "physical"
+ ],
+ "chem|8|Carboxylic acids: preparation, properties and acidity": [
+  208,
+  "acidity"
+ ],
+ "chem|8|Nucleophilic addition and addition-elimination": [
+  208,
+  "addition"
+ ],
+ "chem|8|Preparation of aldehydes and ketones": [
+  208,
+  "prep"
+ ],
+ "chem|8|Reactions of carboxylic acids": [
+  208,
+  "acid-reactions"
+ ],
+ "chem|8|Reduction, oxidation and distinguishing tests": [
+  208,
+  "tests"
+ ],
+ "chem|8|α-Hydrogen reactions: aldol and Cannizzaro": [
+  208,
+  "aldol"
+ ],
+ "chem|9|Carbylamine, nitrous acid and Hinsberg tests": [
+  209,
+  "tests"
+ ],
+ "chem|9|Classification, nomenclature and structure": [
+  209,
+  "classify"
+ ],
+ "chem|9|Diazonium salts: preparation and reactions": [
+  209,
+  "diazonium"
+ ],
+ "chem|9|Electrophilic substitution in aniline": [
+  209,
+  "aniline-reactions"
+ ],
+ "chem|9|Methods of preparation of amines": [
+  209,
+  "prep"
+ ],
+ "chem|9|Physical properties and basic character": [
+  209,
+  "basicity"
+ ],
+ "chem|9|Salt formation, alkylation and acylation": [
+  209,
+  "physical"
+ ],
+ "chem|10|Amino acids": [
+  210,
+  "amino-acids"
+ ],
+ "chem|10|Disaccharides and polysaccharides": [
+  210,
+  "polysaccharides"
+ ],
+ "chem|10|Glucose: preparation, open-chain and cyclic structure": [
+  210,
+  "glucose"
+ ],
+ "chem|10|Nucleic acids: DNA and RNA": [
+  210,
+  "nucleic"
+ ],
+ "chem|10|Peptide bond, protein structure and denaturation": [
+  210,
+  "protein-structure"
+ ],
+ "chem|10|Vitamins: classification, sources and deficiency diseases": [
+  210,
+  "vitamins"
+ ]
 }

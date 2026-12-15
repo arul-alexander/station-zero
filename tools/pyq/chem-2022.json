@@ -1,0 +1,400 @@
+[
+ {
+  "id": "CH03-Y2022-Q01",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q1",
+  "model": "Rate of reaction is the change in concentration of a reactant or product per unit time, i.e. the decrease in concentration of a reactant or the increase in concentration of a product with time (rate = -Δ[R]/Δt = +Δ[P]/Δt, unit mol L^-1 s^-1).\nTwo factors that affect the rate: (1) concentration of the reactants, (2) temperature. (Others: presence of a catalyst, nature of reactants, surface area.)",
+  "text": "What is meant by the rate of a reaction? Name two factors that change it.",
+  "scheme": [
+   [
+    "The fall in concentration of a reactant, or the rise in concentration of a product, per unit time.",
+    1
+   ],
+   [
+    "One factor, e.g. the concentration of the reactants.",
+    0.5
+   ],
+   [
+    "A second factor, e.g. temperature, a catalyst, the nature of the reactants or surface area.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2022-Q02",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q2",
+  "model": "(i) Basic strength in water (ethyl series, inductive effect + solvation + steric factors): (C2H5)2NH &gt; (C2H5)3N &gt; C2H5NH2.\n(ii) Solubility in water increases with H-bonding and decreases with size of the hydrophobic part: C6H5NH2 &lt; (C2H5)2NH &lt; C2H5NH2.\n(iii) pKb is larger for a weaker base. Aniline is the weakest base (lone pair delocalised into the ring), ethylamine the strongest (+I effect of ethyl): C6H5NH2 &gt; NH3 &gt; C2H5NH2.",
+  "text": "Answer any two. (i) Order by decreasing basic strength in water: C2H5NH2, (C2H5)2NH, (C2H5)3N. (ii) Order by increasing solubility in water: (C2H5)2NH, C2H5NH2, C6H5NH2. (iii) Order by decreasing pKb: C6H5NH2, C2H5NH2, NH3.",
+  "scheme": [
+   [
+    "(i) (C2H5)2NH &gt; (C2H5)3N &gt; C2H5NH2 (1 mark for each of any two parts).",
+    1
+   ],
+   [
+    "(ii) C6H5NH2 &lt; (C2H5)2NH &lt; C2H5NH2, or (iii) C6H5NH2 &gt; NH3 &gt; C2H5NH2.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2022-Q03",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q3",
+  "model": "Nernst equation at 298 K (n = 2):\nE_cell = E°_cell - (0.059/2) log ([Zn^2+]/[Cu^2+])\n(i) Increasing [Cu^2+] makes the ratio [Zn^2+]/[Cu^2+] smaller, so the log term becomes smaller and E_cell increases.\n(ii) Increasing [Zn^2+] makes the ratio larger, so more is subtracted and E_cell decreases.",
+  "text": "Write the Nernst equation for Zn(s) + Cu^2+(aq) → Zn^2+(aq) + Cu(s). What happens to Ecell if (i) [Cu^2+] is raised; (ii) [Zn^2+] is raised?",
+  "scheme": [
+   [
+    "Ecell = E°cell − (0.059/2) log([Zn^2+]/[Cu^2+]) (any correct form).",
+    1
+   ],
+   [
+    "(i) Ecell rises.",
+    0.5
+   ],
+   [
+    "(ii) Ecell falls.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2022-Q04",
+  "mch": 4,
+  "topic": "Magnetic properties and colour",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q4",
+  "model": "(i) Cr^3+ (3d^3) is the most stable in aqueous solution because in an octahedral field its three electrons half-fill the t2g level (t2g^3), a stable arrangement.\n(ii) Mn^3+ (3d^4) is a strong oxidising agent because it readily gains an electron to become Mn^2+, which has the extra-stable half-filled 3d^5 configuration.\n(iii) Ti^4+ (3d^0) is colourless because it has no unpaired d electrons, so no d-d transition is possible.",
+  "text": "From Ti^4+, V^3+, Cr^3+ and Mn^3+ (Z: Ti 22, V 23, Cr 24, Mn 25), pick the ion that is (i) most stable in water, (ii) a strong oxidising agent, (iii) colourless in water. Give a reason for each.",
+  "scheme": [
+   [
+    "(i) Cr^3+.",
+    0.5
+   ],
+   [
+    "It has the stable half-filled t2g^3 arrangement.",
+    0.5
+   ],
+   [
+    "(ii) Mn^3+.",
+    0.5
+   ],
+   [
+    "It readily gains an electron to become Mn^2+, which has the stable half-filled d^5 configuration.",
+    0.5
+   ],
+   [
+    "(iii) Ti^4+.",
+    0.5
+   ],
+   [
+    "It is d^0, so no d-d transition is possible.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2022-Q05a",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q5 (a)",
+  "model": "(i) When Δ0 &lt; P (weak field ligand) pairing is not favoured, so the fourth electron enters the eg level: t2g^3 eg^1 (high spin, 4 unpaired electrons).\n(ii) Ni^2+ is 3d^8. CN^- is a strong field ligand, so the two unpaired 3d electrons pair up, leaving one 3d orbital empty. One 3d, one 4s and two 4p orbitals mix: dsp^2 hybridization, square planar. All electrons are paired, so [Ni(CN)4]^2- is diamagnetic.\n(iii) Co(III) with two Cl^- and two en (neutral) gives charge +3 - 2 = +1: [CoCl2(en)2]^+.",
+  "text": "(i) Using crystal field theory, give the configuration of a d^4 ion when Δo &lt; P. (ii) Using valence bond theory, give the hybridisation and magnetic nature of [Ni(CN)4]^2- (Z of Ni = 28). (iii) Write the formula of dichloridobis(ethane-1,2-diamine)cobalt(III) ion.",
+  "scheme": [
+   [
+    "(i) t2g^3 eg^1.",
+    1
+   ],
+   [
+    "(ii) dsp^2.",
+    0.5
+   ],
+   [
+    "Diamagnetic.",
+    0.5
+   ],
+   [
+    "(iii) [CoCl2(en)2]^+.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2022-Q05b",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q5 (b) (OR)",
+  "model": "Two moles of AgCl per mole means both chloride ions are ionisable, i.e. they are outside the coordination sphere. The six water molecules are therefore the ligands.\n(i) [Ni(H2O)6]Cl2\n(ii) Secondary valency (coordination number) of Ni = 6.\n(iii) Hexaaquanickel(II) chloride.",
+  "text": "A complex with the composition NiCl2·6H2O precipitates 2 mol of AgCl per mole when treated with AgNO3. Give (i) its structural formula, (ii) the secondary valency of Ni, (iii) its IUPAC name.",
+  "scheme": [
+   [
+    "(i) [Ni(H2O)6]Cl2.",
+    1
+   ],
+   [
+    "(ii) 6.",
+    1
+   ],
+   [
+    "(iii) Hexaaquanickel(II) chloride.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2022-Q06",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q6",
+  "model": "For a first order reaction t_1/2 = 0.693/k, so k = 0.693/40 min^-1 = 0.0173 min^-1.\nFor 90% completion, [R]0 = 100 and [R] = 10:\nt = (2.303/k) log ([R]0/[R]) = (2.303 × 40/0.693) × log (100/10) = (2.303 × 40/0.693) × 1 = 132.9 min.\n(Equivalently t_90% = 3.32 × t_1/2.)",
+  "text": "A first order reaction is half over in 40 minutes. How long does it take to reach 90% completion? (log 2 = 0.3010, log 10 = 1)",
+  "scheme": [
+   [
+    "t1/2 = 0.693/k.",
+    0.5
+   ],
+   [
+    "k = 0.693/40 min^-1.",
+    0.5
+   ],
+   [
+    "t = (2.303/k) log([R]0/[R]) = (2.303/0.693) × 40 × log(100/10).",
+    1
+   ],
+   [
+    "t ≈ 132.9 min (½ lost for a missing or wrong unit).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2022-Q07a",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q7 (a)",
+  "model": "(i) Gabriel phthalimide synthesis (prepares pure primary amines): phthalimide C6H4(CO)2NH reacts with ethanolic/aqueous KOH to give potassium phthalimide C6H4(CO)2N^-K^+. Heating with an alkyl halide gives N-alkylphthalimide: C6H4(CO)2N^-K^+ + CH3CH2Br → C6H4(CO)2N-CH2CH3 + KBr. Alkaline hydrolysis with aq. NaOH gives the primary amine and sodium phthalate: C6H4(CO)2N-C2H5 + 2NaOH → C2H5NH2 + C6H4(COONa)2.\n(ii) Carbylamine reaction (test for primary amines): C2H5NH2 + CHCl3 + 3KOH (alc.) --heat--&gt; C2H5NC (ethyl isocyanide, foul smell) + 3KCl + 3H2O.\n(iii) Hoffmann bromamide degradation (amine with one carbon less): CH3CONH2 + Br2 + 4KOH → CH3NH2 + K2CO3 + 2KBr + 2H2O.",
+  "text": "Give an example equation for each: (i) Gabriel phthalimide synthesis; (ii) the carbylamine reaction; (iii) Hofmann bromamide degradation.",
+  "scheme": [
+   [
+    "(i) Phthalimide + KOH → potassium phthalimide; + R−X → N-alkylphthalimide; alkaline hydrolysis → R−NH2 (balancing not needed).",
+    1
+   ],
+   [
+    "(ii) R−NH2 + CHCl3 + 3KOH (alcoholic), heat → R−NC + 3KCl + 3H2O.",
+    1
+   ],
+   [
+    "(iii) R−CONH2 + Br2 + 4KOH → R−NH2 + K2CO3 + 2KBr + 2H2O.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2022-Q07b",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q7 (b) (OR)",
+  "model": "(i) KCN substitutes Cl: A = CH3CH2CN (propanenitrile). LiAlH4 reduces the nitrile: B = CH3CH2CH2NH2 (propan-1-amine). Nitrous acid converts a primary aliphatic amine to an alcohol with evolution of N2: C = CH3CH2CH2OH (propan-1-ol).\n(ii) Heating ammonium acetate gives the amide: A = CH3CONH2 (ethanamide). LiAlH4 then H2O reduces C=O to CH2: B = CH3CH2NH2 (ethanamine). With benzenesulphonyl chloride (Hinsberg reagent) the primary amine gives C = CH3CH2NHSO2C6H5 (N-ethylbenzenesulphonamide).",
+  "text": "Identify A, B and C: (i) CH3CH2Cl with KCN gives A; A with LiAlH4 gives B; B with HNO2 at 0 °C gives C. (ii) CH3COOH heated with NH3 gives A; A with LiAlH4 then water gives B; B with C6H5SO2Cl gives C.",
+  "scheme": [
+   [
+    "(i) A: propanenitrile, CH3CH2CN.",
+    0.5
+   ],
+   [
+    "(i) B: propan-1-amine, CH3CH2CH2NH2.",
+    0.5
+   ],
+   [
+    "(i) C: propan-1-ol, CH3CH2CH2OH.",
+    0.5
+   ],
+   [
+    "(ii) A: acetamide, CH3CONH2.",
+    0.5
+   ],
+   [
+    "(ii) B: ethanamine, CH3CH2NH2.",
+    0.5
+   ],
+   [
+    "(ii) C: N-ethylbenzenesulphonamide, C6H5SO2NHCH2CH3.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2022-Q08a",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q8 (a)",
+  "model": "(i) Transition metals have a large number of unpaired d electrons in addition to s electrons, which take part in metallic bonding. This gives strong interatomic (metallic) bonding and hence high enthalpies of atomisation.\n(ii) Because of lanthanoid contraction, the lanthanoids have very similar atomic and ionic radii and hence very similar chemical properties, so they are difficult to separate.\n(iii) The high energy needed to convert Cu(s) to Cu^2+(aq) (high enthalpy of atomisation plus ionisation enthalpies) is not balanced by its relatively low hydration enthalpy, so E°(Cu^2+/Cu) is positive (+0.34 V).",
+  "text": "Explain: (i) transition elements have high enthalpies of atomisation; (ii) lanthanoids are hard to separate from each other; (iii) E°(Cu^2+/Cu) is positive.",
+  "scheme": [
+   [
+    "(i) Many unpaired electrons give strong metallic bonding.",
+    1
+   ],
+   [
+    "(ii) Lanthanoid contraction makes their sizes, and so their properties, very similar.",
+    1
+   ],
+   [
+    "(iii) Copper's high enthalpy of atomisation is not made up by its low hydration enthalpy.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2022-Q08b",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q8 (b) (OR)",
+  "model": "Transition elements are elements which have an incompletely filled d subshell either in their ground state or in any of their common oxidation states.\nZn, Cd and Hg (group 12) have a completely filled (n-1)d^10 configuration in the ground state and in their common oxidation state (+2), so they are not regarded as transition elements.\nTransition metal ions usually have unpaired d electrons. In the presence of ligands the d orbitals split, and an electron absorbs visible light to jump from a lower to a higher d orbital (d-d transition). The complementary colour is seen, so the compounds are coloured.",
+  "text": "What are transition elements? Which d-block elements are not counted as transition elements? Why are transition metal compounds usually coloured?",
+  "scheme": [
+   [
+    "Elements with an incompletely filled d subshell in the atom or in one of their common oxidation states.",
+    1
+   ],
+   [
+    "Zinc, cadmium and mercury.",
+    1
+   ],
+   [
+    "Unpaired d electrons allow d-d transitions that absorb visible light.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2022-Q09",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q9",
+  "model": "X forms a 2,4-DNP derivative, so it is a carbonyl compound; it does not reduce Tollens' reagent, so it is a ketone; it gives the iodoform test, so it has a CH3CO- group; vigorous oxidation gives CH3COOH + CH3CH2COOH.\n(i) X = CH3COCH2CH2CH3 (pentan-2-one).\n(ii) CH3COCH2CH2CH3 + H2N-NH-C6H3(NO2)2 (2,4-dinitrophenylhydrazine) → CH3C(=N-NH-C6H3(NO2)2)CH2CH2CH3 + H2O (pentan-2-one 2,4-dinitrophenylhydrazone, NO2 groups at positions 2 and 4 of the ring).\n(iii) CH3COCH2CH2CH3 + 3I2 + 4NaOH --heat--&gt; CH3CH2CH2COONa (sodium butanoate) + CHI3 (yellow ppt) + 3NaI + 3H2O.",
+  "text": "Compound X (C5H10O) forms a 2,4-DNP derivative, does not reduce Tollens' reagent, and gives the iodoform test with I2 and NaOH. Strong oxidation gives ethanoic acid and propanoic acid. Give (i) the structure of X, (ii) its 2,4-DNP derivative, (iii) the products of heating X with I2 and NaOH.",
+  "scheme": [
+   [
+    "(i) Pentan-2-one, CH3COCH2CH2CH3.",
+    1
+   ],
+   [
+    "(ii) Pentan-2-one 2,4-dinitrophenylhydrazone, CH3C(=N−NH−C6H3(NO2)2)CH2CH2CH3.",
+    1
+   ],
+   [
+    "(iii) Sodium butanoate, CH3CH2CH2COONa.",
+    0.5
+   ],
+   [
+    "Iodoform, CHI3.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2022-Q11",
+  "mch": 2,
+  "topic": "Galvanic and electrolytic cells; cell notation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q11",
+  "model": "(a) n = 2. ΔrG° = -nFE°cell\n-300 × 10^3 J mol^-1 = -2 × 96500 C mol^-1 × E°cell\nE°cell = 300000/193000 V = 1.55 V\n(b) By Kohlrausch's law, Λ°m(MgCl2) = λ°(Mg^2+) + 2λ°(Cl^-) = 106 + 2 × 76.3 = 106 + 152.6 = 258.6 S cm^2 mol^-1.",
+  "text": "(a) For Zn(s) + 2Ag^+(aq) → Zn^2+(aq) + 2Ag(s), ΔrG° = −300 kJ mol^-1. Find E°cell. (1 F = 96 500 C mol^-1) (b) λ° is 106 S cm^2 mol^-1 for Mg^2+ and 76.3 S cm^2 mol^-1 for Cl^-. Find Λ°m for MgCl2.",
+  "scheme": [
+   [
+    "ΔrG° = −nFE°cell.",
+    0.5
+   ],
+   [
+    "−300 × 10^3 = −2 × 96 500 × E°cell.",
+    0.5
+   ],
+   [
+    "E°cell ≈ 1.55 V (½ lost for a missing or wrong unit).",
+    1
+   ],
+   [
+    "Λ°m(MgCl2) = λ°(Mg^2+) + 2λ°(Cl^-).",
+    0.5
+   ],
+   [
+    "= 106 + 2 × 76.3 = 258.6 S cm^2 mol^-1.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2022-Q12",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2022 (Term 2) · 56/1/1",
+  "pq": "Q12 (case-based)",
+  "model": "(a) Reactivity falls as alkyl/aryl groups increase (+I effect and steric hindrance) and as the aryl group delocalises the C=O: C6H5COCH3 &lt; CH3COCH3 &lt; CH3CHO &lt; HCHO.\n(b) Tollens' test: warm each with Tollens' reagent [Ag(NH3)2]^+. Ethanal gives a silver mirror (CH3CHO is oxidised to CH3COO^-); propanone does not. (Alternatively, Fehling's solution gives a red-brown ppt of Cu2O with ethanal only.)\n(c) In -COOH the lone pair on the -OH oxygen is delocalised onto the carbonyl group by resonance. This reduces the partial positive charge (electrophilicity) on the carbonyl carbon, so the carboxyl carbon loses its carbonyl character and nucleophilic addition does not occur.\n(d)(i) The α-hydrogen is acidic because of the strong electron-withdrawing effect of the carbonyl group, and because the carbanion (enolate) formed after loss of H^+ is stabilised by resonance.\n(ii) Cannizzaro reaction (benzaldehyde has no α-H): 2C6H5CHO + NaOH (conc.) → C6H5COONa (sodium benzoate) + C6H5CH2OH (benzyl alcohol).\nOR\n(d)(i) Side-chain oxidation: the whole ethyl side chain is oxidised to -COOK, and acidification gives C6H5COOH (benzoic acid).\n(ii) Rosenmund reduction: C6H5COCl + H2 --Pd-BaSO4--&gt; C6H5CHO (benzaldehyde) + HCl.",
+  "text": "Read the passage, then answer.<br>Aldehydes, ketones and carboxylic acids all contain the carbonyl group, which is strongly polar because oxygen is more electronegative than carbon. Aldehydes are made by dehydrogenating or gently oxidising primary alcohols, or by the controlled reduction of acyl chlorides; ketones come from oxidising secondary alcohols or hydrating alkynes. Aldehydes and ketones add nucleophiles across C=O, but carboxylic acids do not. Their α-hydrogens are acidic, so those with at least one α-hydrogen undergo aldol condensation. Mild oxidants such as Tollens' and Fehling's reagents oxidise aldehydes. Carboxylic acids come from oxidising primary alcohols or aldehydes, or from hydrolysing nitriles; aromatic acids from oxidising the side chain of alkylbenzenes. They are much more acidic than alcohols and most phenols.<br>(a) Put CH3COCH3, CH3CHO, HCHO and C6H5COCH3 in increasing order of reactivity towards nucleophilic addition. (1)<br>(b) Give a simple test to tell ethanal from propanone. (1)<br>(c) Why do carboxylic acids not undergo nucleophilic addition as aldehydes and ketones do? (1)<br>(d) (i) Why are α-hydrogens of aldehydes and ketones acidic? (ii) Give the products of 2C6H5CHO with concentrated NaOH. (1 + 1)<br>OR (d) Give the main product: (i) C6H5CH2CH3 with alkaline KMnO4, then acid; (ii) C6H5COCl with H2 over Pd-BaSO4. (1 + 1)",
+  "scheme": [
+   [
+    "(a) C6H5COCH3 &lt; CH3COCH3 &lt; CH3CHO &lt; HCHO.",
+    1
+   ],
+   [
+    "(b) Tollens' reagent: ethanal gives a silver mirror, propanone does not (any correct test).",
+    1
+   ],
+   [
+    "(c) Resonance with the −OH lone pair makes the carboxyl carbon much less electrophilic, so it loses its carbonyl character.",
+    1
+   ],
+   [
+    "(d)(i) The C=O group withdraws electrons and the enolate formed is resonance stabilised. [OR (i): benzoic acid, C6H5COOH]",
+    1
+   ],
+   [
+    "(d)(ii) Sodium benzoate and benzyl alcohol (Cannizzaro). [OR (ii): benzaldehyde, C6H5CHO]",
+    1
+   ]
+  ]
+ }
+]

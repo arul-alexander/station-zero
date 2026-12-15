@@ -1,0 +1,579 @@
+[
+ {
+  "id": "CH05-Y2018-Q03",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q3",
+  "model": "en (ethane-1,2-diamine) is a neutral bidentate ligand, so two en give 4 donor atoms and two Cl^- give 2: coordination number = 6. Charge balance: x + 0 + 2(-1) = 0, so the oxidation state of Pt = +2.",
+  "text": "For the complex [Pt(en)2Cl2], state the coordination number of platinum and its oxidation state.",
+  "scheme": [
+   [
+    "Coordination number 6 (each en is bidentate).",
+    0.5
+   ],
+   [
+    "Oxidation state +2.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2018-Q04",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q4",
+  "model": "Benzyl chloride (C6H5CH2Cl) is hydrolysed easily. It ionises to the benzyl carbocation C6H5CH2^+, which is stabilised by resonance with the ring, so substitution is fast. In chlorobenzene the C-Cl bond has partial double bond character due to resonance and the carbon is sp2, so it is not hydrolysed under ordinary conditions.",
+  "text": "Aqueous NaOH is added to chlorobenzene and to benzyl chloride. Which of the two is hydrolysed readily? Give the reason.",
+  "scheme": [
+   [
+    "Benzyl chloride.",
+    0.5
+   ],
+   [
+    "It forms a benzyl carbocation that is stabilised by resonance with the ring.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2018-Q05",
+  "mch": 7,
+  "topic": "Classification, nomenclature and structure",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q5",
+  "model": "Longest chain containing the C bearing -OH: CH3(1)-CH(OH)(2)-C(3)(CH3)(CH3)-CH2(4)-CH3(5), i.e. 5 carbons with -OH at C-2 and two methyl groups at C-3. Name: 3,3-dimethylpentan-2-ol.",
+  "text": "Give the IUPAC name of CH3-C(CH3)(C2H5)-CH(OH)-CH3, in which the second carbon carries both a methyl and an ethyl group.",
+  "scheme": [
+   [
+    "3,3-Dimethylpentan-2-ol.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2018-Q06",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q6",
+  "model": "ΔTf = Kf × w2 × 1000/(M2 × w1) = 1.86 × 60 × 1000/(180 × 250) = 111600/45000 = 2.48 K.\nTf = T°f - ΔTf = 273.15 - 2.48 = 270.67 K (i.e. -2.48 °C).",
+  "text": "60 g of glucose (M = 180 g mol^-1) is dissolved in 250 g of water. Find the freezing point of the solution. (Kf for water = 1.86 K kg mol^-1)",
+  "scheme": [
+   [
+    "ΔTf = Kf × m = Kf × w2 × 1000/(M2 × w1).",
+    0.5
+   ],
+   [
+    "Substitution: 1.86 × 60 × 1000/(180 × 250).",
+    0.5
+   ],
+   [
+    "ΔTf = 2.48 K.",
+    0.5
+   ],
+   [
+    "Freezing point = 273.15 − 2.48 = 270.67 K (270.52 K or −2.48 °C also accepted).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2018-Q07",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q7",
+  "model": "Rate = -(1/2) Δ[N2O5]/Δt = (1/4) Δ[NO2]/Δt = Δ[O2]/Δt.\n-(Δ[N2O5]/Δt) = (2/4) × Δ[NO2]/Δt = (1/2) × 2.8 × 10^-3 = 1.4 × 10^-3 M s^-1.",
+  "text": "In the reaction 2N2O5(g) → 4NO2(g) + O2(g), NO2 is formed at 2.8 × 10^-3 M s^-1. At what rate is N2O5 used up?",
+  "scheme": [
+   [
+    "Rate = (1/4) Δ[NO2]/Δt = −(1/2) Δ[N2O5]/Δt.",
+    0.5
+   ],
+   [
+    "(1/4)(2.8 × 10^-3) = −(1/2) Δ[N2O5]/Δt.",
+    0.5
+   ],
+   [
+    "N2O5 disappears at 1.4 × 10^-3 M s^-1 (½ lost for a missing or wrong unit).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2018-Q09a",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q9",
+  "model": "(a) CH3CHO + CH3MgBr (dry ether) → CH3CH(OMgBr)CH3 --H2O/H^+--&gt; CH3CH(OH)CH3 (propan-2-ol); oxidation with CrO3 gives CH3COCH3 (propanone).\n(b) C6H5CH3 --alkaline KMnO4, heat--&gt; C6H5COOK --H3O^+--&gt; C6H5COOH (benzoic acid).",
+  "text": "Show how you would carry out these conversions: (a) ethanal into propanone; (b) toluene into benzoic acid.",
+  "scheme": [
+   [
+    "(a) Ethanal + CH3MgBr in dry ether, then hydrolysis, gives propan-2-ol; oxidation with CrO3 gives propanone (any correct route).",
+    1
+   ],
+   [
+    "(b) Toluene oxidised by alkaline KMnO4, then acidified, gives benzoic acid (any correct route).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2018-Q09b",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q9 (OR)",
+  "model": "(a) -COOH is a strongly deactivating (electron withdrawing) group, and the Lewis acid catalyst AlCl3 gets bonded to the carboxyl group, so Friedel-Crafts alkylation/acylation does not occur.\n(b) The -NO2 group is electron withdrawing (-I, -R); it disperses the negative charge of the carboxylate anion and stabilises it, so 4-nitrobenzoic acid is a stronger acid and has a lower pKa than benzoic acid.",
+  "text": "Explain: (a) Friedel-Crafts reactions do not work on aromatic carboxylic acids. (b) 4-Nitrobenzoic acid has a smaller pKa than benzoic acid.",
+  "scheme": [
+   [
+    "(a) −COOH deactivates the ring, and the AlCl3 catalyst (a Lewis acid) binds to the carboxyl group.",
+    1
+   ],
+   [
+    "(b) The electron-withdrawing nitro group (−I effect) stabilises the carboxylate ion, so the acid is stronger.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2018-Q10",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q10",
+  "model": "(a) In acidic medium MnO4^- is reduced to Mn^2+ and Fe^2+ is oxidised to Fe^3+:\n5Fe^2+ + MnO4^- + 8H^+ → Mn^2+ + 4H2O + 5Fe^3+.\n(b) In neutral/faintly alkaline medium MnO4^- is reduced to MnO2 and iodide is oxidised to iodate:\n2MnO4^- + H2O + I^- → 2MnO2 + 2OH^- + IO3^-.",
+  "text": "Complete and balance: (a) Fe^2+ + MnO4^- + H^+ → (b) MnO4^- + H2O + I^- →",
+  "scheme": [
+   [
+    "(a) MnO4^- + 5Fe^2+ + 8H^+ → Mn^2+ + 5Fe^3+ + 4H2O (½ lost if unbalanced).",
+    1
+   ],
+   [
+    "(b) 2MnO4^- + I^- + H2O → 2MnO2 + IO3^- + 2OH^- (½ lost if unbalanced).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2018-Q11",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q11",
+  "model": "(a) Osmotic pressure is measured at room temperature, and even for very dilute solutions of macromolecules its magnitude is large enough to measure, whereas ΔTb and ΔTf would be tiny; biomolecules are also unstable at higher temperatures and polymers have poor solubility.\n(b) Solubility of a gas in a liquid decreases with rise in temperature (dissolution is exothermic; K_H increases with temperature). Cold water holds more dissolved oxygen.\n(c) KCl dissociates completely: KCl → K^+ + Cl^-, giving about twice the number of particles (van't Hoff factor i ≈ 2), while sugar does not dissociate (i = 1). Since ΔTb = i Kb m, ΔTb for KCl is nearly double.",
+  "text": "Explain why: (a) osmotic pressure is the method of choice for finding the molar mass of proteins and polymers; (b) fish and other aquatic animals are more comfortable in cold water than in warm water; (c) a 1 M KCl solution raises the boiling point nearly twice as much as a 1 M sugar solution.",
+  "scheme": [
+   [
+    "(a) Osmotic pressure is large even for very dilute solutions, and it is measured near room temperature, so heat-sensitive macromolecules are not damaged (any one).",
+    1
+   ],
+   [
+    "(b) Oxygen dissolves better in water at lower temperature.",
+    1
+   ],
+   [
+    "(c) KCl splits into K^+ and Cl^-, so i is about 2.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2018-Q13",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q13",
+  "model": "For a first order reaction k = 0.693/t½.\nk1 (300 K) = 0.693/40 min^-1, k2 (320 K) = 0.693/20 min^-1, so k2/k1 = 2.\nlog (k2/k1) = (Ea/2.303R) × (T2 - T1)/(T1 T2)\n0.3010 = Ea/(2.303 × 8.314) × 20/(300 × 320)\nEa = 0.3010 × 2.303 × 8.314 × 96000/20 = 27663.8 J mol^-1 ≈ 27.66 kJ mol^-1.",
+  "text": "A first order reaction is half complete in 40 minutes at 300 K and in 20 minutes at 320 K. Find its activation energy. (log 2 = 0.3010, log 4 = 0.6021, R = 8.314 J K^-1 mol^-1)",
+  "scheme": [
+   [
+    "k2 (at 320 K) = 0.693/20.",
+    0.5
+   ],
+   [
+    "k1 (at 300 K) = 0.693/40.",
+    0.5
+   ],
+   [
+    "log(k2/k1) = [Ea/(2.303R)] × [1/T1 − 1/T2].",
+    0.5
+   ],
+   [
+    "k2/k1 = 2, so log 2 = [Ea/(2.303 × 8.314)] × [20/(320 × 300)].",
+    0.5
+   ],
+   [
+    "Ea ≈ 27 664 J mol^-1, about 27.66 kJ mol^-1.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2018-Q16",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q16",
+  "model": "(a) Mn^2+ has the extra-stable half-filled 3d^5 configuration, so Mn^3+ (3d^4) is readily reduced to Mn^2+ (the third ionisation enthalpy of Mn, d^5 → d^4, is very high). Fe^3+ is itself d^5 and stable, so it is less readily reduced to Fe^2+. Hence E°(Mn^3+/Mn^2+) is much more positive.\n(b) Iron has more unpaired d electrons than copper, so it has stronger interatomic metallic bonding and a higher enthalpy of atomisation.\n(c) Sc^3+ is 3d^0: no d electron, no d-d transition, colourless. Ti^3+ is 3d^1: the unpaired electron undergoes a d-d transition absorbing visible light, so it is coloured.",
+  "text": "Account for: (a) E° for Mn^3+/Mn^2+ is far more positive than for Fe^3+/Fe^2+; (b) iron has a higher enthalpy of atomisation than copper; (c) Ti^3+ is coloured in water but Sc^3+ is not.",
+  "scheme": [
+   [
+    "(a) Mn^2+ has the stable half-filled d^5 configuration (the third ionisation enthalpy of Mn is very high).",
+    1
+   ],
+   [
+    "(b) Iron has more unpaired electrons, so its metallic bonding is stronger.",
+    1
+   ],
+   [
+    "(c) Sc^3+ has no unpaired d electron; Ti^3+ has one, so a d-d transition is possible.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2018-Q17",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q17",
+  "model": "(a) Molecule (i), 3-methylbutan-2-ol, is chiral: C-2 carries four different groups (H, OH, CH3 and CH(CH3)2). In (ii), 2,4-dimethylpentan-3-ol, C-3 carries two identical isopropyl groups, so it is achiral.\n(b) Wurtz-Fittig reaction: C6H5Cl + CH3Cl + 2Na --dry ether--&gt; C6H5CH3 + 2NaCl. Product: toluene.\n(c) Elimination gives mainly the more substituted alkene (Saytzeff rule): 1-methylcyclohexene (ring C=C between C-1 bearing CH3 and C-2).",
+  "text": "(a) Which of these is chiral: (i) (CH3)2CH-CH(OH)-CH3 or (ii) (CH3)2CH-CH(OH)-CH(CH3)2? (b) Chlorobenzene and methyl chloride are treated with sodium in dry ether. Give the product. (c) 1-Bromo-1-methylcyclohexane is heated with alcoholic KOH. Give the alkene formed.",
+  "scheme": [
+   [
+    "(a) Molecule (i) is chiral.",
+    1
+   ],
+   [
+    "(b) Toluene, C6H5CH3.",
+    1
+   ],
+   [
+    "(c) 1-Methylcyclohexene (methylenecyclohexane also accepted).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2018-Q18",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q18",
+  "model": "Tollens' positive (aldehydes): A and C are butanal and 2-methylpropanal. B (no Tollens', positive iodoform) is butan-2-one, CH3COCH2CH3. A and B give the same alkane on Clemmensen reduction, so A must be the straight chain aldehyde:\nA = CH3CH2CH2CHO (butanal), B = CH3COCH2CH3 (butan-2-one), C = (CH3)2CHCHO (2-methylpropanal), D = CH3CH2CH2CH3 (butane).\n(b) B, the ketone, is least reactive towards HCN: two alkyl groups reduce the electrophilicity of the carbonyl carbon (+I effect) and cause more steric hindrance.",
+  "text": "Three open-chain carbonyl isomers A, B and C share the formula C4H8O. A and C give a silver mirror with Tollens' reagent; B does not, but gives the iodoform test. Clemmensen reduction (Zn(Hg)/conc. HCl) turns both A and B into the same compound D. (a) Identify A, B, C and D. (b) Which of A, B and C adds HCN least readily?",
+  "scheme": [
+   [
+    "A: butanal, CH3CH2CH2CHO.",
+    0.5
+   ],
+   [
+    "B: butanone, CH3COCH2CH3.",
+    0.5
+   ],
+   [
+    "C: 2-methylpropanal, (CH3)2CHCHO.",
+    0.5
+   ],
+   [
+    "D: butane, CH3CH2CH2CH3.",
+    0.5
+   ],
+   [
+    "(b) B (the ketone).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2018-Q19",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q19",
+  "model": "(i) NaBH4 reduces the ketone but not the ester: the ring &gt;C=O becomes &gt;CH-OH, giving methyl 2-(2-hydroxycyclohexyl)acetate (cyclohexanol with -CH2COOCH3 on the adjacent carbon).\n(ii) Acid-catalysed hydration follows Markovnikov's rule via the stable benzylic carbocation: C6H5CH=CH2 + H2O --H^+--&gt; C6H5CH(OH)CH3 (1-phenylethanol).\n(iii) In alkyl aryl ethers the O-aryl bond has partial double bond character, so I^- attacks the ethyl carbon: C6H5OC2H5 + HI → C6H5OH + C2H5I.",
+  "text": "Give the main product of each: (i) methyl 2-(2-oxocyclohexyl)acetate (a cyclohexanone with a −CH2COOCH3 group on the carbon next to C=O) with NaBH4; (ii) C6H5CH=CH2 with water and acid; (iii) C6H5−O−C2H5 heated with HI.",
+  "scheme": [
+   [
+    "(i) Only the ring C=O is reduced to CH−OH; the ester is untouched: methyl 2-(2-hydroxycyclohexyl)acetate.",
+    1
+   ],
+   [
+    "(ii) 1-Phenylethanol, C6H5CH(OH)CH3.",
+    1
+   ],
+   [
+    "(iii) Phenol and iodoethane, C6H5OH + C2H5I (both needed).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2018-Q21a",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q21",
+  "model": "(a) Polysaccharides are carbohydrates that give a large number of monosaccharide units on hydrolysis; the units are joined by glycosidic linkages. Example: starch, cellulose, glycogen.\n(b) A denatured protein is one whose secondary and tertiary structures have been destroyed (by heat, pH change etc.) so that it loses its biological activity, while the primary structure remains. Example: coagulation of egg white on boiling, curdling of milk.\n(c) Essential amino acids cannot be synthesised in the body and must be supplied in the diet. Example: valine, leucine, lysine.",
+  "text": "Explain each term and give one example: (a) polysaccharide; (b) denatured protein; (c) essential amino acid.",
+  "scheme": [
+   [
+    "(a) A carbohydrate that gives many monosaccharide units on hydrolysis (units joined by glycosidic links).",
+    0.5
+   ],
+   [
+    "Example: starch, glycogen or cellulose.",
+    0.5
+   ],
+   [
+    "(b) A protein that has lost its biological activity because its secondary and tertiary structure has been destroyed.",
+    0.5
+   ],
+   [
+    "Example: curdled milk, or egg white set by boiling.",
+    0.5
+   ],
+   [
+    "(c) An amino acid the body cannot make, so it must come from food.",
+    0.5
+   ],
+   [
+    "Example: valine or leucine.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2018-Q21b",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q21 (OR)",
+  "model": "(a) Nitric acid oxidises both the -CHO and the terminal -CH2OH groups: CHO(CHOH)4CH2OH --conc. HNO3--&gt; COOH(CHOH)4COOH (saccharic acid).\n(b) Amino acids contain both an acidic -COOH and a basic -NH2 group; in solution they exist as zwitter ions (H3N^+-CHR-COO^-) that can react with both acids and bases.\n(c) In the α-helix a single polypeptide chain coils into a right-handed helix held by intramolecular hydrogen bonds; in the β-pleated sheet chains are stretched and lie side by side, held by intermolecular hydrogen bonds.",
+  "text": "(a) What does D-glucose form with concentrated nitric acid? (b) Why are amino acids amphoteric? (c) State one difference between the α-helix and the β-pleated sheet structures of proteins.",
+  "scheme": [
+   [
+    "(a) Saccharic (glucaric) acid, HOOC−(CHOH)4−COOH.",
+    1
+   ],
+   [
+    "(b) They contain both −COOH and −NH2 groups, and exist as a zwitter ion.",
+    1
+   ],
+   [
+    "(c) α-helix: coiled chain held by hydrogen bonds within the chain; β-sheet: chains lie side by side, held by hydrogen bonds between chains.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2018-Q22",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q22",
+  "model": "(a) [Fe(CN)6]^4- with Fe^3+ counter ions: Fe4[Fe(CN)6]3.\n(b) Ionisation isomerism: [Co(NH3)5Cl]SO4 and [Co(NH3)5(SO4)]Cl give different ions in solution.\n(c) Co^3+ is 3d^6; F^- is a weak field ligand, so no pairing occurs and outer 4d orbitals are used: sp3d2 hybridisation, 4 unpaired electrons (high spin, paramagnetic).",
+  "text": "(a) Write the formula of iron(III) hexacyanoferrate(II). (b) Name the isomerism shown by [Co(NH3)5Cl]SO4. (c) For [CoF6]^3- give the hybridisation and the number of unpaired electrons. (Z of Co = 27)",
+  "scheme": [
+   [
+    "(a) Fe4[Fe(CN)6]3.",
+    1
+   ],
+   [
+    "(b) Ionisation isomerism.",
+    1
+   ],
+   [
+    "(c) sp3d2.",
+    0.5
+   ],
+   [
+    "4 unpaired electrons.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2018-Q25a",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q25",
+  "model": "(a) Cell reaction: Sn(s) + 2H^+(aq) → Sn^2+(aq) + H2(g), n = 2.\nE°cell = E°(H^+/H2) - E°(Sn^2+/Sn) = 0 - (-0.14) = 0.14 V.\nEcell = E°cell - (0.059/2) log ([Sn^2+]/[H^+]^2) = 0.14 - 0.0295 log (0.004/(0.02)^2) = 0.14 - 0.0295 log (0.004/0.0004) = 0.14 - 0.0295 × log 10 = 0.14 - 0.0295 = 0.1105 V ≈ 0.11 V.\n(b)(i) Oxidation of water to O2 has a high overpotential (it is kinetically slow), so Cl^- is oxidised to Cl2 at the anode instead.\n(ii) Conductivity is the conductance of unit volume; on dilution the number of ions per unit volume decreases, so conductivity decreases (even though degree of ionisation increases).",
+  "text": "(a) For the cell Sn(s) | Sn^2+ (0.004 M) || H^+ (0.020 M) | H2(g) (1 bar) | Pt(s) at 298 K, write the cell reaction and find the emf. (E°(Sn^2+/Sn) = −0.14 V) (b) Explain: (i) E° values predict O2 at the anode, yet electrolysis of aqueous NaCl gives Cl2; (ii) the conductivity of acetic acid falls on dilution.",
+  "scheme": [
+   [
+    "Cell reaction: Sn + 2H^+ → Sn^2+ + H2 (balanced).",
+    1
+   ],
+   [
+    "E = E° − (0.059/2) log([Sn^2+]/[H^+]^2).",
+    0.5
+   ],
+   [
+    "E = [0 − (−0.14)] − 0.0295 log(0.004/(0.02)^2).",
+    0.5
+   ],
+   [
+    "E = 0.14 − 0.0295 log 10 ≈ 0.11 V.",
+    1
+   ],
+   [
+    "(i) Oxygen evolution needs an overpotential.",
+    1
+   ],
+   [
+    "(ii) Fewer ions per unit volume after dilution.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2018-Q25b",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q25 (OR)",
+  "model": "(a) n = 2. ΔG° = -nFE°: -43600 = -2 × 96500 × E°, so E° = 43600/193000 = 0.226 V.\nNernst: E = E° - (0.059/2) log ([H^+]^2[Cl^-]^2/p(H2)) = 0.226 - 0.0295 log ((0.1)^2 × (0.1)^2/1) = 0.226 - 0.0295 × log 10^-4 = 0.226 + 0.0295 × 4 = 0.226 + 0.118 = 0.344 V.\n(b) A fuel cell is a galvanic cell that converts the energy of combustion of fuels such as hydrogen, methane or methanol directly into electrical energy (e.g. H2-O2 fuel cell). Advantages: high efficiency (about 70%), pollution free (product is water), continuous supply of reactants gives continuous power.",
+  "text": "(a) For 2AgCl(s) + H2(g, 1 atm) → 2Ag(s) + 2H^+ (0.1 M) + 2Cl^- (0.1 M), ΔG° = −43 600 J at 25 °C. Find the emf of the cell. (log 10^-n = −n) (b) What is a fuel cell? Give two advantages.",
+  "scheme": [
+   [
+    "ΔG° = −nFE°.",
+    0.5
+   ],
+   [
+    "−43 600 = −2 × 96 500 × E°, so E° = 0.226 V.",
+    0.5
+   ],
+   [
+    "E = E° − (0.059/2) log([H^+]^2[Cl^-]^2/p(H2)).",
+    0.5
+   ],
+   [
+    "E = 0.226 − (0.059/2) log 10^-4.",
+    0.5
+   ],
+   [
+    "E = 0.226 + 0.118 = 0.344 V (½ lost for a missing or wrong unit).",
+    1
+   ],
+   [
+    "(b) A cell that turns the energy of burning a fuel (hydrogen, methane, methanol) straight into electrical energy.",
+    1
+   ],
+   [
+    "Advantages: high efficiency and no pollution (any two, ½ each).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2018-Q26a",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q26",
+  "model": "(a)(i) Hofmann bromamide degradation: R-CONH2 + Br2 + 4NaOH → R-NH2 + Na2CO3 + 2NaBr + 2H2O (e.g. CH3CONH2 gives CH3NH2).\n(ii) Diazotisation: C6H5NH2 + NaNO2 + 2HCl --273-278 K--&gt; C6H5N2^+Cl^- + NaCl + 2H2O.\n(iii) Gabriel phthalimide synthesis: phthalimide + KOH (ethanolic) → potassium phthalimide; + R-X → N-alkylphthalimide; + NaOH(aq) → R-NH2 + disodium phthalate.\n(b)(i) In water the basicity depends on the +I effect, solvation (H-bonding of the protonated amine with water) and steric hindrance together. (CH3)2NH2^+ has two N-H hydrogens and is better hydrated than (CH3)3NH^+, which also suffers more steric hindrance, so (CH3)2NH is more basic.\n(ii) In the arenediazonium ion the positive charge is delocalised over the benzene ring by resonance, so it is stable at low temperature; aliphatic diazonium ions have no such stabilisation and decompose at once.",
+  "text": "(a) Write the reactions for: (i) Hofmann bromamide degradation; (ii) diazotisation; (iii) Gabriel phthalimide synthesis. (b) Explain: (i) in water, (CH3)2NH is a stronger base than (CH3)3N; (ii) aryl diazonium salts are more stable than alkyl ones.",
+  "scheme": [
+   [
+    "(i) R−CONH2 + Br2 + 4NaOH → R−NH2 + Na2CO3 + 2NaBr + 2H2O.",
+    1
+   ],
+   [
+    "(ii) C6H5NH2 + NaNO2 + 2HCl (273-278 K) → C6H5N2^+Cl^- + NaCl + 2H2O.",
+    1
+   ],
+   [
+    "(iii) Phthalimide + KOH → potassium phthalimide; + R−X → N-alkylphthalimide; hydrolysis with NaOH(aq) → R−NH2.",
+    1
+   ],
+   [
+    "(b)(i) Inductive effect and hydration (solvation) together favour the secondary amine.",
+    1
+   ],
+   [
+    "(b)(ii) The aryl diazonium ion is stabilised by resonance with the ring.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2018-Q26b",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2018 · 56/1",
+  "pq": "Q26 (OR)",
+  "model": "(a)(i) Acetylation: C6H5NH2 + (CH3CO)2O --pyridine--&gt; C6H5NHCOCH3 (acetanilide) + CH3COOH.\n(ii) C6H5SO2Cl + HN(CH3)2 → C6H5SO2N(CH3)2 (N,N-dimethylbenzenesulphonamide) + HCl.\n(iii) Ethanol reduces the diazonium salt: C6H5N2^+Cl^- + CH3CH2OH → C6H6 + N2 + CH3CHO + HCl.\n(b) Carbylamine test: warm each with CHCl3 and alcoholic KOH. Aniline (a primary amine) gives phenyl isocyanide with an offensive smell; N,N-dimethylaniline (tertiary) does not.\n(c) Lower pKb means stronger base. C2H5NH2 (aliphatic) is the strongest base; in C6H5NHCH3 the +I effect of CH3 makes it slightly more basic than aniline. Increasing pKb: C2H5NH2 &lt; C6H5NHCH3 &lt; C6H5NH2.",
+  "text": "(a) Give the main product: (i) aniline with acetic anhydride in pyridine; (ii) benzenesulphonyl chloride with (CH3)2NH; (iii) benzenediazonium chloride with ethanol. (b) Give a chemical test to tell aniline from N,N-dimethylaniline. (c) Put C6H5NH2, C2H5NH2 and C6H5NHCH3 in increasing order of pKb.",
+  "scheme": [
+   [
+    "(i) Acetanilide, C6H5NHCOCH3.",
+    1
+   ],
+   [
+    "(ii) N,N-Dimethylbenzenesulphonamide, C6H5SO2N(CH3)2.",
+    1
+   ],
+   [
+    "(iii) Benzene, C6H6.",
+    1
+   ],
+   [
+    "(b) Warm with CHCl3 and alcoholic KOH: aniline gives the foul isocyanide smell; N,N-dimethylaniline does not (any correct test).",
+    1
+   ],
+   [
+    "(c) C2H5NH2 < C6H5NHCH3 < C6H5NH2.",
+    1
+   ]
+  ]
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "id": "CH09-Y2019-Q02",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q2",
+  "model": "(CH3)3N &lt; C2H5NH2 &lt; C2H5OH. The tertiary amine (CH3)3N has no H on nitrogen, so it cannot form intermolecular hydrogen bonds and boils lowest. C2H5NH2 forms N-H...N hydrogen bonds. C2H5OH boils highest because O is more electronegative than N, so its O-H...O hydrogen bonds are stronger.",
+  "text": "Put (CH3)3N, C2H5OH and C2H5NH2 in order of increasing boiling point.",
+  "scheme": [
+   [
+    "(CH3)3N &lt; C2H5NH2 &lt; C2H5OH.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2019-Q04",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q4",
+  "model": "An ambident nucleophile is a nucleophile that has two nucleophilic centres, i.e. it can attack the substrate through either of two different atoms. Example: the cyanide ion, [:C≡N:]^-, can attack through C (giving alkyl cyanides) or through N (giving isocyanides). Other examples: NO2^- (through O or N), SCN^-.",
+  "text": "What is an ambident nucleophile? Give one example.",
+  "scheme": [
+   [
+    "A nucleophile with two different atoms that can each attack (two nucleophilic centres).",
+    0.5
+   ],
+   [
+    "Example: CN^-, SCN^- or NO2^- (any one).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2019-Q05a",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q5",
+  "model": "Glucose contains an aldehyde (-CHO) group as its carbonyl group (it is an aldohexose), while fructose contains a ketone (&gt;C=O) group at C-2 (it is a ketohexose). Both have the formula C6H12O6.",
+  "text": "State the basic structural difference between glucose and fructose.",
+  "scheme": [
+   [
+    "Glucose carries an aldehyde group (an aldose); fructose carries a ketone group (a ketose).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2019-Q05b",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q5 (OR)",
+  "model": "Lactose (milk sugar) on hydrolysis gives β-D-galactose and β-D-glucose: C12H22O11 + H2O → C6H12O6 (glucose) + C6H12O6 (galactose).",
+  "text": "Name the products formed when lactose is hydrolysed.",
+  "scheme": [
+   [
+    "Glucose and galactose.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2019-Q07",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q7",
+  "model": "Raoult's law: for a solution of volatile liquids, the partial vapour pressure of each component of the solution is directly proportional to its mole fraction in the solution (p_A = p°_A x_A, p_B = p°_B x_B).\nA solution obeying Raoult's law at all concentrations is an ideal solution. Characteristics (any two): (i) Δmix H = 0 (no heat is absorbed or released on mixing); (ii) Δmix V = 0 (volume of solution = sum of volumes of components); (iii) A-B intermolecular interactions are nearly the same as A-A and B-B interactions.",
+  "text": "Give Raoult's law for a solution of volatile liquids, and two properties of a solution that follows the law at every concentration.",
+  "scheme": [
+   [
+    "The partial vapour pressure of each volatile component is directly proportional to its mole fraction in the solution.",
+    1
+   ],
+   [
+    "Any two: ΔmixH = 0; ΔmixV = 0; A-B attractions are about the same as A-A and B-B (½ each).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2019-Q08",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q8",
+  "model": "(i) The slow step decides the rate, so Rate = k[H2O2][I^-].\n(ii) Overall order = 1 + 1 = 2.\n(iii) Step (1), the slow step, is the rate determining step.",
+  "text": "Hydrogen peroxide decomposes, 2H2O2 → 2H2O + O2, with I^- in alkaline solution by the steps: (1) H2O2 + I^- → H2O + IO^- (slow); (2) H2O2 + IO^- → H2O + I^- + O2 (fast). (i) Give the rate law. (ii) Give the overall order. (iii) Which step controls the rate?",
+  "scheme": [
+   [
+    "(i) Rate = k[H2O2][I^-].",
+    1
+   ],
+   [
+    "(ii) Second order overall.",
+    0.5
+   ],
+   [
+    "(iii) Step 1, the slow step.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2019-Q09",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q9",
+  "model": "A = K2MnO4 (potassium manganate, green): 2MnO2 + 4KOH + O2 → 2K2MnO4 + 2H2O (KNO3 supplies the oxygen).\nB = KMnO4 (purple): 3MnO4^2- + 4H^+ → 2MnO4^- + MnO2 + 2H2O.\nC = KIO3 (iodate): in alkaline medium 2MnO4^- + H2O + I^- → 2MnO2 + 2OH^- + IO3^-.\nD = I2: in acidic medium 2MnO4^- + 10I^- + 16H^+ → 2Mn^2+ + 5I2 + 8H2O.",
+  "text": "Fusing MnO2 with KOH and the oxidant KNO3 gives a dark green compound A. In acid, A disproportionates to a purple compound B. Alkaline B oxidises KI to C, while acidified B oxidises KI to D. Identify A, B, C and D.",
+  "scheme": [
+   [
+    "A: K2MnO4 (manganate, MnO4^2-).",
+    0.5
+   ],
+   [
+    "B: KMnO4 (permanganate, MnO4^-).",
+    0.5
+   ],
+   [
+    "C: iodate, IO3^- (KIO3).",
+    0.5
+   ],
+   [
+    "D: iodine, I2.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2019-Q10a",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q10",
+  "model": "IUPAC name: bis(ethane-1,2-diamine)dichloridoplatinum(II).\nThe complex is octahedral (CN 6) of type [M(AA)2B2] and shows two geometrical isomers:\ncis isomer: the two Cl ligands are on adjacent positions (90° apart) and the two en chelate rings occupy the remaining four positions.\ntrans isomer: the two Cl ligands are on opposite positions (180° apart, one above and one below) and the two en rings lie in the equatorial plane.",
+  "text": "Give the IUPAC name of [Pt(en)2Cl2] and draw its geometrical isomers.",
+  "scheme": [
+   [
+    "Dichloridobis(ethane-1,2-diamine)platinum(II).",
+    1
+   ],
+   [
+    "cis isomer: the two Cl on the same side.",
+    0.5
+   ],
+   [
+    "trans isomer: the two Cl opposite each other.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2019-Q10b",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q10 (OR)",
+  "model": "(i) [Co(NH3)6]2(SO4)3: the complex cation is [Co(NH3)6]^3+, so two cations balance three SO4^2- ions.\n(ii) K3[Cr(C2O4)3] (also written K3[Cr(ox)3]): Cr^3+ with three oxalate (2-) ligands gives [Cr(C2O4)3]^3-, balanced by three K^+.",
+  "text": "Write the formulae, following IUPAC rules: (i) hexaamminecobalt(III) sulphate; (ii) potassium trioxalatochromate(III).",
+  "scheme": [
+   [
+    "(i) [Co(NH3)6]2(SO4)3.",
+    1
+   ],
+   [
+    "(ii) K3[Cr(C2O4)3].",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2019-Q11",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q11",
+  "model": "Co^3+ is 3d^6.\n[CoF6]^3-: F^- is a weak field ligand, no pairing; sp3d2 (outer orbital) hybridisation, 4 unpaired electrons, so it is paramagnetic and high spin.\n[Co(en)3]^3+: en is a strong field chelating ligand; electrons pair up (t2g^6), d2sp3 (inner orbital), diamagnetic, low spin, and more stable (chelate effect).\nAnswers: (i) [CoF6]^3-, (ii) [Co(en)3]^3+, (iii) [Co(en)3]^3+, (iv) [CoF6]^3-.",
+  "text": "Compare [CoF6]^3- and [Co(en)3]^3+ (Z of Co = 27). Which one is (i) paramagnetic, (ii) more stable, (iii) an inner orbital complex, (iv) high spin?",
+  "scheme": [
+   [
+    "(i) [CoF6]^3-.",
+    0.5
+   ],
+   [
+    "(ii) [Co(en)3]^3+.",
+    0.5
+   ],
+   [
+    "(iii) [Co(en)3]^3+.",
+    0.5
+   ],
+   [
+    "(iv) [CoF6]^3-.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2019-Q12",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q12",
+  "model": "(i) Alkaline KMnO4 oxidises the whole side chain of an alkylbenzene to -COO^-: A = C6H5COOK (potassium benzoate); acidification gives B = C6H5COOH (benzoic acid).\n(ii) CrO3 oxidises the secondary alcohol cyclohexanol to A = cyclohexanone (C6H10O); with semicarbazide it forms B = cyclohexanone semicarbazone, (CH2)5C=N-NH-CO-NH2.",
+  "text": "Give A and B in each sequence: (i) ethylbenzene, with alkaline KMnO4, gives A; A with H3O^+ gives B. (ii) Cyclohexanol, with CrO3, gives A; A with semicarbazide (H2N-NH-CONH2) gives B.",
+  "scheme": [
+   [
+    "(i) A: potassium benzoate, C6H5COOK.",
+    0.5
+   ],
+   [
+    "(i) B: benzoic acid, C6H5COOH.",
+    0.5
+   ],
+   [
+    "(ii) A: cyclohexanone.",
+    0.5
+   ],
+   [
+    "(ii) B: cyclohexanone semicarbazone, C6H10=N-NH-CO-NH2.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2019-Q13",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q13",
+  "model": "For a zero order reaction [R] = [R]0 - kt, so t = ([R]0 - [R])/k.\nt = (0.1 - 0.064) M / (4 × 10^-3 M s^-1) = 0.036/0.004 s = 9 s.",
+  "text": "On a platinum surface, NH3 decomposes by a zero order reaction with k = 4 × 10^-3 M s^-1. How long does the NH3 concentration take to fall from 0.1 M to 0.064 M?",
+  "scheme": [
+   [
+    "Zero order: t = ([R]0 − [R])/k.",
+    1
+   ],
+   [
+    "t = (0.1 − 0.064)/(4 × 10^-3).",
+    1
+   ],
+   [
+    "t = 9 s.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2019-Q16",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q16",
+  "model": "Sucrose solution: 4 g sucrose in 96 g water; ΔTf = 273.15 - 271.15 = 2 K.\nΔTf = Kf × w2 × 1000/(M2 × w1), so Kf = ΔTf × M2 × w1/(w2 × 1000) = 2 × 342 × 96/(4 × 1000) = 16.4 K kg mol^-1.\nGlucose solution: 5 g glucose in 95 g water.\nΔTf = 16.4 × 5 × 1000/(180 × 95) = 82000/17100 = 4.8 K.\nTf = 273.15 - 4.8 = 268.35 K.",
+  "text": "A 4% (w/w) aqueous sucrose solution (M = 342 g mol^-1) freezes at 271.15 K. Find the freezing point of a 5% (w/w) aqueous glucose solution (M = 180 g mol^-1). (Pure water freezes at 273.15 K.)",
+  "scheme": [
+   [
+    "ΔTf = Kf × m.",
+    0.5
+   ],
+   [
+    "From sucrose: Kf = ΔTf × M2 × w1/(w2 × 1000) = 2 × 342 × 96/(4 × 1000) ≈ 16.4 K kg mol^-1.",
+    1
+   ],
+   [
+    "For glucose: ΔTf = 16.4 × 5 × 1000/(180 × 95) ≈ 4.8 K.",
+    1
+   ],
+   [
+    "Freezing point = 273.15 − 4.8 = 268.35 K.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2019-Q18",
+  "mch": 4,
+  "topic": "Catalysis, complexes, interstitial compounds and alloys",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q18",
+  "model": "(i) Transition metals show variable oxidation states, so they can form unstable intermediates and provide alternative low-energy paths; they also provide a surface for adsorption of reactants.\n(ii) Mn^2+ has the stable half-filled 3d^5 configuration, so Mn readily forms Mn^2+ and E° is negative. For copper the high enthalpy of atomisation and the low hydration enthalpy of Cu^2+ (which does not compensate the energy needed to form Cu^2+ from Cu(s)) make E°(Cu^2+/Cu) positive.\n(iii) In actinoids the 5f, 6d and 7s orbitals have comparable energies, so electrons enter them irregularly.",
+  "text": "Explain: (i) transition metals and their compounds are good catalysts; (ii) E°(Mn^2+/Mn) is negative but E°(Cu^2+/Cu) is positive; (iii) actinoid electronic configurations are irregular.",
+  "scheme": [
+   [
+    "(i) They show variable oxidation states (and can form complexes, with a large surface area).",
+    1
+   ],
+   [
+    "(ii) Mn^2+ is stabilised by its half-filled 3d^5 configuration; copper has a high enthalpy of atomisation and a low hydration enthalpy, so its E° is positive.",
+    1
+   ],
+   [
+    "(iii) The 5f, 6d and 7s levels have similar energies.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2019-Q21",
+  "mch": 6,
+  "topic": "Physical properties",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q21",
+  "model": "(i) (CH3)3C-I is more reactive: iodine is larger, the C-I bond is weaker and I^- is a better leaving group, so the carbocation forms faster.\n(ii) p-O2N-C6H4-Cl + NaOH (aq, 443 K) → p-O2N-C6H4-O^-Na^+ → (H^+) p-O2N-C6H4-OH (p-nitrophenol). The -NO2 group at the para position activates the ring towards nucleophilic substitution.\n(iii) The d and l forms are enantiomers; they have identical physical properties including boiling point, so fractional distillation cannot separate them.",
+  "text": "(i) Which reacts faster by SN1, (CH3)3C-Br or (CH3)3C-I? Why? (ii) p-Nitrochlorobenzene is heated with aqueous NaOH at 443 K and then acidified. Give the product. (iii) Why can the d and l forms of butan-2-ol not be separated by fractional distillation?",
+  "scheme": [
+   [
+    "(i) (CH3)3C-I.",
+    0.5
+   ],
+   [
+    "Iodide is the better leaving group (the C-I bond is weaker).",
+    0.5
+   ],
+   [
+    "(ii) p-Nitrophenol, O2N-C6H4-OH.",
+    1
+   ],
+   [
+    "(iii) Enantiomers have identical boiling points (same physical properties).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2019-Q22",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q22",
+  "model": "B (C6H7N) is aniline, C6H5NH2 (benzenamine). It comes from Hofmann bromamide degradation of A = benzamide, C6H5CONH2:\nC6H5CONH2 + Br2 + 4KOH → C6H5NH2 + K2CO3 + 2KBr + 2H2O.\nCarbylamine reaction: C6H5NH2 + CHCl3 + 3KOH(alc) → C6H5NC + 3KCl + 3H2O; C = phenyl isocyanide (benzeneisonitrile / isocyanobenzene), foul smelling.",
+  "text": "Aromatic compound A, heated with Br2 and KOH, gives B (C6H7N). B with CHCl3 and alcoholic KOH gives a foul-smelling C. Give the structure and IUPAC name of A, B and C.",
+  "scheme": [
+   [
+    "A: C6H5CONH2.",
+    0.5
+   ],
+   [
+    "A is benzamide.",
+    0.5
+   ],
+   [
+    "B: C6H5NH2.",
+    0.5
+   ],
+   [
+    "B is aniline (benzenamine).",
+    0.5
+   ],
+   [
+    "C: C6H5NC.",
+    0.5
+   ],
+   [
+    "C is phenyl isocyanide (benzeneisonitrile).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2019-Q23a",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q23",
+  "model": "(i) C6H5CHO + HCN (from NaCN/HCl) → C6H5CH(OH)CN (benzaldehyde cyanohydrin).\n(ii) (C6H5CH2)2Cd + 2CH3COCl → 2CH3COCH2C6H5 (1-phenylpropan-2-one) + CdCl2.\n(iii) Hell-Volhard-Zelinsky reaction: (CH3)2CHCOOH --Br2/red P, then H2O--&gt; (CH3)2C(Br)COOH (2-bromo-2-methylpropanoic acid).",
+  "text": "Complete: (i) C6H5CHO with NaCN/HCl; (ii) (C6H5CH2)2Cd + 2CH3COCl; (iii) (CH3)2CH-COOH with Br2/red phosphorus, then water.",
+  "scheme": [
+   [
+    "(i) Benzaldehyde cyanohydrin, C6H5-CH(OH)-CN.",
+    1
+   ],
+   [
+    "(ii) 2CH3COCH2C6H5 + CdCl2.",
+    1
+   ],
+   [
+    "(iii) 2-Bromo-2-methylpropanoic acid, (CH3)2C(Br)COOH.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2019-Q23b",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q23 (OR)",
+  "model": "(i) Aldol condensation: 2CH3COCH3 --dil. Ba(OH)2--&gt; (CH3)2C(OH)CH2COCH3 (4-hydroxy-4-methylpentan-2-one).\n(ii) Clemmensen reduction: C6H5COCH3 + 4[H] --Zn(Hg)/conc. HCl--&gt; C6H5CH2CH3 + H2O.\n(iii) Rosenmund reduction: C6H5COCl + H2 --Pd/BaSO4--&gt; C6H5CHO + HCl.",
+  "text": "Write equations for: (i) propanone with dilute Ba(OH)2; (ii) acetophenone with Zn(Hg)/conc. HCl; (iii) benzoyl chloride and hydrogen over Pd/BaSO4.",
+  "scheme": [
+   [
+    "(i) Aldol: 2CH3COCH3 ⇌ (CH3)2C(OH)CH2COCH3 (4-hydroxy-4-methylpentan-2-one).",
+    1
+   ],
+   [
+    "(ii) Clemmensen: C6H5COCH3 → C6H5CH2CH3.",
+    1
+   ],
+   [
+    "(iii) Rosenmund: C6H5COCl + H2 → C6H5CHO + HCl.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2019-Q24a",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q24",
+  "model": "(i) Amylose is the water soluble component of starch (about 15-20%); it is an unbranched chain of α-D-glucose units joined by C1-C4 glycosidic links. Amylopectin is water insoluble (80-85%) and branched (C1-C4 chains with C1-C6 branches).\n(ii) A peptide linkage is the amide link -CO-NH- formed between the -COOH of one amino acid and the -NH2 of another. A glycosidic linkage is the oxide (-O-) link joining two monosaccharide units.\n(iii) Fibrous proteins: polypeptide chains run parallel and are held by hydrogen and disulphide bonds, giving fibre-like, water insoluble structures (keratin, myosin). Globular proteins: chains coil into a spherical shape and are usually water soluble (insulin, albumin).",
+  "text": "State one difference between: (i) amylose and amylopectin; (ii) a peptide link and a glycosidic link; (iii) fibrous and globular proteins.",
+  "scheme": [
+   [
+    "(i) Amylose dissolves in water; amylopectin does not (or another correct difference).",
+    1
+   ],
+   [
+    "(ii) A peptide link is the −CO−NH− amide bond between two amino acids; a glycosidic link is an oxygen bridge between two sugar units.",
+    1
+   ],
+   [
+    "(iii) Fibrous: chains lie parallel, as fibres; globular: chains fold into a roughly spherical shape (or another correct difference).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2019-Q24b",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q24 (OR)",
+  "model": "(i) Prolonged heating with HI gives n-hexane, showing all six carbons are in a straight chain: CHO(CHOH)4CH2OH --HI, Δ--&gt; CH3CH2CH2CH2CH2CH3.\n(ii) Acetylation with acetic anhydride gives glucose pentaacetate, showing five -OH groups: CHO(CHOH)4CH2OH + 5(CH3CO)2O → CHO(CHOCOCH3)4CH2OCOCH3 + 5CH3COOH.\n(iii) Bromine water (mild oxidant) converts glucose to gluconic acid with the same number of carbons, showing the carbonyl is an aldehyde: CHO(CHOH)4CH2OH --Br2 water--&gt; COOH(CHOH)4CH2OH.",
+  "text": "Give reactions showing that the open-chain form of D-glucose has (i) a straight chain of six carbons, (ii) five −OH groups, (iii) an aldehyde group.",
+  "scheme": [
+   [
+    "(i) Long heating with HI gives n-hexane.",
+    1
+   ],
+   [
+    "(ii) Acetic anhydride gives a pentaacetate.",
+    1
+   ],
+   [
+    "(iii) Bromine water oxidises it to gluconic acid, HOOC-(CHOH)4-CH2OH.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2019-Q25a",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q25",
+  "model": "n = 2. Nernst equation: Ecell = E°cell - (0.059/2) log ([Mg^2+]/[Cu^2+])\n= 2.71 - 0.0295 log (0.001/0.01) = 2.71 - 0.0295 × (-1) = 2.71 + 0.0295 = 2.7395 V.\n(i) External opposing potential &lt; 2.71 V: the cell keeps working as a galvanic cell; electrons flow from Mg to Cu, so current flows from Cu to Mg in the external circuit (cathode to anode, same direction as before).\n(ii) External potential &gt; 2.71 V: the cell works as an electrolytic cell and the reaction reverses; current flows from Mg to Cu (anode to cathode, opposite direction).",
+  "text": "For Mg(s) + Cu^2+ (0.01 M) → Mg^2+ (0.001 M) + Cu(s), E°cell = 2.71 V. Find Ecell. Which way does current flow if an opposing external potential is applied that is (i) below 2.71 V, (ii) above 2.71 V?",
+  "scheme": [
+   [
+    "Ecell = E°cell − (0.059/n) log([Mg^2+]/[Cu^2+]).",
+    1
+   ],
+   [
+    "Ecell = 2.71 − (0.059/2) log(10^-3/10^-2).",
+    1
+   ],
+   [
+    "Ecell = 2.71 + 0.0295 = 2.7395 V.",
+    1
+   ],
+   [
+    "(i) Current keeps its normal direction, from Cu to Mg in the external circuit.",
+    1
+   ],
+   [
+    "(ii) Current reverses, from Mg to Cu (the cell is driven as an electrolytic cell).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2019-Q25b",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q25 (OR)",
+  "model": "(a) Fe^2+ + 2e^- → Fe, so 2 × 96500 C deposit 56 g Fe.\nm = M I t/(nF): 2.8 = 56 × 2 × t/(2 × 96500), t = 2.8 × 2 × 96500/(56 × 2) = 4825 s (80.4 min).\nBy Faraday's second law (cells in series) m(Fe)/m(Zn) = E(Fe)/E(Zn): 2.8/mZn = (56/2)/(65.3/2) = 28/32.65, so mZn = 2.8 × 32.65/28 = 3.265 g.\n(b)(i) A shows a small linear decrease of Λm with c^1/2: strong electrolyte. B shows a steep rise of Λm at low concentration: weak electrolyte.\n(ii) For A, extrapolating the straight line to c = 0 gives Λ°m as the intercept. For B, Λm rises steeply near zero concentration, so Λ°m cannot be found by extrapolation (it is obtained using Kohlrausch's law).",
+  "text": "(a) Two cells in series, X with FeSO4 and Y with ZnSO4, carry a steady 2 A until 2.8 g of Fe is deposited in X. For how long did the current flow, and what mass of Zn is deposited in Y? (Fe = 56, Zn = 65.3 g mol^-1, 1 F = 96 500 C mol^-1) (b) A plot of Λm against c^1/2 for electrolytes A and B: A is a straight line starting at a finite value on the Λm axis and falling gently; B rises very steeply as c^1/2 approaches zero and levels off at low Λm at higher c^1/2. (i) What kind of electrolyte is each? (ii) What happens when each curve is extrapolated to zero concentration?",
+  "scheme": [
+   [
+    "m = M I t/(nF).",
+    0.5
+   ],
+   [
+    "2.8 = 56 × 2 × t/(2 × 96 500).",
+    0.5
+   ],
+   [
+    "t = 4825 s (about 80.4 min).",
+    0.5
+   ],
+   [
+    "Same charge: m1/m2 = E1/E2 (equivalent masses).",
+    0.5
+   ],
+   [
+    "2.8/mZn = (56/2)/(65.3/2), so mZn = 3.265 g.",
+    1
+   ],
+   [
+    "(b)(i) A is a strong electrolyte; B is a weak electrolyte.",
+    1
+   ],
+   [
+    "(ii) For A, the intercept gives Λ°m; for B, Λ°m cannot be found by extrapolation.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2019-Q26a",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q26",
+  "model": "(a)(i) Phenol is converted to sodium phenoxide and then treated with a methyl halide (Williamson synthesis): C6H5OH + NaOH → C6H5ONa + H2O; C6H5ONa + CH3I → C6H5OCH3 + NaI.\n(ii) Oxidise ethanol to ethanal (PCC), add CH3MgBr and hydrolyse: CH3CH2OH --PCC--&gt; CH3CHO; CH3CHO + CH3MgBr → CH3CH(OMgBr)CH3 --H3O^+--&gt; CH3CH(OH)CH3.\n(b) Mechanism (E1):\nStep 1 (fast): CH3CH2-OH + H^+ ⇌ CH3CH2-OH2^+ (protonated ethanol).\nStep 2 (slow): CH3CH2-OH2^+ ⇌ CH3CH2^+ + H2O (carbocation).\nStep 3: CH3CH2^+ ⇌ CH2=CH2 + H^+ (loss of a β-proton).\n(c) A lone pair on the oxygen of -OH is delocalised into the ring by resonance, increasing the electron density on the ring (especially at ortho and para positions), so electrophiles attack phenol more easily than benzene.",
+  "text": "(a) Convert: (i) phenol to anisole; (ii) ethanol to propan-2-ol. (b) Give the mechanism of C2H5OH → CH2=CH2 + H2O with conc. H2SO4 at 443 K. (c) Why does phenol undergo electrophilic substitution more easily than benzene?",
+  "scheme": [
+   [
+    "(i) Phenol + NaOH gives sodium phenoxide; with CH3I (Williamson) it gives anisole, C6H5OCH3.",
+    1
+   ],
+   [
+    "(ii) Ethanol oxidised by PCC to ethanal; CH3MgBr then hydrolysis gives propan-2-ol (any correct route).",
+    1
+   ],
+   [
+    "Step 1 (fast): ethanol is protonated, CH3CH2OH + H^+ ⇌ CH3CH2OH2^+.",
+    0.5
+   ],
+   [
+    "Step 2 (slow): water leaves, giving the carbocation CH3CH2^+.",
+    0.5
+   ],
+   [
+    "Step 3: loss of H^+ gives CH2=CH2.",
+    1
+   ],
+   [
+    "(c) A lone pair on oxygen is delocalised into the ring (resonance), making the ring electron rich.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2019-Q26b",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2019 · 56/1/1",
+  "pq": "Q26 (OR)",
+  "model": "(a)(i) In o-nitrophenol the -OH and -NO2 groups form an intramolecular hydrogen bond, so the molecules are not associated and it is steam volatile. p-Nitrophenol forms intermolecular hydrogen bonds, so its molecules are associated and it is much less volatile.\n(ii) (CH3)3C-Cl is a tertiary halide; CH3O^- is a strong base, so elimination is favoured over substitution (a stable tertiary carbocation/crowded carbon): (CH3)3CCl + CH3ONa → (CH3)2C=CH2 + CH3OH + NaCl.\n(b)(i) Reimer-Tiemann: C6H5OH + CHCl3 + aq NaOH (340 K) → intermediate (sodium salt of o-hydroxybenzal chloride) → sodium salicylaldehyde --H^+--&gt; o-HO-C6H4-CHO (salicylaldehyde).\n(ii) Friedel-Crafts alkylation: C6H5OH + CH3Cl --anhyd. AlCl3--&gt; o-CH3-C6H4-OH + p-CH3-C6H4-OH (o- and p-cresol) + HCl. (CBSE awarded 1 mark for any attempt at this part.)\n(c) Neutral FeCl3 test: phenol gives a violet colour; ethanol gives no colour.",
+  "text": "(a) Explain: (i) o-nitrophenol is more steam volatile than p-nitrophenol; (ii) heating t-butyl chloride with sodium methoxide gives 2-methylpropene, not t-butyl methyl ether. (b) Write the reaction for: (i) the Reimer-Tiemann reaction; (ii) Friedel-Crafts alkylation of phenol. (c) Give a simple chemical test to distinguish ethanol from phenol.",
+  "scheme": [
+   [
+    "(i) The ortho isomer has intramolecular hydrogen bonding; the para isomer is associated by intermolecular hydrogen bonds, so the ortho isomer is more volatile.",
+    1
+   ],
+   [
+    "(ii) A stable tertiary carbocation forms and methoxide, a strong base, removes a proton, so elimination wins.",
+    1
+   ],
+   [
+    "(b)(i) Phenol + CHCl3 + aqueous NaOH, then acid, gives salicylaldehyde (o-hydroxybenzaldehyde).",
+    1
+   ],
+   [
+    "(b)(ii) Phenol + CH3Cl with anhydrous AlCl3 gives o- and p-methylphenol (CBSE gave the mark for any attempt).",
+    1
+   ],
+   [
+    "(c) Neutral FeCl3 gives a violet colour with phenol, none with ethanol.",
+    1
+   ]
+  ]
+ }
+]

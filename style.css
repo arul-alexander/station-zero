@@ -356,3 +356,7 @@ details.explore[open] summary{margin-bottom:10px}
   .cbar{grid-template-columns:minmax(0,1fr) 64px}.cbar-track{grid-column:1 / -1;grid-row:2}
   .xctl{grid-template-columns:1fr}
 }
+
+.card.fix{border-left:4px solid #d97706;background:#fff8eb}
+.card.fix h3{margin:0 0 4px}
+.card.fix ul{margin:6px 0 0;padding-left:20px}

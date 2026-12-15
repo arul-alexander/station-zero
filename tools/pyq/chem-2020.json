@@ -1,0 +1,692 @@
+[
+ {
+  "id": "CH06-Y2020-Q01",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q1-Q5 (passage-based)",
+  "model": "1. A racemic mixture. In SN1 the planar carbocation can be attacked from either face, so both enantiomers form in (nearly) equal amounts.\n2. Polarimeter.\n3. Pent-2-ene, CH3CH=CHCH2CH3 (dehydrohalogenation; by Saytzeff's rule the more substituted alkene is the major product).\n4. Iodoform (CHI3) is used as an antiseptic.\n5. C6H5OCH3 + HI → C6H5OH (phenol) + CH3I (methyl iodide). The O-aryl bond has partial double bond character, so I^- attacks the methyl carbon (SN2).",
+  "text": "Read the passage, then answer parts 1 to 5.<br>Alkyl halides undergo substitution by the SN1 or the SN2 route. Either way, the reaction depends on the polar carbon-halogen bond. An SN1 reaction is faster when the carbocation formed is more stable; an SN2 reaction is controlled mainly by crowding (steric hindrance) around the carbon. Starting from a chiral halide, the product may be inverted or racemic, depending on the route. The cleavage of ethers by HI is decided by the same two factors, carbocation stability and steric hindrance.<br>1. An optically active alkyl halide reacts by SN1. What is the stereochemistry of the product? (1)<br>2. Which instrument measures the angle through which plane polarised light is rotated? (1)<br>3. What is the major product when 2-bromopentane is heated with alcoholic KOH? (1)<br>4. State one use of CHI3. (1)<br>5. Give the products when anisole is heated with HI. (1)",
+  "scheme": [
+   [
+    "1: A racemic mixture.",
+    1
+   ],
+   [
+    "2: A polarimeter.",
+    1
+   ],
+   [
+    "3: Pent-2-ene, CH3CH=CHCH2CH3.",
+    1
+   ],
+   [
+    "4: As an antiseptic.",
+    1
+   ],
+   [
+    "5: Phenol and iodomethane, C6H5OH + CH3I.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2020-Q06",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q6",
+  "model": "A. The liquid with the lower boiling point (A, 140°C) has weaker intermolecular forces, so it has the higher vapour pressure at any given temperature such as 90°C.",
+  "text": "Liquid A boils at 140 °C and liquid B at 180 °C. Which has the higher vapour pressure at 90 °C? (one word)",
+  "scheme": [
+   [
+    "A.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2020-Q07",
+  "mch": 2,
+  "topic": "Electrode potentials, SHE and cell emf",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q7",
+  "model": "Zinc. Zinc is more electropositive (lower reduction potential) than iron, so even if the coating is scratched zinc corrodes in preference to iron (sacrificial protection). Tin is less reactive than iron, so a broken tin coating speeds up rusting.",
+  "text": "Which coating protects iron objects better, zinc or tin? (one word)",
+  "scheme": [
+   [
+    "Zinc.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2020-Q08",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "vsa",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q8",
+  "model": "No. From the Arrhenius equation k = A e^(-Ea/RT); if Ea = 0 then e^0 = 1 and k = A, which is independent of temperature.",
+  "text": "If a reaction had zero activation energy, would its rate constant depend on temperature? (one word)",
+  "scheme": [
+   [
+    "No.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2020-Q11",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q11",
+  "model": "In aqueous solution the basic strength of methyl amines depends on the +I effect, solvation (H-bonding) of the cation and steric hindrance together. The order is (CH3)2NH &gt; CH3NH2 &gt; (CH3)3N, and aniline is much weaker. So dimethylamine is the strongest base.",
+  "text": "Which of these is the strongest base in water?",
+  "opts": [
+   "Methylamine",
+   "Dimethylamine",
+   "Trimethylamine",
+   "Aniline"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2020-Q12",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q12",
+  "model": "The iodoform test needs a CH3CO- group or a CH3CH(OH)- group. Ethanol (CH3CH2OH), ethanal (CH3CHO) and pentan-2-one (CH3COCH2CH2CH3) have these, but pentan-3-one (CH3CH2COCH2CH3) does not, so it does not give the test.",
+  "text": "Which compound does NOT give the iodoform test?",
+  "opts": [
+   "Ethanol",
+   "Ethanal",
+   "Pentan-2-one",
+   "Pentan-3-one"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2020-Q13",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q13",
+  "model": "Mn (3d^5 4s^2) can use all seven valence electrons and shows oxidation states from +2 to +7, the largest range in the 3d series. Sc shows essentially only +3.",
+  "text": "Which of these transition elements shows the largest number of oxidation states?",
+  "opts": [
+   "Sc (Z = 21)",
+   "Cr (Z = 24)",
+   "Mn (Z = 25)",
+   "Fe (Z = 26)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH08-Y2020-Q15",
+  "mch": 8,
+  "topic": "Carbonyl group: structure and nomenclature",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q15",
+  "model": "The longest chain including the COOH carbon is 4 carbons (C1 = COOH, C2 = quaternary carbon, C3 = CH2, C4 = CH3), so the parent is butanoic acid. C2 carries two methyl groups: 2,2-dimethylbutanoic acid.",
+  "text": "A carbon atom carries two CH3 groups, a COOH group and a CH2CH3 group: CH3-C(CH3)(COOH)-CH2-CH3. What is its IUPAC name?",
+  "opts": [
+   "2,2-Dimethylbutanoic acid",
+   "2-Carboxyl-2-methylbutane",
+   "2-Ethyl-2-methylpropanoic acid",
+   "3-Methylbutane carboxylic acid"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2020-Q18",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q18",
+  "model": "Both statements are true. Linkage isomerism arises because an ambidentate ligand can bind through either of two different donor atoms; NO2^- can bind through N (nitrito-N) or O (nitrito-O). The reason correctly explains the assertion, so code (i).",
+  "text": "Assertion (A): Ambidentate ligands give rise to linkage isomerism in coordination compounds.<br>Reason (R): An ambidentate ligand such as NO2 has two different donor atoms, N and O.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are correct statements, and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are correct statements, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is correct, but Reason (R) is incorrect statement.",
+   "Assertion (A) is incorrect, but Reason (R) is correct statement."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2020-Q19",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q19",
+  "model": "Both statements are true, but having a glycosidic linkage is not itself the reason (maltose and lactose also have glycosidic linkages and are reducing). Sucrose is non-reducing because the glycosidic bond joins C1 of α-glucose to C2 of β-fructose, so both reducing groups are tied up. Code (ii).",
+  "text": "Assertion (A): Sucrose does not reduce Tollens' or Fehling's reagent.<br>Reason (R): Sucrose contains a glycosidic linkage.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are correct statements, and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are correct statements, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is correct, but Reason (R) is incorrect statement.",
+   "Assertion (A) is incorrect, but Reason (R) is correct statement."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2020-Q20",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q20",
+  "model": "CBSE's key is code (i). The equation as written shows two reactant molecules (one H2 and one Br2) colliding, so its molecularity appears to be 2, and the reason (two reactant molecules in the elementary step) explains this. (In reality the reaction is complex with fractional order, which is why the assertion says 'appears'.)",
+  "text": "Assertion (A): The molecularity of H2 + Br2 → 2HBr appears to be 2.<br>Reason (R): Two reactant molecules take part in this reaction, written as an elementary step.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are correct statements, and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are correct statements, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is correct, but Reason (R) is incorrect statement.",
+   "Assertion (A) is incorrect, but Reason (R) is correct statement."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2020-Q22a",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q22",
+  "model": "A 5% (w/v) solution contains 5 g urea in 100 mL = 0.1 L of solution.\nn = 5/60 = 0.0833 mol\nπ = CRT = (n/V)RT = (0.0833/0.1) × 0.0821 × 300 = 0.833 × 24.63 = 20.5 atm.",
+  "text": "Find the osmotic pressure at 300 K of a 5% urea solution (M = 60 g mol^-1). (R = 0.0821 L atm K^-1 mol^-1)",
+  "scheme": [
+   [
+    "π = CRT, taking 5 g of urea in 100 mL of solution.",
+    0.5
+   ],
+   [
+    "π = (5/60) × 0.0821 × 300/0.1.",
+    0.5
+   ],
+   [
+    "π ≈ 20.5 atm (½ may be lost for a missing or wrong unit).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2020-Q22b",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q22 (OR)",
+  "model": "Same freezing point means the same depression, ΔTf(urea) = ΔTf(Z). Same solvent (water, same Kf) and same mass of solvent (100 g), so the moles of solute must be equal:\nKf × (7.5/60) × (1000/100) = Kf × (42.75/M_Z) × (1000/100)\n7.5/60 = 42.75/M_Z\nM_Z = 42.75 × 60/7.5 = 342 g mol^-1.",
+  "text": "Visha dissolved 7.5 g of urea (M = 60 g mol^-1) in 100 g of water and 42.75 g of a substance Z in another 100 g of water. Both solutions froze at the same temperature. Find the molar mass of Z.",
+  "scheme": [
+   [
+    "Same freezing point, so ΔTf (urea) = ΔTf (Z).",
+    0.5
+   ],
+   [
+    "Kf × (7.5/60) × (1000/100) = Kf × (42.75/M) × (1000/100).",
+    0.5
+   ],
+   [
+    "M = 42.75 × 60/7.5 = 342 g mol^-1 (½ may be lost for a missing or wrong unit).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2020-Q23",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q23",
+  "model": "(a) The concentration halves in every equal interval of 10 time units (0.8 → 0.4 → 0.2), i.e. the half-life is constant and independent of concentration. This is a first order reaction.\n(b) No. For a first order reaction [R] = [R]0 e^(-kt), an exponential decay; [R] approaches zero only as t → ∞ and never actually becomes zero, so the curve never touches the time axis.",
+  "text": "A graph of reactant concentration against time falls smoothly: the concentration is 0.8 at time 10, 0.4 at time 20 and 0.2 at time 30. The curve keeps flattening and approaches the time axis without touching it. (a) What is the order of the reaction? (b) In theory, can the concentration reach zero after infinite time? Explain.",
+  "scheme": [
+   [
+    "(a) First order (equal times halve the concentration).",
+    1
+   ],
+   [
+    "(b) No.",
+    0.5
+   ],
+   [
+    "The decay is exponential, so the curve never meets the time axis.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2020-Q25",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q25",
+  "model": "(a) Zn(II) with four OH^- gives [Zn(OH)4]^2-, balanced by two K^+: K2[Zn(OH)4].\n(b) Pt(IV) with six neutral NH3 gives [Pt(NH3)6]^4+, balanced by four Cl^-: [Pt(NH3)6]Cl4.",
+  "text": "Write the formulae of (a) potassium tetrahydroxidozincate(II) and (b) hexaammineplatinum(IV) chloride.",
+  "scheme": [
+   [
+    "(a) K2[Zn(OH)4].",
+    1
+   ],
+   [
+    "(b) [Pt(NH3)6]Cl4.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2020-Q26",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q26",
+  "model": "(a) The Grignard reagent adds to the C=O group and hydrolysis gives a tertiary alcohol:\nCH3COCH3 + CH3MgI → (CH3)3C-OMgI --H2O--&gt; (CH3)3C-OH (2-methylpropan-2-ol, tert-butyl alcohol) + Mg(OH)I\n(b) Friedel-Crafts acylation gives acetophenone:\nC6H6 + CH3COCl --anhyd. AlCl3--&gt; C6H5COCH3 + HCl",
+  "text": "What is formed when (a) propanone reacts with methylmagnesium iodide and the product is hydrolysed; (b) benzene reacts with CH3COCl and anhydrous AlCl3?",
+  "scheme": [
+   [
+    "(a) 2-Methylpropan-2-ol (tert-butyl alcohol), (CH3)3C-OH.",
+    1
+   ],
+   [
+    "(b) Acetophenone, C6H5COCH3 (Friedel-Crafts acylation).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2020-Q28a",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q28",
+  "model": "(a) CH3COOH + NH3 → CH3COONH4 --Δ--&gt; A = CH3CONH2 (ethanamide). NaOBr (Br2 + NaOH) brings about Hoffmann bromamide degradation: B = CH3NH2 (methanamine).\n(b) Fe/HCl reduces nitrobenzene: A = C6H5NH2 (aniline). Diazotisation at 0-5°C: B = C6H5N2^+Cl^- (benzenediazonium chloride).\n(c) CuCN replaces -N2^+ by -CN (Sandmeyer): A = C6H5CN (benzonitrile). Acid hydrolysis: B = C6H5COOH (benzoic acid).",
+  "text": "Give A and B in each sequence: (a) CH3COOH heated with NH3 gives A; A with NaOBr gives B. (b) C6H5NO2 with Fe/HCl gives A; A with NaNO2 + HCl at 0-5 °C gives B. (c) C6H5N2^+Cl^- heated with CuCN gives A; A with H2O/H^+ gives B.",
+  "scheme": [
+   [
+    "(a) A: acetamide, CH3CONH2.",
+    0.5
+   ],
+   [
+    "(a) B: methylamine, CH3NH2.",
+    0.5
+   ],
+   [
+    "(b) A: aniline, C6H5NH2.",
+    0.5
+   ],
+   [
+    "(b) B: benzenediazonium chloride, C6H5N2^+Cl^-.",
+    0.5
+   ],
+   [
+    "(c) A: benzonitrile, C6H5CN.",
+    0.5
+   ],
+   [
+    "(c) B: benzoic acid, C6H5COOH.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2020-Q28b",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q28 (OR)",
+  "model": "(a)(i) Azo-dye test: treat each with NaNO2 + HCl at 0-5°C and then with an alkaline solution of phenol (or β-naphthol). Aniline forms benzenediazonium chloride, which couples to give an orange-red azo dye. Ethanamine gives an unstable aliphatic diazonium salt that decomposes (N2 evolved, alcohol formed); no dye.\n(ii) Carbylamine test: warm each with CHCl3 and alcoholic KOH. Aniline (1° amine) gives phenyl isocyanide, C6H5NC, with an offensive smell; N-methylaniline (2° amine) does not.\n(b) Butanol &gt; Butanamine &gt; Butane. O-H...O hydrogen bonds are stronger than N-H...N (O is more electronegative), and butane has only weak van der Waals forces.",
+  "text": "(a) Give a chemical test to tell apart: (i) aniline and ethanamine; (ii) aniline and N-methylaniline. (b) Put butan-1-ol, butanamine and butane in decreasing order of boiling point.",
+  "scheme": [
+   [
+    "(i) Ice-cold NaNO2 + HCl, then alkaline phenol or β-naphthol: aniline gives an orange-red azo dye, ethanamine does not (any correct test).",
+    1
+   ],
+   [
+    "(ii) Warm with CHCl3 and alcoholic KOH: aniline gives the foul isocyanide smell, N-methylaniline does not (any correct test).",
+    1
+   ],
+   [
+    "(b) Butanol &gt; butanamine &gt; butane.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2020-Q29",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q29",
+  "model": "(a) Glucose exists mainly in the cyclic (pyranose) hemiacetal form, in which the -CHO group has reacted with the C5 -OH. With no free aldehyde group, it does not react with 2,4-DNP.\n(b) Hydrogen bonds form only between specific base pairs, adenine with thymine and guanine with cytosine. So the sequence of one strand fixes the sequence of the other: the strands are complementary, not identical.\n(c) Starch (amylose and amylopectin) is a polymer of α-D-glucose joined by α-glycosidic (C1-C4, and C1-C6 in branches) linkages, while cellulose is a straight-chain polymer of β-D-glucose joined by β-C1-C4 glycosidic linkages. The different anomer and linkage give different structures.",
+  "text": "Explain: (a) glucose does not react with 2,4-DNP; (b) the two strands of DNA are complementary, not identical; (c) starch and cellulose are both made of glucose units, yet their structures differ.",
+  "scheme": [
+   [
+    "(a) In the cyclic hemiacetal form the −CHO group is not free.",
+    1
+   ],
+   [
+    "(b) Hydrogen bonds form only between specific base pairs (A with T, G with C).",
+    1
+   ],
+   [
+    "(c) Starch is built from α-glucose; cellulose from β-glucose.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2020-Q33",
+  "mch": 3,
+  "topic": "Effect of a catalyst",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q33",
+  "model": "(a) Rate decreases: a smaller surface area gives fewer collisions per unit time.\n(b) Rate increases: a catalyst provides an alternative path of lower activation energy (it speeds up the forward and backward reactions equally, so equilibrium is reached faster without changing its position).\n(c) Rate increases: more molecules have energy ≥ Ea (roughly doubling for every 10° rise).",
+  "text": "What happens to the rate of a reaction when (a) the surface area of the reactant is reduced, (b) a catalyst is added to a reversible reaction, (c) the temperature is raised?",
+  "scheme": [
+   [
+    "(a) It decreases.",
+    1
+   ],
+   [
+    "(b) It increases (both directions speed up).",
+    1
+   ],
+   [
+    "(c) It increases.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2020-Q34",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q34",
+  "model": "ΔTf = Kf × m = Kf × (w_B/M_B) × (1000/w_A)\n1.5 = 3.9 × (w_B/176) × (1000/75)\nw_B = (1.5 × 176 × 75)/(3.9 × 1000) = 19800/3900 = 5.08 g\nMass of ascorbic acid = 5.08 g.",
+  "text": "What mass of ascorbic acid (M = 176 g mol^-1) must be dissolved in 75 g of acetic acid to lower its freezing point by 1.5 °C? (Kf = 3.9 K kg mol^-1)",
+  "scheme": [
+   [
+    "ΔTf = Kf × m.",
+    1
+   ],
+   [
+    "1.5 = 3.9 × (w/176) × (1000/75).",
+    1
+   ],
+   [
+    "w ≈ 5.08 g.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2020-Q35a",
+  "mch": 2,
+  "topic": "Galvanic and electrolytic cells; cell notation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q35",
+  "model": "(a) E°cell = E°(cathode) - E°(anode) = E°(Cu^2+/Cu) - E°(Zn^2+/Zn) = 0.34 - (-0.76) = 1.10 V.\nn = 2, ΔG° = -nFE°cell = -2 × 96500 C mol^-1 × 1.10 V = -212300 J mol^-1 = -212.3 kJ mol^-1.\n(The value of R is not needed.)\n(b) Advantages of fuel cells: (i) they are pollution free (the H2-O2 cell gives only water); (ii) they have high efficiency (about 70%, much higher than thermal power plants) and work continuously as long as reactants are supplied.",
+  "text": "(a) Find ΔG° for Zn(s) + Cu^2+(aq) → Zn^2+(aq) + Cu(s). (E°(Zn^2+/Zn) = −0.76 V, E°(Cu^2+/Cu) = +0.34 V, F = 96 500 C mol^-1) (3) (b) State two advantages of fuel cells. (2)",
+  "scheme": [
+   [
+    "E°cell = E°cathode − E°anode = 0.34 − (−0.76).",
+    0.5
+   ],
+   [
+    "E°cell = 1.10 V.",
+    0.5
+   ],
+   [
+    "ΔG° = −nFE°.",
+    0.5
+   ],
+   [
+    "ΔG° = −2 × 96 500 × 1.10.",
+    0.5
+   ],
+   [
+    "ΔG° = −212 300 J mol^-1 (−212.3 kJ mol^-1).",
+    1
+   ],
+   [
+    "(b) No pollution.",
+    1
+   ],
+   [
+    "High efficiency.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2020-Q35b",
+  "mch": 2,
+  "topic": "Galvanic and electrolytic cells; cell notation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q35 (OR)",
+  "model": "(a)(i) Silver wire at 30°C. Metallic conduction decreases with rise in temperature because the vibrating kernels (positive ions) obstruct the flow of electrons more, increasing resistance.\n(ii) 0.1 M CH3COOH. Acetic acid is a weak electrolyte; on dilution its degree of ionisation increases, so it conducts better (CBSE's key).\n(iii) KCl solution at 50°C. Electrolytic conduction increases with temperature because the ions move faster (greater mobility, lower viscosity).\n(b) Electrochemical (galvanic) cell vs electrolytic cell:\n1. Galvanic: anode is negative, cathode is positive. Electrolytic: anode is positive, cathode is negative.\n2. Galvanic: converts chemical energy into electrical energy (spontaneous reaction). Electrolytic: uses electrical energy to bring about a non-spontaneous chemical reaction.",
+  "text": "(a) In each pair, which conducts better, and why? (i) A silver wire at 30 °C or at 60 °C. (ii) 0.1 M or 1 M acetic acid. (iii) KCl solution at 20 °C or at 50 °C. (3) (b) Give two differences between a galvanic (electrochemical) cell and an electrolytic cell. (2)",
+  "scheme": [
+   [
+    "(i) Silver at 30 °C: a metal's resistance rises with temperature.",
+    1
+   ],
+   [
+    "(ii) 0.1 M acetic acid: dilution raises the degree of ionisation.",
+    1
+   ],
+   [
+    "(iii) KCl at 50 °C: ions move faster at higher temperature.",
+    1
+   ],
+   [
+    "(b) Galvanic: anode negative, cathode positive; electrolytic: anode positive, cathode negative (or another correct difference).",
+    1
+   ],
+   [
+    "Galvanic turns chemical energy into electrical energy; electrolytic does the reverse (or another correct difference).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2020-Q36a",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q36",
+  "model": "(a)(i) Cu^+ is 3d^10: there is no vacant or half-filled d orbital, so no d-d transition is possible and its compounds are white. Cu^2+ is 3d^9 with one unpaired electron; d-d transitions absorb visible light, so its compounds are coloured (blue).\n(ii) In acid, yellow chromate is converted into orange dichromate: 2CrO4^2- + 2H^+ → Cr2O7^2- + H2O.\n(iii) Zn, Cd and Hg have completely filled (n-1)d^10 orbitals both in the ground state and in their common +2 oxidation state, so they do not fit the definition of transition elements, although they lie in the d-block.\n(b) Co (Z = 27): [Ar] 3d^7 4s^2. Co^2+: [Ar] 3d^7, which has 3 unpaired electrons (n = 3).\nμ = √(n(n+2)) = √(3 × 5) = √15 = 3.87 ≈ 3.9 BM (CBSE's scheme writes 3.92 BM).",
+  "text": "(a) Explain: (i) copper(I) compounds are white but copper(II) compounds are coloured; (ii) chromate solutions change colour when acidified; (iii) Zn, Cd and Hg are d-block elements but not transition elements. (3) (b) Write the electronic configurations of Co and Co^2+ (Z = 27) and find the spin-only magnetic moment of Co^2+. (2)",
+  "scheme": [
+   [
+    "(i) Cu^+ is 3d^10 with no unpaired electron; Cu^2+ is 3d^9 with one, so d-d transitions give colour.",
+    1
+   ],
+   [
+    "(ii) In acid, yellow chromate CrO4^2- turns into orange dichromate Cr2O7^2-.",
+    1
+   ],
+   [
+    "(iii) Their d orbitals are completely filled both in the atom and in their common ions.",
+    1
+   ],
+   [
+    "Co: [Ar] 3d^7 4s^2.",
+    0.5
+   ],
+   [
+    "Co^2+: [Ar] 3d^7 (3 unpaired electrons).",
+    0.5
+   ],
+   [
+    "μ = √(n(n + 2)).",
+    0.5
+   ],
+   [
+    "μ = √15 ≈ 3.87 BM (3.92 accepted in the scheme).",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2020-Q36b",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q36 (OR)",
+  "model": "(a) Lanthanoids vs actinoids:\n1. Except promethium, lanthanoids are not radioactive; all actinoids are radioactive.\n2. Lanthanoids show mainly +3 (occasionally +2, +4), not a wide range of oxidation states; actinoids show a wide range of oxidation states (up to +7) because 5f, 6d and 7s energies are close.\n3. Most lanthanoid ions are colourless (or pale); most actinoid ions are coloured.\n(Also: actinoid contraction is greater than lanthanoid contraction; actinoids form complexes more readily.)\n(b)(i) Sc^3+ (3d^0) is diamagnetic because it has no unpaired electrons; Cr^3+ (3d^3) has three unpaired electrons and is paramagnetic.\n(ii) Cr has the higher melting and boiling point because it has more unpaired d electrons (3d^5 4s^1) taking part in metallic bonding, giving stronger intermetallic bonding than in Cu (3d^10 4s^1).",
+  "text": "(a) Give three differences between lanthanoids and actinoids. (3) (b) Choose one from each pair and give the reason: (i) Sc^3+ or Cr^3+, which is diamagnetic? (ii) Cr or Cu, which has the higher melting and boiling point? (2)",
+  "scheme": [
+   [
+    "Actinoids are all radioactive; most lanthanoids are not (or another correct difference).",
+    1
+   ],
+   [
+    "Actinoids show a wide range of oxidation states; lanthanoids mostly +3 (or another correct difference).",
+    1
+   ],
+   [
+    "Most actinoid ions are coloured; many lanthanoid ions are colourless (or another correct difference).",
+    1
+   ],
+   [
+    "(i) Sc^3+.",
+    0.5
+   ],
+   [
+    "It has no unpaired electron.",
+    0.5
+   ],
+   [
+    "(ii) Cr.",
+    0.5
+   ],
+   [
+    "More unpaired d electrons give stronger metallic bonding than in Cu.",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2020-Q37a",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q37",
+  "model": "(a) t-Butyl alcohol dehydrates faster. Acid-catalysed dehydration goes through a carbocation; t-butyl alcohol gives the tertiary carbocation (CH3)3C^+, which is much more stable (+I and hyperconjugation of three CH3 groups) than the primary carbocation from n-butanol, so the rate-determining step is faster.\n(b)(i) Reimer-Tiemann reaction: C6H5OH + CHCl3 + aq. NaOH (heat) → sodium salt of o-hydroxybenzaldehyde (o-OC6H4CHO^- Na^+); acidification (H^+) gives salicylaldehyde, o-HOC6H4CHO.\n(ii) (CH3)3CCl + NaOH(aq) → (CH3)3COH; (CH3)3COH + Na → (CH3)3CO^-Na^+ + ½H2; (CH3)3CO^-Na^+ + C2H5Cl → (CH3)3C-O-C2H5 + NaCl (Williamson synthesis; the alkoxide must be the bulky tertiary one and the halide primary, otherwise elimination occurs).\n(iii) Hydroboration-oxidation: CH3CH=CH2 --(i) B2H6, (ii) H2O2/OH^- --&gt; CH3CH2CH2OH (propan-1-ol, anti-Markovnikov product).",
+  "text": "(a) Which dehydrates faster with acid, t-butyl alcohol or n-butanol? Why? (2) (b) Convert: (i) phenol to salicylaldehyde; (ii) t-butyl chloride to t-butyl ethyl ether; (iii) propene to propan-1-ol. (3)",
+  "scheme": [
+   [
+    "(a) t-Butyl alcohol.",
+    1
+   ],
+   [
+    "It forms a stable tertiary carbocation, while n-butanol would give a primary one.",
+    1
+   ],
+   [
+    "(i) Reimer-Tiemann: CHCl3 + aqueous NaOH, then acid.",
+    1
+   ],
+   [
+    "(ii) Hydrolyse to (CH3)3COH, make the alkoxide with Na, then treat with C2H5Cl (any suitable route).",
+    1
+   ],
+   [
+    "(iii) Hydroboration-oxidation: B2H6, then H2O2/OH^-.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2020-Q37b",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2020 · 56/1/1",
+  "pq": "Q37 (OR)",
+  "model": "(a) Acid-catalysed hydration of ethene:\nStep 1: Protonation of the alkene by electrophilic attack of H3O^+ to form a carbocation: H2O + H^+ → H3O^+; CH2=CH2 + H3O^+ ⇌ CH3-CH2^+ + H2O.\nStep 2: Nucleophilic attack of water on the carbocation: CH3-CH2^+ + H2O ⇌ CH3-CH2-OH2^+ (protonated alcohol).\nStep 3: Deprotonation to form the alcohol: CH3-CH2-OH2^+ + H2O → CH3CH2OH + H3O^+.\n(b)(i) Phenol to benzoquinone: acidified sodium (or potassium) dichromate, Na2Cr2O7/H2SO4.\n(ii) Anisole to p-bromoanisole: Br2 in ethanoic acid (CH3COOH) (no Lewis acid needed; o-isomer is minor).\n(iii) Phenol to 2,4,6-tribromophenol: bromine water (aqueous Br2); a white precipitate forms.",
+  "text": "(a) Give the mechanism for the acid-catalysed hydration of ethene to ethanol. (2) (b) Name the reagent for: (i) phenol to benzoquinone; (ii) anisole to p-bromoanisole; (iii) phenol to 2,4,6-tribromophenol. (3)",
+  "scheme": [
+   [
+    "Step 1: H3O^+ protonates ethene to give the carbocation CH3CH2^+.",
+    1
+   ],
+   [
+    "Step 2: water attacks the carbocation, giving CH3CH2OH2^+.",
+    0.5
+   ],
+   [
+    "Step 3: loss of a proton gives ethanol.",
+    0.5
+   ],
+   [
+    "(i) Acidified dichromate (Na2Cr2O7 or K2Cr2O7 with H2SO4).",
+    1
+   ],
+   [
+    "(ii) Br2 in ethanoic acid.",
+    1
+   ],
+   [
+    "(iii) Bromine water.",
+    1
+   ]
+  ]
+ }
+]

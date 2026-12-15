@@ -1,9 +1,10 @@
-/* Station Zero revision app UI. Data is saved on this device (localStorage) first, synced to the student's Google account when signed in (sync.js), with export/import backups as a fallback. */
+/* Board Ready 12 (formerly Station Zero) revision app UI. Data is saved on this device (localStorage) first, synced to the student's Google account when signed in (sync.js), with export/import backups as a fallback. */
 {
   const $ = s => document.querySelector(s);
   const app = $('#app');
   const DAY = SZ.DAY;
   const KEY = 'stationzero.v1';
+  const BRAND = (document.getElementById('brand-name') || {}).textContent || 'Board Ready 12';
   /* ---------- subjects ----------
      Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
@@ -291,8 +292,14 @@
     const chs = selChs(), plan = paperPlan(chs), all = chs.length === CHS().length;
     const ones = SZQ.filter(q => chs.includes(q.ch) && oneMark(q)).length;
     const row = (title, name, sub, ch) => `<tr><td>${name}<br><span class="small mute">${sub}</span></td><td>${lastResult(title)}</td><td><button class="btn ${mockHistory(title).length ? '' : 'primary'}" data-mock="${ch}">${mockHistory(title).length ? 'Retake' : 'Start'}</button></td></tr>`;
-    app.innerHTML = `<h1>Board mock</h1>
-      <p class="mute">Four kinds of mock for ${SUB.name}. All have no hints and one attempt per question.</p>
+    app.innerHTML = `<div class="pagehead"><div><span class="eyebrow">${SUB.name}</span><h1>Mocks and past papers</h1>
+      <p>Exam conditions: no hints and one attempt per question. Start with a real past paper, then use the focused mocks on weak areas.</p></div></div>
+      ${papersFor(SUB).length ? `<h2 style="margin-top:8px">Past board papers</h2>
+      <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
+      <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>
+      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < 70 ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
+      </tbody></table></div>` : ''}
+      <h2>Practice papers</h2>
       <div class="card"><h2 style="margin-top:0">Choose chapters</h2>
         <p class="small mute">Used by the board pattern paper and the one mark mock. Keep all chapters for a full subject mock, or pick the ones you have revised.</p>
         <div class="chips">${CHS().map(ch => `<button class="chip ${chs.includes(ch) ? 'on' : ''}" data-sel="${ch}" title="${esc(CHAPTERS[ch])}">Ch ${chNo(ch)} <span class="small">${esc(CHAPTERS[ch])}</span></button>`).join('')}</div>
@@ -315,25 +322,20 @@
           <p>Last result: ${lastResult(CASEMOCK())}</p>
           <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>
       </div>
-      ${papersFor(SUB).length ? `<h2>Past board papers</h2>
-      <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
-      <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>
-      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < 70 ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
-      </tbody></table></div>` : ''}
-      <details class="card marking"><summary><b>How answers are marked</b> <span class="small mute">the CBSE marking scheme method</span></summary>
-        <p class="small">Station Zero follows the general instructions printed in CBSE's official marking schemes (<a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener">cbse.gov.in marking schemes</a>):</p>
-        <ul class="small"><li>Marks go to value points, in half marks. A correct method in your own words earns the same marks as the model answer.</li>
-        <li>A numerical answer with the right value but a missing or wrong unit loses half a mark, not the whole question.</li>
-        <li>In a multi-mark numerical, the correct formula earns half a mark even when the final value is wrong.</li>
-        <li>In an ordering question, each step in the right place earns its share, rounded down to the half mark.</li>
-        <li>A wrong option in a one mark question scores zero. An error is penalised only once.</li></ul>
-        <p class="small mute">Written derivations, diagrams and programs are marked by an examiner on the real paper, so they are not marked here.</p></details>
       <h2>Chapter mocks</h2>
       <p class="small mute">Ten questions from one chapter, weighted to the topics the board asks most.</p>
       <div class="scroll"><table class="mock"><thead><tr><th>Mock</th><th>Last result</th><th></th></tr></thead><tbody>
       ${CHS().map(ch => { const n = new Set(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => q.leaf)).size; return row(mockTitle(ch), `Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}`, `${n} high relevance topic${n === 1 ? '' : 's'}`, ch); }).join('')}
       </tbody></table></div>
-      <p class="small mute">The Board: High, Medium and Low labels are estimates from the syllabus unit marks and the question patterns that recur in recent board and sample papers. Marks here are for objective questions answered on screen. They are not a predicted board mark, because the board paper also has written derivations, diagrams and programs that are marked by an examiner.</p>`;
+      <p class="small mute">The Board: High, Medium and Low labels are estimates from the syllabus unit marks and the question patterns that recur in recent board and sample papers. Marks here are for objective questions answered on screen. They are not a predicted board mark, because the board paper also has written derivations, diagrams and programs that are marked by an examiner.</p>
+      <details class="card marking"><summary><b>How answers are marked</b> <span class="small mute">the CBSE marking scheme method</span></summary>
+        <p class="small">${BRAND} follows the general instructions printed in CBSE's official marking schemes (<a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html" target="_blank" rel="noopener">cbse.gov.in marking schemes</a>):</p>
+        <ul class="small"><li>Marks go to value points, in half marks. A correct method in your own words earns the same marks as the model answer.</li>
+        <li>A numerical answer with the right value but a missing or wrong unit loses half a mark, not the whole question.</li>
+        <li>In a multi-mark numerical, the correct formula earns half a mark even when the final value is wrong.</li>
+        <li>In an ordering question, each step in the right place earns its share, rounded down to the half mark.</li>
+        <li>A wrong option in a one mark question scores zero. An error is penalised only once.</li></ul>
+        <p class="small mute">Written answers in the past papers are self-marked: after writing on paper, tick each value point you covered. The marking points panel on a question shows what earns the marks before you answer.</p></details>`;
     const set = mockSel[SUB.id];
     app.querySelectorAll('[data-sel]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.sel; if (set.has(ch)) set.delete(ch); else set.add(ch); renderMock(); }));
     $('#selall').addEventListener('click', () => { CHS().forEach(ch => set.add(ch)); renderMock(); });
@@ -399,26 +401,38 @@
   function render() {
     const gb = $('#gbanner');
     if (gb) { gb.hidden = !guardian; if (guardian) gb.textContent = S.profile.name ? `Guardian view: ${S.profile.name}'s progress, read-only.${guardianAt ? ' Last saved by ' + S.profile.name + ' on ' + new Date(guardianAt).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '.' : ''}` : 'Guardian view: no progress has been saved to the cloud yet. It appears here after the student signs in and practises.'; }
-    if (guardian && !S.profile.name) { app.innerHTML = '<div class="card" style="max-width:620px;margin:20px auto"><h1>Nothing to show yet</h1><p class="mute">Progress appears here once the student has signed in to Station Zero with their Google account and answered a few questions.</p><div class="row"><button class="btn" id="g-ref0">Check again</button><button class="btn" id="g-out0">Sign out</button></div></div>'; $('#g-ref0').addEventListener('click', () => SYNC.syncNow()); $('#g-out0').addEventListener('click', guardianOut); return; }
-    document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view));
+    if (guardian && !S.profile.name) { app.innerHTML = '<div class="card" style="max-width:620px;margin:20px auto"><h1>Nothing to show yet</h1><p class="mute">Progress appears here once the student has signed in to ' + BRAND + ' with their Google account and answered a few questions.</p><div class="row"><button class="btn" id="g-ref0">Check again</button><button class="btn" id="g-out0">Sign out</button></div></div>'; $('#g-ref0').addEventListener('click', () => SYNC.syncNow()); $('#g-out0').addEventListener('click', guardianOut); return; }
+    document.body.dataset.sub = SUB.id;
+    const phone = matchMedia('(max-width:700px)').matches, grp = { reference: 'chapters', notebook: 'mock' };
+    document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view || (phone && grp[view] === b.dataset.view)));
     const open = MIS().filter(m => m.status !== 'closed').length;
     document.querySelectorAll('#subj button').forEach(b => b.classList.toggle('on', b.dataset.sub === SUB.id));
     $('#nb-count').textContent = open || '';
     if (!S.profile.name && view !== 'setup') return renderSetup();
-    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, play: renderPlay, setup: renderSetup })[view]();
+    ({ home: renderHome, blueprint: renderBlueprint, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, play: renderPlay, setup: renderSetup })[view]();
+    subTabs();
+  }
+  /* On a phone the side menu becomes five tabs; Reference and Mistakes are reached through these section tabs */
+  const TABS = { chapters: [['chapters', 'Chapters'], ['reference', 'Reference sheets']], reference: 'chapters', mock: [['mock', 'Mocks and papers'], ['notebook', 'Mistakes']], notebook: 'mock' };
+  function subTabs() {
+    const g = typeof TABS[view] === 'string' ? TABS[view] : view; const tabs = TABS[g];
+    if (!Array.isArray(tabs) || (view === 'reference' && refCh)) return;
+    const n = MIS().filter(m => m.status !== 'closed').length;
+    app.insertAdjacentHTML('afterbegin', `<div class="subtabs" role="tablist">${tabs.map(([v, t]) => `<button role="tab" data-tab="${v}" class="${v === view ? 'on' : ''}" aria-selected="${v === view}">${t}${v === 'notebook' && n ? ` (${n})` : ''}</button>`).join('')}</div>`);
+    app.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { refCh = 0; nav(b.dataset.tab); }));
   }
 
   function renderSetup() {
     app.innerHTML = `<div class="card" style="max-width:620px;margin:20px auto">
-      <h1>Restore the station, one concept at a time</h1>
-      <p class="mute">Short daily missions that find your weak spots, bring back topics before you forget them, and track every mistake until you beat it. Progress is saved on this device, and in your Google account once you sign in.</p>
+      <h1>Board exam prep, one focused session a day</h1>
+      <p class="mute">Short daily practice sessions that find your weak spots, bring back topics before you forget them, and track every mistake until you beat it. Progress is saved on this device, and in your Google account once you sign in.</p>
       <form id="f-setup" class="step">
         <label>Your name<br><input type="text" id="s-name" required maxlength="30" autocomplete="given-name" value="${esc(S.profile.name)}"></label><br><br>
         <label>Physics board exam date<br><input type="date" id="s-exam" value="${esc(S.profile.exam)}"></label>
         <p class="small mute">Default is the CBSE Class 12 Physics paper on 16 Feb 2027. Revision gets packed more tightly as the date gets closer.</p>
         <div class="row"><button class="btn primary" type="submit">Start</button>
         <label class="btn" for="imp0">Restore a backup</label><input type="file" id="imp0" accept="application/json,.json" hidden></div>
-        ${SYNC && SYNC.ready ? `<p class="small mute" style="margin-top:14px">Used Station Zero before? Sign in to bring your progress back.</p><button class="btn" type="button" id="g-in0">${SYNC.user ? 'Restoring your progress…' : 'Sign in with Google'}</button>` : ''}
+        ${SYNC && SYNC.ready ? `<p class="small mute" style="margin-top:14px">Used ${BRAND} before? Sign in to bring your progress back.</p><button class="btn" type="button" id="g-in0">${SYNC.user ? 'Restoring your progress…' : 'Sign in with Google'}</button>` : ''}
       </form></div>`;
     if ($('#g-in0')) $('#g-in0').addEventListener('click', () => SYNC.signIn());
     $('#f-setup').addEventListener('submit', e => { e.preventDefault(); S.profile.name = $('#s-name').value.trim() || 'Engineer'; S.profile.exam = $('#s-exam').value; save(); nav('home'); });
@@ -437,12 +451,12 @@
       <section class="hero">
         <div class="mission">
           <p class="mute small">${d != null && d > 0 ? d + ' days to the ' + SUB.name + ' paper' : 'Exam date not set'}</p>
-          <h1>Today's mission, ${esc(S.profile.name)}</h1>
-          <p>${dueN ? dueN + ' topics are due for revision. ' : ''}${weak.length ? 'Your weakest area right now is ' + esc(weak[0].l.topic) + ' (Ch ' + chNo(weak[0].l.ch) + ').' : 'Start with a short mission so the station can learn what you know.'}</p>
+          <h1>Good to see you, ${esc(S.profile.name)}</h1>
+          <p>${dueN ? dueN + ' topics are due for revision. ' : ''}${weak.length ? 'Your weakest area right now is ' + esc(weak[0].l.topic) + ' (Ch ' + chNo(weak[0].l.ch) + ').' : 'Start with a short session so the app can learn what you know.'}</p>
           <div class="lengths" role="group" aria-label="Session length">
             ${[5, 15, 30, 60].map(m => `<button class="btn ${m === 30 ? 'sel' : ''}" data-len="${m}">${m} min</button>`).join('')}
           </div>
-          <button class="btn coral" id="start">Start mission</button>
+          <button class="btn coral" id="start">Start today's practice</button>
           <p class="small mute" style="margin-top:10px">5 min is revision only. 60 min adds harder mixed problems.</p>
         </div>
         <div class="card">
@@ -453,12 +467,12 @@
             <div><div class="stat">${week.length ? Math.round(100 * week.filter(a => a.correct && !a.hints).length / week.length) : 0}%</div><div class="small mute">solved without hints</div></div>
           </div>
           <h3 style="margin-top:16px">Focus next</h3>
-          ${weak.length ? weak.map(w => `<p class="small"><span class="tag t-${w.band}">${w.m}</span> ${esc(w.l.topic)} <span class="mute">· ${esc(w.l.skill)}</span></p>`).join('') : '<p class="small mute">Nothing yet. Your first mission will fill this in.</p>'}
+          ${weak.length ? weak.map(w => `<p class="small"><span class="tag t-${w.band}">${w.m}</span> ${esc(w.l.topic)} <span class="mute">· ${esc(w.l.skill)}</span></p>`).join('') : '<p class="small mute">Nothing yet. Your first session will fill this in.</p>'}
         </div>
       </section>
       ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
-      <h2>Exam tracker</h2>${trackerCards()}
-      <h2>Station map</h2>
+      <h2>Exam countdown</h2>${trackerCards()}
+      <h2>Chapter map</h2>
       <p class="mute small">Each division is a chapter. It lights up as your mastery grows, not as you rack up questions.</p>
       ${heatmap()}
       <h2>Other ways to practise</h2>
@@ -469,7 +483,7 @@
       </div>`;
     let len = 30;
     app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { len = +b.dataset.len; app.querySelectorAll('[data-len]').forEach(x => x.classList.toggle('sel', x === b)); }));
-    $('#start').addEventListener('click', () => startSession(compose(len), 'Daily mission'));
+    $('#start').addEventListener('click', () => startSession(compose(len), 'Daily practice'));
     if ($('#g-in1')) $('#g-in1').addEventListener('click', () => SYNC.signIn());
     app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
       const m = b.dataset.mode;
@@ -485,6 +499,63 @@
       return `<button class="cell b-${c.band}" data-ch="${ch}"><b>Ch ${chNo(ch)}</b><span>${esc(n)}</span><i>${c.m == null ? 'New' : c.band === 'Started' ? c.seen + '/' + c.total + ' tried' : c.m}</i></button>`; }).join('')}</div>`;
   }
   function bindHeat() { app.querySelectorAll('[data-ch]').forEach(b => b.addEventListener('click', () => { view = 'chapters'; renderChapter(+b.dataset.ch); })); }
+
+  /* ---------- Exam plan: the paper's shape, where the marks are, and what to do first ---------- */
+  const SEC_COL = ['#4f7cf0', '#7a5af0', '#0b8a6b', '#e3a52d', '#e0605e'];
+  const SEC_TYPE = {
+    phy: ['Multiple choice and assertion-reason', 'Very short answers: a definition, a reason or a one-step numerical', 'Short answers: derivations in brief, numericals, diagrams', 'Case-based: read a passage, answer four parts', 'Long answers: full derivations, multi-step numericals, ray diagrams'],
+    chem: ['Multiple choice and assertion-reason', 'Very short answers: reasons, structures, one-step numericals', 'Short answers: mechanisms, conversions, numericals', 'Case-based: read a passage or data, answer the parts', 'Long answers: reaction sequences, numericals, explanations'],
+    cs: ['Multiple choice, true/false, assertion-reason, outputs', 'Very short answers: outputs, error finding, definitions', 'Short answers: functions on lists, text files, stacks', 'Case-based: SQL queries, CSV files, Python with MySQL', 'Long answers: binary files, network design']
+  };
+  const RULES = {
+    phy: [['Value points, in half marks', 'Each correct step earns its share. Your own wording is fine if the physics is right.'], ['Units carry half a mark', 'A correct value with a missing or wrong unit loses ½.'], ['The formula earns marks', 'In 2 mark and longer numericals the right formula earns ½ even if the arithmetic slips.'], ['Diagrams need labels and arrows', 'Unlabelled ray diagrams or missing arrows lose ½ each.']],
+    chem: [['Value points, in half marks', 'Each correct step or fact earns its share.'], ['Units and signs count', 'A numerical with a wrong or missing unit loses ½.'], ['Write the structures', 'Name and draw the product; a correct name with a wrong structure loses marks.'], ['Conditions on arrows', 'Reagents and conditions over the arrow are often a separate ½.']],
+    cs: [['Marks per part of the code', 'Function header, loop, condition and output each earn their own share.'], ['Output must be exact', 'Separators, brackets and line breaks matter: wrong formatting costs ½.'], ['SQL in two halves', 'Usually ½ for the SELECT part and ½ for the WHERE / GROUP BY part.'], ['Explain with an example', 'Differences and definitions score fully with one clear example.']]
+  };
+  function renderBlueprint() {
+    const d = daysToExam(), chs = CHS(), total = 70, minPerMark = 165 / 70;
+    const ex = examMs(), exTxt = ex ? new Date(ex).toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'date not set';
+    const secs = SUB.pattern.map(([sec, mk, n], i) => ({ sec, mk, n, tot: mk * n, col: SEC_COL[i], type: (SEC_TYPE[SUB.id] || [])[i] || '' }));
+    const nQ = secs.reduce((a, x) => a + x.n, 0);
+    const mk = ch => MARKS[ch] || 0, fmt = m => Math.abs(m - Math.round(m)) < 0.05 ? String(Math.round(m)) : '~' + Math.round(m);
+    const high = ch => new Set(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => q.leaf)).size;
+    const units = SUB.areas.map(([name, list]) => ({ name, list, m: list.reduce((a, ch) => a + mk(ch), 0) })).sort((a, b) => b.m - a.m);
+    const maxCh = Math.max(...chs.map(mk));
+    const chRow = ch => { const c = chapterMastery(ch), w = 100 * mk(ch) / maxCh;
+      return `<button class="bp-ch" data-ch="${ch}" title="Open chapter ${chNo(ch)}"><span class="nm">Ch ${chNo(ch)} · ${esc(CHAPTERS[ch])} ${high(ch) ? `<span class="tag b-H">${high(ch)} high</span>` : ''}</span><span class="tr"><i style="width:${w.toFixed(1)}%;background:${BAND_COL[c.band]}"></i></span><span class="mk">${fmt(mk(ch))}</span></button>`; };
+    /* Where to start: board marks weighted by how much is still to gain */
+    const pri = chs.map(ch => { const c = chapterMastery(ch); return { ch, c, score: mk(ch) * (1 - (c.m == null ? 0 : c.m) / 100) }; }).sort((a, b) => b.score - a.score).slice(0, 4);
+    const pp = papersFor(SUB), ppQ = SZQ.concat(SZPQ).filter(q => q.pyq && chs.includes(q.ch)).length;
+    app.innerHTML = `<div class="pagehead"><div><span class="eyebrow">${SUB.name} · board exam plan</span><h1>Where the ${total} marks are</h1>
+      <p>The shape of the paper, the marks in each unit, and the chapters worth the most time right now.</p></div></div>
+      <div class="bp-top">
+        <div class="card"><div class="tracker">${ring(d == null ? 0 : Math.max(0, 100 - d / 1.8), d == null ? '–' : String(Math.max(d, 0)), 'days to go', 'var(--accent)')}
+          <div class="tracker-body"><h3>${SUB.name} theory paper</h3><p class="small mute">${esc(exTxt)}. Change the date under Progress, Settings.</p></div></div>
+          <div class="bp-facts"><div><b>${total}</b><span>theory marks</span></div><div><b>3 h</b><span>plus 15 min reading</span></div><div><b>${nQ}</b><span>questions in 5 sections</span></div><div><b>30</b><span>practical marks (school)</span></div></div></div>
+        <div class="card"><h2>The paper at a glance</h2>
+          <div class="bp-stack" role="img" aria-label="Marks by section">${secs.map(x => `<div style="flex:${x.tot};background:${x.col}">${x.sec}<small>${x.tot}</small></div>`).join('')}</div>
+          <div class="scroll"><table class="bp-secs"><thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th class="t">Time</th><th>What it asks</th></tr></thead><tbody>
+          ${secs.map(x => `<tr><td><span class="sw" style="background:${x.col}"></span><b>${x.sec}</b></td><td>${x.n} × ${x.mk}</td><td><b>${x.tot}</b></td><td class="mute t">~${Math.round(x.tot * minPerMark)} min</td><td class="small">${esc(x.type)}</td></tr>`).join('')}
+          </tbody></table></div><p class="small mute">Time is a guide that leaves about 15 minutes at the end to check. Internal choices are offered in some questions of sections B to E.</p></div>
+      </div>
+      <h2>Marks by unit</h2>
+      <div class="card"><div class="bp-units">${units.map(u => `<div class="bp-unit"><h3>${esc(u.name)} <span>${fmt(u.m)} marks</span></h3>${u.list.slice().sort((a, b) => mk(b) - mk(a)).map(chRow).join('')}</div>`).join('')}</div>
+        <p class="small mute" style="margin-top:12px">Bar length is the chapter's share of the board marks (CBSE 2026-27 unit weightage${SUB.id === 'phy' ? ', split evenly across the chapters of each unit' : ''}). Colour is your current mastery: <span class="key" style="background:${BAND_COL.Secure}"></span>secure <span class="key" style="background:${BAND_COL.Developing}"></span>developing <span class="key" style="background:${BAND_COL.Emerging}"></span>emerging <span class="key" style="background:${BAND_COL.Gap}"></span>gap <span class="key" style="background:${BAND_COL.New}"></span>not started. Tap a chapter to open it.</p></div>
+      <h2>Start here</h2>
+      <p class="small mute" style="margin-top:-6px">The four chapters with the most marks still to gain: board marks weighted by what you have not yet secured.</p>
+      <div class="bp-pri">${pri.map(({ ch, c }) => { const f = BOARD.focus[ch] || {};
+        return `<div class="card"><h3><span>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</span><span class="small mute">${fmt(mk(ch))} marks · ${c.m == null ? 'not started' : 'mastery ' + c.m}</span></h3>
+          ${f.must ? `<ul class="small">${f.must.slice(0, 3).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+          ${f.lose ? `<p class="small"><b>Where marks are lost:</b> ${esc(f.lose)}</p>` : ''}
+          <div class="row"><button class="btn primary" data-prac="${ch}">Practise 15 min</button><button class="btn" data-open="${ch}">Open chapter</button></div></div>`; }).join('')}</div>
+      <h2>How marks are awarded</h2>
+      <div class="bp-rules">${(RULES[SUB.id] || []).map(([h, t]) => `<div><b>${esc(h)}</b><span class="mute">${esc(t)}</span></div>`).join('')}</div>
+      <div class="card" style="margin-top:16px"><div class="row" style="justify-content:space-between"><div><h3>Past board papers</h3><p class="small mute" style="margin:0">${pp.length ? `${pp.length} papers, ${ppQ} questions, ${esc(pp.map(p => p.year).sort()[0])} to ${esc(pp.map(p => p.year).sort().slice(-1)[0])}. Sit one in exam order, or practise them chapter by chapter.` : 'Past papers for this subject are being added.'}</p></div>
+        <button class="btn primary" id="bp-papers">Mocks and past papers</button></div></div>`;
+    app.querySelectorAll('[data-ch],[data-open]').forEach(b => b.addEventListener('click', () => { view = 'chapters'; renderChapter(+(b.dataset.ch || b.dataset.open)); window.scrollTo(0, 0); }));
+    app.querySelectorAll('[data-prac]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.prac; startSession(compose(15, { ch }), 'Ch ' + chNo(ch) + ' practice'); }));
+    $('#bp-papers').addEventListener('click', () => nav('mock'));
+  }
 
   function renderChapters() {
     app.innerHTML = `<h1>Chapters</h1><p class="mute">Open any chapter, in any order. Colour shows mastery: red gap, amber emerging, blue developing, green secure.</p>${heatmap()}`;
@@ -534,7 +605,7 @@
     if (!SUB.sheets) return renderNotes();
     if (!refCh) {
       app.innerHTML = `<h1>Reference</h1>
-        <p class="mute">Cheat sheets for every chapter of ${SUB.name}: key points, examples, exam points, common traps and memory tips. Use them for a quick look before a mission or the night before a test.</p>
+        <p class="mute">Cheat sheets for every chapter of ${SUB.name}: key points, examples, exam points, common traps and memory tips. Use them for a quick look before practice or the night before a test.</p>
         <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>
         <div class="card" style="margin-top:16px"><p class="small mute">A sheet is kept for offline use once you have opened it. To have all ${allSheets().length} pages ready without internet (about ${Math.round(allSheets().length * 0.55)} MB), save them now while you are online.</p>
         <button class="btn" id="refall">Save all sheets for offline use</button> <span class="small mute" id="refprog"></span></div>${ncertBooks()}`;
@@ -565,7 +636,7 @@
     const notes = ch => [...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q, true)).join('');
     if (!refCh) {
       app.innerHTML = `<h1>Reference</h1>
-        <p class="mute">Quick notes for every chapter of ${SUB.name}: the idea, the syntax to remember, the common trap. Use them for a fast look before a mission or the night before a test.</p>
+        <p class="mute">Quick notes for every chapter of ${SUB.name}: the idea, the syntax to remember, the common trap. Use them for a fast look before practice or the night before a test.</p>
         <div class="grid">${CHS().map(ch => `<button class="card refcard" data-ref="${ch}"><span class="mute small">Chapter ${chNo(ch)}</span><br><b>${esc(CHAPTERS[ch])}</b></button>`).join('')}</div>${ncertBooks()}`;
       app.querySelectorAll('[data-ref]').forEach(b => b.addEventListener('click', () => { refCh = +b.dataset.ref; render(); window.scrollTo(0, 0); }));
       return;
@@ -598,11 +669,57 @@
       <div class="progress">${prog}</div>
       <p class="why">${it.sec ? `<b>Section ${it.sec}</b> · ${it.marks} mark${it.marks > 1 ? 's' : ''} · ${esc(it.why)}` : it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)} ${pyqTag(q)}</p>
       <div class="qtext">${v.text}</div>
+      ${session.test ? '' : `<details class="mpoints" id="mp"><summary>What earns the marks</summary><div class="mbody" id="mpb"></div></details>`}
       <div id="work"></div>
       <div id="hints"></div>
       <div id="fb"></div>
       <div class="row" id="ctl"></div></div>`;
+    bindPoints(st);
     if (type === 'num') playNum(st); else if (type === 'mcq') playMcq(st); else if (type === 'self') playSelf(st); else if (type === 'text') playText(st); else playOrder(st);
+  }
+
+  /* What earns the marks: how an examiner splits the marks for this kind of question, before the student answers.
+     The static part works offline; the AI part (when a tutor key is set up) turns it into value points for this exact question, without the answer. */
+  const mpCache = {};
+  const halfTxt = x => { const w = Math.floor(x), f = x - w > 0.25; return (w ? w : '') + (f ? '½' : '') || '0'; };
+  function marksFor(st) {
+    if (st.it.marks) return st.it.marks;
+    if (st.q.pyq) return st.q.pyq.marks;
+    if (st.type === 'self') return st.v.scheme.reduce((a, x) => a + x[1], 0);
+    if (st.type === 'mcq') return 1;
+    return st.type === 'num' ? 2 : st.type === 'order' ? 2 : 2;
+  }
+  function staticPoints(st) {
+    const M = marksFor(st), q = st.q, ar = q.skill === 'assertion' || q.ar, cs = SUB.id === 'cs';
+    const li = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
+    if (st.type === 'self') { const sc = st.v.scheme; return `<p><b>${M} mark${M > 1 ? 's' : ''}, ${sc.length} value point${sc.length > 1 ? 's' : ''}:</b> ${sc.map(x => halfTxt(x[1])).join(' + ')}.</p><p class="small mute">Write it on paper first. Cover one point per step, in order; the full value points open when you mark yourself.</p>`; }
+    if (st.type === 'mcq' && ar) return `<p><b>1 mark, all or nothing.</b></p>${li(['Decide if Assertion A is true on its own.', 'Decide if Reason R is true on its own.', 'Only if both are true: does R actually explain why A is true?'])}`;
+    if (st.type === 'mcq') return `<p><b>1 mark, all or nothing.</b> No marks for working, so spend under a minute.</p>${li(['Rule out options that break a unit, a sign or a limiting case.', 'Watch the words NOT, always, only and both.'])}`;
+    if (st.type === 'num') return `<p><b>Typical split for a ${M} mark numerical:</b></p>${li([M >= 2 ? '½ for the correct formula, written before numbers' : 'The method is not marked separately in a 1 mark numerical', '½ for substituting values in SI units', `${halfTxt(Math.max(M - 1, 0.5))} for the final value with the correct unit`, 'A missing or wrong unit costs ½; an error is penalised only once'])}`;
+    if (st.type === 'text') return `<p><b>${cs ? 'Output and code questions' : 'Short answers'} are marked part by part.</b></p>${li(cs ? ['Every printed value, separator and line break counts.', 'Formatting slips (missing #, brackets, new lines) cost ½.', 'For SQL: about ½ for the SELECT part and ½ for the condition or grouping.'] : ['Use the exact term the syllabus uses.', 'One idea per value point.'])}`;
+    return `<p><b>Each step in the right place earns its share</b>, rounded down to the half mark.</p>`;
+  }
+  function bindPoints(st) {
+    const d = $('#mp'); if (!d) return;
+    d.addEventListener('toggle', () => {
+      if (!d.open || d.dataset.done) return; d.dataset.done = '1';
+      const can = TUTOR && TUTOR.hasKey() && !guardian;
+      $('#mpb').innerHTML = staticPoints(st) + (can ? `<button class="btn" type="button" id="mp-ai">Value points for this question (AI)</button><div id="mp-out"></div>` : `<p class="small mute">With the AI tutor switched on, this panel can list the value points for this exact question.</p>`);
+      if (mpCache[st.q.id]) { $('#mp-out').innerHTML = mpCache[st.q.id]; $('#mp-ai').remove(); }
+      if (!$('#mp-ai')) return;
+      $('#mp-ai').addEventListener('click', async e => {
+        const b = e.target; b.disabled = true; b.textContent = 'Working out the value points…';
+        const plain = h => { const x = document.createElement('div'); x.innerHTML = h; x.querySelectorAll('br').forEach(br => br.replaceWith('\n')); return x.textContent.replace(/\n{3,}/g, '\n\n').trim(); };
+        const M = marksFor(st), kind = { mcq: 'multiple choice (one correct option)', num: 'numerical', text: 'short written or output answer', order: 'put the steps in order', self: 'written answer' }[st.type];
+        let ctx = `Subject: ${SUB.name}\nMarks: ${M}\nType: ${kind}${st.q.pyq ? `\nFrom: CBSE ${st.q.pyq.year} board paper, ${st.q.pyq.q}` : ''}\nChapter: ${CHAPTERS[st.q.ch]}, topic: ${st.q.topic}\n\nQuestion:\n${plain(st.v.text)}`;
+        if (st.v.opts && st.type === 'mcq') ctx += '\n\nOptions:\n' + st.v.opts.map((o, i) => String.fromCharCode(97 + i) + ') ' + plain(o.t || o)).join('\n');
+        if (st.type === 'self') ctx += '\n\nOfficial value points (for your reference only, never reveal their content):\n' + st.v.scheme.map(x => `(${x[1]}) ${plain(x[0])}`).join('\n');
+        try {
+          const reply = await TUTOR.ask([{ role: 'user', content: ctx + '\n\nWhat earns the marks here?' }], 'points');
+          mpCache[st.q.id] = `<div class="ai">${tutorText(reply)}</div>`; const out = $('#mp-out'); if (out) out.innerHTML = mpCache[st.q.id]; b.remove();
+        } catch (err) { b.disabled = false; b.textContent = 'Try again'; const out = $('#mp-out'); if (out) out.innerHTML = `<p class="small" style="color:var(--bad)">${esc(err.message)}</p>`; }
+      });
+    });
   }
 
   function hintButton(st, onHint) {
@@ -858,7 +975,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + gotOf(session.results[j], j), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
     const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
-    app.innerHTML = `<div class="player"><h1>${session.paper ? esc(/^Past paper/.test(session.title) ? session.title.replace('Past paper: ', '') : session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+    app.innerHTML = `<div class="player"><h1>${session.paper ? esc(/^Past paper/.test(session.title) ? session.title.replace('Past paper: ', '') : session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Session complete'}</h1>
       ${bySec ? `<table class="secs"><tbody>${bySec}</tbody></table>` : ''}
       ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. ${/^Past paper/.test(session.title) ? 'Written answers are self-marked against the CBSE value points. This is practice, not a predicted board mark.' : 'These are marks for objective questions answered on screen, not a predicted board mark.'}</p>` : ''}
       ${isTest ? `<p class="mute">${score >= 80 ? 'Strong result. These topics will now be spaced further apart.' : score >= 50 ? 'Getting there. Read the reviews below, then retake the test tomorrow.' : 'These topics need another pass. Read the reviews below before you retry.'}</p>` : ''}
@@ -867,7 +984,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
       <div class="card"><div class="stat">${mins}</div><div class="small mute">minutes</div></div></div>
       ${Object.keys(errs).length ? `<h2>What tripped you up</h2>${Object.entries(errs).sort((a, b) => b[1] - a[1]).map(([e, n]) => `<p>${esc(e)} <span class="mute">× ${n}</span></p>`).join('')}<p class="small mute">These come back with new numbers in the next few days.</p>` : '<p>No mistakes this round. Harder and mixed problems will show up next time.</p>'}
       ${missed.length ? `<h2>Review before you move on</h2>${missed.map(q => reviewCard(q)).join('')}` : ''}
-      <div class="row" style="margin-top:16px"><button class="btn primary" id="home">Back to the station</button><button class="btn" id="nb">Mistake notebook</button></div></div>`;
+      <div class="row" style="margin-top:16px"><button class="btn primary" id="home">Back to Today</button><button class="btn" id="nb">Mistake notebook</button></div></div>`;
     session = null;
     $('#home').addEventListener('click', () => nav('home'));
     $('#nb').addEventListener('click', () => nav('notebook'));
@@ -892,7 +1009,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
 
   /* ---------- progress & parent view ---------- */
   /* ---------- progress dashboard: exam tracker, radar charts, bars, summaries ---------- */
-  const BAND_COL = { Secure: '#5ad19a', Developing: '#4fd1e8', Emerging: '#f2c14e', Gap: '#ff6b6b', New: '#3a546e', Started: '#7f97ad' };
+  const BAND_COL = { Secure: '#26a066', Developing: '#4f7cf0', Emerging: '#e3a52d', Gap: '#e0605e', New: '#d0d8e5', Started: '#97a3b8' };
   const subChs = sub => sub.chapters.map((n, i) => sub.base + i + 1);
   function subjectStats(sub) {
     const map = {}; for (const q of SZQ) if (subOf(q.ch) === sub) { const k = leafKey(q); map[k] = map[k] || { key: k, ch: q.ch, q }; }
@@ -909,28 +1026,28 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
   function ring(pct, big, small, col) {
     const r = 46, c = 2 * Math.PI * r, p = Math.max(0, Math.min(100, pct));
-    return `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(big + ' ' + small)}"><circle cx="60" cy="60" r="${r}" fill="none" stroke="#1d3550" stroke-width="10"/>
+    return `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(big + ' ' + small)}"><circle cx="60" cy="60" r="${r}" fill="none" stroke="#e9edf4" stroke-width="10"/>
       <circle cx="60" cy="60" r="${r}" fill="none" stroke="${col}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(c * p / 100).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 60 60)"/>
-      <text x="60" y="60" text-anchor="middle" font-size="30" font-weight="800" fill="#eaf2f8">${esc(big)}</text><text x="60" y="80" text-anchor="middle" font-size="11" fill="#9fb6c9">${esc(small)}</text></svg>`;
+      <text x="60" y="60" text-anchor="middle" font-size="30" font-weight="800" fill="#16203a">${esc(big)}</text><text x="60" y="80" text-anchor="middle" font-size="11" fill="#5d6880">${esc(small)}</text></svg>`;
   }
   const pbar = (label, n, total, col) => `<div class="pbar"><div class="pbar-top"><span>${label}</span><span><b>${n}</b> of ${total}</span></div><div class="pbar-track"><i style="width:${total ? Math.round(100 * n / total) : 0}%;background:${col}"></i></div></div>`;
   function trackerCards() {
     return `<div class="grid three">${[SUBJECTS.phy, SUBJECTS.chem, SUBJECTS.cs].map(sub => { const st = subjectStats(sub); const d = st.days;
       /* The ring fills as the exam approaches, over a 120 day run-in */
-      const col = d == null ? '#3a546e' : d <= 14 ? '#ff6b6b' : d <= 45 ? '#f2c14e' : '#4fd1e8';
+      const col = d == null ? '#d0d8e5' : d <= 14 ? '#e0605e' : d <= 45 ? '#e3a52d' : '#4f7cf0';
       return `<div class="card tracker"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
         <div class="tracker-body"><h3>${sub.name}</h3><p class="small mute">${examDate(sub) ? 'Paper on ' + new Date(examDate(sub) + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Exam date not set'}</p>
-        ${pbar('Topics tried', st.seen, st.total, '#4fd1e8')}${pbar('Topics secure', st.secure, st.total, '#5ad19a')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ff9d5c')}</div></div>`; }).join('')}</div>`;
+        ${pbar('Topics tried', st.seen, st.total, '#4f7cf0')}${pbar('Topics secure', st.secure, st.total, '#26a066')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ef8a2b')}</div></div>`; }).join('')}</div>`;
   }
   function radar(axes, col) {
     const n = axes.length, cx = 180, cy = 150, Rr = 92;
     const pt = (i, f) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Rr * f * Math.cos(a), cy + Rr * f * Math.sin(a)]; };
     const poly = f => axes.map((x, i) => pt(i, typeof f === 'function' ? f(x) : f).map(v => v.toFixed(1)).join(',')).join(' ');
     const lab = (x, i) => { const [px, py] = pt(i, 1.2), anchor = Math.abs(px - cx) < 12 ? 'middle' : px > cx ? 'start' : 'end'; const words = x.name.split(' '), half = Math.ceil(words.length / 2), l1 = words.length > 2 ? words.slice(0, half).join(' ') : x.name, l2 = words.length > 2 ? words.slice(half).join(' ') : '';
-      return `<text x="${px.toFixed(1)}" y="${(py - (l2 ? 6 : 0)).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" fill="#cfe0ee">${esc(l1)}${l2 ? `<tspan x="${px.toFixed(1)}" dy="13">${esc(l2)}</tspan>` : ''}<tspan x="${px.toFixed(1)}" dy="14" font-weight="800" fill="${x.n === undefined || x.n >= 3 ? '#eaf2f8' : '#7f97ad'}">${x.n === undefined || x.n >= 3 ? x.v : '–'}</tspan></text>`; };
+      return `<text x="${px.toFixed(1)}" y="${(py - (l2 ? 6 : 0)).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" fill="#33415c">${esc(l1)}${l2 ? `<tspan x="${px.toFixed(1)}" dy="13">${esc(l2)}</tspan>` : ''}<tspan x="${px.toFixed(1)}" dy="14" font-weight="800" fill="${x.n === undefined || x.n >= 3 ? '#16203a' : '#97a3b8'}">${x.n === undefined || x.n >= 3 ? x.v : '–'}</tspan></text>`; };
     return `<svg class="radar" viewBox="-50 0 460 310" role="img" aria-label="${esc(axes.map(x => x.name + ' ' + x.v).join(', '))}">
-      ${[0.25, 0.5, 0.75, 1].map(f => `<polygon points="${poly(f)}" fill="${f === 1 ? '#122840' : 'none'}" stroke="#25435f" stroke-width="1"/>`).reverse().join('')}
-      ${axes.map((x, i) => { const [px, py] = pt(i, 1); return `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="#25435f"/>`; }).join('')}
+      ${[0.25, 0.5, 0.75, 1].map(f => `<polygon points="${poly(f)}" fill="${f === 1 ? '#f5f7fb' : 'none'}" stroke="#d6dce7" stroke-width="1"/>`).reverse().join('')}
+      ${axes.map((x, i) => { const [px, py] = pt(i, 1); return `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="#d6dce7"/>`; }).join('')}
       <polygon points="${poly(x => Math.max(0.03, x.v / 100))}" fill="${col}" fill-opacity="0.28" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
       ${axes.map((x, i) => { const [px, py] = pt(i, Math.max(0.03, x.v / 100)); return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${col}"/>`; }).join('')}
       ${axes.map(lab).join('')}</svg>`;
@@ -940,16 +1057,16 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
       return `<button class="cbar" data-ch="${c.ch}" title="Open chapter"><span class="cbar-name">Ch ${chNo(c.ch)} <span class="mute">${esc(CHAPTERS[c.ch])}</span></span>
         <span class="cbar-track"><i class="cov" style="width:${Math.round(100 * c.seen / c.total)}%"></i><i style="width:${c.v}%;background:${BAND_COL[band]}"></i></span>
         <span class="cbar-val"><b>${c.v}</b> <span class="small mute">${c.seen}/${c.total}</span></span></button>`; }).join('')}</div>
-      <p class="small mute"><span class="key" style="background:#5ad19a"></span>Secure <span class="key" style="background:#4fd1e8"></span>Developing <span class="key" style="background:#f2c14e"></span>Emerging <span class="key" style="background:#ff6b6b"></span>Gap <span class="key" style="background:#7f97ad"></span>Started <span class="key cov"></span>Share of topics tried. The number is mastery across all topics in the chapter, with untried topics counted as zero.</p>`;
+      <p class="small mute"><span class="key" style="background:#26a066"></span>Secure <span class="key" style="background:#4f7cf0"></span>Developing <span class="key" style="background:#e3a52d"></span>Emerging <span class="key" style="background:#e0605e"></span>Gap <span class="key" style="background:#97a3b8"></span>Started <span class="key cov"></span>Share of topics tried. The number is mastery across all topics in the chapter, with untried topics counted as zero.</p>`;
   }
   function activityChart(A) {
     const days = []; const t0 = new Date(); t0.setHours(0, 0, 0, 0);
     for (let i = 13; i >= 0; i--) { const d = new Date(t0 - i * DAY), k = d.toDateString(), at = A.filter(a => new Date(a.t).toDateString() === k); days.push({ d, n: at.length, ok: at.filter(a => a.correct).length }); }
     const max = Math.max(10, ...days.map(x => x.n)), W = 26, H = 110;
     return `<svg class="act" viewBox="0 0 ${14 * W} ${H + 34}" role="img" aria-label="Questions answered on each of the last 14 days">
-      ${days.map((x, i) => { const h = x.n / max * H, hk = x.ok / max * H; return `<rect x="${i * W + 4}" y="${H - h}" width="${W - 8}" height="${Math.max(h, x.n ? 2 : 0)}" rx="3" fill="#33506c"/><rect x="${i * W + 4}" y="${H - hk}" width="${W - 8}" height="${hk}" rx="3" fill="#5ad19a"/>${x.n ? `<text x="${i * W + W / 2}" y="${H - h - 4}" text-anchor="middle" font-size="9" fill="#9fb6c9">${x.n}</text>` : `<rect x="${i * W + 4}" y="${H - 2}" width="${W - 8}" height="2" fill="#1d3550"/>`}
-        <text x="${i * W + W / 2}" y="${H + 14}" text-anchor="middle" font-size="9" fill="#9fb6c9">${x.d.getDate()}</text><text x="${i * W + W / 2}" y="${H + 26}" text-anchor="middle" font-size="8" fill="#6f879d">${'SMTWTFS'[x.d.getDay()]}</text>`; }).join('')}</svg>
-      <p class="small mute"><span class="key" style="background:#5ad19a"></span>Correct <span class="key" style="background:#33506c"></span>Answered</p>`;
+      ${days.map((x, i) => { const h = x.n / max * H, hk = x.ok / max * H; return `<rect x="${i * W + 4}" y="${H - h}" width="${W - 8}" height="${Math.max(h, x.n ? 2 : 0)}" rx="3" fill="#cdd6e6"/><rect x="${i * W + 4}" y="${H - hk}" width="${W - 8}" height="${hk}" rx="3" fill="#26a066"/>${x.n ? `<text x="${i * W + W / 2}" y="${H - h - 4}" text-anchor="middle" font-size="9" fill="#5d6880">${x.n}</text>` : `<rect x="${i * W + 4}" y="${H - 2}" width="${W - 8}" height="2" fill="#e9edf4"/>`}
+        <text x="${i * W + W / 2}" y="${H + 14}" text-anchor="middle" font-size="9" fill="#5d6880">${x.d.getDate()}</text><text x="${i * W + W / 2}" y="${H + 26}" text-anchor="middle" font-size="8" fill="#8a94a8">${'SMTWTFS'[x.d.getDay()]}</text>`; }).join('')}</svg>
+      <p class="small mute"><span class="key" style="background:#26a066"></span>Correct <span class="key" style="background:#cdd6e6"></span>Answered</p>`;
   }
   /* The facts every summary is written from. The same lines go to the AI tutor, so it cannot invent numbers. */
   function summaryFacts(st) {
@@ -966,7 +1083,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
   function autoSummary(st) {
     const f = summaryFacts(st), name = S.profile.name || 'The student', t = l => l.q.topic + ' (Ch ' + chNo(l.ch) + ')';
-    if (!st.A.length) return `<p>${esc(name)} has not started ${st.sub.name} in Station Zero yet${st.days > 0 ? ', with ' + st.days + ' days to the paper' : ''}. A first 15 minute mission will fill this page in.</p>`;
+    if (!st.A.length) return `<p>${esc(name)} has not started ${st.sub.name} in ${BRAND} yet${st.days > 0 ? ', with ' + st.days + ' days to the paper' : ''}. A first 15 minute session will fill this page in.</p>`;
     const out = [];
     out.push(`<b>Where things stand.</b> ${st.days > 0 ? st.days + ' days to the paper. ' : ''}${st.seen} of ${st.total} topics tried and ${st.secure} secure. Of the ${st.high} high relevance topics, ${st.highSecure} are secure. Overall ${f.allPct}% of ${st.A.length} answers were correct.`);
     out.push(`<b>This week.</b> ${f.week.length ? `Practised on ${f.days} day${f.days === 1 ? '' : 's'} (target 4), ${f.week.length} questions, ${f.weekPct}% correct.` : 'No practice in the last 7 days.'}`);
@@ -1007,11 +1124,11 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
       <p class="small mute">Written by the AI tutor from the figures on this page only. It refreshes about once a week and counts as one tutor question.</p></div>`;
   }
   function dashboard() {
-    const st = subjectStats(SUB), col = { phy: '#4fd1e8', chem: '#5ad19a', cs: '#b58cff' }[SUB.id];
-    return `<h2>Exam tracker</h2>${trackerCards()}
+    const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8' }[SUB.id];
+    return `<h2>Exam countdown</h2>${trackerCards()}
       <h2>Strengths and weak areas: ${SUB.name}</h2>
       <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
-        <div class="card"><h3>By type of question</h3>${radar(st.types, '#ff9d5c')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>
+        <div class="card"><h3>By type of question</h3>${radar(st.types, '#ef8a2b')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>
       <h2>Summary</h2>
       <div class="grid two"><div class="card summary"><h3>Progress so far</h3>${autoSummary(st)}</div>${aiSummaryCard(st)}</div>
       <h2>Chapter progress</h2><div class="card">${chapterBars(st)}</div>
@@ -1040,7 +1157,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
     const due = LEAVES.filter(l => S.srs[l.key] && S.srs[l.key].due < now + 3 * DAY).length;
     const solo = A.length ? Math.round(100 * A.filter(SZ.independent).length / A.length) : 0;
     const hintDep = A.length ? Math.round(100 * A.filter(a => a.hints || a.solutionViewed).length / A.length) : 0;
-    const report = `Station Zero weekly report for ${S.profile.name}, ${SUB.name}, ${new Date().toDateString()}
+    const report = `${BRAND} weekly report for ${S.profile.name}, ${SUB.name}, ${new Date().toDateString()}
 Practice this week: ${new Set(week.map(a => new Date(a.t).toDateString())).size} days, ${mins} minutes, ${week.length} questions (${pct(week)} correct).
 Solved without help: ${solo}%. Hint dependency: ${hintDep}%.
 Retention after 7 days: ${pct(r7)} (${r7.length} checks). After 30 days: ${pct(r30)} (${r30.length} checks).
@@ -1248,7 +1365,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     const blob = new Blob([JSON.stringify(S)], { type: 'application/json' });
     const name = `station-zero-${(S.profile.name || 'backup').replace(/\W+/g, '-').toLowerCase()}-${new Date().toISOString().slice(0, 10)}.json`;
     const file = new File([blob], name, { type: 'application/json' });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: 'Station Zero backup' }).catch(() => {}); return; }
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: BRAND + ' backup' }).catch(() => {}); return; }
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     toast('Backup saved');
@@ -1259,7 +1376,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
       const B = JSON.parse(txt); if (!B || !Array.isArray(B.attempts)) throw new Error('bad');
       const added = SYNC ? SYNC.merge(S, B, srsFor, examMs()) : 0;
       save(); toast(`Imported ${added} new attempts`); nav('home');
-    }).catch(() => toast('That file is not a Station Zero backup'));
+    }).catch(() => toast('That file is not a ' + BRAND + ' backup'));
   }
 
   /* Offline support */

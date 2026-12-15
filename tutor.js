@@ -1,4 +1,4 @@
-/* Station Zero AI tutor.
+/* Board Ready 12 AI tutor.
    Explains a mistake in different words and answers doubts. It never marks answers: the app's own solver does that.
    The API key is typed into Settings by the account owner and stays in this browser only. It is not part of the
    app's code, the backup file or the cloud sync. Requests go straight from this device to the Claude API. */
@@ -7,7 +7,7 @@
   /* Monthly budget in US dollars (the API bills in dollars; 10 USD is a little under 10 euros). Sonnet 5.5 list prices per million tokens. */
   const MONTHLY_BUDGET_USD = 10, PRICE_IN = 2, PRICE_OUT = 10;
   const MODEL = 'claude-sonnet-5-5'; /* locked to Sonnet at the account owner's request */
-  const SYSTEM = `You are the tutor inside Station Zero, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
+  const SYSTEM = `You are the tutor inside Board Ready 12, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
 
 How to help:
 - The app has already marked the answer and shows its own worked solution. Treat that solution as correct and build on it. Never re-mark the answer or contradict the marking; if the student thinks the marking is wrong, walk through the solution step by step instead.
@@ -47,6 +47,13 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
   SYSTEMS.chem = SYSTEM.replace('Class 12 CBSE Physics student', 'Class 12 CBSE Chemistry student').replace('using NCERT notation and SI units', 'using NCERT notation, IUPAC names and the units used in NCERT');
   SYSTEMS.summary = `You write a short progress summary for a Class 12 CBSE student and the family members who follow the student's revision. You are given figures from a revision app. Use only those figures: never invent numbers, topics, marks or dates. Never predict a board mark or grade. Be specific, warm and direct, and write to the student as "you".
 Write plain text in three short paragraphs that start with these bold labels: **Where you stand.** **Strengths and gaps.** **This week.** In the last paragraph give at most three concrete actions, putting high board relevance weak topics first, then chapters not started. Keep the whole summary under 140 words. No headings, lists or tables.`;
+  SYSTEMS.points = `You help a Class 12 CBSE student (board exam 2027, NCERT syllabus 2026-27) see how a board examiner will award marks for one question, before or after the student answers it. You are given the subject, the question, its marks and its type, and sometimes the official value points.
+Explain what earns the marks, not the answer:
+- List the value points an examiner looks for, each with its share of the marks in half marks, in the order they should appear in the answer. The shares must add up to the question's marks.
+- For each point say what must be shown (for example: state the law, write the formula, substitute with units, final value with unit, labelled diagram, function header, loop, condition, output line).
+- Then give at most two common ways students lose marks on this kind of question.
+Never state the final answer, the correct option, a numerical result, an output, or a finished derivation or program, even if the official value points contain them. If asked only for the answer, say what to show instead.
+Format: plain text, no LaTeX, no Markdown tables or headings. Use short numbered lines for the value points, like "1. (½) ...". Under 150 words.`;
   T.ask = async function (messages, sub) {
     const key = localStorage.getItem(KEY);
     if (!key) throw new Error('The tutor is not set up on this device yet. Add the key under Progress, Settings.');

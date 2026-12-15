@@ -147,3 +147,8 @@ table.data th,table.data td{border:1px solid var(--line);padding:4px 9px;text-al
 .opt table.data{margin:0}
 .textans textarea,.textans input{flex:1 1 240px;min-height:50px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#0a1622;color:inherit;font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .review .formulas div{white-space:pre-wrap}
+
+.b-H{background:#7a3b1d;color:#ffd9b8}.b-M{background:#3a4a6a;color:#cfe0ff}.b-L{background:#2a3340;color:#9fb0c3}
+.focus{margin:16px 0}.focus h2{margin-top:0}.focus ul{margin:4px 0 10px 20px;padding:0}.focus li{margin:3px 0}
+table.mock td{vertical-align:middle}
+.why .tag,summary .tag{font-size:12px;padding:1px 7px;margin-left:4px}

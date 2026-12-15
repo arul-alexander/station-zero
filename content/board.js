@@ -1,0 +1,154 @@
+/* Board exam focus for CBSE Class 12 (2026-27).
+   rel: how often a topic is examined in the board paper. H = asked most years, M = asked in some years,
+   L = rarely asked or low marks. These are estimates from the syllabus unit marks and the question patterns
+   that recur in recent board and CBSE sample papers. They are not a count of past paper questions.
+   focus: per chapter guidance: unit marks, how the chapter is asked, what to be able to do, where marks are lost. */
+(function () {
+  const rel = {};
+  const set = (ch, level, leaves) => leaves.split(' ').forEach(l => { rel[ch + ':' + l] = level; });
+
+  /* ---------- Physics ---------- */
+  set(1, 'H', 'dipole-field dipole-torque gauss gauss-apps'); set(1, 'M', 'coulomb inverse-square field-point field-direction field-lines'); set(1, 'L', 'quantisation');
+  set(2, 'H', 'potential equipotential capacitance dielectric cap-energy cap-combination'); set(2, 'M', 'potential-energy conductors');
+  set(3, 'H', 'drift resistivity emf-internal bridge kirchhoff'); set(3, 'M', 'resistor-combination power');
+  set(4, 'H', 'b-loop charge-in-b force-wire galvanometer'); set(4, 'M', 'b-wire b-solenoid loop-torque');
+  set(5, 'H', 'materials'); set(5, 'M', 'magnet-torque'); set(5, 'L', 'magnet-field');
+  set(6, 'H', 'faraday motional inductance lenz'); set(6, 'M', 'generator');
+  set(7, 'H', 'lcr resonance ac-power transformer'); set(7, 'M', 'rms reactance phasor');
+  set(8, 'H', 'spectrum displacement'); set(8, 'M', 'em-basics');
+  set(9, 'H', 'lens tir lensmaker prism instruments'); set(9, 'M', 'mirror lens-power refraction');
+  set(10, 'H', 'ydse interference diffraction huygens'); set(10, 'L', 'polarisation');
+  set(11, 'H', 'photoelectric debroglie'); set(11, 'M', 'photon');
+  set(12, 'H', 'bohr-energy spectra bohr-postulates'); set(12, 'M', 'bohr-radius rutherford');
+  set(13, 'H', 'binding'); set(13, 'M', 'nuclear-size nuclear-force fission-fusion');
+  set(14, 'H', 'doping junction rectifier bands'); set(14, 'M', 'carriers');
+
+  /* ---------- Computer Science (083) ---------- */
+  set(101, 'H', 'slicing str-methods list-methods dict operators random'); set(101, 'M', 'str-loop list-alias list-loop mutability loops');
+  set(102, 'H', 'default-args scope calls define func-errors'); set(102, 'M', 'keyword-args mutable-args return str-func'); set(102, 'L', 'func-types');
+  set(103, 'H', 'try-flow'); set(103, 'M', 'except-match exc-names'); set(103, 'L', 'raise');
+  set(104, 'H', 'readline line-loop words modes'); set(104, 'M', 'read seek write open text-ideas');
+  set(105, 'H', 'pickle eof-loop update'); set(105, 'M', 'bin-modes pickle-ideas');
+  set(106, 'H', 'writer reader search'); set(106, 'M', 'csv-ideas');
+  set(107, 'H', 'push-pop stack-func'); set(107, 'M', 'stack-use stack-ideas');
+  set(108, 'H', 'devices device-compare topology protocols fullforms case'); set(108, 'M', 'switching terms address wired wireless net-types web'); set(108, 'L', 'evolution');
+  set(109, 'H', 'degree keys foreign ddl-dml'); set(109, 'M', 'terms cartesian'); set(109, 'L', 'dbms');
+  set(110, 'H', 'constraints update delete alter'); set(110, 'M', 'types insert commands');
+  set(111, 'H', 'where like order aggregate group having write'); set(111, 'M', 'logic between-in null distinct sql-errors');
+  set(112, 'H', 'equi natural join-write'); set(112, 'M', 'product join-on join-group join-ideas');
+  set(113, 'H', 'fetch commit connect cursor'); set(113, 'M', 'rows params');
+
+  const focus = {
+    1: { marks: 'Unit I and II together (Chapters 1 to 3): 16 of 70 marks.',
+      asked: 'One or two MCQs, a 2 or 3 mark numerical, and often a 5 mark question built on a Gauss derivation or the dipole.',
+      must: ['Derive the field of an infinite line, an infinite plane sheet and a thin spherical shell from Gauss\'s law.', 'Derive the dipole field on the axial and equatorial line, and the torque on a dipole in a uniform field.', 'Draw field lines for a single charge, a dipole and two like charges.', 'Solve superposition numericals with two or three point charges.'],
+      lose: 'Missing the Gaussian surface diagram, dropping the direction of a vector answer, and using cm without converting to m.' },
+    2: { marks: 'Unit I and II together (Chapters 1 to 3): 16 of 70 marks.',
+      asked: 'Capacitor numericals appear almost every year, usually 2 or 3 marks, with a derivation in the 5 mark slot in some years.',
+      must: ['Derive the capacitance of a parallel plate capacitor, with and without a dielectric slab.', 'Derive the energy stored in a capacitor and the energy density.', 'Handle series and parallel networks, and the battery connected versus disconnected cases.', 'State the properties of equipotential surfaces and sketch them.'],
+      lose: 'Mixing up what stays constant: charge when the battery is removed, potential when it stays connected.' },
+    3: { marks: 'Unit I and II together (Chapters 1 to 3): 16 of 70 marks.',
+      asked: 'A Kirchhoff or cell numerical for 3 marks, drift velocity theory for 2 or 3 marks, and MCQs on resistivity and temperature.',
+      must: ['Derive I = neAv_d and the expression for resistivity in terms of relaxation time.', 'Apply Kirchhoff\'s rules to a two loop circuit with a clear sign convention.', 'Derive the Wheatstone bridge balance condition.', 'Solve cells in series and parallel with internal resistance.'],
+      lose: 'Sign errors in loop equations and forgetting internal resistance in the terminal voltage.' },
+    4: { marks: 'Unit III and IV together (Chapters 4 to 7): 17 of 70 marks.',
+      asked: 'A derivation (circular loop axis field, force between parallel wires, or torque on a loop) for 3 or 5 marks, plus MCQs on the motion of a charge.',
+      must: ['Derive the field on the axis of a circular current loop from the Biot-Savart law.', 'Use Ampere\'s law for a straight wire and a solenoid.', 'Derive the radius and period of a charge moving in a magnetic field.', 'Convert a galvanometer to an ammeter and a voltmeter, with the working.'],
+      lose: 'Wrong direction from the right hand rule, and mixing shunt (parallel, small) with series resistance (large).' },
+    5: { marks: 'Unit III and IV together (Chapters 4 to 7): 17 of 70 marks.',
+      asked: 'Mostly 1 and 2 mark questions on dia, para and ferromagnetic materials. Low marks, quick to secure.',
+      must: ['Compare dia, para and ferromagnetic materials: susceptibility, permeability, behaviour in a field, examples.', 'Treat a bar magnet as an equivalent solenoid and write the torque and potential energy in a field.', 'Draw the field lines of a bar magnet and explain why they form closed loops.'],
+      lose: 'Confusing the signs of susceptibility for the three classes of materials.' },
+    6: { marks: 'Unit III and IV together (Chapters 4 to 7): 17 of 70 marks.',
+      asked: 'Lenz\'s law direction questions as MCQs or 2 marks, motional emf and self or mutual inductance derivations for 3 marks.',
+      must: ['State Faraday\'s and Lenz\'s laws and predict the direction of induced current.', 'Derive motional emf for a rod moving in a field.', 'Derive the self inductance of a solenoid and the mutual inductance of two coaxial solenoids.', 'Explain the AC generator with its emf expression.'],
+      lose: 'Giving the size of the emf without its direction or polarity.' },
+    7: { marks: 'Unit III and IV together (Chapters 4 to 7): 17 of 70 marks.',
+      asked: 'An LCR series question (impedance, phase, resonance, power factor) is close to certain, often as the 5 mark or the case based question. Transformer theory for 2 or 3 marks.',
+      must: ['Draw the phasor diagram of a series LCR circuit and derive the impedance and phase angle.', 'Find the resonant frequency and state what happens to current and impedance at resonance.', 'Derive average power and explain power factor and wattless current.', 'Explain the transformer: principle, turns ratio, and the energy losses.'],
+      lose: 'Using peak values where rms is asked, and forgetting that power is used only in the resistor.' },
+    8: { marks: 'Unit V and VI together (Chapters 8 to 10): 18 of 70 marks.',
+      asked: 'One or two short questions: displacement current, ordering the spectrum, uses of each region.',
+      must: ['Explain displacement current and state the Ampere-Maxwell law.', 'Order the EM spectrum by wavelength or frequency and give one use and one source for each part.', 'State the properties of EM waves and relate E0, B0 and c.'],
+      lose: 'Ordering the spectrum the wrong way round and mixing up the uses of infrared, ultraviolet and X rays.' },
+    9: { marks: 'Unit V and VI together (Chapters 8 to 10): 18 of 70 marks.',
+      asked: 'The highest scoring optics chapter. A ray diagram of an instrument or a derivation (lens maker, prism, refraction at a spherical surface) for 3 or 5 marks, plus a lens numerical.',
+      must: ['Derive refraction at a spherical surface and the lens maker\'s formula.', 'Derive the prism formula and draw the i versus deviation graph.', 'Draw ray diagrams of the compound microscope and the astronomical telescope with magnifying power.', 'Solve lens and mirror numericals with the Cartesian sign convention.', 'State the conditions for total internal reflection and its uses.'],
+      lose: 'Sign convention slips, and ray diagrams without arrows or labels.' },
+    10: { marks: 'Unit V and VI together (Chapters 8 to 10): 18 of 70 marks.',
+      asked: 'Young\'s double slit fringe width numericals and theory nearly every year, Huygens constructions for 2 or 3 marks, single slit diffraction for 2 or 3 marks.',
+      must: ['Use Huygens\' principle to prove the laws of reflection and refraction.', 'Derive the conditions for bright and dark fringes and the fringe width in the double slit experiment.', 'Describe single slit diffraction and the width of the central maximum.', 'State the conditions for sustained interference and what coherent sources are.'],
+      lose: 'Confusing the interference and diffraction patterns, and unit slips between mm, nm and m.' },
+    11: { marks: 'Unit VII and VIII together (Chapters 11 to 13): 12 of 70 marks.',
+      asked: 'Photoelectric graphs and Einstein\'s equation almost every year, and a de Broglie wavelength numerical.',
+      must: ['Write Einstein\'s photoelectric equation and explain threshold frequency and stopping potential.', 'Draw and read the graphs: current versus intensity, current versus potential, stopping potential versus frequency.', 'Find the de Broglie wavelength of a particle and of an electron accelerated through V volts.'],
+      lose: 'Saying that intensity changes the stopping potential, and mixing eV with joule.' },
+    12: { marks: 'Unit VII and VIII together (Chapters 11 to 13): 12 of 70 marks.',
+      asked: 'Bohr model postulates and energy levels for 2 or 3 marks, and a spectral line numerical.',
+      must: ['State Bohr\'s postulates and derive the radius of the nth orbit.', 'Use E = -13.6/n² eV to find transition energies and wavelengths.', 'Name the spectral series and the region each lies in.', 'Describe the alpha scattering experiment and its conclusions.'],
+      lose: 'Dropping the negative sign of the energy and reversing n1 and n2 in the series formula.' },
+    13: { marks: 'Unit VII and VIII together (Chapters 11 to 13): 12 of 70 marks.',
+      asked: 'The binding energy per nucleon curve and mass defect numericals, and short questions on nuclear force. Radioactivity is not in the 2026-27 syllabus.',
+      must: ['Calculate mass defect and binding energy in MeV.', 'Draw the binding energy per nucleon curve and use it to explain fission and fusion.', 'State the properties of the nuclear force and sketch the potential energy graph.', 'Use R = R0 A^(1/3) and explain why nuclear density is constant.'],
+      lose: 'Using atomic mass units without converting with 931.5 MeV, and revising decay law topics that are no longer examined.' },
+    14: { marks: 'Unit IX (Chapter 14): 7 of 70 marks.',
+      asked: 'Seven marks from a short chapter: p-n junction characteristics, rectifier circuits, energy band diagrams. Often the case based question.',
+      must: ['Draw energy band diagrams for conductors, insulators and semiconductors, and for n type and p type.', 'Explain how the depletion region and the barrier potential form.', 'Draw the forward and reverse bias circuits and the I-V characteristic.', 'Draw half wave and full wave rectifier circuits with input and output waveforms.'],
+      lose: 'Circuit diagrams with the diode or battery the wrong way round, and unlabelled waveforms.' },
+
+    101: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'Several 1 mark questions (valid identifiers, operators, output of an expression) and 2 mark output or error correction questions on strings, lists and dictionaries.',
+      must: ['Predict the output of slicing with negative indexes and steps.', 'Know what each string, list and dictionary method returns, and which ones change the object in place.', 'Evaluate expressions using operator precedence, including //, %, ** and not, and, or.', 'Find the possible outputs of a random.randint or randrange program and the minimum and maximum values.'],
+      lose: 'Treating strings and tuples as changeable, and forgetting that the stop index of a slice or range is excluded.' },
+    102: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'An output question with default arguments or global variables for 2 or 3 marks, an error correction question for 2 marks, and writing a function for 3 marks.',
+      must: ['Trace calls with positional, keyword and default arguments.', 'Tell local from global variables and use the global keyword correctly.', 'Rewrite a program after correcting syntax and logical errors, underlining each correction.', 'Write a function that takes a list or string and returns or displays a result.'],
+      lose: 'Not underlining corrections, and forgetting that a function without return gives None.' },
+    103: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'Usually a 1 mark question on which block runs or which exception is raised, and a 2 mark question on try, except, finally.',
+      must: ['Say which of try, except, else and finally run for a given input.', 'Name the exception raised by common errors: ZeroDivisionError, ValueError, TypeError, IndexError, KeyError, NameError.', 'Write a try block that handles one or two named exceptions.'],
+      lose: 'Forgetting that finally always runs and that else runs only when no exception is raised.' },
+    104: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'A 3 mark question to write a function that reads a text file and counts or displays lines, words or characters. One MCQ on file modes or seek and tell.',
+      must: ['Write functions that count words, lines starting with a letter, or occurrences of a word.', 'Tell read(), readline() and readlines() apart by what they return.', 'Know each file mode: r, w, a, r+, w+, a+, and which ones erase the file.', 'Use with open(...) or close the file.'],
+      lose: 'Forgetting split() for words, not stripping the newline, and opening in w mode when the task is to add.' },
+    105: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'A 4 or 5 mark question to write functions that add, search, count or update records in a binary file with pickle.',
+      must: ['Write records with pickle.dump() and read them back with pickle.load().', 'Read all records with a while True loop inside try and except EOFError.', 'Update a record: load, change, then write back.', 'Open with the right mode: rb, wb, ab, rb+.'],
+      lose: 'Leaving out import pickle, using text modes, and missing the EOFError handling.' },
+    106: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'A 4 mark question to write functions that add rows to a CSV file and then read, search or count them.',
+      must: ['Create csv.writer and use writerow() and writerows().', 'Read with csv.reader and loop over the rows, remembering every value is a string.', 'Skip the header row and convert numbers with int() or float() before comparing.', 'Open the file with newline=\'\' when writing.'],
+      lose: 'Comparing a string from the file with a number, and leaving out import csv.' },
+    107: { marks: 'Unit 1, Computational Thinking and Programming: 40 of 70 marks across Chapters 1 to 7.',
+      asked: 'A 3 mark question to write push and pop functions on a list based stack, often with a condition on what gets pushed.',
+      must: ['Write push with append() and pop with pop(), checking for an empty stack first.', 'Display the stack from the top downwards.', 'Push only the items that meet a condition from a list or dictionary.', 'Explain LIFO, overflow and underflow.'],
+      lose: 'Popping without the empty check, and displaying the stack from the bottom.' },
+    108: { marks: 'Unit 2, Computer Networks: 10 of 70 marks.',
+      asked: 'A 5 mark case study on a campus network (cable layout, server location, hub or switch, repeater, type of network), plus full forms and a 2 mark comparison.',
+      must: ['Solve the case study: server goes in the building with the most computers, repeater where a cable run is over 100 m, switch or hub in every building.', 'Give full forms: HTTP, HTTPS, FTP, SMTP, POP3, TCP/IP, PPP, VoIP, URL, WWW, LAN, MAN, WAN, XML, HTML.', 'Compare hub with switch, router with gateway, and the star, bus and tree topologies.', 'State what each protocol is for.'],
+      lose: 'Giving a layout with no reason for the server location, and loose full forms.' },
+    109: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
+      asked: 'One or two 1 mark questions on degree, cardinality and keys, and a 2 mark question telling keys or command categories apart.',
+      must: ['Find the degree (columns) and cardinality (rows) of a table, also after rows or columns are added.', 'Tell primary, candidate, alternate and foreign keys apart with an example.', 'Sort commands into DDL and DML.'],
+      lose: 'Swapping degree and cardinality.' },
+    110: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
+      asked: 'Commands to write for 1 or 2 marks each: add a column or a primary key, change a value, delete rows, remove a table.',
+      must: ['Write ALTER TABLE to add, modify or drop a column and to add or drop a primary key.', 'Write UPDATE ... SET ... WHERE and DELETE FROM ... WHERE.', 'Tell DELETE from DROP, and ALTER from UPDATE.', 'Use the constraints: PRIMARY KEY, NOT NULL, UNIQUE, DEFAULT.'],
+      lose: 'Leaving out WHERE in UPDATE or DELETE, and writing ALTER where UPDATE is needed.' },
+    111: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
+      asked: 'The core of the SQL marks: write four queries on a given table for 4 marks, or give the output of four queries for 4 marks.',
+      must: ['Write queries with WHERE, LIKE patterns (% and _), BETWEEN, IN and IS NULL.', 'Sort with ORDER BY ... DESC.', 'Use COUNT, SUM, AVG, MAX and MIN, and know that they skip NULL.', 'Group with GROUP BY and filter groups with HAVING.'],
+      lose: 'Using WHERE where HAVING is needed, = NULL in place of IS NULL, and COUNT(*) versus COUNT(column).' },
+    112: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
+      asked: 'One or two of the query parts use two tables: an equi-join or natural join, and a question on the rows and columns of a Cartesian product.',
+      must: ['Write an equi-join with the join condition and a table prefix on the common column.', 'Write the same query with NATURAL JOIN.', 'Find the degree and cardinality of a Cartesian product.'],
+      lose: 'Leaving out the join condition, which gives a Cartesian product.' },
+    113: { marks: 'Unit 3, Database Management: 20 of 70 marks across Chapters 9 to 13.',
+      asked: 'A 4 or 5 mark question: complete or write a program that connects to MySQL and inserts, updates or displays records.',
+      must: ['Write the fixed steps: import mysql.connector, connect(host, user, passwd, database), cursor(), execute(), then fetch or commit(), close().', 'Tell fetchone(), fetchmany(n) and fetchall() apart, and use rowcount.', 'Pass values into a query with %s or format().', 'Call commit() after INSERT, UPDATE or DELETE.'],
+      lose: 'Forgetting commit() after a change, and calling execute() on the connection in place of the cursor.' }
+  };
+
+  window.SZB = { rel, focus, label: { H: 'High', M: 'Medium', L: 'Low' } };
+})();

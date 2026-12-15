@@ -18,3 +18,4 @@ Adaptive Class 12 Physics revision app (CBSE 2026-27 syllabus). Works offline on
 ## Subjects
 - Physics: chapters 1 to 14. Computer Science (CBSE 083): chapters 101 to 113, switched from the header.
 - Computer Science content is authored in `tools/cs_*.py` and built with `python3 tools/cs_build.py`. The build runs every program in Python 3 and every query in SQLite to produce the answers, then writes `content/cs-u1.js`, `content/cs-u23.js` and `content/cs-reviews.js`. Nothing runs code on the device.
+- Board focus: `content/board.js` holds a High, Medium or Low board relevance rating for every topic (estimates) and the exam focus guidance per chapter. The Board mock section draws ten questions per chapter weighted to those ratings.

@@ -1,6 +1,6 @@
 const path=process.argv[2]||require('path').join(__dirname,'..');
 global.window=global; global.SZ=require(path+'/engine.js');
-for (const f of ['c01-03','c04-08','c09-14','reviews','cs-u1','cs-u23','cs-reviews']) require(path+'/content/'+f+'.js');
+for (const f of ['c01-03','c04-08','c09-14','reviews','cs-u1','cs-u23','cs-reviews','board']) require(path+'/content/'+f+'.js');
 const Q=global.SZQ, R=global.SZR; let bad=0; const ids=new Set(); const per={};
 for (const q of Q){
   if(ids.has(q.id)){console.log('dup',q.id);bad++} ids.add(q.id); per[q.ch]=(per[q.ch]||0)+1;
@@ -21,4 +21,12 @@ for (const q of Q){
   if(bad>20) break;
 }
 console.log('templates',Q.length,'per chapter',JSON.stringify(per),'problems',bad);
+
+/* Board focus: every topic has a relevance rating, every rating points at a real topic, every chapter has guidance */
+{ const B=global.SZB, leaves=new Set(global.SZQ.map(q=>q.ch+':'+q.leaf)), chs=new Set(global.SZQ.map(q=>q.ch)); let bb=0;
+  for (const k of leaves) if (!'HML'.includes(B.rel[k]||'?')) { console.log('no board rating', k); bb++; }
+  for (const k of Object.keys(B.rel)) if (!leaves.has(k)) { console.log('rating for unknown topic', k); bb++; }
+  for (const ch of chs) { const f=B.focus[ch]; if (!f||!f.marks||!f.asked||!f.lose||!(f.must&&f.must.length>=3)) { console.log('no exam focus', ch); bb++; } }
+  const c={H:0,M:0,L:0}; for (const k of leaves) c[B.rel[k]]++; console.log('board ratings', JSON.stringify(c), 'problems', bb); if (bb) process.exit(1); }
+
 process.exit(bad?1:0);

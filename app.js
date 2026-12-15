@@ -116,9 +116,65 @@
   function recurrence(key) { const at = leafAttempts(key).slice(-10).filter(a => !a.correct && a.error); if (!at.length) return 0; const c = {}; at.forEach(a => c[a.error] = (c[a.error] || 0) + 1); return Math.min(1, (Math.max(...Object.values(c)) - 1) / 3); }
 
   /* ---------- concept reviews ---------- */
+  /* ---------- board exam focus ---------- */
+  const BOARD = window.SZB || { rel: {}, focus: {}, label: { H: 'High', M: 'Medium', L: 'Low' } };
+  const relOf = q => BOARD.rel[q.ch + ':' + q.leaf] || 'M';
+  const relTag = q => `<span class="tag b-${relOf(q)}" title="How often this topic is examined in the board paper (estimate)">Board: ${BOARD.label[relOf(q)]}</span>`;
+  const REL_ORDER = { H: 0, M: 1, L: 2 };
+  function focusCard(ch) {
+    const f = BOARD.focus[ch]; if (!f) return '';
+    const high = [...new Map(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => [q.topic, q])).keys()];
+    return `<div class="card focus"><h2>Exam focus</h2>
+      <p><b>Marks.</b> ${esc(f.marks)}</p>
+      <p><b>How it is asked.</b> ${esc(f.asked)}</p>
+      <p><b>Be able to.</b></p><ul>${f.must.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p><b>Where marks are lost.</b> ${esc(f.lose)}</p>
+      ${high.length ? `<p class="small"><span class="tag b-H">Board: High</span> ${high.map(esc).join(' · ')}</p>` : ''}</div>`;
+  }
+  /* A board mock leans on the topics the board asks most: High three parts, Medium two, Low a rare one.
+     No hints and one attempt, like the chapter test. */
+  const MOCK_W = { H: 3, M: 2, L: 0.4 };
+  function pickMock(pool, n) {
+    const r = SZ.rng(Date.now()), out = [], usedLeaf = {};
+    let left = r.shuffle(pool.slice());
+    while (out.length < n && left.length) {
+      const w = left.map(q => MOCK_W[relOf(q)] / (1 + 2 * (usedLeaf[q.ch + ':' + q.leaf] || 0)));
+      let x = Math.random() * w.reduce((a, b) => a + b, 0), i = 0;
+      while (i < left.length - 1 && (x -= w[i]) > 0) i++;
+      const q = left.splice(i, 1)[0]; usedLeaf[q.ch + ':' + q.leaf] = (usedLeaf[q.ch + ':' + q.leaf] || 0) + 1; out.push(q);
+    }
+    return out.map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Board mock: no hints, one attempt.', bucket: 'mock' }));
+  }
+  const mockTitle = ch => 'Board mock: Ch ' + chNo(ch);
+  const FULL_MOCK = () => 'Board mock: ' + SUB.name + ' mixed';
+  function buildMock(ch) { return pickMock(SZQ.filter(q => q.ch === ch), 10); }
+  function buildFullMock() {
+    /* Chapters share 25 questions in proportion to their board marks */
+    const total = CHS().reduce((a, ch) => a + MARKS[ch], 0); let items = [];
+    for (const ch of CHS()) items = items.concat(pickMock(SZQ.filter(q => q.ch === ch), Math.max(1, Math.round(25 * MARKS[ch] / total))));
+    return SZ.rng(Date.now()).shuffle(items).map(it => Object.assign(it, { mixed: true }));
+  }
+  function mockHistory(title) {
+    const runs = {};
+    for (const a of S.attempts) if (a.mode === title && a.sid && a.skill !== 'selection') (runs[a.sid] = runs[a.sid] || []).push(a);
+    return Object.entries(runs).map(([sid, at]) => ({ t: +sid, n: at.length, ok: at.filter(a => a.correct).length })).filter(x => x.n >= 3).sort((a, b) => a.t - b.t);
+  }
+  function renderMock() {
+    const row = (title, name, sub, ch) => { const h = mockHistory(title), last = h[h.length - 1], best = h.reduce((m, x) => Math.max(m, x.ok / x.n), 0);
+      return `<tr><td>${name}<br><span class="small mute">${sub}</span></td><td>${last ? `<b>${last.ok}/${last.n}</b><br><span class="small mute">${new Date(last.t).toLocaleDateString([], { day: 'numeric', month: 'short' })}${h.length > 1 ? ' · best ' + Math.round(best * 100) + '% in ' + h.length + ' attempts' : ''}</span>` : '<span class="mute">Not taken</span>'}</td><td><button class="btn ${last ? '' : 'primary'}" data-mock="${ch}">${last ? 'Retake' : 'Start'}</button></td></tr>`; };
+    app.innerHTML = `<h1>Board mock</h1>
+      <p class="mute">A mock for every chapter of ${SUB.name}, weighted to the topics the board asks most. Ten questions, no hints, one attempt each. Take one after you finish revising a chapter, and again a week later.</p>
+      <div class="scroll"><table class="mock"><thead><tr><th>Mock</th><th>Last result</th><th></th></tr></thead><tbody>
+      ${row(FULL_MOCK(), '<b>Mixed mock: all chapters</b>', '25 questions, chapters in proportion to their board marks', 0)}
+      ${CHS().map(ch => { const n = new Set(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => q.leaf)).size; return row(mockTitle(ch), `Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}`, `${n} high relevance topic${n === 1 ? '' : 's'}`, ch); }).join('')}
+      </tbody></table></div>
+      <p class="small mute">The Board: High, Medium and Low labels are estimates from the syllabus unit marks and the question patterns that recur in recent board and sample papers. A mock result shows how many questions were right. It is not a predicted board mark, because the board paper also has written derivations, diagrams and programs that are marked by an examiner.</p>`;
+    app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(ch ? buildMock(ch) : buildFullMock(), ch ? mockTitle(ch) : FULL_MOCK(), { test: true, mock: true }); }));
+  }
+
   function reviewCard(q, open) {
     const r = (window.SZR || {})[q.ch + ':' + q.leaf]; if (!r) return '';
-    return `<details class="review" ${open ? 'open' : ''}><summary>Review: ${esc(r.title)}</summary>
+    return `<details class="review" ${open ? 'open' : ''}><summary>Review: ${esc(r.title)} ${relTag(q)}</summary>
       <p>${r.idea}</p>
       <div class="formulas">${r.f.map(x => `<div>${x}</div>`).join('')}</div>
       <p><b>Common trap.</b> ${r.trap}</p>
@@ -167,7 +223,7 @@
     document.querySelectorAll('#subj button').forEach(b => b.classList.toggle('on', b.dataset.sub === SUB.id));
     $('#nb-count').textContent = open || '';
     if (!S.profile.name && view !== 'setup') return renderSetup();
-    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, play: renderPlay, setup: renderSetup })[view]();
+    ({ home: renderHome, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, play: renderPlay, setup: renderSetup })[view]();
   }
 
   function renderSetup() {
@@ -259,11 +315,12 @@
     app.innerHTML = `<p><button class="btn" id="back">← All chapters</button></p>
       <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>
       <p class="mute">${c.m == null ? 'Not started.' : `Mastery ${c.m} (${c.band}). ${c.seen} of ${c.total} skills tried.`} ${SZQ.filter(q => q.ch === ch).length} question types, ${SUB.fresh}.</p>
-      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn" id="csheet">${SUB.sheets ? 'Cheat sheet' : 'Quick notes'}</button></div>
+      <div class="row"><button class="btn primary" data-n="15">Practise 15 min</button><button class="btn" data-n="5">Quick 5 min</button><button class="btn coral" id="ctest">${weakLeafKeys(ch).size ? 'Test my weak spots' : 'Chapter test'}</button><button class="btn coral" id="cmock">Board mock</button><button class="btn" id="csheet">${SUB.sheets ? 'Cheat sheet' : 'Quick notes'}</button></div>
       <p class="small mute">The test has up to 10 questions with no hints and one attempt each${weakLeafKeys(ch).size ? ', built from the ' + weakLeafKeys(ch).size + ' topics you have slipped on' : ''}.</p>
+      ${focusCard(ch)}
       <h2>Skills</h2>
-      <div class="scroll"><table><thead><tr><th>Topic</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
-      ${leaves.map(s => `<tr><td>${esc(s.l.topic)}</td><td>${esc(s.l.skill)}</td><td>${s.seen ? `<span class="tag t-${s.band}">${s.m}</span>` : '<span class="mute">New</span>'}</td><td class="small mute">${s.seen ? esc(s.why) : ''}</td></tr>`).join('')}
+      <div class="scroll"><table><thead><tr><th>Topic</th><th>Board</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
+      ${leaves.slice().sort((a, b) => REL_ORDER[relOf(a.l)] - REL_ORDER[relOf(b.l)]).map(s => `<tr><td>${esc(s.l.topic)}</td><td><span class="tag b-${relOf(s.l)}">${BOARD.label[relOf(s.l)]}</span></td><td>${esc(s.l.skill)}</td><td>${s.seen ? `<span class="tag t-${s.band}">${s.m}</span>` : '<span class="mute">New</span>'}</td><td class="small mute">${s.seen ? esc(s.why) : ''}</td></tr>`).join('')}
       </tbody></table></div>
       ${tutorBox('Ask any doubt from this chapter.')}
       <h2>Review</h2>
@@ -271,6 +328,7 @@
       ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
     $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + chNo(ch) + ' test', { test: true }));
     $('#back').addEventListener('click', () => nav('chapters'));
+    $('#cmock').addEventListener('click', () => startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }));
     $('#csheet').addEventListener('click', () => { refCh = ch; nav('reference'); });
     bindTutor(() => `Subject: ${SUB.name}. The student is on the chapter page for Chapter ${chNo(ch)}: ${CHAPTERS[ch]}, and has a doubt from this chapter.`, '', SUB.id);
     app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + chNo(ch) + ' practice')));
@@ -330,7 +388,7 @@
   function startSession(items, title, opts) {
     if (guardian) return toast('This is the read-only guardian view. Practice is switched off here.');
     if (!items.length) return toast('No questions available for this choice yet.');
-    session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test) };
+    session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test), mock: !!(opts && opts.mock) };
     items.forEach(it => { const k = leafKey(BYID[it.id]); session.m0[k] = leafState(k).m; });
     view = 'play'; render(); window.scrollTo(0, 0);
   }
@@ -345,7 +403,7 @@
     app.innerHTML = `<div class="player">
       <div class="row" style="justify-content:space-between"><b>${esc(session.title)}</b><span class="small mute">${session.i + 1} of ${session.items.length}</span></div>
       <div class="progress">${prog}</div>
-      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)}</p>
+      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)}</p>
       <div class="qtext">${v.text}</div>
       <div id="work"></div>
       <div id="hints"></div>
@@ -497,7 +555,7 @@
     const seenQ = prevAll.some(a => a.qid === q.id);
     const a = { id: now.toString(36) + Math.random().toString(36).slice(2, 7), t: now, qid: q.id, seed: st.it.seed, leaf: key, ch: q.ch, skill: q.skill, diff: q.diff,
       correct: !!res.correct, partial: res.partial || 0, hints: st.hints, solutionViewed: st.sol, tries: st.tries, ms: now - st.t0,
-      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, formulaOk: st.formulaOk };
+      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, formulaOk: st.formulaOk };
     S.attempts.push(a);
     /* Formula selection is its own skill */
     if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
@@ -540,9 +598,11 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     S.sessions.push({ t: session.start, title: session.title, n: r.length, ok, solo, mins }); save();
     const errs = {}; r.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
     const missed = [...new Map(r.filter(a => !a.correct).map(a => [BYID[a.qid].ch + ':' + BYID[a.qid].leaf, BYID[a.qid]])).values()];
-    const isTest = session.test, score = r.length ? Math.round(100 * ok / r.length) : 0;
+    const isTest = session.test, isMock = session.mock, score = r.length ? Math.round(100 * ok / r.length) : 0;
+    const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
-    app.innerHTML = `<div class="player"><h1>${isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+    app.innerHTML = `<div class="player"><h1>${isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+      ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. This is a count of right answers, not a predicted board mark.</p>` : ''}
       ${isTest ? `<p class="mute">${score >= 80 ? 'Strong result. These topics will now be spaced further apart.' : score >= 50 ? 'Getting there. Read the reviews below, then retake the test tomorrow.' : 'These topics need another pass. Read the reviews below before you retry.'}</p>` : ''}
       <div class="stats"><div class="card"><div class="stat">${ok}/${r.length}</div><div class="small mute">correct</div></div>
       <div class="card"><div class="stat">${solo}</div><div class="small mute">solved on your own</div></div>

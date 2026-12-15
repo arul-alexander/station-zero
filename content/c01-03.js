@@ -34,7 +34,7 @@
     gen: r => { const a = r.pick([2, 3]), b = r.pick([2, 3]); const f = a * a / (b * b);
       const txt = f === 1 ? 'It stays the same' : (f > 1 ? `It becomes ${f} times` : `It becomes ${a * a}/${b * b} of its value`);
       return { text: `Each of two charges is multiplied by ${a}, and the distance between them is multiplied by ${b}. What happens to the force?`,
-        opts: [{ t: txt, ok: true }, { t: a / b === 1 ? `It becomes ${a} times` : `It becomes ${+(a * a / b).toFixed(2)} times`, mc: 'Treats Coulomb force as inverse, not inverse-square' }, { t: `It becomes ${a * a * b * b} times`, mc: 'Multiplies by distance instead of dividing' }, { t: `It becomes ${a / b === 1 ? 1 / (a * a) : +(a / b).toFixed(2)} times`, mc: 'Scales only one charge' }],
+        opts: [{ t: txt, ok: true }, { t: a / b === 1 ? `It becomes ${a} times` : `It becomes ${+(a * a / b).toFixed(2)} times`, mc: 'Treats Coulomb force as inverse, not inverse-square' }, { t: `It becomes ${a * a * b * b} times`, mc: 'Multiplies by distance instead of dividing' }, { t: `It becomes ${a / b === 1 ? '1/' + (a * a) : +(a / b).toFixed(2)} times`, mc: 'Scales only one charge' }],
         hints: ['F ∝ q<sub>1</sub>q<sub>2</sub>/r<sup>2</sup>. Multiply the top by ' + a + '×' + a + ' and the bottom by ' + b + '<sup>2</sup>.'],
         sol: `F ∝ q<sub>1</sub>q<sub>2</sub>/r<sup>2</sup>: factor = ${a}×${a} / ${b}<sup>2</sup> = ${+(f).toFixed(3)}.` }; } },
 

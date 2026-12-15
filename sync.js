@@ -150,7 +150,7 @@
     catch (e) {
       if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) return auth.signInWithRedirect(p);
       if (e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request')) return;
-      H.toast('Sign-in did not complete. Try again.');
+      H.toast('Sign-in did not complete (' + ((e && e.code) || 'unknown error') + '). Try again. On a phone, open the page in Chrome or Safari itself, not inside another app.');
     }
   };
   X.signOut = async function () { if (auth) await auth.signOut(); };

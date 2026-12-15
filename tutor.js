@@ -1,0 +1,59 @@
+/* Station Zero AI tutor.
+   Explains a mistake in different words and answers doubts. It never marks answers: the app's own solver does that.
+   The API key is typed into Settings by the account owner and stays in this browser only. It is not part of the
+   app's code, the backup file or the cloud sync. Requests go straight from this device to the Claude API. */
+(function (root) {
+  const KEY = 'stationzero.aikey', USE = 'stationzero.aiuse', DAILY_LIMIT = 40;
+  const MODEL = 'claude-opus-5-5';
+  const SYSTEM = `You are the tutor inside Station Zero, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
+
+How to help:
+- The app has already marked the answer and shows its own worked solution. Treat that solution as correct and build on it. Never re-mark the answer or contradict the marking; if the student thinks the marking is wrong, walk through the solution step by step instead.
+- When explaining a mistake, do not repeat the app's solution word for word. Name the exact step where the thinking most likely went wrong, explain the idea a different way (an everyday picture or a simpler case helps), then finish with one short check question the student can answer in their head.
+- For doubts, answer the question asked at board-exam level, using NCERT notation and SI units. Mention a common trap only if it is relevant.
+- Stay on Class 12 Physics and the maths it needs. For anything else, say briefly that you can only help with Physics here.
+- Do not hand over answers to a fresh practice question the student has not attempted; give a hint and the first step instead.
+
+Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings. Write formulas with ordinary characters and Unicode (for example F = k q₁q₂ / r², ε₀, μ₀, λ, ×10⁻⁶). Short paragraphs, or numbered steps for a derivation or calculation. Keep most replies under 180 words; the student is revising, not reading a textbook.`;
+
+  const T = {
+    hasKey: () => !!localStorage.getItem(KEY),
+    setKey: k => { k = (k || '').trim(); if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); },
+    usedToday() { try { const u = JSON.parse(localStorage.getItem(USE)) || {}; return u.d === new Date().toDateString() ? u.n : 0; } catch (e) { return 0; } },
+    limit: DAILY_LIMIT
+  };
+  const bump = () => localStorage.setItem(USE, JSON.stringify({ d: new Date().toDateString(), n: T.usedToday() + 1 }));
+
+  /* messages: [{role:'user'|'assistant', content:string}]. Resolves to the reply text; rejects with a message fit to show the student. */
+  T.ask = async function (messages) {
+    const key = localStorage.getItem(KEY);
+    if (!key) throw new Error('The tutor is not set up on this device yet. Add the key under Progress, Settings.');
+    if (T.usedToday() >= DAILY_LIMIT) throw new Error(`Daily tutor limit reached (${DAILY_LIMIT} questions). It resets tomorrow. The review notes and cheat sheets are still here.`);
+    let res;
+    try {
+      res = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2026-10-21',
+          'anthropic-beta': 'server-side-fallback-2026-07-01',
+          'anthropic-dangerous-direct-browser-access': 'true'
+        },
+        body: JSON.stringify({ model: MODEL, max_tokens: 8000, output_config: { effort: 'low' }, fallbacks: 'default', system: SYSTEM, messages })
+      });
+    } catch (e) { throw new Error(navigator.onLine === false ? 'The tutor needs an internet connection. Everything else works offline.' : 'Could not reach the tutor. Check the connection and try again.'); }
+    if (!res.ok) {
+      if (res.status === 401 || res.status === 403) throw new Error('The tutor key was not accepted. Ask the account owner to check it under Progress, Settings.');
+      if (res.status === 429) throw new Error('The tutor is busy or the account limit was reached. Try again in a minute.');
+      if (res.status === 400) { let m = ''; try { m = (await res.json()).error.message; } catch (e) {} throw new Error(/credit|billing/i.test(m) ? 'The tutor account has no credit left. Ask the account owner to top it up.' : 'The tutor could not process that. Try rephrasing the question.'); }
+      throw new Error('The tutor is not available right now. Try again in a few minutes.');
+    }
+    const data = await res.json();
+    bump();
+    if (data.stop_reason === 'refusal') throw new Error('The tutor could not answer that one. Try asking it as a Physics question.');
+    const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
+    if (!text) throw new Error('The tutor sent back an empty reply. Try again.');
+    return text;
+  };
+  T.SYSTEM = SYSTEM; T.MODEL = MODEL;
+  if (typeof module !== 'undefined' && module.exports) module.exports = T; else root.SZTutor = T;
+})(typeof window !== 'undefined' ? window : globalThis);

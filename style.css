@@ -90,7 +90,7 @@ th{color:var(--mute);font-weight:600}
 .scroll{overflow-x:auto}
 .tag{display:inline-block;padding:2px 8px;border-radius:8px;font-size:13px;font-weight:600}
 .t-Gap{background:#5a2a33}.t-Emerging{background:#6a5420}.t-Developing{background:#22556a}.t-Secure{background:#246b4b}
-input[type=date],input[type=text]{min-height:46px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#0a1622;font-size:16px}
+input[type=date],input[type=text],input[type=password]{min-height:46px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#0a1622;font-size:16px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
 #toast.show{opacity:1}
 .loading{color:var(--mute)}
@@ -118,3 +118,12 @@ input[type=date],input[type=text]{min-height:46px;padding:8px 12px;border-radius
 .sheet{margin:16px 0}
 .sheet img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
 .sheet figcaption{margin-top:6px}
+
+/* AI tutor */
+.tutor{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel2)}
+.tutor form{margin-top:8px;flex-wrap:nowrap}
+.tutor input[type=text],#t-k{flex:1 1 auto;min-width:0}
+.t-me{margin:8px 0 4px;font-weight:600}
+.t-me::before{content:"You: ";color:var(--mute);font-weight:400}
+.t-ai{margin:0 0 10px;padding-left:12px;border-left:3px solid var(--cyan)}
+.t-err{border-left-color:var(--coral);color:var(--coral)}

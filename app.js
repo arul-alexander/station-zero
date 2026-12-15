@@ -220,12 +220,14 @@
       <div class="scroll"><table><thead><tr><th>Topic</th><th>Skill</th><th>Mastery</th><th>Why</th></tr></thead><tbody>
       ${leaves.map(s => `<tr><td>${esc(s.l.topic)}</td><td>${esc(s.l.skill)}</td><td>${s.seen ? `<span class="tag t-${s.band}">${s.m}</span>` : '<span class="mute">New</span>'}</td><td class="small mute">${s.seen ? esc(s.why) : ''}</td></tr>`).join('')}
       </tbody></table></div>
+      ${tutorBox('Ask any doubt from this chapter.')}
       <h2>Review</h2>
       <p class="mute small">Short notes for every topic in this chapter. Topics you have slipped on are marked.</p>
       ${[...new Map(SZQ.filter(q => q.ch === ch).map(q => [q.leaf, q])).values()].map(q => reviewCard(q).replace('<summary>Review: ', '<summary>' + (weakLeafKeys(ch).has(q.ch + ':' + q.leaf) ? '<span class="tag t-Gap">revise</span> ' : ''))).join('')}`;
     $('#ctest').addEventListener('click', () => startSession(buildTest(ch), 'Ch ' + ch + ' test', { test: true }));
     $('#back').addEventListener('click', () => nav('chapters'));
     $('#csheet').addEventListener('click', () => { refCh = ch; nav('reference'); });
+    bindTutor(() => `The student is on the chapter page for Chapter ${ch}: ${CHAPTERS[ch]}, and has a doubt from this chapter.`, '');
     app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => startSession(compose(+b.dataset.n, { ch }), 'Ch ' + ch + ' practice')));
   }
 
@@ -429,7 +431,12 @@
     feedback(a.correct, `${a.correct ? (a.hints || a.tries > 1 ? '<b>Correct.</b> Solving it without help next time will count for more.' : '<b>Correct, on your own.</b>') : '<b>Not this time.</b> ' + (a.error ? 'Likely gap: ' + esc(a.error) + '. ' : '') + 'It is in your mistake notebook and will come back with new numbers.'}
       <p style="margin-top:8px">${v.sol}</p>
       <p class="small"><span class="delta">${esc(q.topic)} · ${esc(q.skill)}: ${ms.m} (${ms.band})${d ? ` ${d > 0 ? '+' : ''}${d}` : ''}</span><br><span class="mute">${esc(ms.why)}. Next review ${nextReview(S.srs[key])}.</span></p>
-      ${a.correct && !a.hints ? '' : reviewCard(q, !a.correct)}`);
+      ${a.correct && !a.hints ? '' : reviewCard(q, !a.correct)}
+      ${tutorBox()}`);
+    bindTutor(() => `Chapter ${q.ch}: ${CHAPTERS[q.ch]}. Topic: ${q.topic}.
+Question shown to the student: ${plain(v.text)}
+The app's worked solution: ${plain(v.sol)}
+Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but needed help' : '') : 'answered incorrectly'}.${a.error ? ' The app thinks the likely gap is: ' + a.error + '.' : ''}`, a.correct ? '' : 'Explain my mistake');
     $('#ctl').innerHTML = `<button class="btn primary" id="next">${session.i + 1 < session.items.length ? 'Next' : 'Finish'}</button>`;
     $('#next').addEventListener('click', () => { session.i++; renderPlay(); window.scrollTo(0, 0); });
     $('#next').focus();
@@ -523,6 +530,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
       <div class="card">
         <h3>Account and sync</h3>
         <div id="syncbox">${syncBox()}</div>
+        <div id="tutorset">${tutorSettings()}</div>
         <h3 style="margin-top:18px">Backup file</h3>
         <p class="small mute">A backup file is a second safety net and works without an account. Importing merges both histories without losing anything.</p>
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
@@ -530,10 +538,50 @@ Mastery scores are practice indicators, not predicted board marks.`;
       </div>`;
     bindHeat();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
-    bindSync();
+    bindSync(); bindTutorSettings();
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
     $('#exam').addEventListener('change', e => { S.profile.exam = e.target.value; save(); toast('Exam date saved'); });
+  }
+
+  /* ---------- AI tutor ---------- */
+  const TUTOR = window.SZTutor || null;
+  const plain = h => { const d = document.createElement('div'); d.innerHTML = String(h || ''); return d.textContent.replace(/\s+/g, ' ').trim(); };
+  const tutorText = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  function tutorBox(intro) {
+    if (!TUTOR || !TUTOR.hasKey()) return '';
+    return `<div class="tutor"><p class="small"><b>AI tutor</b> <span class="mute">${esc(intro || 'Explains in different words. It does not mark your answers.')}</span></p>
+      <div id="t-log" aria-live="polite"></div>
+      <div class="row" id="t-quick"></div>
+      <form id="t-form" class="row"><input type="text" id="t-in" maxlength="500" placeholder="Ask a doubt about this" aria-label="Ask the tutor a doubt"><button class="btn" type="submit">Ask</button></form></div>`;
+  }
+  /* context(): text describing what the student is looking at. quick: label of a one-tap first question, or ''. */
+  function bindTutor(context, quick) {
+    const form = $('#t-form'); if (!form) return;
+    const log = $('#t-log'), msgs = [];
+    const send = async text => {
+      if (form.dataset.busy) return; form.dataset.busy = '1';
+      $('#t-quick').innerHTML = '';
+      log.insertAdjacentHTML('beforeend', `<p class="t-me">${esc(text)}</p><p class="t-ai mute" id="t-wait">Thinking…</p>`);
+      msgs.push({ role: 'user', content: msgs.length ? text : context() + '\n\nStudent: ' + text });
+      try { const reply = await TUTOR.ask(msgs); msgs.push({ role: 'assistant', content: reply }); const w = $('#t-wait'); if (w) { w.id = ''; w.className = 't-ai'; w.innerHTML = tutorText(reply); } }
+      catch (e) { msgs.pop(); const w = $('#t-wait'); if (w) { w.id = ''; w.className = 't-ai t-err'; w.textContent = e.message; } }
+      delete form.dataset.busy;
+    };
+    if (quick) { $('#t-quick').innerHTML = `<button class="btn primary" type="button" id="t-q">${esc(quick)}</button>`; $('#t-q').addEventListener('click', () => send(quick + ', in different words from the solution above.')); }
+    form.addEventListener('submit', e => { e.preventDefault(); const t = $('#t-in').value.trim(); if (!t) return; $('#t-in').value = ''; send(t); });
+  }
+  function tutorSettings() {
+    if (!TUTOR) return '';
+    return `<h3 style="margin-top:18px">AI tutor</h3>
+      ${TUTOR.hasKey() ? `<p class="small">The tutor is on for this device. <span class="mute">Used today: ${TUTOR.usedToday()} of ${TUTOR.limit} questions.</span></p><div class="row"><button class="btn" id="t-off">Remove the key from this device</button></div>`
+        : `<p class="small mute">Optional, set up by a parent or guardian. Paste a Claude API key to switch on "Explain my mistake" and the doubt box. The key is stored in this browser only: it is not in the backup file, not synced, and not in the app's code. Each device needs it once.</p>
+      <form id="t-key" class="row"><input type="password" id="t-k" autocomplete="off" placeholder="Claude API key" aria-label="Claude API key"><button class="btn" type="submit">Switch on</button></form>`}`;
+  }
+  function bindTutorSettings() {
+    const redo = () => { $('#tutorset').innerHTML = tutorSettings(); bindTutorSettings(); };
+    if ($('#t-key')) $('#t-key').addEventListener('submit', e => { e.preventDefault(); if (!$('#t-k').value.trim()) return; TUTOR.setKey($('#t-k').value); toast('AI tutor switched on for this device'); redo(); });
+    if ($('#t-off')) $('#t-off').addEventListener('click', () => { TUTOR.setKey(''); toast('Key removed from this device'); redo(); });
   }
 
   /* ---------- account and sync ---------- */

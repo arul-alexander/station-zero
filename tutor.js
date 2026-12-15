@@ -3,7 +3,7 @@
    The API key is typed into Settings by the account owner and stays in this browser only. It is not part of the
    app's code, the backup file or the cloud sync. Requests go straight from this device to the Claude API. */
 (function (root) {
-  const KEY = 'stationzero.aikey', USE = 'stationzero.aiuse', DAILY_LIMIT = 40;
+  const KEY = 'stationzero.aikey', SRC = 'stationzero.aikey.src', USE = 'stationzero.aiuse', DAILY_LIMIT = 40;
   const MODEL = 'claude-sonnet-5-5'; /* locked to Sonnet at the account owner's request */
   const SYSTEM = `You are the tutor inside Station Zero, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
 
@@ -18,7 +18,15 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
 
   const T = {
     hasKey: () => !!localStorage.getItem(KEY),
-    setKey: k => { k = (k || '').trim(); if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); },
+    setKey: k => { k = (k || '').trim(); localStorage.removeItem(SRC); if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); },
+    /* Key delivered through the student's sign-in. An empty value removes a key that came this way, but never one typed on this device. */
+    setCloudKey(k) {
+      k = (k || '').trim(); const had = localStorage.getItem(KEY), cloud = localStorage.getItem(SRC) === 'cloud';
+      if (k) { localStorage.setItem(KEY, k); localStorage.setItem(SRC, 'cloud'); return had !== k; }
+      if (cloud) { localStorage.removeItem(KEY); localStorage.removeItem(SRC); return true; }
+      return false;
+    },
+    fromCloud: () => localStorage.getItem(SRC) === 'cloud',
     usedToday() { try { const u = JSON.parse(localStorage.getItem(USE)) || {}; return u.d === new Date().toDateString() ? u.n : 0; } catch (e) { return 0; } },
     limit: DAILY_LIMIT
   };

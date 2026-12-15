@@ -574,8 +574,8 @@ Mastery scores are practice indicators, not predicted board marks.`;
   function tutorSettings() {
     if (!TUTOR) return '';
     return `<h3 style="margin-top:18px">AI tutor</h3>
-      ${TUTOR.hasKey() ? `<p class="small">The tutor is on for this device. <span class="mute">Used today: ${TUTOR.usedToday()} of ${TUTOR.limit} questions.</span></p><div class="row"><button class="btn" id="t-off">Remove the key from this device</button></div>`
-        : `<p class="small mute">Optional, set up by a parent or guardian. Paste a Claude API key to switch on "Explain my mistake" and the doubt box. The key is stored in this browser only: it is not in the backup file, not synced, and not in the app's code. Each device needs it once.</p>
+      ${TUTOR.hasKey() ? `<p class="small">The tutor is on for this device. <span class="mute">Used today: ${TUTOR.usedToday()} of ${TUTOR.limit} questions.</span></p>${TUTOR.fromCloud() ? '<p class="small mute">Set up through your Google sign-in by the account owner.</p>' : '<div class="row"><button class="btn" id="t-off">Remove the key from this device</button></div>'}`
+        : `<p class="small mute">Optional, set up by a parent or guardian. Paste a Claude API key to switch on "Explain my mistake" and the doubt box. The key is stored in this browser only: it is not in the backup file and not in the app's code. If the account owner has set the tutor up for your Google account, just sign in above and it switches on by itself.</p>
       <form id="t-key" class="row"><input type="password" id="t-k" autocomplete="off" placeholder="Claude API key" aria-label="Claude API key"><button class="btn" type="submit">Switch on</button></form>`}`;
   }
   function bindTutorSettings() {
@@ -609,6 +609,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
   if (SYNC) {
     SYNC.init({
       getState: () => S, saveLocal: persist, srsUpdate: SZ.srsUpdate, examMs, toast,
+      setTutorKey: k => { if (TUTOR && TUTOR.setCloudKey(k)) { if (TUTOR.hasKey()) toast('AI tutor is ready on this device'); if ($('#tutorset')) { $('#tutorset').innerHTML = tutorSettings(); bindTutorSettings(); } } },
       onStatus: () => {
         syncChip();
         const box = $('#syncbox'); if (box) { box.innerHTML = syncBox(); bindSync(); }

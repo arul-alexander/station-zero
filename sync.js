@@ -11,6 +11,7 @@
     appId: '1:51547158732:web:f1957cd42a48702e276a69'
   };
   const DOCS = 'https://firestore.googleapis.com/v1/projects/' + CONFIG.projectId + '/databases/(default)/documents/users/';
+  const CONFIG_DOC = 'https://firestore.googleapis.com/v1/projects/' + CONFIG.projectId + '/databases/(default)/documents/config/tutor';
   const DIRTY = 'stationzero.dirty', LAST = 'stationzero.lastSync';
 
   /* ---------- merge (pure; also used by backup import and by the tests) ---------- */
@@ -90,6 +91,20 @@
     return added;
   }
 
+  /* The account owner keeps the tutor key in a database document that only the approved student account can read.
+     After sign-in the app collects it, so the key never has to be sent to the student or typed on their devices.
+     Clearing the document switches the tutor off on the next sync. Failures here never affect progress sync. */
+  async function fetchTutorKey() {
+    if (!H.setTutorKey) return;
+    try {
+      const res = await call(CONFIG_DOC, { method: 'GET' }, await X.user.getIdToken());
+      if (res.status === 404) return H.setTutorKey('');
+      if (!res.ok) return;
+      const f = (await res.json()).fields || {};
+      H.setTutorKey(f.key && typeof f.key.stringValue === 'string' ? f.key.stringValue.trim() : '');
+    } catch (e) {}
+  }
+
   X.syncNow = async function () {
     if (!X.user || !H) return;
     if (busy) { again = true; return; }
@@ -97,6 +112,7 @@
     try {
       let added;
       try { added = await once(); } catch (e) { if (!e.conflict) throw e; added = await once(); }
+      await fetchTutorKey();
       setStatus('synced');
       if (added && H.onMerged) H.onMerged(added);
     } catch (e) {

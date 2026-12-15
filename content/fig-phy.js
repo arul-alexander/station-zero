@@ -489,4 +489,5 @@
     b += wave(45, Math.sin, 'input', K.ink) + wave(125, t => Math.max(0, Math.sin(t)), 'half-wave (one diode)', K.blue) + wave(200, t => Math.abs(Math.sin(t)), 'full-wave output', K.red);
     add('14:rectifier', 440, 215, b, 'Full-wave rectifier: in one half cycle D₁ conducts, in the next D₂, and in both the current through R<sub>L</sub> flows the same way. The output is pulsating DC at twice the input frequency; a capacitor filter smooths it.');
   })();
+  root.SZFIG = { K, P, svg, ln, ar, dbl, pl, pg, pa, ci, rc, tx, lab, sb, sp, charge, dot, mid, res, cell, cap, meter, diode, coilH, acSrc, axes, plot, arc, rad, trace, head };
 })(typeof window !== 'undefined' ? window : this);

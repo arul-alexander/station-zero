@@ -14,7 +14,7 @@
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
       areas: [['Electrostatics and current', [1, 2, 3]], ['Magnetism, EMI and AC', [4, 5, 6, 7]], ['EM waves and optics', [8, 9, 10]], ['Modern physics', [11, 12, 13]], ['Semiconductors', [14]]],
-      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units']], ['Application', ['application', 'manipulation', 'selection']], ['Graphs and derivations', ['graph', 'derivation']], ['Assertion and reason', ['assertion']]],
+      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units']], ['Application', ['application', 'manipulation', 'selection']], ['Graphs and diagrams', ['graph', 'derivation', 'diagram']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
@@ -296,7 +296,7 @@
     const z = document.querySelector('.figzoom'); if (z) { z.remove(); return; }
     const f = e.target.closest && e.target.closest('figure.fig'); if (!f || e.target.closest('a,button')) return;
     const d = document.createElement('div'); d.className = 'figzoom'; d.setAttribute('role', 'dialog');
-    d.innerHTML = `<p class="small">Tap anywhere to close</p>${f.querySelector('svg').outerHTML}<p>${f.querySelector('figcaption').innerHTML}</p>`;
+    const fc = f.querySelector('figcaption'); d.innerHTML = `<p class="small">Tap anywhere to close</p>${f.querySelector('svg').outerHTML}${fc ? `<p>${fc.innerHTML}</p>` : ''}`;
     document.body.appendChild(d);
   });
   document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => { refCh = 0; nav(b.dataset.view); }));

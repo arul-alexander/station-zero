@@ -16,9 +16,11 @@
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || blank(); } catch (e) { S = blank(); }
   S = Object.assign(blank(), S);
-  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Export a backup now.'); } };
+  /* Guardian view: a parent or guardian signed in with their own Google account sees the student's progress, read-only. */
+  let guardian = false, guardianAt = 0;
+  const persist = () => { if (guardian) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Export a backup now.'); } };
   const SYNC = window.SZSync || null;
-  const save = () => { persist(); if (SYNC) SYNC.markDirty(); };
+  const save = () => { if (guardian) return; persist(); if (SYNC) SYNC.markDirty(); };
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   const examMs = () => S.profile.exam ? Date.parse(S.profile.exam + 'T10:30:00+05:30') : null;
   const daysToExam = () => { const e = examMs(); return e ? Math.ceil((e - Date.now()) / DAY) : null; };
@@ -118,6 +120,9 @@
   $('#go-home').addEventListener('click', () => nav('home'));
 
   function render() {
+    const gb = $('#gbanner');
+    if (gb) { gb.hidden = !guardian; if (guardian) gb.textContent = S.profile.name ? `Guardian view: ${S.profile.name}'s progress, read-only.${guardianAt ? ' Last saved by ' + S.profile.name + ' on ' + new Date(guardianAt).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '.' : ''}` : 'Guardian view: no progress has been saved to the cloud yet. It appears here after the student signs in and practises.'; }
+    if (guardian && !S.profile.name) { app.innerHTML = '<div class="card" style="max-width:620px;margin:20px auto"><h1>Nothing to show yet</h1><p class="mute">Progress appears here once the student has signed in to Station Zero with their Google account and answered a few questions.</p><div class="row"><button class="btn" id="g-ref0">Check again</button><button class="btn" id="g-out0">Sign out</button></div></div>'; $('#g-ref0').addEventListener('click', () => SYNC.syncNow()); $('#g-out0').addEventListener('click', guardianOut); return; }
     document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view));
     const open = Object.values(S.mistakes).filter(m => m.status !== 'closed').length;
     $('#nb-count').textContent = open || '';
@@ -263,6 +268,7 @@
 
   /* ---------- session player ---------- */
   function startSession(items, title, opts) {
+    if (guardian) return toast('This is the read-only guardian view. Practice is switched off here.');
     if (!items.length) return toast('No questions available for this choice yet.');
     session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test) };
     items.forEach(it => { const k = leafKey(BYID[it.id]); session.m0[k] = leafState(k).m; });
@@ -592,7 +598,11 @@ Mastery scores are practice indicators, not predicted board marks.`;
 
   /* ---------- account and sync ---------- */
   const SYNC_TEXT = { off: 'Not signed in', syncing: 'Syncing…', synced: 'Synced', offline: 'Offline. Saved on this device, will sync when back online', error: 'Sync did not finish. Saved on this device, will retry' };
+  const guardianOut = () => SYNC.signOut().then(() => location.reload());
   function syncBox() {
+    if (guardian) return `<p class="small">Signed in as <b>${esc(SYNC.user ? SYNC.user.email || '' : '')}</b> <span class="mute">· guardian, read-only</span></p>
+      <p class="small mute">You are looking at the student's saved progress. Nothing you do here changes it.</p>
+      <div class="row"><button class="btn" id="g-sync">Refresh</button><button class="btn" id="g-out">Sign out</button></div>`;
     if (!SYNC || !SYNC.ready) return '<p class="small mute">Sign-in is not available in this copy of the app. Progress is saved on this device; use the backup file below.</p>';
     if (!SYNC.user) return `<p class="small mute">Sign in with Google so progress is saved to your account as well as this device. It then follows you between the Windows PC and the iPhone, and survives a lost or reset device.</p>
       <div class="row"><button class="btn primary" id="g-in">Sign in with Google</button></div>`;
@@ -603,18 +613,19 @@ Mastery scores are practice indicators, not predicted board marks.`;
   }
   function bindSync() {
     const on = (id, fn) => { const b = $(id); if (b) b.addEventListener('click', fn); };
-    on('#g-in', () => SYNC.signIn()); on('#g-sync', () => SYNC.syncNow()); on('#g-out', () => SYNC.signOut());
+    on('#g-in', () => SYNC.signIn()); on('#g-sync', () => SYNC.syncNow()); on('#g-out', () => guardian ? guardianOut() : SYNC.signOut());
   }
   function syncChip() {
     const c = $('#sync-chip'); if (!c) return;
     if (!SYNC || !SYNC.ready) { c.hidden = true; return; }
     c.hidden = false; c.dataset.s = SYNC.user ? SYNC.status : 'off';
-    c.textContent = SYNC.user ? ({ syncing: 'Syncing', synced: 'Synced', offline: 'Offline', error: 'Not synced' })[SYNC.status] || 'Signed in' : 'Sign in';
+    c.textContent = SYNC.user ? ({ syncing: 'Syncing', synced: 'Synced', guardian: 'Guardian', offline: 'Offline', error: 'Not synced' })[SYNC.status] || 'Signed in' : 'Sign in';
     c.title = SYNC.user ? SYNC_TEXT[SYNC.status] || '' : 'Sign in with Google to keep progress safe';
   }
   if (SYNC) {
     SYNC.init({
       getState: () => S, saveLocal: persist, srsUpdate: SZ.srsUpdate, examMs, toast,
+      onGuardian: (state, at) => { const first = !guardian; guardian = true; guardianAt = at; S = Object.assign(blank(), state || {}); if (first || view === 'setup') view = 'progress'; session = null; render(); },
       setTutorKey: k => { if (TUTOR && TUTOR.setCloudKey(k)) { if (TUTOR.hasKey()) toast('AI tutor is ready on this device'); if ($('#tutorset')) { $('#tutorset').innerHTML = tutorSettings(); bindTutorSettings(); } } },
       onStatus: () => {
         syncChip();

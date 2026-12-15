@@ -55,22 +55,35 @@
   }
 
   /* ---------- sync engine ---------- */
-  const X = { merge, encode, decode, user: null, status: 'off', ready: false, error: '' };
+  const X = { merge, encode, decode, user: null, status: 'off', ready: false, error: '', guardian: false };
   let H = null, auth = null, busy = false, again = false, timer = null, lastTry = 0;
 
   const setStatus = (s, err) => { X.status = s; X.error = err || ''; if (H && H.onStatus) H.onStatus(); };
   X.lastSync = () => +(localStorage.getItem(LAST) || 0);
-  X.markDirty = () => { try { localStorage.setItem(DIRTY, '1'); } catch (e) {} if (X.user) { clearTimeout(timer); timer = setTimeout(X.syncNow, 4000); } };
+  X.markDirty = () => { if (X.guardian) return; try { localStorage.setItem(DIRTY, '1'); } catch (e) {} if (X.user) { clearTimeout(timer); timer = setTimeout(X.syncNow, 4000); } };
 
   async function call(url, opts, token) {
     return fetch(url, Object.assign({}, opts, { headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' } }));
   }
 
+  /* Guardian accounts (set in the database rules) may read the student's progress but never write it.
+     Returns true when this account is a guardian; the app then shows a read-only view. */
+  async function guardianLoad(token) {
+    const res = await call(DOCS.slice(0, -1) + '?pageSize=10', { method: 'GET' }, token);
+    if (!res.ok) return false;
+    const docs = ((await res.json()).documents || []).filter(d => d.fields && d.fields.data);
+    docs.sort((a, b) => (b.updateTime || '').localeCompare(a.updateTime || ''));
+    X.guardian = true;
+    H.onGuardian(docs.length ? await decode(docs[0].fields) : null, docs.length ? Date.parse(docs[0].updateTime) : 0);
+    return true;
+  }
+
   /* Pull, merge, then push only if this device has something the cloud copy does not. */
   async function once() {
     const token = await X.user.getIdToken(), url = DOCS + X.user.uid;
+    if (X.guardian) { await guardianLoad(token); return 0; }
     const res = await call(url, { method: 'GET' }, token);
-    if (res.status === 403) { const e = new Error('denied'); e.denied = true; throw e; }
+    if (res.status === 403) { if (H.onGuardian && await guardianLoad(token)) return 0; const e = new Error('denied'); e.denied = true; throw e; }
     if (!res.ok && res.status !== 404) throw new Error('read ' + res.status);
     const doc = res.status === 404 ? null : await res.json();
     const remote = doc ? await decode(doc.fields) : null;
@@ -114,8 +127,8 @@
     try {
       let added;
       try { added = await once(); } catch (e) { if (!e.conflict) throw e; added = await once(); }
-      await fetchTutorKey();
-      setStatus('synced');
+      if (!X.guardian) await fetchTutorKey();
+      setStatus(X.guardian ? 'guardian' : 'synced');
       if (added && H.onMerged) H.onMerged(added);
     } catch (e) {
       if (e.denied) { H.toast('This Google account is not approved for Station Zero sync.'); await X.signOut(); setStatus('off', 'denied'); }

@@ -33,6 +33,8 @@
     const byT = (mine, theirs) => (mine || []).concat((theirs || []).filter(s => !(mine || []).some(x => x.t === s.t))).sort((a, b) => a.t - b.t);
     S.sessions = byT(S.sessions, B.sessions);
     S.tests = byT(S.tests, B.tests);
+    /* Tutor spend: per month, per device. Each device only ever raises its own figure, so the larger value is the newer one. */
+    for (const [mo, devs] of Object.entries(B.tutor || {})) { S.tutor = S.tutor || {}; const mine = S.tutor[mo] = S.tutor[mo] || {}; for (const [d, usd] of Object.entries(devs || {})) if (!(mine[d] >= usd)) mine[d] = usd; }
     if (B.profile && (!S.profile || !S.profile.name)) S.profile = B.profile;
     return added;
   }

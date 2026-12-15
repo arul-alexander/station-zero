@@ -546,6 +546,12 @@ Mastery scores are practice indicators, not predicted board marks.`;
 
   /* ---------- AI tutor ---------- */
   const TUTOR = window.SZTutor || null;
+  const monthKey = () => new Date().toISOString().slice(0, 7);
+  const deviceId = () => { let d = localStorage.getItem('stationzero.device'); if (!d) { d = Math.random().toString(36).slice(2, 10); localStorage.setItem('stationzero.device', d); } return d; };
+  if (TUTOR) {
+    TUTOR.spent = () => Object.values((S.tutor || {})[monthKey()] || {}).reduce((a, b) => a + b, 0);
+    TUTOR.addSpend = usd => { S.tutor = S.tutor || {}; const m = S.tutor[monthKey()] = S.tutor[monthKey()] || {}; m[deviceId()] = +((m[deviceId()] || 0) + usd).toFixed(5); save(); };
+  }
   const plain = h => { const d = document.createElement('div'); d.innerHTML = String(h || ''); return d.textContent.replace(/\s+/g, ' ').trim(); };
   const tutorText = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
   function tutorBox(intro) {
@@ -574,7 +580,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
   function tutorSettings() {
     if (!TUTOR) return '';
     return `<h3 style="margin-top:18px">AI tutor</h3>
-      ${TUTOR.hasKey() ? `<p class="small">The tutor is on for this device. <span class="mute">Used today: ${TUTOR.usedToday()} of ${TUTOR.limit} questions.</span></p>${TUTOR.fromCloud() ? '<p class="small mute">Set up through your Google sign-in by the account owner.</p>' : '<div class="row"><button class="btn" id="t-off">Remove the key from this device</button></div>'}`
+      ${TUTOR.hasKey() ? `<p class="small">The tutor is on for this device. <span class="mute">Used today: ${TUTOR.usedToday()} of ${TUTOR.limit} questions. This month: $${TUTOR.spent().toFixed(2)} of the $${TUTOR.budget} budget, counted across your signed-in devices.</span></p>${TUTOR.fromCloud() ? '<p class="small mute">Set up through your Google sign-in by the account owner.</p>' : '<div class="row"><button class="btn" id="t-off">Remove the key from this device</button></div>'}`
         : `<p class="small mute">Optional, set up by a parent or guardian. Paste a Claude API key to switch on "Explain my mistake" and the doubt box. The key is stored in this browser only: it is not in the backup file and not in the app's code. If the account owner has set the tutor up for your Google account, just sign in above and it switches on by itself.</p>
       <form id="t-key" class="row"><input type="password" id="t-k" autocomplete="off" placeholder="Claude API key" aria-label="Claude API key"><button class="btn" type="submit">Switch on</button></form>`}`;
   }

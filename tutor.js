@@ -4,6 +4,8 @@
    app's code, the backup file or the cloud sync. Requests go straight from this device to the Claude API. */
 (function (root) {
   const KEY = 'stationzero.aikey', SRC = 'stationzero.aikey.src', USE = 'stationzero.aiuse', DAILY_LIMIT = 40;
+  /* Monthly budget in US dollars (the API bills in dollars; 10 USD is a little under 10 euros). Sonnet 5.5 list prices per million tokens. */
+  const MONTHLY_BUDGET_USD = 10, PRICE_IN = 2, PRICE_OUT = 10;
   const MODEL = 'claude-sonnet-5-5'; /* locked to Sonnet at the account owner's request */
   const SYSTEM = `You are the tutor inside Station Zero, a revision app for a Class 12 CBSE Physics student in India preparing for the 2027 board exam (NCERT syllabus, 2026-27).
 
@@ -28,7 +30,10 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
     },
     fromCloud: () => localStorage.getItem(SRC) === 'cloud',
     usedToday() { try { const u = JSON.parse(localStorage.getItem(USE)) || {}; return u.d === new Date().toDateString() ? u.n : 0; } catch (e) { return 0; } },
-    limit: DAILY_LIMIT
+    limit: DAILY_LIMIT, budget: MONTHLY_BUDGET_USD,
+    /* The app supplies these so the month's spend is saved with progress and shared across the student's devices. */
+    spent: () => 0, addSpend: () => {},
+    cost: u => u ? ((u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0)) * PRICE_IN / 1e6 + (u.output_tokens || 0) * PRICE_OUT / 1e6 : 0
   };
   const bump = () => localStorage.setItem(USE, JSON.stringify({ d: new Date().toDateString(), n: T.usedToday() + 1 }));
 
@@ -37,6 +42,7 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
     const key = localStorage.getItem(KEY);
     if (!key) throw new Error('The tutor is not set up on this device yet. Add the key under Progress, Settings.');
     if (T.usedToday() >= DAILY_LIMIT) throw new Error(`Daily tutor limit reached (${DAILY_LIMIT} questions). It resets tomorrow. The review notes and cheat sheets are still here.`);
+    if (T.spent() >= MONTHLY_BUDGET_USD) throw new Error('The tutor budget for this month is used up. It resets on the 1st. The review notes and cheat sheets are still here.');
     let res;
     try {
       res = await fetch('https://api.anthropic.com/v1/messages', {
@@ -56,7 +62,7 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
       throw new Error('The tutor is not available right now. Try again in a few minutes.');
     }
     const data = await res.json();
-    bump();
+    bump(); try { T.addSpend(T.cost(data.usage)); } catch (e) {}
     if (data.stop_reason === 'refusal') throw new Error('The tutor could not answer that one. Try asking it as a Physics question.');
     const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
     if (!text) throw new Error('The tutor sent back an empty reply. Try again.');

@@ -28,6 +28,9 @@ const replay = S => { S.srs = {}; for (const a of S.attempts) S.srs[a.leaf] = SZ
   ok(a.mistakes.qy.status === 'closed' && b.mistakes.qy.status === 'closed', 'a mistake closed on one device stays closed after merge');
   ok(a.sessions.length === 2 && a.tests.length === 1 && b.tests.length === 1, 'sessions and test scores are merged');
   ok(b.profile.name === 'Augustus' && a.profile.name === 'Augustus', 'a new device picks up the profile');
+  const t1 = blank(), t2 = blank(); t1.tutor = { '2026-12': { pc: 1.25 } }; t2.tutor = { '2026-12': { pc: 0.75, phone: 2 }, '2026-11': { phone: 4 } };
+  X.merge(t1, t2, SZ.srsUpdate, exam); X.merge(t1, t2, SZ.srsUpdate, exam);
+  ok(t1.tutor['2026-12'].pc === 1.25 && t1.tutor['2026-12'].phone === 2 && t1.tutor['2026-11'].phone === 4, 'tutor spend merges per device without double counting');
   const again = X.merge(a, ph, SZ.srsUpdate, exam);
   ok(again === 0 && a.attempts.length === 5, 'merging twice changes nothing');
   let threw = false; try { X.merge(a, { nope: 1 }, SZ.srsUpdate, exam); } catch (e) { threw = true; }

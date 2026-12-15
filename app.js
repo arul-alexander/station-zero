@@ -13,6 +13,7 @@
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
+      pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
     cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: true, notes: true, core: 2,
@@ -22,6 +23,7 @@
       chapters: ['Python Revision Tour', 'Functions', 'Exception Handling', 'Text Files', 'Binary Files', 'CSV Files', 'Stack', 'Computer Networks', 'Database Concepts', 'SQL: Tables and Data', 'SQL: Queries and Aggregates', 'SQL: Joins', 'Python with MySQL'],
       /* Unit 1 Python 40 marks, Unit 2 Networks 10, Unit 3 Databases 20 (CBSE 2026-27) */
       marks: [6, 7, 4, 6, 6, 5, 6, 10, 3, 4, 6, 4, 3],
+      pattern: [['A', 1, 21], ['B', 2, 7], ['C', 3, 3], ['D', 4, 4], ['E', 5, 2]], paperQ: 37,
       arena: { title: 'Output Arena', text: 'Read the code or the query and type exactly what it gives.', kind: 'text' },
       fresh: 'each with several variants' }
   };
@@ -146,30 +148,93 @@
     return out.map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Board mock: no hints, one attempt.', bucket: 'mock' }));
   }
   const mockTitle = ch => 'Board mock: Ch ' + chNo(ch);
-  const FULL_MOCK = () => 'Board mock: ' + SUB.name + ' mixed';
+  const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name;
   function buildMock(ch) { return pickMock(SZQ.filter(q => q.ch === ch), 10); }
-  function buildFullMock() {
-    /* Chapters share 25 questions in proportion to their board marks */
-    const total = CHS().reduce((a, ch) => a + MARKS[ch], 0); let items = [];
-    for (const ch of CHS()) items = items.concat(pickMock(SZQ.filter(q => q.ch === ch), Math.max(1, Math.round(25 * MARKS[ch] / total))));
-    return SZ.rng(Date.now()).shuffle(items).map(it => Object.assign(it, { mixed: true }));
+
+  /* ----- board pattern paper and one mark mock ----- */
+  const KIND = {};
+  const kindOf = q => KIND[q.id] || (KIND[q.id] = q.type === 'order' ? 'order' : (v => v.opts ? 'mcq' : v.out !== undefined ? 'text' : 'num')(q.gen(SZ.rng(7))));
+  /* One mark questions in the board paper are MCQs, assertion and reason, and for Computer Science short outputs */
+  const oneMark = q => kindOf(q) === 'mcq' || (q.ch > 100 && kindOf(q) === 'text' && q.diff <= 2);
+  const SEC_FIT = { B: q => q.diff <= 2 ? 1 : 0.25, C: q => q.diff === 3 ? 1 : 0.3, D: q => (q.diff >= 3 ? 1 : 0.2) * (q.leaf === 'case' || kindOf(q) === 'order' ? 2 : 1), E: q => q.diff >= 4 ? 2 : q.diff === 3 ? 1 : 0.1 };
+  /* Weighted draw without repeats: board relevance, chapter marks share, and a penalty for repeating a topic */
+  function draw(pool, n, extra, used) {
+    const perCh = {}; pool.forEach(q => perCh[q.ch] = (perCh[q.ch] || 0) + 1);
+    const leafN = {}, out = []; let left = pool.filter(q => !used.has(q.id));
+    if (left.length < n) left = left.concat(pool.filter(q => used.has(q.id)));
+    while (out.length < n && left.length) {
+      const w = left.map(q => MOCK_W[relOf(q)] * (MARKS[q.ch] / perCh[q.ch]) * extra(q) / (1 + 2 * (leafN[q.ch + ':' + q.leaf] || 0)) + 1e-6);
+      let x = Math.random() * w.reduce((p, c) => p + c, 0), i = 0;
+      while (i < left.length - 1 && (x -= w[i]) > 0) i++;
+      const q = left.splice(i, 1)[0]; leafN[q.ch + ':' + q.leaf] = (leafN[q.ch + ':' + q.leaf] || 0) + 1; used.add(q.id); out.push(q);
+    }
+    return out;
+  }
+  const mockSel = {};
+  const selChs = () => { const set = mockSel[SUB.id] || (mockSel[SUB.id] = new Set(CHS())); return CHS().filter(ch => set.has(ch)); };
+  function paperPlan(chs) {
+    const all = chs.length === CHS().length, frac = chs.reduce((a, ch) => a + MARKS[ch], 0) / CHS().reduce((a, ch) => a + MARKS[ch], 0);
+    const secs = SUB.pattern.map(([sec, marks, n]) => ({ sec, marks, n: all ? n : Math.max(1, Math.round(n * frac)) }));
+    return { secs, q: secs.reduce((a, x) => a + x.n, 0), marks: secs.reduce((a, x) => a + x.n * x.marks, 0) };
+  }
+  function buildPaper(chs) {
+    const pool = SZQ.filter(q => chs.includes(q.ch)), used = new Set(), items = [];
+    for (const { sec, marks, n } of paperPlan(chs).secs) {
+      const cand = sec === 'A' ? pool.filter(oneMark) : pool.filter(q => !q.ar);
+      const fit = sec === 'A' ? (q => q.ar ? 1.6 : 1) : (q => SEC_FIT[sec](q) * (kindOf(q) === 'mcq' ? 0.3 : 1));
+      for (const q of draw(cand, n, fit, used)) items.push({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'no hints, one attempt', bucket: 'mock', sec, marks });
+    }
+    return items;
+  }
+  function buildOneMark(chs) {
+    const pool = SZQ.filter(q => chs.includes(q.ch) && oneMark(q));
+    return SZ.rng(Date.now()).shuffle(draw(pool, 20, q => q.ar ? 1.6 : 1, new Set())).map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'no hints, one attempt', bucket: 'mock', sec: 'A', marks: 1 }));
   }
   function mockHistory(title) {
     const runs = {};
     for (const a of S.attempts) if (a.mode === title && a.sid && a.skill !== 'selection') (runs[a.sid] = runs[a.sid] || []).push(a);
-    return Object.entries(runs).map(([sid, at]) => ({ t: +sid, n: at.length, ok: at.filter(a => a.correct).length })).filter(x => x.n >= 3).sort((a, b) => a.t - b.t);
+    return Object.entries(runs).map(([sid, at]) => { const mk = at.some(a => a.mk); return { t: +sid, n: mk ? at.reduce((p, a) => p + (a.mk || 0), 0) : at.length, ok: mk ? at.reduce((p, a) => p + (a.correct ? a.mk || 0 : 0), 0) : at.filter(a => a.correct).length, unit: mk ? ' marks' : '', q: at.length }; }).filter(x => x.q >= 3).sort((a, b) => a.t - b.t);
+  }
+  function lastResult(title) {
+    const h = mockHistory(title), last = h[h.length - 1], best = h.reduce((m, x) => Math.max(m, x.ok / x.n), 0);
+    return last ? `<b>${last.ok}/${last.n}${last.unit}</b><br><span class="small mute">${new Date(last.t).toLocaleDateString([], { day: 'numeric', month: 'short' })}${h.length > 1 ? ' · best ' + Math.round(best * 100) + '% in ' + h.length + ' attempts' : ''}</span>` : '<span class="mute">Not taken</span>';
   }
   function renderMock() {
-    const row = (title, name, sub, ch) => { const h = mockHistory(title), last = h[h.length - 1], best = h.reduce((m, x) => Math.max(m, x.ok / x.n), 0);
-      return `<tr><td>${name}<br><span class="small mute">${sub}</span></td><td>${last ? `<b>${last.ok}/${last.n}</b><br><span class="small mute">${new Date(last.t).toLocaleDateString([], { day: 'numeric', month: 'short' })}${h.length > 1 ? ' · best ' + Math.round(best * 100) + '% in ' + h.length + ' attempts' : ''}</span>` : '<span class="mute">Not taken</span>'}</td><td><button class="btn ${last ? '' : 'primary'}" data-mock="${ch}">${last ? 'Retake' : 'Start'}</button></td></tr>`; };
+    const chs = selChs(), plan = paperPlan(chs), all = chs.length === CHS().length;
+    const ones = SZQ.filter(q => chs.includes(q.ch) && oneMark(q)).length;
+    const row = (title, name, sub, ch) => `<tr><td>${name}<br><span class="small mute">${sub}</span></td><td>${lastResult(title)}</td><td><button class="btn ${mockHistory(title).length ? '' : 'primary'}" data-mock="${ch}">${mockHistory(title).length ? 'Retake' : 'Start'}</button></td></tr>`;
     app.innerHTML = `<h1>Board mock</h1>
-      <p class="mute">A mock for every chapter of ${SUB.name}, weighted to the topics the board asks most. Ten questions, no hints, one attempt each. Take one after you finish revising a chapter, and again a week later.</p>
+      <p class="mute">Three kinds of mock for ${SUB.name}. All have no hints and one attempt per question.</p>
+      <div class="card"><h2 style="margin-top:0">Choose chapters</h2>
+        <p class="small mute">Used by the board pattern paper and the one mark mock. Keep all chapters for a full subject mock, or pick the ones you have revised.</p>
+        <div class="chips">${CHS().map(ch => `<button class="chip ${chs.includes(ch) ? 'on' : ''}" data-sel="${ch}" title="${esc(CHAPTERS[ch])}">Ch ${chNo(ch)} <span class="small">${esc(CHAPTERS[ch])}</span></button>`).join('')}</div>
+        <p class="row"><button class="btn" id="selall">All chapters</button><button class="btn" id="selnone">Clear</button><span class="small mute">${chs.length} of ${CHS().length} chapters selected</span></p></div>
+      <div class="grid two" style="margin-top:16px">
+        <div class="card"><h2 style="margin-top:0">Board pattern paper</h2>
+          <p>${all ? 'Full subject' : chs.length + ' chapter' + (chs.length === 1 ? '' : 's')}: <b>${plan.q} questions, ${plan.marks} marks</b>, in the board's sections.</p>
+          <table class="secs"><tbody>${plan.secs.map(x => `<tr><td>Section ${x.sec}</td><td>${x.n} × ${x.marks} mark${x.marks > 1 ? 's' : ''}</td></tr>`).join('')}</tbody></table>
+          <p class="small mute">The board paper is ${SUB.paperQ} questions for 70 marks in 3 hours. Chapters get questions in proportion to their board marks.</p>
+          <p>Last result: ${lastResult(PAPER())}</p>
+          <button class="btn primary" id="paper" ${chs.length ? '' : 'disabled'}>Start paper</button></div>
+        <div class="card"><h2 style="margin-top:0">One mark mock</h2>
+          <p><b>${Math.min(20, ones)} one mark questions</b>, the Section A type: multiple choice, assertion and reason${SUB.id === 'cs' ? ', and short outputs' : ''}.</p>
+          <p class="small mute">Section A carries ${SUB.pattern[0][2]} of the 70 marks. Aim for under a minute per question.</p>
+          <p>Last result: ${lastResult(ONEMARK())}</p>
+          <button class="btn primary" id="onemark" ${ones >= 5 ? '' : 'disabled'}>Start one mark mock</button></div>
+      </div>
+      <h2>Chapter mocks</h2>
+      <p class="small mute">Ten questions from one chapter, weighted to the topics the board asks most.</p>
       <div class="scroll"><table class="mock"><thead><tr><th>Mock</th><th>Last result</th><th></th></tr></thead><tbody>
-      ${row(FULL_MOCK(), '<b>Mixed mock: all chapters</b>', '25 questions, chapters in proportion to their board marks', 0)}
       ${CHS().map(ch => { const n = new Set(SZQ.filter(q => q.ch === ch && relOf(q) === 'H').map(q => q.leaf)).size; return row(mockTitle(ch), `Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}`, `${n} high relevance topic${n === 1 ? '' : 's'}`, ch); }).join('')}
       </tbody></table></div>
-      <p class="small mute">The Board: High, Medium and Low labels are estimates from the syllabus unit marks and the question patterns that recur in recent board and sample papers. A mock result shows how many questions were right. It is not a predicted board mark, because the board paper also has written derivations, diagrams and programs that are marked by an examiner.</p>`;
-    app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(ch ? buildMock(ch) : buildFullMock(), ch ? mockTitle(ch) : FULL_MOCK(), { test: true, mock: true }); }));
+      <p class="small mute">The Board: High, Medium and Low labels are estimates from the syllabus unit marks and the question patterns that recur in recent board and sample papers. Marks here are for objective questions answered on screen. They are not a predicted board mark, because the board paper also has written derivations, diagrams and programs that are marked by an examiner.</p>`;
+    const set = mockSel[SUB.id];
+    app.querySelectorAll('[data-sel]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.sel; if (set.has(ch)) set.delete(ch); else set.add(ch); renderMock(); }));
+    $('#selall').addEventListener('click', () => { CHS().forEach(ch => set.add(ch)); renderMock(); });
+    $('#selnone').addEventListener('click', () => { set.clear(); renderMock(); });
+    $('#paper').addEventListener('click', () => startSession(buildPaper(selChs()), PAPER(), { test: true, mock: true, paper: true }));
+    $('#onemark').addEventListener('click', () => startSession(buildOneMark(selChs()), ONEMARK(), { test: true, mock: true, paper: true }));
+    app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }); }));
   }
 
   function reviewCard(q, open) {
@@ -388,7 +453,7 @@
   function startSession(items, title, opts) {
     if (guardian) return toast('This is the read-only guardian view. Practice is switched off here.');
     if (!items.length) return toast('No questions available for this choice yet.');
-    session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test), mock: !!(opts && opts.mock) };
+    session = { title, items, i: 0, results: [], start: Date.now(), m0: {}, test: !!(opts && opts.test), mock: !!(opts && opts.mock), paper: !!(opts && opts.paper) };
     items.forEach(it => { const k = leafKey(BYID[it.id]); session.m0[k] = leafState(k).m; });
     view = 'play'; render(); window.scrollTo(0, 0);
   }
@@ -403,7 +468,7 @@
     app.innerHTML = `<div class="player">
       <div class="row" style="justify-content:space-between"><b>${esc(session.title)}</b><span class="small mute">${session.i + 1} of ${session.items.length}</span></div>
       <div class="progress">${prog}</div>
-      <p class="why">${it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)}</p>
+      <p class="why">${it.sec ? `<b>Section ${it.sec}</b> · ${it.marks} mark${it.marks > 1 ? 's' : ''} · ${esc(it.why)}` : it.mixed ? 'Mixed practice: chapter hidden.' : 'Ch ' + chNo(q.ch) + ' · ' + esc(q.topic) + ' · ' + esc(it.why)} ${relTag(q)}</p>
       <div class="qtext">${v.text}</div>
       <div id="work"></div>
       <div id="hints"></div>
@@ -427,7 +492,7 @@
   }
 
   function playMcq(st) {
-    const opts = SZ.rng(st.it.seed + 7).shuffle(st.v.opts);
+    const opts = st.v.fixed ? st.v.opts : SZ.rng(st.it.seed + 7).shuffle(st.v.opts);
     const w = $('#work'); let pick = null;
     w.innerHTML = `<div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${o.t}</button>`).join('')}</div>`;
     w.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => { if (st.done) return; pick = +b.dataset.i; w.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b)); sure.disabled = guess.disabled = false; }));
@@ -555,7 +620,7 @@
     const seenQ = prevAll.some(a => a.qid === q.id);
     const a = { id: now.toString(36) + Math.random().toString(36).slice(2, 7), t: now, qid: q.id, seed: st.it.seed, leaf: key, ch: q.ch, skill: q.skill, diff: q.diff,
       correct: !!res.correct, partial: res.partial || 0, hints: st.hints, solutionViewed: st.sol, tries: st.tries, ms: now - st.t0,
-      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, formulaOk: st.formulaOk };
+      error: res.error || null, guess: !!res.guess, lowConfidence: !!res.lowConfidence, novel: !!q.novel && !seenQ, seen: seenQ, mode: session.title, sid: session.start, mk: st.it.marks || undefined, formulaOk: st.formulaOk };
     S.attempts.push(a);
     /* Formula selection is its own skill */
     if (st.formulaOk !== null) S.attempts.push(Object.assign({}, a, { id: a.id + 'f', leaf: q.ch + ':' + q.leaf + ':selection', skill: 'selection', correct: st.formulaOk, partial: 0, tries: 1, hints: 0, solutionViewed: false, error: st.formulaOk ? null : 'Wrong formula chosen', diff: Math.max(1, q.diff - 1) }));
@@ -599,10 +664,14 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const errs = {}; r.filter(a => a.error).forEach(a => errs[a.error] = (errs[a.error] || 0) + 1);
     const missed = [...new Map(r.filter(a => !a.correct).map(a => [BYID[a.qid].ch + ':' + BYID[a.qid].leaf, BYID[a.qid]])).values()];
     const isTest = session.test, isMock = session.mock, score = r.length ? Math.round(100 * ok / r.length) : 0;
+    const items = session.items, mkOf = j => (items[j] && items[j].marks) || 0;
+    const got = session.results.reduce((p, a, j) => p + (a && a.correct ? mkOf(j) : 0), 0), outOf = session.results.reduce((p, a, j) => p + (a ? mkOf(j) : 0), 0);
+    const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + (session.results[j].correct ? mkOf(j) : 0), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
     const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
-    app.innerHTML = `<div class="player"><h1>${isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
-      ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. This is a count of right answers, not a predicted board mark.</p>` : ''}
+    app.innerHTML = `<div class="player"><h1>${session.paper ? esc(session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Mission complete'}</h1>
+      ${bySec ? `<table class="secs"><tbody>${bySec}</tbody></table>` : ''}
+      ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. These are marks for objective questions answered on screen, not a predicted board mark.</p>` : ''}
       ${isTest ? `<p class="mute">${score >= 80 ? 'Strong result. These topics will now be spaced further apart.' : score >= 50 ? 'Getting there. Read the reviews below, then retake the test tomorrow.' : 'These topics need another pass. Read the reviews below before you retry.'}</p>` : ''}
       <div class="stats"><div class="card"><div class="stat">${ok}/${r.length}</div><div class="small mute">correct</div></div>
       <div class="card"><div class="stat">${solo}</div><div class="small mute">solved on your own</div></div>

@@ -152,3 +152,10 @@ table.data th,table.data td{border:1px solid var(--line);padding:4px 9px;text-al
 .focus{margin:16px 0}.focus h2{margin-top:0}.focus ul{margin:4px 0 10px 20px;padding:0}.focus li{margin:3px 0}
 table.mock td{vertical-align:middle}
 .why .tag,summary .tag{font-size:12px;padding:1px 7px;margin-left:4px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1px solid #2b3d55;background:#16263a;color:#9fb0c3;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;max-width:100%;text-align:left}
+.chip .small{opacity:.8;margin-left:4px}
+.chip.on{background:#1d4a5c;border-color:#4dd0e6;color:#eaf6ff}
+.grid.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+table.secs{width:auto;margin:8px 0}table.secs td{padding:3px 18px 3px 0;border:0}

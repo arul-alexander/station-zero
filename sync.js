@@ -85,6 +85,9 @@
     const res = await call(url, { method: 'GET' }, token);
     if (res.status === 403) { if (H.onGuardian && await guardianLoad(token)) return 0; const e = new Error('denied'); e.denied = true; throw e; }
     if (!res.ok && res.status !== 404) throw new Error('read ' + res.status);
+    /* A guardian may read every progress document, so their own (missing) document answers 404, not 403.
+       Only a guardian can list the collection: check that before treating this as a new student device. */
+    if (res.status === 404 && H.onGuardian && await guardianLoad(token)) return 0;
     const doc = res.status === 404 ? null : await res.json();
     const remote = doc ? await decode(doc.fields) : null;
     const S = H.getState();

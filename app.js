@@ -9,6 +9,9 @@
   const TRIAL = (() => { try { return localStorage.getItem(TRIAL_FLAG) === '1'; } catch (e) { return false; } })();
   const KEY = TRIAL ? 'stationzero.trial' : 'stationzero.v1';
   const BRAND = (document.getElementById('brand-name') || {}).textContent || 'Board Ready 12';
+  /* Theme: light, dark or the device setting. Saved per device (not synced): a shared family PC may differ from a phone. */
+  function applyTheme() { const t = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dark ? '#0f1522' : '#ffffff'; }
+  applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
   /* ---------- subjects ----------
      Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
@@ -532,6 +535,7 @@
         </div>
       </section>
       <div class="grid two engage">${challengeCard()}${ratingCard(SUB)}</div>
+      <div class="engage">${estimateCard(SUB)}</div>
       ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
       <h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
       <h2>Chapter map</h2>
@@ -557,6 +561,38 @@
     bindHeat();
   }
 
+  /* ---------- board score estimate (out of 100) ----------
+     Theory: each chapter's board marks times how well its topics are known. The range is honest about coverage:
+     the low end counts untried topics as zero, the high end assumes they go as well as the tried ones. Recent
+     papers and mocks with marks (last 45 days) pull both ends towards the paper score. Internal: practical or
+     internal assessment marks, assumed at 90% unless set in Settings. Goals: 95 for PCM, 90 for CS (Arul). */
+  const GOAL = { phy: 95, chem: 95, math: 95, cs: 90 };
+  const internalOf = sub => { const v = ((S.profile || {}).internal || {})[sub.id], max = 100 - sub.total; return v != null && v !== '' && !isNaN(v) ? Math.max(0, Math.min(max, +v)) : Math.round(0.9 * max); };
+  function boardEstimate(sub) {
+    const st = subjectStats(sub), T = sub.total, inn = internalOf(sub);
+    let lo = 0, hi = 0; const seenAll = st.leaves.filter(l => l.seen), avg = seenAll.length ? seenAll.reduce((p, l) => p + l.m, 0) / seenAll.length / 100 : 0;
+    for (const ch of subChs(sub)) {
+      const ls = st.leaves.filter(l => l.ch === ch); if (!ls.length) continue;
+      const known = ls.filter(l => l.seen).reduce((p, l) => p + l.m / 100, 0);
+      lo += MARKS[ch] * known / ls.length; hi += MARKS[ch] * (known + (ls.length - ls.filter(l => l.seen).length) * avg) / ls.length;
+    }
+    const recent = S.attempts.filter(a => subOf(a.ch) === sub && a.mk && a.got != null && Date.now() - a.t < 45 * DAY && /^(Past paper|Board pattern paper|One mark mock|Case study)/.test(a.mode || ''));
+    const mk = recent.reduce((p, a) => p + a.mk, 0), pr = mk ? recent.reduce((p, a) => p + a.got, 0) / mk : 0, w = Math.min(0.6, mk / (2 * T));
+    if (mk) { lo = (1 - w) * lo + w * pr * T; hi = (1 - w) * hi + w * pr * T; }
+    lo = Math.round(lo + inn); hi = Math.round(hi + inn);
+    const goal = GOAL[sub.id] || 90;
+    return { sub, lo, hi, mid: Math.round((lo + hi) / 2), goal, inn, innMax: 100 - T, T, coverage: st.total ? Math.round(100 * st.seen / st.total) : 0, papers: new Set(recent.map(a => a.sid)).size, paperPct: mk ? Math.round(100 * pr) : null, needT: goal - inn, n: st.A.length };
+  }
+  function estimateCard(sub, compact) {
+    const E = boardEstimate(sub), col = SUBCOL[sub.id], gap = E.goal - E.mid;
+    const bar = `<div class="est-bar" style="--c:${col}"><i class="band" style="left:${E.lo}%;width:${Math.max(1, E.hi - E.lo)}%"></i><i class="mid" style="left:${E.mid}%"></i><i class="goal" style="left:${E.goal}%"><span>Goal ${E.goal}</span></i></div>`;
+    if (!E.n) return `<div class="card est" style="--c:${col}"><h3>${esc(sub.name)}</h3><div class="est-big mute">–</div><div class="est-bar"><i class="goal" style="left:${E.goal}%"><span>Goal ${E.goal}</span></i></div><p class="small mute">Practise a few ${esc(sub.name)} topics to get an estimate. Goal ${E.goal}/100.</p></div>`;
+    return `<div class="card est" style="--c:${col}"><h3>${esc(sub.name)}${compact ? '' : ': board score estimate'}</h3>
+      <div class="row" style="align-items:baseline;gap:8px"><span class="est-big">${E.lo === E.hi ? E.mid : E.lo + '–' + E.hi}</span><span class="mute">/ 100</span><span class="lvl" style="margin-left:auto">${gap <= 0 ? 'On goal' : '+' + gap + ' to goal'}</span></div>
+      ${bar}
+      <p class="small mute">Theory ${Math.max(0, E.lo - E.inn)}–${E.hi - E.inn} of ${E.T}, internal ${E.inn} of ${E.innMax}. For ${E.goal} you need <b>${E.needT} of ${E.T}</b> in theory (${Math.round(100 * E.needT / E.T)}% of the paper).</p>
+      ${compact ? '' : `<p class="small mute">Based on ${E.coverage}% of topics tried${E.papers ? `, and ${E.papers} paper${E.papers > 1 ? 's' : ''} or mock${E.papers > 1 ? 's' : ''} in the last 45 days (${E.paperPct}% of marks)` : ''}. The range narrows as more topics are tried.</p>`}</div>`;
+  }
   /* ---------- engagement: practice rating, levels, badges, daily challenge and streak ----------
      Everything here is worked out from the answer log, which sync merges as a union, so every device and the
      guardian view show the same figures. */
@@ -1145,6 +1181,49 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
   function nextReview(s) { if (!s) return 'soon'; const d = (s.due - Date.now()) / DAY; return d < 0.05 ? 'later in this session' : d < 1.5 ? 'tomorrow' : 'in ' + Math.round(d) + ' days'; }
 
+  /* ---------- after any session of 10+ questions: strengths pentagons, facts and one nudge ---------- */
+  const scoreOf = a => a.mk && a.got != null ? Math.max(0, Math.min(1, a.got / a.mk)) : a.correct ? 1 : Math.min(1, a.partial || 0);
+  function sessionInsights(r, start, title) {
+    if (r.length < 10) return { html: '', bind: () => {} };
+    const sub = subOf(r[0].ch), col = SUBCOL[sub.id];
+    const pct = xs => xs.length ? Math.round(100 * xs.reduce((p, a) => p + scoreOf(a), 0) / xs.length) : 0;
+    const areas = sub.areas.map(([name, chs]) => { const xs = r.filter(a => chs.includes(a.ch)); return { name, v: pct(xs), n: xs.length ? undefined : 0, cnt: xs.length, raw: name }; });
+    const types = sub.types.map(([name, skills]) => { const xs = r.filter(a => skills.includes(a.skill)); return { name, v: pct(xs), n: xs.length ? undefined : 0, cnt: xs.length, raw: name }; });
+    /* Facts */
+    const facts = [];
+    const right = r.filter(a => a.correct && a.ms > 0).sort((a, b) => a.ms - b.ms);
+    if (right.length) { const f = right[0], q = BYID[f.qid]; facts.push(['⚡', `Fastest right answer: <b>${Math.max(1, Math.round(f.ms / 1000))} s</b> on ${esc(q.topic)}.`]); }
+    let run = 0, best = 0; for (const a of r) { run = a.correct ? run + 1 : 0; best = Math.max(best, run); }
+    if (best >= 3) facts.push(['🔥', `Longest run: <b>${best} right in a row</b>.`]);
+    const before = S.attempts.filter(a => subOf(a.ch) === sub && a.t < start && !a.id.endsWith('f'));
+    const now = pct(r);
+    if (before.length >= 20) { const was = pct(before), d = now - was; facts.push([d >= 0 ? '📈' : '📉', `${now}% this session against your ${sub.name} average of ${was}%${d > 0 ? `: <b>${d} points better</b>` : d < 0 ? `: ${-d} points below, so this set was harder for you` : ''}.`]); }
+    const log = ratingLog(sub), pre = log.filter(x => x.t < start), r0 = pre.length ? pre[pre.length - 1].r : 1000, r1 = log.length ? log[log.length - 1].r : 1000;
+    if (log.length >= RATING_MIN) { const d = Math.round(r1 - r0), L0 = levelOf(r0), L1 = levelOf(r1); facts.push(['♟', `Rating ${d >= 0 ? '+' + d : d} to <b>${Math.round(r1)}</b>${L1.i > L0.i ? `: new level, <b>${L1.name}</b>!` : L1.next ? ` (${L1.next[0] - Math.round(r1)} to ${L1.next[1]})` : ''}.`]); }
+    const solo = r.filter(a => a.correct && !a.hints && !a.solutionViewed && a.tries <= 1).length;
+    if (solo) facts.push(['🎯', `<b>${solo}</b> solved first time with no hints.`]);
+    const marks = r.reduce((p, a) => p + (a.mk || 0), 0), secs = r.reduce((p, a) => p + (a.ms || 0), 0) / 1000;
+    if (marks) { const pace = 180 * 60 / sub.total * marks; facts.push(['⏱', `Board pace for ${marks} marks is about ${Math.round(pace / 60)} min; you took ${Math.max(1, Math.round(secs / 60))} min${secs < pace ? ', <b>inside the board pace</b>' : ''}.`]); }
+    const mkSum = r.reduce((p, a) => p + (a.mk && a.got != null ? a.mk : 0), 0);
+    if (mkSum >= 10) { const gotSum = r.reduce((p, a) => p + (a.mk && a.got != null ? a.got : 0), 0), eq = Math.round(gotSum / mkSum * sub.total + internalOf(sub)), g = GOAL[sub.id] || 90; facts.unshift(['🎓', `At this level the board paper works out to about <b>${eq} / 100</b> with internal marks${eq >= g ? `: <b>on your goal of ${g}</b>` : `; the goal is ${g}, so <b>${g - eq} more</b>`}.`]); }
+    const prevSame = S.sessions.filter(x => x.title === title && x.t < start && x.n >= 10);
+    if (prevSame.length) { const bestPrev = Math.max(...prevSame.map(x => Math.round(100 * x.ok / x.n))); const cur = Math.round(100 * r.filter(a => a.correct).length / r.length); facts.push(['🏅', cur > bestPrev ? `<b>Personal best</b> for ${esc(title)}: ${cur}% (was ${bestPrev}%).` : `Your best on ${esc(title)} is ${bestPrev}%; this time ${cur}%.`]); }
+    /* Nudge: the weakest area actually tested, its weakest chapter, and a target one step above today */
+    const tested = areas.filter(x => x.cnt >= 2).sort((a, b) => a.v - b.v), weak = tested[0];
+    const chs = weak ? sub.areas.find(x => x[0] === weak.raw)[1] : [];
+    const chScore = ch => pct(r.filter(a => a.ch === ch));
+    const wch = chs.filter(ch => r.some(a => a.ch === ch)).sort((a, b) => chScore(a) - chScore(b))[0];
+    const ok = r.filter(a => a.correct).length, target = Math.min(r.length, ok + Math.max(1, Math.round(r.length * 0.1)));
+    const strong = areas.filter(x => x.cnt >= 2).sort((a, b) => b.v - a.v)[0];
+    const html = `<h2>Your session at a glance</h2>
+      <div class="grid two"><div class="card"><h3>By area</h3>${radar(areas, col)}</div><div class="card"><h3>By type of question</h3>${radar(types, '#ef8a2b')}</div></div>
+      <p class="small mute">Share of marks earned in this session. A dash means this session had no questions there.</p>
+      ${facts.length ? `<div class="card facts"><h3>Highlights</h3>${facts.map(([i, t]) => `<p><span class="fi">${i}</span><span>${t}</span></p>`).join('')}</div>` : ''}
+      <div class="card nudge" style="--c:${col}"><h3>Go further next time</h3>
+        <p>${strong && weak && strong.raw !== weak.raw ? `Strongest today: <b>${esc(strong.raw)}</b> (${strong.v}%). ` : ''}${weak ? `Biggest gain available: <b>${esc(weak.raw)}</b> at ${weak.v}%.` : ''} Next target: <b>${target} of ${r.length}</b>${target > ok ? `, ${target - ok} more than today` : ''}.</p>
+        ${wch ? `<button class="btn primary" id="nudge-go">Practise Ch ${chNo(wch)}: ${esc(CHAPTERS[wch])} (15 min)</button>` : ''}</div>`;
+    return { html, bind: () => { const b = $('#nudge-go'); if (b) b.addEventListener('click', () => { if (subOf(wch) !== SUB) setSubject(subOf(wch).id); startSession(compose(15, { ch: wch }), 'Ch ' + chNo(wch) + ' practice'); }); } };
+  }
   function renderSummary() {
     const r = session.results.filter(Boolean), ok = r.filter(a => a.correct).length, solo = r.filter(a => SZ.independent(a)).length;
     const mins = Math.max(1, Math.round((Date.now() - session.start) / 60000));
@@ -1157,6 +1236,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const bySec = session.paper ? [...new Set(items.map(x => x.sec))].map(sec => { const idx = items.map((x, j) => x.sec === sec && session.results[j] ? j : -1).filter(j => j >= 0); return idx.length ? `<tr><td>Section ${sec}</td><td>${idx.filter(j => session.results[j].correct).length} of ${idx.length} right</td><td>${idx.reduce((p, j) => p + gotOf(session.results[j], j), 0)} / ${idx.reduce((p, j) => p + mkOf(j), 0)} marks</td></tr>` : ''; }).join('') : '';
     const byRel = ['H', 'M', 'L'].map(k => { const x = r.filter(a => relOf(BYID[a.qid]) === k); return x.length ? `<div class="card"><div class="stat">${x.filter(a => a.correct).length}/${x.length}</div><div class="small mute">${BOARD.label[k]} relevance</div></div>` : ''; }).join('');
     if (isTest) { S.tests = S.tests || []; S.tests.push({ t: session.start, title: session.title, score, n: r.length }); save(); }
+    const ins = sessionInsights(r, session.start, session.title);
     app.innerHTML = `<div class="player"><h1>${session.paper ? esc(/^Past paper/.test(session.title) ? session.title.replace('Past paper: ', '') : session.title.split(':')[0]) + ': ' + got + ' of ' + outOf + ' marks' : isMock ? 'Board mock result: ' + ok + ' of ' + r.length : isTest ? 'Test result: ' + score + '%' : 'Session complete'}</h1>
       ${bySec ? `<table class="secs"><tbody>${bySec}</tbody></table>` : ''}
       ${isMock ? `<div class="stats">${byRel}</div><p class="small mute">Fix the misses on High relevance topics first. ${/^Past paper/.test(session.title) ? 'Written answers are self-marked against the CBSE value points. This is practice, not a predicted board mark.' : 'These are marks for objective questions answered on screen, not a predicted board mark.'}</p>` : ''}
@@ -1164,12 +1244,14 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
       <div class="stats"><div class="card"><div class="stat">${ok}/${r.length}</div><div class="small mute">correct</div></div>
       <div class="card"><div class="stat">${solo}</div><div class="small mute">solved on your own</div></div>
       <div class="card"><div class="stat">${mins}</div><div class="small mute">minutes</div></div></div>
+      ${ins.html}
       ${Object.keys(errs).length ? `<h2>What tripped you up</h2>${Object.entries(errs).sort((a, b) => b[1] - a[1]).map(([e, n]) => `<p>${esc(e)} <span class="mute">× ${n}</span></p>`).join('')}<p class="small mute">These come back with new numbers in the next few days.</p>` : '<p>No mistakes this round. Harder and mixed problems will show up next time.</p>'}
       ${missed.length ? `<h2>Review before you move on</h2>${missed.map(q => reviewCard(q)).join('')}` : ''}
       <div class="row" style="margin-top:16px"><button class="btn primary" id="home">Back to Today</button><button class="btn" id="nb">Mistake notebook</button></div></div>`;
     session = null;
     $('#home').addEventListener('click', () => nav('home'));
     $('#nb').addEventListener('click', () => nav('notebook'));
+    ins.bind();
   }
 
   /* ---------- notebook ---------- */
@@ -1348,6 +1430,9 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
   function dashboard() {
     const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8', math: '#c2410c' }[SUB.id];
     return `<h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
+      <h2>Board score estimate</h2>
+      <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => estimateCard(sub, true)).join('')}</div>
+      <p class="small mute">An estimate, not a promise. Theory comes from how well each chapter's topics are known, weighted by the chapter's board marks, pulled towards recent paper and mock scores. The low end counts untried topics as zero; the high end assumes they go as well as the tried ones. Internal marks (practicals, or internal assessment in Maths) are assumed at 90% unless set in Settings below. Written answers count as self-marked against the CBSE value points.</p>
       <h2>Rating, streak and badges</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => ratingCard(sub, true)).join('')}</div>
       <div class="grid two" style="margin-top:16px">${challengeCard()}${badgeShelf()}</div>
@@ -1427,6 +1512,8 @@ Mastery scores are practice indicators, not predicted board marks.`;
         <p class="small mute">A backup file is a second safety net and works without an account. Importing merges both histories without losing anything.</p>
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
         <p style="margin-top:14px"><label>${SUB.name} exam date <input type="date" id="exam" value="${esc(examDate(SUB) || '')}"></label></p>
+        <p><label>${SUB.name} ${SUB.id === 'math' ? 'internal assessment' : 'practical'} marks expected (of ${100 - SUB.total}) <input type="number" id="inmk" min="0" max="${100 - SUB.total}" step="1" value="${internalOf(SUB)}" style="width:90px"></label> <span class="small mute">Used by the board score estimate.</span></p>
+        <p><label>Theme <select id="theme"><option value="auto">Match this device</option><option value="light">Light</option><option value="dark">Dark</option></select></label> <span class="small mute">Saved on this device.</span></p>
       </div>`;
     bindHeat(); bindDashboard(); bindChallenge();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
@@ -1435,6 +1522,9 @@ Mastery scores are practice indicators, not predicted board marks.`;
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
     $('#exam').addEventListener('change', e => { S.profile[SUB.examKey] = e.target.value; save(); toast('Exam date saved'); });
+    $('#inmk').addEventListener('change', e => { S.profile.internal = Object.assign({}, S.profile.internal, { [SUB.id]: Math.max(0, Math.min(100 - SUB.total, Math.round(+e.target.value || 0))) }); save(); toast('Saved. The estimate now uses ' + internalOf(SUB) + ' internal marks'); render(); });
+    $('#theme').value = localStorage.getItem('sz-theme') || 'auto';
+    $('#theme').addEventListener('change', e => { localStorage.setItem('sz-theme', e.target.value); applyTheme(); toast('Theme saved on this device'); });
   }
 
   /* ---------- adaptive settings (guardians edit, the student sees them) ---------- */

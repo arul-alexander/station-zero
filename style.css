@@ -271,7 +271,7 @@ table.secs{width:auto;margin:8px 0}table.secs td{padding:3px 18px 3px 0;border:0
 /* ---------- exam calendar ---------- */
 .examcal{margin-top:16px}
 .runin{display:flex;gap:3px;height:46px;margin-top:10px}
-.runseg{min-width:34px;border-radius:8px;background:color-mix(in srgb,var(--c) 14%,#fff);border:1px solid color-mix(in srgb,var(--c) 35%,#fff);border-right:4px solid var(--c);display:flex;flex-direction:column;justify-content:center;padding:0 8px;overflow:hidden;white-space:nowrap;line-height:1.1}
+.runseg{min-width:34px;border-radius:8px;background:color-mix(in srgb,var(--c) 14%,var(--panel));border:1px solid color-mix(in srgb,var(--c) 35%,var(--panel));border-right:4px solid var(--c);display:flex;flex-direction:column;justify-content:center;padding:0 8px;overflow:hidden;white-space:nowrap;line-height:1.1}
 .runseg b{font-size:17px;color:var(--c)}.runseg span{font-size:11.5px;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
 .cals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:14px 14px;margin-top:16px}
 .cal h4{margin:0 0 6px;font-size:14px}
@@ -391,7 +391,7 @@ details.explore[open] summary{margin-bottom:10px}
 .engage{margin-top:16px}
 .rate .rbig{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--c)}
 .rate.small .rbig{font-size:30px}
-.rate .lvl{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
+.rate .lvl{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--c) 14%,var(--panel));color:var(--c)}
 .rate .up{color:var(--good);font-weight:650}.rate .down{color:var(--bad);font-weight:650}
 .rate .pbar-track i{display:block;height:100%;border-radius:6px}
 .spark{display:block;width:100%;height:44px;margin-top:10px}
@@ -403,4 +403,59 @@ details.explore[open] summary{margin-bottom:10px}
 .wdots i.on{background:#ef6c1a;color:#fff}.wdots i.fz{background:#dbeafe;color:#1e40af}.wdots i.now{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.wdots i.miss{background:#f3f4f6;color:#c4c9d4;text-decoration:line-through}
 .badges{display:flex;flex-wrap:wrap;gap:8px}
 .badge{display:inline-block;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:600;border:1px dashed var(--line2);color:var(--mute)}
-.badge.on{border:1px solid color-mix(in srgb,var(--c) 40%,#fff);background:color-mix(in srgb,var(--c) 12%,#fff);color:color-mix(in srgb,var(--c) 80%,#000)}
+.badge.on{border:1px solid color-mix(in srgb,var(--c) 40%,var(--panel));background:color-mix(in srgb,var(--c) 12%,var(--panel));color:color-mix(in srgb,var(--c) 80%,#000)}
+/* ---------- session insights ---------- */
+.facts p{display:flex;gap:10px;align-items:flex-start;margin:8px 0}.facts .fi{flex:none;width:26px;text-align:center;font-size:18px;line-height:1.3}
+.nudge{margin-top:16px;border-left:4px solid var(--c);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 8%,var(--panel)),var(--panel))}
+/* ---------- dark theme (html[data-theme=dark]; set in Settings, or follows the device) ---------- */
+[data-theme=dark]{color-scheme:dark;
+  --bg:#0f1522;--panel:#171f2e;--panel2:#222c3d;--line:#2a3547;--line2:#3a465b;
+  --ink:#e6ebf3;--mute:#a3adbf;--faint:#7d889c;
+  --accent:#6b8cff;--accent-d:#9db2ff;--accent-t:#1c2745;
+  --good:#3ccf8a;--good-t:#13291f;--warn:#e7b54a;--warn-t:#2c2412;--bad:#ff7b7b;--bad-t:#2d1719;
+  --sh:0 1px 2px rgba(0,0,0,.3)}
+[data-theme=dark] body[data-sub=chem]{--accent:#2fc49c;--accent-d:#7fe0c4;--accent-t:#11281f}
+[data-theme=dark] body[data-sub=cs]{--accent:#a27cff;--accent-d:#c7b0ff;--accent-t:#231a3d}
+[data-theme=dark] body[data-sub=math]{--accent:#ff8a4c;--accent-d:#ffb48a;--accent-t:#2e1a10}
+[data-theme=dark] :where(.top,.btn,input[type=date],input[type=text],input[type=password],input[type=number],select,.cell,.qtext,.opt,.answer input,.answer select,.mpoints,.review,.chip,.tutor,.textans textarea,.textans input,.scheme,.bp-rules div,.calg i.now,.calkey.now i,.subtabs button.on,.seg button.on){background:var(--panel);color:var(--ink)}
+[data-theme=dark] #sync-chip{background:var(--panel);border-color:var(--line2)}[data-theme=dark] #sync-chip[data-s=off]{background:var(--accent);color:#0b1020}
+[data-theme=dark] .seg button.on,[data-theme=dark] .subtabs button.on{background:var(--panel2)}
+[data-theme=dark] #nav button{color:#c3cbd9}
+[data-theme=dark] #nav{background:var(--panel)}
+@media (max-width:700px){[data-theme=dark] #nav{background:rgba(23,31,46,.97)}}
+[data-theme=dark] .mission .btn{background:rgba(255,255,255,.12);color:#fff}
+[data-theme=dark] .mission .btn.sel,[data-theme=dark] .mission .btn.coral{background:#fff;color:#16203a}
+[data-theme=dark] .mission{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 70%,#000),color-mix(in srgb,var(--accent) 45%,#000))}
+[data-theme=dark] .btn.primary,[data-theme=dark] .btn.coral{background:var(--accent);border-color:var(--accent);color:#0b1020}
+[data-theme=dark] .tag{color:#c3cbd9}
+[data-theme=dark] .b-H{background:#3a2414;color:#ffb98a}[data-theme=dark] .b-M{background:#1e2748;color:#a9b8ff}[data-theme=dark] .b-L{background:#252b36;color:#a3adbf}
+[data-theme=dark] .t-Gap{background:var(--bad-t);color:var(--bad)}[data-theme=dark] .t-Emerging{background:var(--warn-t);color:var(--warn)}[data-theme=dark] .t-Developing{background:#1c2745;color:#9db2ff}[data-theme=dark] .t-Secure{background:var(--good-t);color:var(--good)}
+[data-theme=dark] .tag.pyq{background:#13283a;color:#8cc8f0}
+[data-theme=dark] .hint,[data-theme=dark] .hook{background:var(--warn-t);border-color:#5a4718;color:var(--ink)}
+[data-theme=dark] .gbanner{background:var(--warn-t);color:var(--warn);border-color:#5a4718}
+[data-theme=dark] .gbanner.trial{background:var(--good-t);color:var(--good);border-color:#24533b}
+[data-theme=dark] .card.fix{background:#2c2412}
+[data-theme=dark] .feedback.ok{border-color:#24533b}[data-theme=dark] .feedback.no{border-color:#5a2a2d}
+[data-theme=dark] .answer-box{background:var(--good-t)}
+[data-theme=dark] table.data th,[data-theme=dark] table.data td{border-color:var(--line2)}
+[data-theme=dark] #toast{background:#e6ebf3;color:#0f1522}
+/* SVG drawn in code: rings, radars, bars */
+[data-theme=dark] svg [fill="#16203a"]{fill:var(--ink)}[data-theme=dark] svg [fill="#33415c"],[data-theme=dark] svg [fill="#5d6880"]{fill:var(--mute)}
+[data-theme=dark] svg [stroke="#e9edf4"],[data-theme=dark] svg [stroke="#d6dce7"]{stroke:var(--line2)}
+[data-theme=dark] svg [fill="#e9edf4"],[data-theme=dark] svg [fill="#cdd6e6"]{fill:var(--line2)}
+[data-theme=dark] .radar polygon[fill="#f5f7fb"]{fill:var(--panel2)}
+[data-theme=dark] .cbar-track i.cov,[data-theme=dark] .key.cov{background:#3a465b}
+/* Diagrams, explorers and cheat sheets keep a white page so their colours read as drawn */
+[data-theme=dark] .fig,[data-theme=dark] .figzoom,[data-theme=dark] .xfig{background:#fff;color:#16203a}
+[data-theme=dark] .fig figcaption{color:#33415c}
+[data-theme=dark] .wdots i.miss{background:var(--panel2);color:var(--faint)}
+[data-theme=dark] .calg i.ex{color:#fff}
+/* board score estimate */
+.est .est-big{font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--c);line-height:1}
+.est .lvl{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:700;background:color-mix(in srgb,var(--c) 14%,var(--panel));color:var(--c)}
+.est-bar{position:relative;height:12px;border-radius:6px;background:var(--panel2);margin:14px 0 26px}
+.est-bar .band{position:absolute;top:0;bottom:0;border-radius:6px;background:color-mix(in srgb,var(--c) 45%,var(--panel))}
+.est-bar .mid{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--c)}
+.est-bar .goal{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--ink)}
+.est-bar .goal span{position:absolute;top:18px;right:-2px;font-size:11px;font-weight:700;white-space:nowrap;color:var(--ink)}
+.engage>.est{margin-top:0}

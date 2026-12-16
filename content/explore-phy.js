@@ -3,7 +3,7 @@
 (function (root) {
   const G = root.SZFIG; if (!G) return;
   const { K, svg, ln, ar, dbl, pl, pa, ci, rc, tx, sb, sp, dot, mid, rad, trace, head, charge } = G;
-  const X = root.SZX = {};
+  const X = root.SZX = root.SZX || {};
   const f2 = (v, d = 2) => (Math.abs(v) >= 1000 || (Math.abs(v) < 0.01 && v !== 0)) ? v.toExponential(d).replace('e', ' × 10^').replace(/\^\+?(-?\d+)/, (m, e) => '<sup>' + e.replace('-', '−') + '</sup>') : (+v.toFixed(d)).toString();
   function make(ch, spec) {
     spec.mount = el => {
@@ -21,6 +21,7 @@
     };
     (X[ch] = X[ch] || []).push(spec);
   }
+  root.SZXMAKE = make;
 
   /* ---------- Lens ---------- */
   make(9, { title: 'Lens ray tracer', desc: 'Move the object and see where the image forms.',

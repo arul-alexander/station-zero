@@ -565,9 +565,9 @@
      Theory: each chapter's board marks times how well its topics are known. The range is honest about coverage:
      the low end counts untried topics as zero, the high end assumes they go as well as the tried ones. Recent
      papers and mocks with marks (last 45 days) pull both ends towards the paper score. Internal: practical or
-     internal assessment marks, assumed at 90% unless set in Settings. Goals: 95 for PCM, 90 for CS (Arul). */
+     internal assessment marks, full marks unless set in Settings. Goals: 95 for PCM, 90 for CS (Arul). */
   const GOAL = { phy: 95, chem: 95, math: 95, cs: 90 };
-  const internalOf = sub => { const v = ((S.profile || {}).internal || {})[sub.id], max = 100 - sub.total; return v != null && v !== '' && !isNaN(v) ? Math.max(0, Math.min(max, +v)) : Math.round(0.9 * max); };
+  const internalOf = sub => { const v = ((S.profile || {}).internal || {})[sub.id], max = 100 - sub.total; return v != null && v !== '' && !isNaN(v) ? Math.max(0, Math.min(max, +v)) : max; };
   function boardEstimate(sub) {
     const st = subjectStats(sub), T = sub.total, inn = internalOf(sub);
     let lo = 0, hi = 0; const seenAll = st.leaves.filter(l => l.seen), avg = seenAll.length ? seenAll.reduce((p, l) => p + l.m, 0) / seenAll.length / 100 : 0;
@@ -1432,7 +1432,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
     return `<h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
       <h2>Board score estimate</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => estimateCard(sub, true)).join('')}</div>
-      <p class="small mute">An estimate, not a promise. Theory comes from how well each chapter's topics are known, weighted by the chapter's board marks, pulled towards recent paper and mock scores. The low end counts untried topics as zero; the high end assumes they go as well as the tried ones. Internal marks (practicals, or internal assessment in Maths) are assumed at 90% unless set in Settings below. Written answers count as self-marked against the CBSE value points.</p>
+      <p class="small mute">An estimate, not a promise. Theory comes from how well each chapter's topics are known, weighted by the chapter's board marks, pulled towards recent paper and mock scores. The low end counts untried topics as zero; the high end assumes they go as well as the tried ones. Internal marks (practicals, or internal assessment in Maths) count as full marks unless changed in Settings below. Written answers count as self-marked against the CBSE value points.</p>
       <h2>Rating, streak and badges</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => ratingCard(sub, true)).join('')}</div>
       <div class="grid two" style="margin-top:16px">${challengeCard()}${badgeShelf()}</div>
@@ -1512,7 +1512,8 @@ Mastery scores are practice indicators, not predicted board marks.`;
         <p class="small mute">A backup file is a second safety net and works without an account. Importing merges both histories without losing anything.</p>
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
         <p style="margin-top:14px"><label>${SUB.name} exam date <input type="date" id="exam" value="${esc(examDate(SUB) || '')}"></label></p>
-        <p><label>${SUB.name} ${SUB.id === 'math' ? 'internal assessment' : 'practical'} marks expected (of ${100 - SUB.total}) <input type="number" id="inmk" min="0" max="${100 - SUB.total}" step="1" value="${internalOf(SUB)}" style="width:90px"></label> <span class="small mute">Used by the board score estimate.</span></p>
+        <p style="margin-bottom:4px"><b>Practical and internal marks</b> <span class="small mute">· used by the board score estimate. Full marks unless you change them.</span></p>
+        <div class="row inmks">${Object.values(SUBJECTS).map(sub => `<label class="small">${esc(sub.name)} ${sub.id === 'math' ? 'internal' : 'practical'} <input type="number" class="inmk" data-sub="${sub.id}" min="0" max="${100 - sub.total}" step="1" value="${internalOf(sub)}" style="width:76px"> / ${100 - sub.total}</label>`).join('')}</div>
         <p><label>Theme <select id="theme"><option value="auto">Match this device</option><option value="light">Light</option><option value="dark">Dark</option></select></label> <span class="small mute">Saved on this device.</span></p>
       </div>`;
     bindHeat(); bindDashboard(); bindChallenge();
@@ -1522,7 +1523,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     $('#exp').addEventListener('click', exportFile);
     $('#imp').addEventListener('change', importFile);
     $('#exam').addEventListener('change', e => { S.profile[SUB.examKey] = e.target.value; save(); toast('Exam date saved'); });
-    $('#inmk').addEventListener('change', e => { S.profile.internal = Object.assign({}, S.profile.internal, { [SUB.id]: Math.max(0, Math.min(100 - SUB.total, Math.round(+e.target.value || 0))) }); save(); toast('Saved. The estimate now uses ' + internalOf(SUB) + ' internal marks'); render(); });
+    app.querySelectorAll('.inmk').forEach(i => i.addEventListener('change', e => { const sub = SUBJECTS[i.dataset.sub]; S.profile.internal = Object.assign({}, S.profile.internal, { [sub.id]: Math.max(0, Math.min(100 - sub.total, Math.round(+e.target.value || 0))) }); save(); toast(`Saved: ${sub.name} ${internalOf(sub)} of ${100 - sub.total}`); }));
     $('#theme').value = localStorage.getItem('sz-theme') || 'auto';
     $('#theme').addEventListener('change', e => { localStorage.setItem('sz-theme', e.target.value); applyTheme(); toast('Theme saved on this device'); });
   }

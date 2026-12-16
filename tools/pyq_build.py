@@ -105,7 +105,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'tools', 'pyq', '*.json'))):
             opts = q['opts']
             if fmt == 'ar':
                 std = AR_PHY if sub == 'phy' else AR_CS
-                opts = std
+                opts = [f"({'abcd'[i]}) {t}" for i, t in enumerate(std)]
             e['skill'] = 'assertion' if fmt == 'ar' else 'concept'
             e['v'] = {'text': q['text'], 'opts': [{'t': t, 'ok': True} if i == q['ans'] else {'t': t, 'mc': 'Past paper: ' + (q.get('mc') or 'concept')} for i, t in enumerate(opts)], 'fixed': True,
                       'hints': q.get('hints') or [], 'sol': q['model']}

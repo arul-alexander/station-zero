@@ -366,7 +366,7 @@
           <p>Last result: ${lastResult(ONEMARK())}</p>
           <button class="btn primary" id="onemark" ${ones >= 5 ? '' : 'disabled'}>Start one mark mock</button></div>
         <div class="card"><h2 style="margin-top:0">Case studies</h2>
-          <p><b>2 case studies, 4 parts each</b>, the Section D type: read a short passage, then answer questions on it.</p>
+          <p><b>2 case studies, 4 parts each</b>, the Section ${SUB.caseSec || 'D'} type: read a short passage, then answer questions on it.</p>
           <p class="small mute">${casesFor(chs).length} case studies in the chosen chapters. Read the passage once, carefully, before the first part.</p>
           <p>Last result: ${lastResult(CASEMOCK())}</p>
           <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>

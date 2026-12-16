@@ -12,6 +12,7 @@ import json, glob, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP = json.load(open(os.path.join(ROOT, 'tools', 'pyq_map.json')))
 SEC = {'mcq': 'A', 'ar': 'A', 'vsa': 'A', 'sa2': 'B', 'sa3': 'C', 'case4': 'D', 'la5': 'E'}
+SEC_MATH = {'mcq': 'A', 'ar': 'A', 'sa2': 'B', 'sa3': 'C', 'la5': 'D', 'case4': 'E'}  # Maths 041: 38 questions, 80 marks
 AR_PHY = ['Both A and R are true, and R is the correct explanation of A.', 'Both A and R are true, but R is not the correct explanation of A.', 'A is true, but R is false.', 'Both A and R are false.']
 AR_CS = ['Both A and R are true, and R is the correct explanation for A.', 'Both A and R are true, and R is not the correct explanation for A.', 'A is true, but R is false.', 'A is false, but R is true.']
 OFFICIAL = {'qp': 'https://www.cbse.gov.in/cbsenew/question-paper.html', 'ms': 'https://www.cbse.gov.in/cbsenew/marking-scheme.html'}
@@ -92,14 +93,15 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'tools', 'pyq', '*.json'))):
             if q.get('scheme'): q['scheme'] = [[chem(a), m] for a, m in q['scheme']]
     ids = []
     for q in items:
-        mk = MAP.get(f"{sub}|{q['mch']}|{q['topic']}")
+        # Maths files (tools/mathgen/pyq/) name the app chapter and leaf directly
+        mk = [q['ch'], q['leaf']] if 'leaf' in q else MAP.get(f"{sub}|{q['mch']}|{q['topic']}")
         if not mk:
             raise SystemExit(f"no topic map for {sub}|{q['mch']}|{q['topic']} ({q['id']})")
         ch, leaf = mk
         fmt = q['fmt']
         objective = fmt in ('mcq', 'ar') and q.get('opts')
         code = q['paper'].split('·')[-1].strip()
-        tag = {'paper': q['paper'], 'q': q['pq'], 'year': int(year), 'code': code, 'marks': q['marks'], 'fmt': fmt, 'sec': SEC.get(fmt, 'A')}
+        tag = {'paper': q['paper'], 'q': q['pq'], 'year': int(year), 'code': code, 'marks': q['marks'], 'fmt': fmt, 'sec': (SEC_MATH if sub == 'math' else SEC).get(fmt, 'A')}
         e = {'id': 'PYQ-' + q['id'], 'ch': ch, 'leaf': leaf, 'diff': 2 if q['marks'] == 1 else 3 if q['marks'] <= 3 else 4, 'pyq': tag}
         if objective:
             opts = q['opts']

@@ -10,7 +10,7 @@
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
   const SUBJECTS = {
     phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, notes: true, core: 2,
-      pages: ch => [1, 2].map(pg => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`), pageW: 1241, pageH: 1754,
+      pages: ch => [1, 2].map(pg => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`), pageW: 1055, pageH: 1491,
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
       marks: [16 / 3, 16 / 3, 16 / 3, 17 / 4, 17 / 4, 17 / 4, 17 / 4, 6, 6, 6, 4, 4, 4, 7],
@@ -20,23 +20,18 @@
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
     chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', sheets: true, notes: true, core: 2,
-      /* Errors found when checking the Chemistry cheat sheets against NCERT (shown above the sheet pages) */
+      /* NCERT differences still on the corrected Chemistry sheets (16 Dec); the other errors are now corrected on the pages themselves */
       sheetFix: {
-        204: ['[Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is <b>violet</b>, not green; [V(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is <b>green</b>, not violet.',
+        204: ['[Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is <b>violet</b> in NCERT, not green.',
           'Highest oxidation states: NCERT gives cobalt up to <b>+4</b> and copper up to <b>+2</b> (the sheet says +5 and +3).',
-          'Memory tip: the half-filled d set is <b>d<sup>5</sup></b>, not d<sup>6</sup>.',
           'Many Ln<sup>3+</sup> ions <b>are coloured</b> (NCERT); the sheet calls them mostly colourless.'],
-        207: ['Phenol with <b>dilute</b> HNO<sub>3</sub> at 298 K gives a mixture of <b>o- and p-nitrophenol</b>, not 2,4-dinitrophenol. Concentrated HNO<sub>3</sub> gives 2,4,6-trinitrophenol (picric acid).',
-          'Williamson synthesis needs a <b>primary alkyl halide</b>; aryl halides do not react (page 1 wrongly says "alkyl or aryl").'],
-        210: ['Cytosine is found in <b>both DNA and RNA</b>; only thymine (DNA) and uracil (RNA) differ.',
-          'Vitamin E deficiency: <b>increased fragility of red blood cells and muscular weakness</b> (NCERT), not sterility. Vitamin K deficiency: increased blood clotting time.',
-          'The chemical name given for vitamin C (2,3-dihydroxybutanedioic acid) is tartaric acid. For the board, "ascorbic acid" is enough.'],
+        207: ['Williamson synthesis needs a <b>primary alkyl halide</b>; aryl halides do not react (page 1 wrongly says "alkyl or aryl").'],
       },
       chapters: ['Solutions', 'Electrochemistry', 'Chemical Kinetics', 'The d- and f-Block Elements', 'Coordination Compounds', 'Haloalkanes and Haloarenes', 'Alcohols, Phenols and Ethers', 'Aldehydes, Ketones and Carboxylic Acids', 'Amines', 'Biomolecules'],
       /* Unit marks, CBSE 2026-27 (70 marks) */
       marks: [7, 9, 7, 7, 7, 6, 6, 8, 6, 7],
       /* ref/chem-NN.jpg from Arul's Chemistry cheat sheet PDF: two pages per chapter, in chapter order */
-      pages: ch => [1, 2].map(pg => `ref/chem-${String(2 * (ch - 200) - 2 + pg).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1536,
+      pages: ch => [1, 2].map(pg => `ref/chem-${String(2 * (ch - 200) - 2 + pg).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1448,
       areas: [['Physical chemistry', [201, 202, 203]], ['Inorganic chemistry', [204, 205]], ['Halides, alcohols and ethers', [206, 207]], ['Carbonyls and amines', [208, 209]], ['Biomolecules', [210]]],
       types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units', 'selection']], ['Reactions', ['reaction']], ['Reasoning and graphs', ['application', 'graph', 'diagram', 'written']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
@@ -635,7 +630,7 @@
       <h1>Ch ${chNo(ch)}: ${esc(CHAPTERS[ch])}</h1>
       ${ncertLinks(ch)}
       ${(SUB.sheetFix || {})[ch] ? `<div class="card fix"><h3>Corrections to this sheet</h3><p class="small mute">Where the sheet differs from the NCERT textbook, go by NCERT:</p><ul>${SUB.sheetFix[ch].map(x => `<li>${x}</li>`).join('')}</ul></div>` : ''}
-      ${ch === 13 ? '<p class="small mute">Note: radioactivity, decay law, half-life and mean life on page 2 are not in the 2026-27 CBSE syllabus. Skip those boxes for the board exam.</p>' : ''}
+      ${SUB.id === 'phy' && [5, 6, 9, 10, 11, 13].includes(ch) ? '<p class="small mute">Boxes greyed out with a red SKIP tag are not in the 2026-27 CBSE syllabus. Skip them for the board exam.</p>' : ''}
       ${pages.map((src, i) => `<figure class="sheet"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" width="${SUB.pageW}" height="${SUB.pageH}" loading="${i === 0 ? 'eager' : 'lazy'}" alt="Chapter ${chNo(ch)} ${esc(CHAPTERS[ch])} cheat sheet, page ${i + 1} of ${P}"></a><figcaption class="small mute">Page ${i + 1} of ${P}. Tap the sheet to open it full size and zoom.</figcaption></figure>`).join('')}
       ${SUB.notes && leafNotes(ch) ? `<h2>Quick notes</h2>${leafNotes(ch)}` : ''}`;
     app.querySelectorAll('.sheet img').forEach(im => im.addEventListener('error', () => { im.closest('figure').innerHTML = '<p class="card small mute">This page is not saved on this device yet. Open it once while online.</p>'; }));

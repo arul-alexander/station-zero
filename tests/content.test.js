@@ -1,6 +1,6 @@
 const path=process.argv[2]||require('path').join(__dirname,'..');
 global.window=global; global.SZ=require(path+'/engine.js');
-for (const f of ['c01-03','c04-08','c09-14','reviews','fig-phy','fig-chem','fig-cs','fig-q-phy','chem-1','chem-2','chem-3','fig-q-chem','react-chem','cs-u1','cs-u23','cs-reviews','math-core','math-1','math-2','math-3','board','ar','case','pyq','ncert']) require(path+'/content/'+f+'.js');
+for (const f of ['c01-03','c04-08','c09-14','reviews','fig-phy','fig-chem','fig-cs','fig-q-phy','chem-1','chem-2','chem-3','fig-q-chem','react-chem','cs-u1','cs-u23','cs-reviews','math-core','math-1','math-2','math-3','case-math','board','ar','case','pyq','ncert']) require(path+'/content/'+f+'.js');
 const Q=global.SZQ, R=global.SZR; let bad=0; const ids=new Set(); const per={};
 for (const q of Q){
   if(ids.has(q.id)){console.log('dup',q.id);bad++} ids.add(q.id); per[q.ch]=(per[q.ch]||0)+1;

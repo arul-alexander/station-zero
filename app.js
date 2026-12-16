@@ -291,7 +291,7 @@
     const pool = SZ.rng(Date.now()).shuffle(casesFor(chs).slice()), seen = new Set(S.attempts.filter(a => /-case\d+-/.test(a.qid || '')).map(a => a.qid.replace(/-\d+$/, '')));
     pool.sort((a, b) => (seen.has(a.id) ? 1 : 0) - (seen.has(b.id) ? 1 : 0));
     const pick = pool.slice(0, n), roman = ['i', 'ii', 'iii', 'iv', 'v'];
-    return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: sec || 'D', marks: 1 }; }));
+    return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: sec || SUB.caseSec || 'D', marks: 1 }; }));
   }
   /* Chemistry reactions drill: 15 quick name-reaction and reagent questions, least recently seen first */
   function buildRx(chs) {

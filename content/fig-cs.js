@@ -22,6 +22,8 @@
     return s + rc(x, y, W, rh * (rows.length + 1), { c: '#c9d4df', w: 1 }); };
   const tick = (x, y, ok) => ok ? pl([[x - 5, y], [x - 1, y + 4], [x + 6, y - 5]], { c: K.green, w: 2.2 }) : ln(x - 4, y - 4, x + 4, y + 4, { c: K.red, w: 2.2 }) + ln(x + 4, y - 4, x - 4, y + 4, { c: K.red, w: 2.2 });
 
+  root.SZFIGCS = { C, esc, mono, code, box, flow, cells, table, tick };
+
   /* ---------- 101 Python revision ---------- */
   (() => { /* slicing ruler */
     const s = 'COMPUTER'.split(''), x0 = 70, w = 40;

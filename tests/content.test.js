@@ -11,7 +11,7 @@ for (const q of Q){
     const err=m=>{console.log(q.id,s,m);bad++;};
     if(!v||!v.text||(cs&&(!v.sol||!v.hints))) {err('text'); continue;}
     if(q.type==='order'){ if(!v.steps||v.steps.length<3||new Set(v.steps).size!==v.steps.length) err('steps'); continue;}
-    if(v.opts){ if(v.opts.filter(o=>o.ok).length!==1) err('ok count'); const t=v.opts.map(o=>o.t); if(new Set(t).size!==t.length) err('dup opts '+t); if(v.opts.some(o=>!o.ok&&!o.mc)) err('mc tag'); if(v.opts.length<3) err('few opts'); continue;}
+    if(v.opts){ if(v.opts.filter(o=>o.ok).length!==1) err('ok count'); const t=v.opts.map(o=>o.t); if(new Set(t).size!==t.length) err('dup opts '+t); if(v.opts.some(o=>!o.ok&&!o.mc)) err('mc tag'); if(v.opts.length<3) err('few opts'); if(q.skill==='assertion'&&(!v.fixed||v.opts.length!==4||v.opts.some((o,i)=>!String(o.t).startsWith('('+'abcd'[i]+') ')))) err('assertion options must be fixed and labelled (a) to (d)'); continue;}
     if(v.out!==undefined){ if(typeof v.out!=='string'||!v.out.trim()) err('out'); if((v.traps||[]).some(t=>!t.mc||t.o===v.out)) err('trap'); continue;}
     if(!v.sol||!v.hints) err('text');
     if(!isFinite(v.ans)) err('ans '+v.ans);

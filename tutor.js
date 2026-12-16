@@ -44,6 +44,11 @@ Format: the app shows plain text only. No LaTeX, no Markdown tables, no headings
   const bump = () => localStorage.setItem(USE, JSON.stringify({ d: new Date().toDateString(), n: T.usedToday() + 1 }));
 
   /* messages: [{role:'user'|'assistant', content:string}]. Resolves to the reply text; rejects with a message fit to show the student. */
+  SYSTEMS.math = SYSTEM.replace('Class 12 CBSE Physics student', 'Class 12 CBSE Mathematics (code 041) student')
+    .replace('using NCERT notation and SI units', 'using NCERT notation and methods, with working that can be done by hand (no calculator in the board exam)')
+    .replace('Stay on Class 12 Physics and the maths it needs. For anything else, say briefly that you can only help with Physics here.', 'Stay on Class 12 Mathematics. For anything else, say briefly that you can only help with Maths here.')
+    .replace('the app shows plain text only.', 'the app shows plain text, except for maths.')
+    .replace('No LaTeX, no Markdown tables, no headings. Write formulas with ordinary characters and Unicode (for example F = k q₁q₂ / r², ε₀, μ₀, λ, ×10⁻⁶).', 'The app typesets LaTeX written between \\( and \\) for inline maths and \\[ and \\] for a displayed line; use it for every formula. No Markdown tables, no headings, no dollar signs.');
   SYSTEMS.chem = SYSTEM.replace('Class 12 CBSE Physics student', 'Class 12 CBSE Chemistry student').replace('using NCERT notation and SI units', 'using NCERT notation, IUPAC names and the units used in NCERT');
   SYSTEMS.summary = `You write a short progress summary for a Class 12 CBSE student and the family members who follow the student's revision. You are given figures from a revision app. Use only those figures: never invent numbers, topics, marks or dates. Never predict a board mark or grade. Be specific, warm and direct, and write to the student as "you".
 Write plain text in three short paragraphs that start with these bold labels: **Where you stand.** **Strengths and gaps.** **This week.** In the last paragraph give at most three concrete actions, putting high board relevance weak topics first, then chapters not started. Keep the whole summary under 140 words. No headings, lists or tables.`;

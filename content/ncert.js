@@ -5,6 +5,7 @@
   const books = {
     phy: [{ code: 'leph1', title: 'Physics Part I (Class 12)', chapters: 8, mb: 23 }, { code: 'leph2', title: 'Physics Part II (Class 12)', chapters: 6, mb: 16 }],
     chem: [{ code: 'lech1', title: 'Chemistry Part I (Class 12)', chapters: 5, mb: 23 }, { code: 'lech2', title: 'Chemistry Part II (Class 12)', chapters: 5, mb: 20 }],
+    math: [{ code: 'lemh1', title: 'Mathematics Part I (Class 12)', chapters: 6 }, { code: 'lemh2', title: 'Mathematics Part II (Class 12)', chapters: 7 }],
     cs: [{ code: 'lecs1', title: 'Computer Science (Class 12)', chapters: 13, mb: 24 }, { code: 'kecs1', title: 'Computer Science (Class 11), for the Python basics', chapters: 11 }]
   };
   const csT = { 1: 'Exception Handling in Python', 2: 'File Handling in Python', 3: 'Stack', 8: 'Database Concepts', 9: 'Structured Query Language (SQL)', 10: 'Computer Networks', 11: 'Data Communication', 12: 'Security Aspects' };
@@ -14,6 +15,8 @@
   for (let i = 1; i <= 8; i++) map[i] = [[`leph1${p2(i)}`, `Physics Part I, Chapter ${i}`]];
   for (let i = 1; i <= 6; i++) map[8 + i] = [[`leph2${p2(i)}`, `Physics Part II, Chapter ${i}`]];
   for (let i = 1; i <= 5; i++) { map[200 + i] = [[`lech1${p2(i)}`, `Chemistry Part I, Chapter ${i}`]]; map[205 + i] = [[`lech2${p2(i)}`, `Chemistry Part II, Chapter ${i}`]]; }
+  for (let i = 1; i <= 6; i++) map[300 + i] = [[`lemh1${p2(i)}`, `Mathematics Part I, Chapter ${i}`]];
+  for (let i = 1; i <= 7; i++) map[306 + i] = [[`lemh2${p2(i)}`, `Mathematics Part II, Chapter ${i}`]];
   const cs = (n) => [`lecs1${p2(n)}`, `Class 12, Chapter ${n}: ${csT[n]}`], k = n => [`kecs1${p2(n)}`, `Class 11, Chapter ${n}: ${c11[n]}`];
   Object.assign(map, {
     101: [k(5), k(6), k(8), k(9), k(10)], 102: [k(7)], 103: [cs(1)], 104: [cs(2)], 105: [cs(2)], 106: [cs(2)], 107: [cs(3)],

@@ -9,7 +9,7 @@
      Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
   const SUBJECTS = {
-    phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', sheets: true, notes: true, core: 2,
+    phy: { id: 'phy', name: 'Physics', base: 0, examKey: 'exam', examDefault: '2027-02-16', total: 70, sheets: true, notes: true, core: 2,
       pages: ch => [1, 2].map(pg => `ref/ch${String(ch).padStart(2, '0')}-${pg}.jpg`), pageW: 1055, pageH: 1491,
       chapters: ['Electric Charges and Fields', 'Electrostatic Potential and Capacitance', 'Current Electricity', 'Moving Charges and Magnetism', 'Magnetism and Matter', 'Electromagnetic Induction', 'Alternating Current', 'Electromagnetic Waves', 'Ray Optics and Optical Instruments', 'Wave Optics', 'Dual Nature of Radiation and Matter', 'Atoms', 'Nuclei', 'Semiconductor Electronics'],
       /* Unit marks (CBSE 2026-27) shared across the chapters of each unit group */
@@ -19,7 +19,7 @@
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Formula Arena', text: 'Numericals only: pick the formula, rearrange, solve, choose the unit.', kind: 'num' },
       fresh: 'each with fresh numbers every time' },
-    chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', sheets: true, notes: true, core: 2,
+    chem: { id: 'chem', name: 'Chemistry', base: 200, examKey: 'examChem', examDefault: '2027-02-27', total: 70, sheets: true, notes: true, core: 2,
       /* NCERT differences still on the corrected Chemistry sheets (16 Dec); the other errors are now corrected on the pages themselves */
       sheetFix: {
         204: ['[Cr(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> is <b>violet</b> in NCERT, not green.',
@@ -37,7 +37,7 @@
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Numerical Arena', text: 'Numericals only: pick the formula, solve, choose the unit.', kind: 'num' },
       fresh: 'each with several variants' },
-    cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', sheets: true, notes: true, core: 2,
+    cs: { id: 'cs', name: 'Computer Science', base: 100, examKey: 'examCS', examDefault: '2027-03-31', total: 70, sheets: true, notes: true, core: 2,
       /* 22 cheat sheet pages cover 14 topics; some pages serve two chapters */
       sheetMap: { 101: [1, 2, 3, 4], 102: [5, 6], 103: [7], 104: [8, 9], 105: [10], 106: [11], 107: [12], 108: [13, 14, 15, 16], 109: [17], 110: [18, 19], 111: [19, 20], 112: [20, 21], 113: [22] },
       pages: ch => (SUBJECTS.cs.sheetMap[ch] || []).map(n => `ref/cs-${String(n).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1448,
@@ -48,11 +48,22 @@
       types: [['Output tracing', ['output']], ['Writing code', ['code', 'written']], ['Finding errors', ['debug']], ['SQL queries', ['query']], ['Theory', ['concept', 'recall', 'assertion']]],
       pattern: [['A', 1, 21], ['B', 2, 7], ['C', 3, 3], ['D', 4, 4], ['E', 5, 2]], paperQ: 37,
       arena: { title: 'Output Arena', text: 'Read the code or the query and type exactly what it gives.', kind: 'text' },
-      fresh: 'each with several variants' }
+      fresh: 'each with several variants' },
+    math: { id: 'math', name: 'Maths', base: 300, examKey: 'examMath', examDefault: '2027-03-09', total: 80, caseSec: 'E', sheets: false, notes: true, core: 2,
+      pages: () => [], pageW: 1086, pageH: 1448,
+      chapters: ['Relations and Functions', 'Inverse Trigonometric Functions', 'Matrices', 'Determinants', 'Continuity and Differentiability', 'Application of Derivatives', 'Integrals', 'Application of Integrals', 'Differential Equations', 'Vector Algebra', 'Three Dimensional Geometry', 'Linear Programming', 'Probability'],
+      /* CBSE 041, 2026-27 (80 marks): Relations and Functions 8, Algebra 10, Calculus 35, Vectors and 3D 14, LP 5, Probability 8.
+         The board gives marks per unit only; the split across the chapters of a unit is our estimate. */
+      marks: [4, 4, 5, 5, 8, 6, 10, 5, 6, 7, 7, 5, 8],
+      areas: [['Relations and inverse trig', [301, 302]], ['Matrices and determinants', [303, 304]], ['Calculus', [305, 306, 307, 308, 309]], ['Vectors and 3D', [310, 311]], ['LP and probability', [312, 313]]],
+      types: [['Concepts', ['concept', 'recall']], ['Calculation', ['numerical', 'calc']], ['Methods', ['method', 'application']], ['Graphs and regions', ['graph', 'diagram', 'written']], ['Assertion and reason', ['assertion']]],
+      pattern: [['A', 1, 20], ['B', 2, 5], ['C', 3, 6], ['D', 5, 4], ['E', 4, 3]], paperQ: 38,
+      arena: { title: 'Method Arena', text: 'Pick the method, work it out by hand, type the exact answer (fractions like 3/4 are fine).', kind: 'num' },
+      fresh: 'each with several verified variants' }
   };
   const CHAPTERS = {}, MARKS = {};
   for (const s of Object.values(SUBJECTS)) s.chapters.forEach((n, i) => { CHAPTERS[s.base + i + 1] = n; MARKS[s.base + i + 1] = s.marks[i]; });
-  const subOf = ch => ch > 200 ? SUBJECTS.chem : ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
+  const subOf = ch => ch > 300 ? SUBJECTS.math : ch > 200 ? SUBJECTS.chem : ch > 100 ? SUBJECTS.cs : SUBJECTS.phy;
   const chNo = ch => ch - subOf(ch).base;
   const maxMark = Math.max(...Object.values(MARKS));
   const SZPQ = window.SZPQ || [], PAPERS = window.SZPAPERS || [], SZPAPERS_LINKS = PAPERS.links || {};
@@ -267,7 +278,7 @@
     const pool = SZQ.filter(q => chs.includes(q.ch)), used = new Set(), items = [];
     for (const { sec, marks, n } of paperPlan(chs).secs) {
       /* Section D in Physics and Chemistry is case based: whole case studies, four one mark parts each */
-      if (sec === 'D' && SUB.id !== 'cs') { const cs = buildCases(chs, n, used); if (cs.length) { items.push(...cs); continue; } }
+      if (sec === (SUB.caseSec || 'D') && SUB.id !== 'cs') { const cs = buildCases(chs, n, used, sec); if (cs.length) { items.push(...cs); continue; } }
       const cand = sec === 'A' ? pool.filter(oneMark) : pool.filter(q => !q.ar && !q.case);
       const fit = sec === 'A' ? (q => q.ar ? 1.6 : 1) : (q => SEC_FIT[sec](q) * (kindOf(q) === 'mcq' ? 0.3 : 1));
       for (const q of draw(cand, n, fit, used)) items.push({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'no hints, one attempt', bucket: 'mock', sec, marks });
@@ -276,11 +287,11 @@
   }
   /* Case studies: n whole cases from the chosen chapters, parts in order */
   const casesFor = chs => (window.SZCASE || []).filter(c => chs.includes(c.ch));
-  function buildCases(chs, n, used) {
+  function buildCases(chs, n, used, sec) {
     const pool = SZ.rng(Date.now()).shuffle(casesFor(chs).slice()), seen = new Set(S.attempts.filter(a => /-case\d+-/.test(a.qid || '')).map(a => a.qid.replace(/-\d+$/, '')));
     pool.sort((a, b) => (seen.has(a.id) ? 1 : 0) - (seen.has(b.id) ? 1 : 0));
     const pick = pool.slice(0, n), roman = ['i', 'ii', 'iii', 'iv', 'v'];
-    return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: 'D', marks: 1 }; }));
+    return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: sec || 'D', marks: 1 }; }));
   }
   /* Chemistry reactions drill: 15 quick name-reaction and reagent questions, least recently seen first */
   function buildRx(chs) {
@@ -311,7 +322,7 @@
       ${papersFor(SUB).length ? `<h2 style="margin-top:8px">Past board papers</h2>
       <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
       <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>
-      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < 70 ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
+      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < SUB.total ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
       </tbody></table></div>` : ''}
       <h2>Practice papers</h2>
       <div class="card"><h2 style="margin-top:0">Choose chapters</h2>
@@ -322,12 +333,12 @@
         <div class="card"><h2 style="margin-top:0">Board pattern paper</h2>
           <p>${all ? 'Full subject' : chs.length + ' chapter' + (chs.length === 1 ? '' : 's')}: <b>${plan.q} questions, ${plan.marks} marks</b>, in the board's sections.</p>
           <table class="secs"><tbody>${plan.secs.map(x => `<tr><td>Section ${x.sec}</td><td>${x.n} × ${x.marks} mark${x.marks > 1 ? 's' : ''}</td></tr>`).join('')}</tbody></table>
-          <p class="small mute">The board paper is ${SUB.paperQ} questions for 70 marks in 3 hours. Chapters get questions in proportion to their board marks.</p>
+          <p class="small mute">The board paper is ${SUB.paperQ} questions for ${SUB.total} marks in 3 hours. Chapters get questions in proportion to their board marks.</p>
           <p>Last result: ${lastResult(PAPER())}</p>
           <button class="btn primary" id="paper" ${chs.length ? '' : 'disabled'}>Start paper</button></div>
         <div class="card"><h2 style="margin-top:0">One mark mock</h2>
           <p><b>${Math.min(20, ones)} one mark questions</b>, the Section A type: multiple choice, assertion and reason${SUB.id === 'cs' ? ', and short outputs' : ''}.</p>
-          <p class="small mute">Section A carries ${SUB.pattern[0][2]} of the 70 marks. Aim for under a minute per question.</p>
+          <p class="small mute">Section A carries ${SUB.pattern[0][2]} of the ${SUB.total} marks. Aim for under a minute per question.</p>
           <p>Last result: ${lastResult(ONEMARK())}</p>
           <button class="btn primary" id="onemark" ${ones >= 5 ? '' : 'disabled'}>Start one mark mock</button></div>
         <div class="card"><h2 style="margin-top:0">Case studies</h2>
@@ -525,15 +536,17 @@
   const SEC_TYPE = {
     phy: ['Multiple choice and assertion-reason', 'Very short answers: a definition, a reason or a one-step numerical', 'Short answers: derivations in brief, numericals, diagrams', 'Case-based: read a passage, answer four parts', 'Long answers: full derivations, multi-step numericals, ray diagrams'],
     chem: ['Multiple choice and assertion-reason', 'Very short answers: reasons, structures, one-step numericals', 'Short answers: mechanisms, conversions, numericals', 'Case-based: read a passage or data, answer the parts', 'Long answers: reaction sequences, numericals, explanations'],
+    math: ['Multiple choice and assertion-reason', 'Very short answers: one idea, two or three lines of working', 'Short answers: a full method in three or four steps', 'Long answers: integrals, matrices for a system of equations, 3D lines, area', 'Case-based: a real situation with three parts (1 + 1 + 2 marks)'],
     cs: ['Multiple choice, true/false, assertion-reason, outputs', 'Very short answers: outputs, error finding, definitions', 'Short answers: functions on lists, text files, stacks', 'Case-based: SQL queries, CSV files, Python with MySQL', 'Long answers: binary files, network design']
   };
   const RULES = {
     phy: [['Value points, in half marks', 'Each correct step earns its share. Your own wording is fine if the physics is right.'], ['Units carry half a mark', 'A correct value with a missing or wrong unit loses ½.'], ['The formula earns marks', 'In 2 mark and longer numericals the right formula earns ½ even if the arithmetic slips.'], ['Diagrams need labels and arrows', 'Unlabelled ray diagrams or missing arrows lose ½ each.']],
     chem: [['Value points, in half marks', 'Each correct step or fact earns its share.'], ['Units and signs count', 'A numerical with a wrong or missing unit loses ½.'], ['Write the structures', 'Name and draw the product; a correct name with a wrong structure loses marks.'], ['Conditions on arrows', 'Reagents and conditions over the arrow are often a separate ½.']],
+    math: [['Method marks', 'Each correct step earns its share, even if the final answer slips. Show every step.'], ['Write the formula first', 'The rule you use (product rule, integration by parts, Bayes) is often its own ½ or 1 mark.'], ['Constants and limits', 'A missing + C in an indefinite integral or wrong limits after substitution costs marks.'], ['Draw and shade', 'In area and linear programming questions the sketch with the region shaded earns marks of its own.']],
     cs: [['Marks per part of the code', 'Function header, loop, condition and output each earn their own share.'], ['Output must be exact', 'Separators, brackets and line breaks matter: wrong formatting costs ½.'], ['SQL in two halves', 'Usually ½ for the SELECT part and ½ for the WHERE / GROUP BY part.'], ['Explain with an example', 'Differences and definitions score fully with one clear example.']]
   };
   function renderBlueprint() {
-    const d = daysToExam(), chs = CHS(), total = 70, minPerMark = 165 / 70;
+    const d = daysToExam(), chs = CHS(), total = SUB.total, minPerMark = 165 / SUB.total;
     const ex = examMs(), exTxt = ex ? new Date(ex).toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'date not set';
     const secs = SUB.pattern.map(([sec, mk, n], i) => ({ sec, mk, n, tot: mk * n, col: SEC_COL[i], type: (SEC_TYPE[SUB.id] || [])[i] || '' }));
     const nQ = secs.reduce((a, x) => a + x.n, 0);
@@ -551,7 +564,7 @@
       <div class="bp-top">
         <div class="card"><div class="tracker">${ring(d == null ? 0 : Math.max(0, 100 - d / 1.8), d == null ? '–' : String(Math.max(d, 0)), 'days to go', 'var(--accent)')}
           <div class="tracker-body"><h3>${SUB.name} theory paper</h3><p class="small mute">${esc(exTxt)}. Change the date under Progress, Settings.</p></div></div>
-          <div class="bp-facts"><div><b>${total}</b><span>theory marks</span></div><div><b>3 h</b><span>plus 15 min reading</span></div><div><b>${nQ}</b><span>questions in 5 sections</span></div><div><b>30</b><span>practical marks (school)</span></div></div></div>
+          <div class="bp-facts"><div><b>${total}</b><span>theory marks</span></div><div><b>3 h</b><span>plus 15 min reading</span></div><div><b>${nQ}</b><span>questions in 5 sections</span></div><div><b>${100 - total}</b><span>${SUB.id === 'math' ? 'internal assessment marks (school)' : 'practical marks (school)'}</span></div></div></div>
         <div class="card"><h2>The paper at a glance</h2>
           <div class="bp-stack" role="img" aria-label="Marks by section">${secs.map(x => `<div style="flex:${x.tot};background:${x.col}">${x.sec}<small>${x.tot}</small></div>`).join('')}</div>
           <div class="scroll"><table class="bp-secs"><thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th class="t">Time</th><th>What it asks</th></tr></thead><tbody>
@@ -786,14 +799,14 @@
     const fopts = SZ.rng(st.it.seed + 3).shuffle(v.fopts.map((t, i) => ({ t, ok: i === 0 })));
     const guided = S.guided;
     const units = SZ.rng(st.it.seed + 5).shuffle(v.units);
-    const noUnit = v.unit === 'none';
+    const noUnit = v.unit === 'none', exact = subOf(st.q.ch).id === 'math';
     w.innerHTML = `
-      ${guided ? `<div class="step" id="s1"><h3>Step 1 · Pick the formula</h3><div class="opts">${fopts.map((o, i) => `<button class="opt" data-f="${i}">${o.t}</button>`).join('')}</div></div>` : ''}
-      <div class="step" id="s2" ${guided ? 'hidden' : ''}><h3>${guided ? 'Step 2 · ' : ''}Solve and give the unit</h3>
-        <form class="answer" id="ans"><input id="val" inputmode="decimal" autocomplete="off" placeholder="e.g. 2.5e-3 or 2.5x10^-3" aria-label="Your answer">
+      ${guided ? `<div class="step" id="s1"><h3>Step 1 · Pick the ${exact ? 'method' : 'formula'}</h3><div class="opts">${fopts.map((o, i) => `<button class="opt" data-f="${i}">${o.t}</button>`).join('')}</div></div>` : ''}
+      <div class="step" id="s2" ${guided ? 'hidden' : ''}><h3>${guided ? 'Step 2 · ' : ''}${exact ? 'Work it out' : noUnit ? 'Solve' : 'Solve and give the unit'}</h3>
+        <form class="answer" id="ans"><input id="val" inputmode="decimal" autocomplete="off" placeholder="${exact ? 'e.g. 3/4, -2 or 0.375' : 'e.g. 2.5e-3 or 2.5x10^-3'}" aria-label="Your answer">
         ${noUnit ? '' : `<select id="unit" aria-label="Unit"><option value="">Unit</option>${units.map(u => `<option>${esc(u)}</option>`).join('')}</select>`}
         <button class="btn primary" type="submit">Check</button></form>
-        <p class="kbd">Type powers of ten as e, for example 3.2e-19. Answers within about 2% are accepted.</p></div>
+        <p class="kbd">${exact ? 'Type the exact value: a whole number, a fraction such as 3/4, or a decimal to at least 3 places.' : 'Type powers of ten as e, for example 3.2e-19. Answers within about 2% are accepted.'}</p></div>
       <p class="small"><label><input type="checkbox" id="guided" ${guided ? 'checked' : ''}> Guided steps</label></p>`;
     $('#guided').addEventListener('change', e => { S.guided = e.target.checked; save(); });
     hintButton(st);
@@ -850,7 +863,7 @@
   /* Written board answer, self-marked the CBSE way: write it on paper, then tick the value points it contains.
      Marks are the sum of the ticked points, in half marks, exactly as an examiner adds them up. */
   function playSelf(st) {
-    const v = st.v, w = $('#work'), M = st.q.pyq.marks, mins = Math.round(M * 180 / 70 * 0.9) || 1;
+    const v = st.v, w = $('#work'), M = st.q.pyq.marks, mins = Math.round(M * 180 / subOf(st.q.ch).total * 0.9) || 1;
     w.innerHTML = `<p class="small">Write your answer on paper as you would in the exam, with formula, working, diagram and unit. Allow about ${mins} minute${mins > 1 ? 's' : ''}. Then open the marking scheme and tick each value point your answer has.</p>`;
     $('#ctl').innerHTML = '<button class="btn primary" id="showms">I have written it: show the marking scheme</button>';
     $('#showms').addEventListener('click', () => {
@@ -921,7 +934,7 @@
   function answerText(st) {
     const v = st.v;
     if (st.type === 'mcq') { const o = v.opts.find(x => x.ok); return o ? o.t : ''; }
-    if (st.type === 'num') return SZ.fmt(v.ans) + (v.unit && v.unit !== 'none' ? ' ' + esc(v.unit) : '');
+    if (st.type === 'num') return (v.show || SZ.fmt(v.ans)) + (v.unit && v.unit !== 'none' ? ' ' + esc(v.unit) : '');
     if (st.type === 'text') return `<pre class="code">${esc(v.out)}</pre>`;
     if (st.type === 'order') return '<ol>' + v.steps.map(t => `<li>${t}</li>`).join('') + '</ol>';
     return '';
@@ -1145,7 +1158,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
       <p class="small mute">Written by the AI tutor from the figures on this page only. It refreshes about once a week and counts as one tutor question.</p></div>`;
   }
   function dashboard() {
-    const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8' }[SUB.id];
+    const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8', math: '#c2410c' }[SUB.id];
     return `<h2>Exam countdown</h2>${trackerCards()}
       <h2>Strengths and weak areas: ${SUB.name}</h2>
       <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>

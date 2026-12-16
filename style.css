@@ -11,6 +11,7 @@
 }
 body[data-sub=chem]{--accent:#0b8a6b;--accent-d:#076650;--accent-t:#e6f6f1}
 body[data-sub=cs]{--accent:#6d3fd8;--accent-d:#5229b0;--accent-t:#f2edfd}
+body[data-sub=math]{--accent:#c2410c;--accent-d:#9a3412;--accent-t:#fff1e8}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip;
@@ -31,7 +32,7 @@ sub,sup{font-size:.72em;line-height:0}
 .seg{display:inline-flex;gap:2px;padding:3px;border-radius:12px;background:var(--panel2);margin-left:auto}
 .seg button{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;font-size:14px;font-weight:600;background:transparent;border:0;border-radius:9px;min-height:36px;color:var(--mute)}
 .seg button .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
-.seg button[data-sub=phy] .dot{background:#2f5bea}.seg button[data-sub=chem] .dot{background:#0b8a6b}.seg button[data-sub=cs] .dot{background:#6d3fd8}
+.seg button[data-sub=phy] .dot{background:#2f5bea}.seg button[data-sub=chem] .dot{background:#0b8a6b}.seg button[data-sub=cs] .dot{background:#6d3fd8}.seg button[data-sub=math] .dot{background:#c2410c}
 .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(16,24,40,.12)}
 .seg .narrow{display:none}
 .seg+.chip{margin-left:4px}
@@ -360,3 +361,6 @@ details.explore[open] summary{margin-bottom:10px}
 .card.fix{border-left:4px solid #d97706;background:#fff8eb}
 .card.fix h3{margin:0 0 4px}
 .card.fix ul{margin:6px 0 0;padding-left:20px}
+
+/* Maths: KaTeX output inside options and notes */
+.katex{font-size:1.08em}.opt .katex,.small .katex{font-size:1em}.katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden;padding:2px 0}

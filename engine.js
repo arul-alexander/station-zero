@@ -126,6 +126,9 @@
     m = s.match(/^10\^?\(?([+-]?\d+)\)?$/);
     if (m) return Math.pow(10, parseInt(m[1], 10));
     if (/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i.test(s)) return parseFloat(s);
+    /* Fractions for Maths answers: 3/4, -5/2, 1.5/3 */
+    m = s.match(/^([+-]?(?:\d+\.?\d*|\.\d+))\/([+-]?(?:\d+\.?\d*|\.\d+))$/);
+    if (m && parseFloat(m[2]) !== 0) return parseFloat(m[1]) / parseFloat(m[2]);
     return NaN;
   }
 

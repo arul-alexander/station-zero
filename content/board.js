@@ -7,6 +7,21 @@
   const rel = {};
   const set = (ch, level, leaves) => leaves.split(' ').forEach(l => { rel[ch + ':' + l] = level; });
 
+  /* ---------- Maths (041) ---------- */
+  set(301, 'H', 'relation-types function-types'); set(301, 'M', 'equivalence'); set(301, 'L', 'counting');
+  set(302, 'H', 'principal-value properties'); set(302, 'M', 'domain-range');
+  set(303, 'H', 'operations transpose'); set(303, 'L', 'equality');
+  set(304, 'H', 'inverse linear-system'); set(304, 'M', 'value properties'); set(304, 'L', 'area');
+  set(305, 'H', 'continuity chain implicit log-diff parametric'); set(305, 'M', 'product-quotient second-derivative inverse-trig-derivative');
+  set(306, 'H', 'increasing maxima-minima'); set(306, 'M', 'rate absolute-extrema');
+  set(307, 'H', 'substitution parts partial-fractions definite properties'); set(307, 'M', 'standard special');
+  set(308, 'H', 'area-curve');
+  set(309, 'H', 'separable homogeneous linear'); set(309, 'M', 'order-degree');
+  set(310, 'H', 'dot cross'); set(310, 'M', 'basics');
+  set(311, 'H', 'line angle shortest-distance'); set(311, 'M', 'direction');
+  set(312, 'H', 'corner-point');
+  set(313, 'H', 'conditional bayes'); set(313, 'M', 'independent random-variable');
+
   /* ---------- Physics ---------- */
   set(1, 'H', 'dipole-field dipole-torque gauss gauss-apps'); set(1, 'M', 'coulomb inverse-square field-point field-direction field-lines'); set(1, 'L', 'quantisation');
   set(2, 'H', 'potential equipotential capacitance dielectric cap-energy cap-combination'); set(2, 'M', 'potential-energy conductors');
@@ -160,6 +175,58 @@
       asked: 'A 4 or 5 mark question: complete or write a program that connects to MySQL and inserts, updates or displays records.',
       must: ['Write the fixed steps: import mysql.connector, connect(host, user, passwd, database), cursor(), execute(), then fetch or commit(), close().', 'Tell fetchone(), fetchmany(n) and fetchall() apart, and use rowcount.', 'Pass values into a query with %s or format().', 'Call commit() after INSERT, UPDATE or DELETE.'],
       lose: 'Forgetting commit() after a change, and calling execute() on the connection in place of the cursor.' },
+    301: { marks: 'Unit I, Relations and Functions: 8 of 80 marks with Chapter 2 (about 4 here).',
+      asked: 'A 1 mark MCQ on the type of a relation or function, and often a 2 or 3 mark proof that a relation is an equivalence relation or that a function is one-one and onto.',
+      must: ['Prove reflexive, symmetric and transitive in turn, with a counter example when a property fails.', 'Prove one-one with f(x₁) = f(x₂) ⇒ x₁ = x₂, and onto by solving y = f(x) inside the domain.', 'Write an equivalence class such as [1] for congruence modulo n.', 'Count relations and functions between finite sets.'],
+      lose: 'Testing one-one with an example in place of the general x₁, x₂ proof, and ignoring the codomain when deciding onto.' },
+    302: { marks: 'Unit I, Inverse Trigonometric Functions: 8 of 80 marks with Chapter 1 (about 4 here).',
+      asked: 'A 1 mark principal value MCQ and a 2 mark evaluation that combines principal values, often with sin⁻¹(sin x) for x outside the branch.',
+      must: ['Know the six principal value branches by heart.', 'Evaluate sums such as tan⁻¹(1) + cos⁻¹(−½).', 'Simplify sin⁻¹(sin θ) and cos⁻¹(cos θ) when θ is outside the branch.', 'Find the domain of an expression such as sin⁻¹(2x − 1).'],
+      lose: 'Giving an angle outside the branch, especially negative angles for cos⁻¹ and cot⁻¹.' },
+    303: { marks: 'Unit II, Algebra: 10 of 80 marks with Chapter 4 (about 5 here).',
+      asked: 'MCQs on order, transpose and types of matrices, plus a 2 or 3 mark question on matrix products or writing a matrix as symmetric plus skew-symmetric.',
+      must: ['Multiply matrices and check the orders first.', 'Use (AB)ᵀ = BᵀAᵀ.', 'Split a square matrix into symmetric and skew-symmetric parts.', 'Show that a given matrix satisfies an equation such as A² − 5A + 7I = O.'],
+      lose: 'Assuming AB = BA, and arithmetic slips in products of 3 × 3 matrices.' },
+    304: { marks: 'Unit II, Algebra: 10 of 80 marks with Chapter 3 (about 5 here).',
+      asked: 'A 5 mark question solving three equations by the matrix method almost every year, plus MCQs on |kA|, |adj A| and invertibility.',
+      must: ['Find adj A and A⁻¹ for a 3 × 3 matrix.', 'Solve AX = B with X = A⁻¹B and verify.', 'Use |kA| = kⁿ|A| and |adj A| = |A|ⁿ⁻¹.', 'Find the area of a triangle with a determinant.'],
+      lose: 'Forgetting to transpose the cofactor matrix, and computing BA⁻¹ in place of A⁻¹B.' },
+    305: { marks: 'Unit III, Calculus: 35 of 80 marks across Chapters 5 to 9 (about 8 here).',
+      asked: 'A 3 mark continuity question (find k), and 2 or 3 mark derivatives by the chain rule, implicit, logarithmic and parametric differentiation, often with a second derivative.',
+      must: ['Find k so that a piecewise function is continuous.', 'Differentiate implicitly and by taking logs for xˣ type functions.', 'Find dy/dx and d²y/dx² for parametric equations.', 'Show that y satisfies a given second order relation.'],
+      lose: 'Dropping the inner derivative in the chain rule, and treating a variable power like a constant power.' },
+    306: { marks: 'Unit III, Calculus: about 6 of the 35 calculus marks.',
+      asked: 'Rate of change, increasing and decreasing intervals, and a 5 mark maxima or minima word problem (often a case study).',
+      must: ['Find intervals where f is increasing or decreasing from the sign of f′.', 'Use the second derivative test and state the maximum or minimum value.', 'Set up and solve an optimisation problem in one variable.', 'Find a rate with dA/dt = (dA/dr)(dr/dt).'],
+      lose: 'Giving x where the value of f is asked, and not checking the second derivative.' },
+    307: { marks: 'Unit III, Calculus: the largest single chapter, about 10 of the 35 calculus marks.',
+      asked: 'Several 2 or 3 mark integrals (substitution, parts, partial fractions) and a definite integral using a property, often for 5 marks.',
+      must: ['Choose between substitution, parts (ILATE) and partial fractions.', 'Use the special integrals of quadratics after completing the square.', 'Use ∫₀ᵃ f(x)dx = ∫₀ᵃ f(a − x)dx and the odd and even rules.', 'Evaluate integrals of |x − c| by splitting the range.'],
+      lose: 'Forgetting + C, not changing the limits after a substitution, and sign slips in parts.' },
+    308: { marks: 'Unit III, Calculus: about 5 of the 35 calculus marks.',
+      asked: 'A 3 or 5 mark area under a parabola, circle, ellipse or line, with the sketch.',
+      must: ['Sketch the curve and shade the region.', 'Write the area as ∫ y dx or ∫ x dy with the right limits.', 'Use symmetry to double a half region.', 'Recall ∫√(a² − x²) dx for circle and ellipse areas.'],
+      lose: 'Skipping the sketch, and counting area below the x-axis as negative.' },
+    309: { marks: 'Unit III, Calculus: about 6 of the 35 calculus marks.',
+      asked: 'A 1 mark order and degree question and a 3 or 5 mark solution of a homogeneous or linear differential equation, sometimes with a particular solution.',
+      must: ['Find order and degree, and know when the degree is not defined.', 'Solve variable separable and homogeneous equations (y = vx).', 'Solve dy/dx + Py = Q with the integrating factor e^∫P dx.', 'Use an initial condition to find the particular solution.'],
+      lose: 'Getting the integrating factor wrong by the sign of P, and forgetting the constant before applying the condition.' },
+    310: { marks: 'Unit IV, Vectors and 3D: 14 of 80 marks with Chapter 11 (about 7 here).',
+      asked: 'MCQs on dot and cross products and a 2 or 3 mark question on projection, angle or area with the cross product.',
+      must: ['Find a unit vector and the angle between two vectors.', 'Find the projection of one vector on another.', 'Find a × b and the area of a triangle or parallelogram.', 'Use a · b = 0 for perpendicular vectors.'],
+      lose: 'The sign of the ĵ term in the cross product, and dividing by the wrong magnitude for a projection.' },
+    311: { marks: 'Unit IV, Vectors and 3D: 14 of 80 marks with Chapter 10 (about 7 here).',
+      asked: 'Direction cosines, the angle between two lines, and a 5 mark shortest distance between skew lines or foot of a perpendicular.',
+      must: ['Write the vector and Cartesian equations of a line.', 'Find the angle between lines and test for perpendicular and parallel lines.', 'Find the shortest distance between skew or parallel lines.', 'Turn direction ratios into direction cosines.'],
+      lose: 'Using points in place of direction ratios, and dividing by |b₁||b₂| in the shortest distance.' },
+    312: { marks: 'Unit V, Linear Programming: 5 of 80 marks.',
+      asked: 'A 1 mark MCQ on corner points and a 3 or 5 mark graphical solution with the corner point method.',
+      must: ['Draw the constraint lines and shade the feasible region.', 'Find every corner point by solving pairs of equations.', 'Evaluate Z at each corner and state the optimum.', 'Handle an unbounded region with the half plane check.'],
+      lose: 'Missing a corner point, and shading the wrong side of a line.' },
+    313: { marks: 'Unit VI, Probability: 8 of 80 marks.',
+      asked: 'Conditional probability and independent events for 2 or 3 marks, and Bayes\' theorem as a 5 mark question or a case study, plus the mean of a random variable.',
+      must: ['Use P(A|B) = P(A ∩ B)/P(B) and count inside the given event.', 'Test and use independence.', 'Draw a tree and apply total probability and Bayes\' theorem.', 'Find k in a probability distribution and the mean E(X).'],
+      lose: 'Confusing independent with mutually exclusive events, and dividing by the wrong total in Bayes.' },
     201: { marks: 'Unit 1, Solutions: 7 of 70 marks.',
       asked: 'A 3 mark numerical on a colligative property (boiling point elevation, freezing point depression or osmotic pressure), often with the van \'t Hoff factor, plus 1 mark questions on Raoult\'s law deviations and Henry\'s law.',
       must: ['Solve ΔTb = i Kb m, ΔTf = i Kf m and π = iCRT, and find molar mass from them.', 'Find i for an electrolyte that dissociates or a solute that associates.', 'Tell positive from negative deviation with an example and the sign of ΔH and ΔV.', 'Explain Henry\'s law with uses such as soda bottles and scuba diving.'],

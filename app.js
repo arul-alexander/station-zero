@@ -38,7 +38,7 @@
       /* ref/chem-NN.jpg from Arul's Chemistry cheat sheet PDF: two pages per chapter, in chapter order */
       pages: ch => [1, 2].map(pg => `ref/chem-${String(2 * (ch - 200) - 2 + pg).padStart(2, '0')}.jpg`), pageW: 1086, pageH: 1536,
       areas: [['Physical chemistry', [201, 202, 203]], ['Inorganic chemistry', [204, 205]], ['Halides, alcohols and ethers', [206, 207]], ['Carbonyls and amines', [208, 209]], ['Biomolecules', [210]]],
-      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units', 'selection']], ['Reactions', ['reaction']], ['Reasoning', ['application']], ['Assertion and reason', ['assertion']]],
+      types: [['Concepts', ['concept', 'recall']], ['Numericals', ['numerical', 'units', 'selection']], ['Reactions', ['reaction']], ['Reasoning and graphs', ['application', 'graph', 'diagram', 'written']], ['Assertion and reason', ['assertion']]],
       pattern: [['A', 1, 16], ['B', 2, 5], ['C', 3, 7], ['D', 4, 2], ['E', 5, 3]], paperQ: 33,
       arena: { title: 'Numerical Arena', text: 'Numericals only: pick the formula, solve, choose the unit.', kind: 'num' },
       fresh: 'each with several variants' },

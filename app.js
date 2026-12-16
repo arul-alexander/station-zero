@@ -526,7 +526,7 @@
         </div>
       </section>
       ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
-      <h2>Exam countdown</h2>${trackerCards()}
+      <h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
       <h2>Chapter map</h2>
       <p class="mute small">Each division is a chapter. It lights up as your mastery grows, not as you rack up questions.</p>
       ${heatmap()}
@@ -1099,6 +1099,44 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
         <div class="tracker-body"><h3>${sub.name}</h3><p class="small mute">${examDate(sub) ? 'Paper on ' + new Date(examDate(sub) + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Exam date not set'}</p>
         ${pbar('Topics tried', st.seen, st.total, '#4f7cf0')}${pbar('Topics secure', st.secure, st.total, '#26a066')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ef8a2b')}</div></div>`; }).join('')}</div>`;
   }
+  /* Exam calendar: one small month grid per month from today to the last paper. Exam days carry the subject colour,
+     past days fade, today is ringed. Above it, a bar splits the run-in into the gaps between papers. */
+  const SUBCOL = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8', math: '#c2410c' };
+  const SUBSHORT = { phy: 'Phy', chem: 'Chem', cs: 'CS', math: 'Math' };
+  function examCalendar() {
+    const ymd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const now = new Date(), today = ymd(now), t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const exams = Object.values(SUBJECTS).filter(sub => examDate(sub)).map(sub => ({ sub, d: examDate(sub) })).sort((a, b) => a.d < b.d ? -1 : 1);
+    const ahead = exams.filter(e => e.d >= today);
+    if (!ahead.length) return '';
+    const dayN = s => Math.round((new Date(s + 'T00:00:00') - t0) / DAY);
+    const byDay = {}; exams.forEach(e => (byDay[e.d] = byDay[e.d] || []).push(e.sub));
+    const last = new Date(ahead[ahead.length - 1].d + 'T00:00:00');
+    /* Run-in bar */
+    let prev = 0; const total = Math.max(1, dayN(ahead[ahead.length - 1].d));
+    const segs = ahead.map((e, i) => { const n = dayN(e.d), w = n - prev; prev = n;
+      const tip = i === 0 ? `${w} days until ${e.sub.name}` : `${w} days between ${ahead[i - 1].sub.name} and ${e.sub.name}`;
+      return `<div class="runseg" style="flex:${Math.max(w, 1)} 1 0;--c:${SUBCOL[e.sub.id]}" title="${esc(tip)}"><b>${w}</b><span>${i === 0 ? 'days to ' + e.sub.name : 'to ' + (e.sub.id === 'math' ? 'Maths' : SUBSHORT[e.sub.id])}</span></div>`; }).join('');
+    /* Month grids, Monday first */
+    const months = []; const wk = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+    for (let m = new Date(now.getFullYear(), now.getMonth(), 1); m <= last; m = new Date(m.getFullYear(), m.getMonth() + 1, 1)) {
+      const lead = (m.getDay() + 6) % 7, dim = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
+      let cells = wk.map(w => `<i class="wd">${w}</i>`).join('') + '<i></i>'.repeat(lead);
+      for (let d = 1; d <= dim; d++) {
+        const ds = ymd(new Date(m.getFullYear(), m.getMonth(), d)), subs = byDay[ds], we = (lead + d - 1) % 7 >= 5;
+        const cls = ['d', ds < today ? 'past' : '', ds === today ? 'now' : '', we ? 'we' : '', subs ? 'ex' : ''].filter(Boolean).join(' ');
+        const tip = subs ? subs.map(x => x.name).join(', ') + ' paper' + (ds >= today ? ` · ${dayN(ds)} days to go` : '') : ds === today ? 'Today' : '';
+        cells += `<i class="${cls}"${subs ? ` style="--c:${SUBCOL[subs[0].id]}"` : ''}${tip ? ` title="${esc(tip)}"` : ''}>${d}${subs ? `<small>${subs.map(x => SUBSHORT[x.id]).join('/')}</small>` : ''}</i>`;
+      }
+      months.push(`<div class="cal"><h4>${m.toLocaleDateString([], { month: 'long', year: 'numeric' })}</h4><div class="calg">${cells}</div></div>`);
+    }
+    const legend = ahead.map(e => `<span class="calkey" style="--c:${SUBCOL[e.sub.id]}"><i></i>${e.sub.name} · ${new Date(e.d + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short' })} · <b>${dayN(e.d)}</b> days</span>`).join('');
+    return `<div class="card examcal"><h3>Exam calendar</h3>
+      <div class="runin" role="img" aria-label="${esc(ahead.map((e, i) => (i ? 'then ' : '') + (dayN(e.d) - (i ? dayN(ahead[i - 1].d) : 0)) + ' days to ' + e.sub.name).join(', '))}">${segs}</div>
+      <p class="small mute" style="margin:4px 0 0">${total} days from today to the last paper.</p>
+      <div class="cals">${months.join('')}</div>
+      <div class="calkeys">${legend}<span class="calkey now"><i></i>Today</span></div></div>`;
+  }
   function radar(axes, col) {
     const n = axes.length, cx = 180, cy = 150, Rr = 92;
     const pt = (i, f) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Rr * f * Math.cos(a), cy + Rr * f * Math.sin(a)]; };
@@ -1185,7 +1223,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
   }
   function dashboard() {
     const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8', math: '#c2410c' }[SUB.id];
-    return `<h2>Exam countdown</h2>${trackerCards()}
+    return `<h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
       <h2>Strengths and weak areas: ${SUB.name}</h2>
       <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
         <div class="card"><h3>By type of question</h3>${radar(st.types, '#ef8a2b')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>

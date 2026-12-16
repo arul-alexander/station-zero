@@ -1090,7 +1090,9 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
   }
   const pbar = (label, n, total, col) => `<div class="pbar"><div class="pbar-top"><span>${label}</span><span><b>${n}</b> of ${total}</span></div><div class="pbar-track"><i style="width:${total ? Math.round(100 * n / total) : 0}%;background:${col}"></i></div></div>`;
   function trackerCards() {
-    return `<div class="grid three">${[SUBJECTS.phy, SUBJECTS.chem, SUBJECTS.cs].map(sub => { const st = subjectStats(sub); const d = st.days;
+    /* All four papers, earliest exam first */
+    const subs = Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15));
+    return `<div class="grid four">${subs.map(sub => { const st = subjectStats(sub); const d = st.days;
       /* The ring fills as the exam approaches, over a 120 day run-in */
       const col = d == null ? '#d0d8e5' : d <= 14 ? '#e0605e' : d <= 45 ? '#e3a52d' : '#4f7cf0';
       return `<div class="card tracker"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>

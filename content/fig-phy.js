@@ -489,5 +489,94 @@
     b += wave(45, Math.sin, 'input', K.ink) + wave(125, t => Math.max(0, Math.sin(t)), 'half-wave (one diode)', K.blue) + wave(200, t => Math.abs(Math.sin(t)), 'full-wave output', K.red);
     add('14:rectifier', 440, 215, b, 'Full-wave rectifier: in one half cycle D₁ conducts, in the next D₂, and in both the current through R<sub>L</sub> flows the same way. The output is pulsating DC at twice the input frequency; a capacitor filter smooths it.');
   })();
+
+  /* ================= Diagrams added for the remaining High topics ================= */
+  (() => { /* 2: energy in a capacitor: work v dq summed = area between the line and the Q axis */
+    const x0 = 60, y0 = 180, X = v => x0 + v * 26, Y = q => y0 - q * 13;
+    let b = pg([[X(0), Y(0)], [X(10), Y(10)], [X(0), Y(10)]], { f: K.sky }) + axes(x0, y0, 300, 160, 'v', 'q');
+    b += pl([[X(0), Y(0)], [X(10.6), Y(10.6)]], { c: K.blue, w: 2.4 }) + ln(X(10), Y(10), X(10), y0, { c: K.gray, w: 1, d: '4 3' }) + ln(x0, Y(10), X(10), Y(10), { c: K.gray, w: 1, d: '4 3' });
+    b += tx(X(10), y0 + 16, 'V', { i: 1 }) + tx(x0 - 6, Y(10) + 4, 'Q', { i: 1, a: 'end' }) + tx(X(7.4), Y(5.4), 'slope = C', { z: 12, c: K.blue, a: 'start' });
+    b += rc(x0, Y(6.25), X(6) - x0, 6.5, { f: K.orange, c: 'none', o: 0.9 }) + tx(x0 + 6, Y(6.25) - 5, 'strip: v dq', { z: 11, i: 1, a: 'start', c: K.orange });
+    b += tx(X(2.6), Y(8.6), 'area = ½QV', { z: 12.5, b: 1 });
+    b += tx(200, 214, `U = ½QV = ½CV${sp('2')} = Q${sp('2')}/2C`, { z: 13, b: 1 }) + tx(200, 234, 'energy per unit volume in the field: ½ε₀E²', { z: 11.5 });
+    add('2:cap-energy', 400, 246, b, 'Charging a capacitor: each small charge dq is pushed in against the voltage v already there, which costs v dq (one thin strip). Adding the strips gives the shaded triangle, ½QV. The energy sits in the electric field between the plates.');
+  })();
+  (() => { /* 6: Faraday's law, flux and emf against time */
+    let b = rc(20, 64, 40, 30, { f: '#f6d4da', c: K.red }) + rc(60, 64, 40, 30, { f: '#d6e6f5', c: K.blue }) + tx(40, 84, 'N', { b: 1, c: K.red }) + tx(80, 84, 'S', { b: 1, c: K.blue }) + ar(70, 50, 120, 50, { w: 2 }) + tx(70, 42, 'magnet moves in', { z: 10.5 });
+    for (let i = 0; i < 4; i++) b += pa(`M${130 + i * 12},60 q8,18 0,38`, { c: K.orange, w: 2 }) + pa(`M${130 + i * 12},98 q-6,-18 0,-38`, { c: K.orange, w: 1, d: '2 2' });
+    b += pl([[130, 98], [130, 140], [150, 140]]) + meter(150, 140, 190, 140, 'G') + pl([[190, 140], [178, 140], [178, 60], [166, 60]]);
+    b += tx(110, 172, 'faster motion or more turns', { z: 10.5 }) + tx(110, 186, '→ bigger deflection', { z: 10.5 });
+    const x0 = 240, W = 190, T = t => x0 + t * W / 6, Phi = t => t < 2 ? t / 2 : t < 4 ? 1 : 1 - (t - 4) / 2;
+    b += axes(x0, 80, W + 10, 64, 't', 'Φ') + pl([[T(0), 80 - Phi(0) * 50], [T(2), 30], [T(4), 30], [T(6), 80]], { c: K.blue, w: 2.2 });
+    b += axes(x0, 160, W + 10, 50, 't', 'e', { ny: 36 }) + pl([[T(0), 182], [T(2), 182], [T(2), 160], [T(4), 160], [T(4), 138], [T(6), 138]], { c: K.red, w: 2.2 });
+    b += tx(T(1), 200, 'Φ rising: e < 0', { z: 10 }) + tx(T(3), 152, 'steady: e = 0', { z: 10 }) + tx(T(5), 130, 'Φ falling: e > 0', { z: 10 });
+    b += tx(110, 210, `e = −N dΦ/dt,  Φ = BA cos θ`, { z: 12.5, b: 1 });
+    add('6:faraday', 450, 222, b, 'Faraday\'s law: an emf is induced only while the flux through the coil is changing. Its size is N times the rate of change of flux (the slope of the Φ–t graph), and the minus sign (Lenz\'s law) makes it oppose the change. Steady flux, however large, gives no emf.');
+  })();
+  (() => { /* 6: self and mutual inductance */
+    const x0 = 40, W = 180, T = t => x0 + t * W / 6;
+    let b = tx(x0 - 6, 22, 'Self-inductance', { a: 'start', b: 1, z: 12 });
+    b += axes(x0, 90, W + 10, 60, 't', 'I') + pl([[T(0), 90], [T(2), 40], [T(4), 40], [T(6), 90]], { c: K.blue, w: 2.2 });
+    b += axes(x0, 170, W + 10, 40, 't', 'e', { ny: 34 }) + pl([[T(0), 190], [T(2), 190], [T(2), 170], [T(4), 170], [T(4), 150], [T(6), 150]], { c: K.red, w: 2.2 });
+    b += tx(x0 + 6, 206, 'opposes the rise', { z: 10, a: 'start' }) + tx(T(5), 142, 'opposes the fall', { z: 10 }) + tx(130, 232, `e = −L dI/dt,   U = ½LI${sp('2')}`, { z: 12.5, b: 1 });
+    b += tx(270, 22, 'Mutual inductance', { a: 'start', b: 1, z: 12 }) + coilH(280, 340, 80, 4, K.blue) + coilH(370, 430, 80, 4, K.orange);
+    b += pl([[280, 80], [280, 130], [300, 130]]) + cell(300, 130, 320, 130) + pl([[320, 130], [340, 130], [340, 80]]) + tx(310, 152, 'coil 1, current I₁', { z: 10.5, c: K.blue });
+    b += pl([[370, 80], [370, 130], [380, 130]]) + meter(380, 130, 420, 130, 'G') + pl([[420, 130], [430, 130], [430, 80]]) + tx(400, 152, 'coil 2', { z: 10.5, c: K.orange });
+    for (let i = 0; i < 3; i++) b += pa(`M290,${70 - i * 8} Q355,${44 - i * 14} 420,${70 - i * 8}`, { c: K.gray, w: 1, d: '3 3' });
+    b += tx(355, 182, `e${sb('2')} = −M dI${sb('1')}/dt`, { z: 12.5, b: 1 }) + tx(355, 200, 'only while I₁ changes', { z: 10.5 });
+    add('6:inductance', 460, 244, b, 'An inductor fights changes in its own current: the induced emf is −L dI/dt, so it opposes the current while it rises and pushes to keep it going while it falls, and is zero while the current is steady. In mutual inductance a changing current in coil 1 changes the flux through coil 2.');
+  })();
+  (() => { /* 7: AC power, instantaneous power and its average */
+    const phi = Math.PI / 3, x0 = 40, W = 380, X = t => x0 + t * W / (4 * Math.PI), y0 = 110, A = 40;
+    let b = ln(x0, y0, x0 + W + 10, y0, { c: K.gray, w: 1 }) + ar(x0, y0 + 80, x0, y0 - 90, { s: 7, w: 1.2 }) + tx(x0 + W + 8, y0 + 16, 'ωt', { i: 1, a: 'end' });
+    b += plot(t => Math.sin(t), 0, 4 * Math.PI, X, v => y0 - v * A, { c: K.blue, w: 1.6 }) + plot(t => Math.sin(t - phi), 0, 4 * Math.PI, X, v => y0 - v * A * 0.7, { c: K.red, w: 1.6 });
+    b += plot(t => Math.sin(t) * Math.sin(t - phi), 0, 4 * Math.PI, X, v => y0 - v * 60, { c: K.green, w: 2.6 });
+    b += ln(x0, y0 - 0.25 * 60, x0 + W, y0 - 0.25 * 60, { c: K.green, w: 1.4, d: '6 4' }) + lab(x0 + W - 4, y0 - 0.25 * 60 - 6, 'average P', { a: 'end', z: 11, c: K.green });
+    [['v', K.blue], ['i (lags by φ = 60°)', K.red], ['p = vi', K.green]].forEach(([t, c], i) => { b += ln(60 + i * 130, 208, 80 + i * 130, 208, { c, w: 2.4 }) + tx(84 + i * 130, 212, t, { a: 'start', z: 11 }); });
+    b += tx(230, 236, `P = V${sb('rms')}I${sb('rms')} cos φ,   cos φ = R/Z`, { z: 13, b: 1 });
+    add('7:ac-power', 460, 248, b, 'When the current lags the voltage by φ, the product p = vi is negative for part of each cycle: energy flows back to the source. The average power is V<sub>rms</sub>I<sub>rms</sub> cos φ. For a pure inductor or capacitor φ = 90°, the positive and negative parts cancel and no power is used.');
+  })();
+  (() => { /* 9: lens maker's formula and sign convention */
+    const y = 110, xL = 210;
+    let b = ln(20, y, 420, y, { c: K.gray, w: 1 }) + pa(`M${xL},35 Q${xL + 34},${y} ${xL},185 Q${xL - 34},${y} ${xL},35 Z`, { f: K.sky, c: K.blue, w: 1.6 });
+    b += ar(30, 60, 120, 60, { c: K.orange, w: 1.8 }) + tx(75, 52, 'light', { z: 11, c: K.orange });
+    const C1 = xL + 140, C2 = xL - 140; b += dot(C1, y, 3.5) + dot(C2, y, 3.5) + tx(C1, y + 18, 'C₁', { z: 12 }) + tx(C2, y + 18, 'C₂', { z: 12 });
+    b += ar(xL - 17, y - 28, C1, y - 28, { c: K.red, s: 7, w: 1.4 }) + tx((xL + C1) / 2 + 8, y - 34, 'R₁ = +20 cm', { z: 11, c: K.red });
+    b += ar(xL + 17, y + 32, C2, y + 32, { c: K.purple, s: 7, w: 1.4 }) + tx((xL + C2) / 2 - 8, y + 48, 'R₂ = −20 cm', { z: 11, c: K.purple });
+    b += tx(220, 214, '1/f = (n − 1)(1/R₁ − 1/R₂) = (1.5 − 1)(1/20 + 1/20)  →  f = +20 cm', { z: 12, b: 1 });
+    b += tx(220, 234, 'Measured along the light: +.  Against the light: −.', { z: 11 }) + tx(220, 252, 'In water, use n = n(lens) / n(water).', { z: 11 });
+    add('9:lensmaker', 440, 264, b, 'Lens maker\'s formula with the sign convention. R₁ belongs to the surface the light meets first. For an equiconvex glass lens the first centre lies along the light (+) and the second against it (−), so the two terms add.');
+  })();
+  (() => { /* 10: Huygens construction for refraction, geometry computed */
+    const yS = 120, n = 1.5, i = rad(45), L = 190, Ax = 110, Cx = Ax + L, v1t = L * Math.sin(i), r2 = v1t / n, r = Math.asin(r2 / L);
+    const d = [Math.sin(i), Math.cos(i)], Bx = Cx - v1t * d[0], By = yS - v1t * d[1], Ex = Ax + r2 * Math.sin(r), Ey = yS + r2 * Math.cos(r);
+    let b = rc(10, yS, 420, 110, { f: '#e6f1fb', c: 'none' }) + ln(10, yS, 430, yS, { c: K.ink, w: 1.4 }) + tx(424, yS - 8, 'medium 1 (v₁)', { a: 'end', z: 10.5 }) + tx(424, yS + 18, 'medium 2 (v₂ < v₁)', { a: 'end', z: 10.5 });
+    b += ln(Ax, yS, Bx, By, { c: K.blue, w: 2.4 }) + tx((Ax + Bx) / 2 - 10, (yS + By) / 2, 'AB', { z: 11, c: K.blue, a: 'end' });
+    b += ar(Ax - 60 * d[0], yS - 60 * d[1], Ax, yS, { c: K.orange, s: 7 }) + ar(Bx - 40 * d[0], By - 40 * d[1], Cx, yS, { c: K.orange, s: 7 }) + tx((Bx + Cx) / 2 + 10, (By + yS) / 2, 'v₁t', { z: 11, a: 'start', i: 1 });
+    b += arc(Ax, yS, r2, rad(-5), rad(-175), { c: K.gray, w: 1.2, d: '4 3' }) + ar(Ax, yS, Ex, Ey, { c: K.orange, s: 7 }) + tx(Ax + 4, yS + r2 + 14, 'wavelet radius v₂t', { z: 10.5, a: 'start' });
+    b += ln(Cx, yS, Ex, Ey, { c: K.red, w: 2.4 }) + tx(Ex - 8, Ey + 8, 'E', { z: 11, a: 'end' }) + tx(Cx + 6, yS + 16, 'C', { z: 11, a: 'start' }) + tx(Ax - 6, yS - 6, 'A', { z: 11, a: 'end' }) + tx(Bx - 6, By - 2, 'B', { z: 11, a: 'end' });
+    b += ln(Ax, yS - 60, Ax, yS + 90, { c: K.gray, w: 1, d: '3 3' }) + tx(Ax + 10, yS - 40, 'i', { i: 1, z: 12, a: 'start' }) + tx(Ax + 8, yS + 52, 'r', { i: 1, z: 12, a: 'start' });
+    b += tx(220, 250, 'sin i / sin r = BC / AE = v₁ / v₂ = n   (Snell\'s law)', { z: 12.5, b: 1 });
+    add('10:huygens', 440, 260, b, 'Refraction by Huygens\' construction (drawn for i = 45°, n = 1.5). While the edge B of the incident wavefront travels BC = v₁t, a wavelet from A spreads only v₂t into the slower medium. The tangent from C to that wavelet is the refracted wavefront CE, and the geometry gives Snell\'s law.');
+  })();
+  (() => { /* 11: de Broglie wavelength graphs */
+    const ax = (x0, y0, xl, yl) => axes(x0, y0, 160, 140, xl, yl);
+    let b = ax(40, 170, 'p', 'λ') + plot(p => 1 / p, 0.18, 1.6, p => 40 + p * 95, l => 170 - l * 26, { c: K.blue }) + tx(120, 46, 'λ = h/p', { z: 12.5, b: 1, c: K.blue });
+    b += ax(260, 170, '1/√V', 'λ') + pl([[260, 170], [400, 50]], { c: K.red, w: 2.2 }) + tx(330, 46, 'λ = 1.227/√V nm', { z: 12, b: 1, c: K.red });
+    b += tx(220, 206, 'Electron through 100 V:  λ = 1.227/√100 = 0.123 nm (X-ray range)', { z: 11.5 }) + tx(220, 224, 'Same kinetic energy: heavier particle → larger p → shorter λ  (λ = h/√(2mK))', { z: 11.5 });
+    add('11:debroglie', 440, 236, b, 'The de Broglie wavelength is inversely proportional to momentum, so the λ–p graph is a hyperbola. For an electron accelerated through V volts, λ = 1.227/√V nm, a straight line against 1/√V.');
+  })();
+  (() => { /* 12: Bohr's postulates, standing wave orbit and a jump */
+    const cx = 110, cy = 130, c45 = Math.SQRT1_2;
+    let b = ci(cx, cy, 9, { f: K.red, c: 'none' }) + tx(cx, cy + 4, '+', { c: '#fff', z: 12, b: 1 });
+    [[30, 1], [58, 2], [92, 3]].forEach(([r, n]) => { b += ci(cx, cy, r, { c: K.gray, w: 1.2, d: '4 3' }) + tx(cx + r * c45 + 4, cy + r * c45 + 10, 'n = ' + n, { z: 10, a: 'start' }); });
+    b += dot(cx + 92 * c45, cy - 92 * c45, 5, K.blue) + ar(cx + 92 * c45, cy - 92 * c45, cx + 58 * c45 + 3, cy - 58 * c45 + 3, { c: K.blue, s: 7, w: 1.8 });
+    let wv = `M${P(cx + 92 * c45 + 10)},${P(cy - 92 * c45 - 4)}`; for (let k = 0; k < 3; k++) wv += ' q6,-8 12,0 t12,0'; b += pa(wv, { c: K.orange, w: 1.8 }) + ar(cx + 92 * c45 + 82, cy - 92 * c45 - 4, cx + 92 * c45 + 92, cy - 92 * c45 - 4, { c: K.orange, s: 7 });
+    b += tx(cx + 92 * c45 + 50, cy - 92 * c45 - 20, 'photon: hf = E₃ − E₂', { z: 10.5, c: K.orange });
+    const ox = 340, oy = 130, R = 58; let d = ''; for (let k = 0; k <= 240; k++) { const t = 2 * Math.PI * k / 240, rr = R + 8 * Math.sin(4 * t); d += (k ? ' L' : 'M') + P(ox + rr * Math.cos(t)) + ',' + P(oy + rr * Math.sin(t)); }
+    b += ci(ox, oy, R, { c: K.gray, w: 1, d: '3 3' }) + pa(d, { c: K.blue, w: 2 }) + tx(ox, oy + 4, 'n = 4', { z: 11, b: 1 }) + tx(ox, oy + 84, '2πr = nλ, so mvr = nh/2π', { z: 11.5, b: 1 });
+    b += tx(16, 246, '1. Stable orbits: no radiation.   2. Only L = nh/2π is allowed.', { a: 'start', z: 11 }) + tx(16, 264, '3. Light only on a jump: hf = E(initial) − E(final).', { a: 'start', z: 11 });
+    add('12:bohr-postulates', 440, 276, b, 'Bohr\'s three postulates. Electrons circle in allowed orbits without radiating; an orbit is allowed only if its angular momentum is a whole multiple of h/2π, which is the same as fitting a whole number of de Broglie wavelengths round it; and a photon is emitted or absorbed only when the electron jumps between orbits. Orbits not to scale.');
+  })();
   root.SZFIG = { K, P, svg, ln, ar, dbl, pl, pg, pa, ci, rc, tx, lab, sb, sp, charge, dot, mid, res, cell, cap, meter, diode, coilH, acSrc, axes, plot, arc, rad, trace, head };
 })(typeof window !== 'undefined' ? window : this);

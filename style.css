@@ -385,3 +385,5 @@ details.explore[open] summary{margin-bottom:10px}
 
 /* Maths: KaTeX output inside options and notes */
 .katex{font-size:1.08em}.opt .katex,.small .katex{font-size:1em}.katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden;padding:2px 0}
+.gbanner .btn{min-height:30px;padding:3px 12px;font-size:13px;margin:2px 0 2px 6px;vertical-align:middle}
+.gbanner.trial{background:#e8f6ee;color:#14532d;border-bottom-color:#a9dcbf}

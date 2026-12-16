@@ -531,6 +531,7 @@
           ${weak.length ? weak.map(w => `<p class="small"><span class="tag t-${w.band}">${w.m}</span> ${esc(w.l.topic)} <span class="mute">· ${esc(w.l.skill)}</span></p>`).join('') : '<p class="small mute">Nothing yet. Your first session will fill this in.</p>'}
         </div>
       </section>
+      <div class="grid two engage">${challengeCard()}${ratingCard(SUB)}</div>
       ${SYNC && SYNC.ready && !SYNC.user && S.attempts.length ? `<div class="card syncnudge"><p><b>Keep your progress safe.</b> <span class="mute">Sign in with Google once and your practice history follows you to any device.</span></p><button class="btn primary" id="g-in1">Sign in with Google</button></div>` : ''}
       <h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
       <h2>Chapter map</h2>
@@ -545,6 +546,7 @@
     let len = 30;
     app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { len = +b.dataset.len; app.querySelectorAll('[data-len]').forEach(x => x.classList.toggle('sel', x === b)); }));
     $('#start').addEventListener('click', () => startSession(compose(len), 'Daily practice'));
+    bindChallenge();
     if ($('#g-in1')) $('#g-in1').addEventListener('click', () => SYNC.signIn());
     app.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
       const m = b.dataset.mode;
@@ -555,6 +557,122 @@
     bindHeat();
   }
 
+  /* ---------- engagement: practice rating, levels, badges, daily challenge and streak ----------
+     Everything here is worked out from the answer log, which sync merges as a union, so every device and the
+     guardian view show the same figures. */
+  /* Practice rating: chess-style. Each answer is a game against the question: a question's rating comes from its
+     difficulty, the result is 1 for a clean solve, 0.5 with hints or a partial answer, 0 when wrong. */
+  const LEVELS = [[0, 'Starter'], [900, 'Explorer'], [1050, 'Solid'], [1200, 'Strong'], [1350, 'Board ready'], [1500, 'Topper']];
+  const levelOf = r => { let i = 0; while (i + 1 < LEVELS.length && r >= LEVELS[i + 1][0]) i++; return { i, name: LEVELS[i][1], next: LEVELS[i + 1] || null, floor: LEVELS[i][0] }; };
+  const RATING_MIN = 10;
+  function ratingLog(sub) {
+    let r = 1000, n = 0; const out = [];
+    for (const a of S.attempts) {
+      if (subOf(a.ch) !== sub || a.id.endsWith('f') || a.skill === 'selection') continue;
+      const d = a.mk >= 5 ? 3 : a.mk >= 3 ? Math.max(a.diff || 2, 2) : (a.diff || 2);
+      const qr = 850 + 150 * Math.min(4, Math.max(1, d));
+      const s = a.mk && a.got != null ? Math.max(0, Math.min(1, a.got / a.mk)) : a.correct ? (a.hints || a.solutionViewed ? 0.5 : 1) : Math.min(0.5, (a.partial || 0) * 0.5);
+      const e = 1 / (1 + Math.pow(10, (qr - r) / 400));
+      r = Math.max(400, Math.min(2400, r + (n < 30 ? 32 : 20) * (s - e))); n++;
+      out.push({ t: a.t, r });
+    }
+    return out;
+  }
+  function ratingOf(sub) {
+    const log = ratingLog(sub), r = log.length ? log[log.length - 1].r : 1000;
+    const wk = log.filter(x => x.t < Date.now() - 7 * DAY), r7 = wk.length ? wk[wk.length - 1].r : 1000;
+    return { r: Math.round(r), n: log.length, newWeek: !wk.length, provisional: log.length < RATING_MIN, delta: Math.round(r - r7), best: Math.round(log.reduce((m, x) => Math.max(m, x.r), 1000)), log };
+  }
+  function spark(log, col) {
+    if (log.length < 2) return '';
+    const days = []; const t0 = Date.now() - 30 * DAY; let last = 1000;
+    for (const x of log) if (x.t < t0) last = x.r;
+    for (let i = 30; i >= 0; i--) { const end = Date.now() - i * DAY; for (const x of log) if (x.t <= end && x.t > end - DAY) last = x.r; days.push(last); }
+    const lo = Math.min(...days) - 10, hi = Math.max(...days) + 10, W = 220, H = 44;
+    const pts = days.map((v, i) => (i * W / 30).toFixed(1) + ',' + (H - (v - lo) / (hi - lo) * H).toFixed(1)).join(' ');
+    return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Rating over the last 30 days"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+  function ratingCard(sub, small) {
+    const R = ratingOf(sub), L = levelOf(R.r), col = SUBCOL[sub.id];
+    const lo = L.i ? L.floor : 750, pct = L.next ? Math.max(0, Math.round(100 * (R.r - lo) / (L.next[0] - lo))) : 100;
+    if (R.provisional) return `<div class="card rate${small ? ' small' : ''}" style="--c:${col}"><h3>${small ? esc(sub.name) : 'Practice rating'}</h3><div class="rbig mute">–</div>
+      <p class="small mute">${R.n ? `Answer ${RATING_MIN - R.n} more ${sub.name} question${RATING_MIN - R.n === 1 ? '' : 's'} to get a rating.` : `Answer ${RATING_MIN} ${sub.name} questions to get a rating.`}</p></div>`;
+    return `<div class="card rate${small ? ' small' : ''}" style="--c:${col}"><h3>${small ? esc(sub.name) : 'Practice rating: ' + esc(sub.name)}</h3>
+      <div class="row" style="align-items:flex-end;gap:12px"><div class="rbig">${R.r}</div><div><span class="lvl">${L.name}</span><div class="small ${R.newWeek ? 'mute' : R.delta >= 0 ? 'up' : 'down'}">${R.newWeek ? 'first week: rating settling' : (R.delta >= 0 ? '▲ +' : '▼ ') + R.delta + ' this week'}</div></div></div>
+      ${small ? '' : spark(R.log, col)}
+      <div class="pbar-track" style="margin-top:8px"><i style="width:${pct}%;background:${col}"></i></div>
+      <p class="small mute" style="margin-top:4px">${L.next ? `${L.next[0] - R.r} points to <b>${L.next[1]}</b>` : 'Top level reached'} · best ${R.best}</p></div>`;
+  }
+  /* Daily challenge: five one-mark questions from high relevance topics, weakest first, chosen fresh each day */
+  const DC = 'Daily challenge', DC_N = 5;
+  const dayKey = t => { const d = new Date(t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  function dcItems(sub) {
+    const key = dayKey(Date.now()); let h = 2166136261; for (const c of key + sub.id) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    const rnd = SZ.rng(h >>> 0);
+    const ok = q => subOf(q.ch) === sub && relOf(q) === 'H' && !q.written && q.skill !== 'case' && q.skill !== 'selection';
+    const byLeaf = {}; for (const q of SZQ) if (ok(q)) (byLeaf[leafKey(q)] = byLeaf[leafKey(q)] || []).push(q);
+    const leaves = Object.keys(byLeaf).map(k => { const s = leafState(k); return { k, w: (s.seen ? s.m : 40) + rnd() * 45 }; }).sort((a, b) => a.w - b.w).slice(0, DC_N);
+    return leaves.map(l => { const qs = byLeaf[l.k], q = qs[Math.floor(rnd() * qs.length)]; return { id: q.id, seed: (rnd() * 1e9) | 0, why: 'Daily challenge: a high relevance topic', bucket: 'challenge' }; });
+  }
+  function dcDays() {
+    const per = {};
+    for (const a of S.attempts) { if (a.mode !== DC || a.id.endsWith('f')) continue; const k = dayKey(a.t) + '|' + subOf(a.ch).id; (per[k] = per[k] || { q: new Set(), ok: 0 }).q.add(a.qid); if (a.correct && !a.hints) per[k].ok++; }
+    const days = new Set(), subs = {};
+    for (const [k, v] of Object.entries(per)) if (v.q.size >= DC_N) { const [d, s] = k.split('|'); days.add(d); subs[k] = Math.min(DC_N, v.ok); }
+    return { days, subs };
+  }
+  /* Streak: days in a row with a challenge done (any subject). One missed day a week is forgiven (a freeze). */
+  const weekOf = ds => { const d = new Date(ds + 'T12:00:00'); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return dayKey(d); };
+  const addDays = (ds, n) => { const d = new Date(ds + 'T12:00:00'); d.setDate(d.getDate() + n); return dayKey(d); };
+  function streakFrom(days, end) {
+    let d = end, n = 0; const used = {}, frozen = [];
+    if (!days.has(d)) d = addDays(d, -1);
+    for (let i = 0; i < 800; i++) {
+      if (days.has(d)) n++;
+      else if (n > 0 && !used[weekOf(d)] && days.has(addDays(d, -1))) { used[weekOf(d)] = 1; frozen.push(d); }
+      else break;
+      d = addDays(d, -1);
+    }
+    return { n, frozen };
+  }
+  function streakInfo() {
+    const { days, subs } = dcDays(), today = dayKey(Date.now()), cur = streakFrom(days, today);
+    let best = 0; for (const d of days) best = Math.max(best, streakFrom(days, d).n);
+    const mon = weekOf(today), week = [...Array(7)].map((_, i) => addDays(mon, i));
+    return { days, subs, today, n: cur.n, frozen: cur.frozen, best: Math.max(best, cur.n), week, weekDone: week.filter(d => days.has(d)).length, freezeLeft: !cur.frozen.some(d => weekOf(d) === mon) };
+  }
+  function challengeCard() {
+    const I = streakInfo(), doneHere = I.subs[I.today + '|' + SUB.id];
+    const dots = I.week.map((d, i) => `<i class="${I.days.has(d) ? 'on' : I.frozen.includes(d) ? 'fz' : d === I.today ? 'now' : d < I.today && S.attempts.length && d >= dayKey(S.attempts[0].t) ? 'miss' : ''}" title="${esc(new Date(d + 'T12:00:00').toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'short' }))}${I.days.has(d) ? ': done' : I.frozen.includes(d) ? ': freeze used' : ''}">${'MTWTFSS'[i]}</i>`).join('');
+    return `<div class="card dcard"><h3>Daily challenge</h3>
+      <div class="row" style="gap:14px;align-items:center"><div class="flame${I.n ? '' : ' off'}"><b>${I.n}</b><span>day${I.n === 1 ? '' : 's'}</span></div>
+      <div><p class="small" style="margin:0"><b>${I.n ? 'Streak: ' + I.n + ' day' + (I.n === 1 ? '' : 's') : 'No streak yet'}</b>${I.best > I.n ? ` <span class="mute">· best ${I.best}</span>` : ''}</p>
+      <p class="small mute" style="margin:0">${I.freezeLeft ? 'One freeze left this week: a missed day will not break the streak.' : 'Freeze used this week.'}</p></div></div>
+      <div class="wdots">${dots}</div><p class="small mute" style="margin:2px 0 10px">${I.weekDone} of 5 this week</p>
+      ${doneHere != null ? `<p class="small"><b>Done for today in ${esc(SUB.name)}:</b> ${doneHere} of ${DC_N} clean. ${I.days.has(I.today) ? 'Come back tomorrow for a new set.' : ''}</p>` : `<p class="small mute">${DC_N} one mark questions on high relevance ${esc(SUB.name)} topics, weakest first. About 5 minutes.</p>`}
+      <button class="btn ${doneHere != null ? '' : 'primary'}" id="dc-go"${guardian ? ' disabled' : ''}>${doneHere != null ? 'Play again' : 'Start today\'s challenge'}</button></div>`;
+  }
+  function badges() {
+    const out = [], A = S.attempts.filter(a => !a.id.endsWith('f'));
+    const I = streakInfo();
+    for (const [n, name] of [[3, '3 day streak'], [7, '7 day streak'], [14, '14 day streak'], [30, '30 day streak']]) out.push({ name, got: I.best >= n, how: `Keep a daily challenge streak for ${n} days` });
+    for (const [n, name] of [[100, '100 answers'], [500, '500 answers'], [1000, '1000 answers']]) out.push({ name, got: A.length >= n, how: `Answer ${n} questions` });
+    const papers = {}; for (const a of A) if (/^Past paper/.test(a.mode || '')) papers[a.sid] = (papers[a.sid] || 0) + 1;
+    out.push({ name: 'Full past paper', got: Object.values(papers).some(n => n >= 30), how: 'Sit a whole past board paper' });
+    for (const sub of Object.values(SUBJECTS)) {
+      const R = ratingOf(sub), st = subjectStats(sub);
+      out.push({ name: sub.name + ': Board ready', got: !R.provisional && R.best >= 1350, how: `Reach a ${sub.name} rating of 1350`, col: SUBCOL[sub.id] });
+      for (const c of st.chapters) if (c.total && c.seen === c.total && c.v >= 80) out.push({ name: `${sub.name} Ch ${chNo(c.ch)} secure`, got: true, col: SUBCOL[sub.id] });
+    }
+    return out;
+  }
+  function badgeShelf() {
+    const b = badges(), got = b.filter(x => x.got), next = b.filter(x => !x.got).slice(0, 4);
+    return `<div class="card"><h3>Badges <span class="small mute">· ${got.length} earned</span></h3>
+      <div class="badges">${got.map(x => `<span class="badge on" style="--c:${x.col || '#b7791f'}">★ ${esc(x.name)}</span>`).join('') || '<span class="small mute">None yet. The first one is three days of daily challenges in a row.</span>'}</div>
+      ${next.length ? `<p class="small mute" style="margin:10px 0 4px">Next to earn</p><div class="badges">${next.map(x => `<span class="badge" title="${esc(x.how)}">☆ ${esc(x.name)}</span>`).join('')}</div>` : ''}</div>`;
+  }
+  function bindChallenge() { const b = $('#dc-go'); if (b) b.addEventListener('click', () => startSession(dcItems(SUB), DC)); }
   function heatmap() {
     return `<div class="heat">${CHS().map(ch => { const c = chapterMastery(ch), n = CHAPTERS[ch];
       return `<button class="cell b-${c.band}" data-ch="${ch}"><b>Ch ${chNo(ch)}</b><span>${esc(n)}</span><i>${c.m == null ? 'New' : c.band === 'Started' ? c.seen + '/' + c.total + ' tried' : c.m}</i></button>`; }).join('')}</div>`;
@@ -1230,6 +1348,10 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
   function dashboard() {
     const st = subjectStats(SUB), col = { phy: '#2f5bea', chem: '#0b8a6b', cs: '#6d3fd8', math: '#c2410c' }[SUB.id];
     return `<h2>Exam countdown</h2>${trackerCards()}${examCalendar()}
+      <h2>Rating, streak and badges</h2>
+      <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => ratingCard(sub, true)).join('')}</div>
+      <div class="grid two" style="margin-top:16px">${challengeCard()}${badgeShelf()}</div>
+      <p class="small mute">The rating works like a chess rating: each answer is a game against the question. A clean solve of a hard question raises it most; a wrong answer to an easy one lowers it most. Levels: ${LEVELS.slice(1).map(l => l[1] + ' ' + l[0]).join(', ')}.</p>
       <h2>Strengths and weak areas: ${SUB.name}</h2>
       <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
         <div class="card"><h3>By type of question</h3>${radar(st.types, '#ef8a2b')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>
@@ -1306,7 +1428,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
         <div class="row"><button class="btn primary" id="exp">Export backup</button><label class="btn" for="imp">Import backup</label><input type="file" id="imp" accept="application/json,.json" hidden></div>
         <p style="margin-top:14px"><label>${SUB.name} exam date <input type="date" id="exam" value="${esc(examDate(SUB) || '')}"></label></p>
       </div>`;
-    bindHeat(); bindDashboard();
+    bindHeat(); bindDashboard(); bindChallenge();
     $('#copy').addEventListener('click', () => navigator.clipboard.writeText(report).then(() => toast('Report copied'), () => toast('Copy failed: select the text instead')));
     bindSync(); bindTutorSettings(); bindAdapt();
     $('#csv').addEventListener('click', exportCSV);

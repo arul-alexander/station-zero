@@ -387,3 +387,20 @@ details.explore[open] summary{margin-bottom:10px}
 .katex{font-size:1.08em}.opt .katex,.small .katex{font-size:1em}.katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden;padding:2px 0}
 .gbanner .btn{min-height:30px;padding:3px 12px;font-size:13px;margin:2px 0 2px 6px;vertical-align:middle}
 .gbanner.trial{background:#e8f6ee;color:#14532d;border-bottom-color:#a9dcbf}
+/* ---------- rating, daily challenge, badges ---------- */
+.engage{margin-top:16px}
+.rate .rbig{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--c)}
+.rate.small .rbig{font-size:30px}
+.rate .lvl{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
+.rate .up{color:var(--good);font-weight:650}.rate .down{color:var(--bad);font-weight:650}
+.rate .pbar-track i{display:block;height:100%;border-radius:6px}
+.spark{display:block;width:100%;height:44px;margin-top:10px}
+.flame{width:64px;height:64px;flex:none;border-radius:16px;background:linear-gradient(160deg,#ffb347,#ef6c1a);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.flame b{font-size:26px}.flame span{font-size:11px;font-weight:600;opacity:.9}
+.flame.off{background:var(--panel2);color:var(--faint)}
+.wdots{display:flex;gap:6px;margin-top:14px}
+.wdots i{font-style:normal;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;background:var(--panel2);color:var(--faint)}
+.wdots i.on{background:#ef6c1a;color:#fff}.wdots i.fz{background:#dbeafe;color:#1e40af}.wdots i.now{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.wdots i.miss{background:#f3f4f6;color:#c4c9d4;text-decoration:line-through}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{display:inline-block;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:600;border:1px dashed var(--line2);color:var(--mute)}
+.badge.on{border:1px solid color-mix(in srgb,var(--c) 40%,#fff);background:color-mix(in srgb,var(--c) 12%,#fff);color:color-mix(in srgb,var(--c) 80%,#000)}

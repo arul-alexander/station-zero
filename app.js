@@ -214,7 +214,7 @@
     return out.map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'Board mock: no hints, one attempt.', bucket: 'mock' }));
   }
   const mockTitle = ch => 'Board mock: Ch ' + chNo(ch);
-  const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name, CASEMOCK = () => 'Case study practice: ' + SUB.name;
+  const PAPER = () => 'Board pattern paper: ' + SUB.name, ONEMARK = () => 'One mark mock: ' + SUB.name, CASEMOCK = () => 'Case study practice: ' + SUB.name, RXDRILL = () => 'Reactions drill: ' + SUB.name;
   /* ---------- past board papers ---------- */
   const SECOF = { mcq: 'A', ar: 'A', vsa: 'A', sa2: 'B', sa3: 'C', case4: 'D', la5: 'E' };
   const papersFor = sub => PAPERS.filter(p => p.sub === sub.id).sort((a, b) => b.year - a.year || a.key.localeCompare(b.key));
@@ -282,6 +282,13 @@
     const pick = pool.slice(0, n), roman = ['i', 'ii', 'iii', 'iv', 'v'];
     return pick.flatMap((c, k) => c.ids.map((id, j) => { if (used) used.add(id); return { id, seed: 1, why: `case study ${k + 1} of ${pick.length}, part (${roman[j]})`, bucket: 'mock', sec: 'D', marks: 1 }; }));
   }
+  /* Chemistry reactions drill: 15 quick name-reaction and reagent questions, least recently seen first */
+  function buildRx(chs) {
+    let pool = SZQ.filter(q => q.rx && chs.includes(q.ch)); if (pool.length < 5) pool = SZQ.filter(q => q.rx && subOf(q.ch) === SUB);
+    const last = {}; for (const a of S.attempts) if (a.qid) last[a.qid] = Math.max(last[a.qid] || 0, a.t || 0);
+    const R = SZ.rng(Date.now());
+    return R.shuffle(pool).sort((a, b) => (last[a.id] || 0) - (last[b.id] || 0)).slice(0, 15).map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'reactions drill: one attempt', bucket: 'mock', sec: 'A', marks: 1 }));
+  }
   function buildOneMark(chs) {
     const pool = SZQ.filter(q => chs.includes(q.ch) && oneMark(q));
     return SZ.rng(Date.now()).shuffle(draw(pool, 20, q => q.ar ? 1.6 : 1, new Set())).map(q => ({ id: q.id, seed: (Math.random() * 1e9) | 0, why: 'no hints, one attempt', bucket: 'mock', sec: 'A', marks: 1 }));
@@ -328,6 +335,11 @@
           <p class="small mute">${casesFor(chs).length} case studies in the chosen chapters. Read the passage once, carefully, before the first part.</p>
           <p>Last result: ${lastResult(CASEMOCK())}</p>
           <button class="btn primary" id="casemock" ${casesFor(chs).length ? '' : 'disabled'}>Start case studies</button></div>
+        ${SZQ.some(q => q.rx && subOf(q.ch) === SUB) ? `<div class="card" id="rxcard"><h2 style="margin-top:0">Reactions drill</h2>
+          <p><b>15 quick questions</b> on name reactions, reagents and conversions: name the product, the reagent or the reaction.</p>
+          <p class="small mute">${SZQ.filter(q => q.rx && chs.includes(q.ch)).length || SZQ.filter(q => q.rx && subOf(q.ch) === SUB).length} reactions from NCERT in the chosen chapters. Name reactions and conversions come up in every board paper. The reactions you have seen least come first.</p>
+          <p>Last result: ${lastResult(RXDRILL())}</p>
+          <button class="btn primary" id="rxdrill">Start reactions drill</button></div>` : ''}
       </div>
       <h2>Chapter mocks</h2>
       <p class="small mute">Ten questions from one chapter, weighted to the topics the board asks most.</p>
@@ -350,6 +362,7 @@
     $('#paper').addEventListener('click', () => startSession(buildPaper(selChs()), PAPER(), { test: true, mock: true, paper: true }));
     $('#onemark').addEventListener('click', () => startSession(buildOneMark(selChs()), ONEMARK(), { test: true, mock: true, paper: true }));
     $('#casemock').addEventListener('click', () => startSession(buildCases(selChs(), 2), CASEMOCK(), { test: true, mock: true, paper: true }));
+    if ($('#rxdrill')) $('#rxdrill').addEventListener('click', () => startSession(buildRx(selChs()), RXDRILL(), { test: true, mock: true }));
     app.querySelectorAll('[data-past]').forEach(b => b.addEventListener('click', () => { const p = PAPERS.find(x => x.key === b.dataset.past); startSession(buildPastPaper(p), paperTitle(p), { test: true, mock: true, paper: true }); }));
     app.querySelectorAll('[data-mock]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.mock; startSession(buildMock(ch), mockTitle(ch), { test: true, mock: true }); }));
   }

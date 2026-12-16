@@ -167,6 +167,7 @@
   function fmt(x, sig) {
     sig = sig || 3;
     if (x === 0) return '0';
+    x = +x.toPrecision(12); /* drop floating point noise, so 1124.9999999999998 shows as 1130, not 1120 */
     const ax = Math.abs(x);
     if (ax >= 1e-3 && ax < 1e5) return String(+x.toPrecision(sig));
     const e = Math.floor(Math.log10(ax));

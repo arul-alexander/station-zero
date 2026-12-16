@@ -568,20 +568,63 @@
      internal assessment marks, full marks unless set in Settings. Goals: 95 for PCM, 90 for CS (Arul). */
   const GOAL = { phy: 95, chem: 95, math: 95, cs: 90 };
   const internalOf = sub => { const v = ((S.profile || {}).internal || {})[sub.id], max = 100 - sub.total; return v != null && v !== '' && !isNaN(v) ? Math.max(0, Math.min(max, +v)) : max; };
-  function boardEstimate(sub) {
-    const st = subjectStats(sub), T = sub.total, inn = internalOf(sub);
-    let lo = 0, hi = 0; const seenAll = st.leaves.filter(l => l.seen), avg = seenAll.length ? seenAll.reduce((p, l) => p + l.m, 0) / seenAll.length / 100 : 0;
+  /* Leaves of a subject with their attempts, built once per screen and reused for every date of the trend */
+  function leafIndex(sub) {
+    const leaves = {}; for (const q of SZQ) if (subOf(q.ch) === sub) { const k = leafKey(q); leaves[k] = leaves[k] || { key: k, ch: q.ch, at: [] }; }
+    for (const a of S.attempts) if (leaves[a.leaf]) leaves[a.leaf].at.push(a);
+    return Object.values(leaves);
+  }
+  /* The estimate as it stood at time t. Mastery is recomputed from the answers given by then. The likely range
+     adds the sampling spread of the paper score (about 2 standard errors) to the coverage range. */
+  function boardEstimate(sub, t, idx) {
+    t = t || Date.now(); idx = idx || leafIndex(sub);
+    const T = sub.total, inn = internalOf(sub);
+    const ls = idx.map(l => { const at = l.at.filter(a => a.t <= t); return { ch: l.ch, seen: at.length > 0, m: at.length ? SZ.mastery(at, t).m : 0 }; });
+    const seenAll = ls.filter(l => l.seen), avg = seenAll.length ? seenAll.reduce((p, l) => p + l.m, 0) / seenAll.length / 100 : 0;
+    let lo = 0, hi = 0;
     for (const ch of subChs(sub)) {
-      const ls = st.leaves.filter(l => l.ch === ch); if (!ls.length) continue;
-      const known = ls.filter(l => l.seen).reduce((p, l) => p + l.m / 100, 0);
-      lo += MARKS[ch] * known / ls.length; hi += MARKS[ch] * (known + (ls.length - ls.filter(l => l.seen).length) * avg) / ls.length;
+      const c = ls.filter(l => l.ch === ch); if (!c.length) continue;
+      const known = c.filter(l => l.seen).reduce((p, l) => p + l.m / 100, 0), unseen = c.length - c.filter(l => l.seen).length;
+      lo += MARKS[ch] * known / c.length; hi += MARKS[ch] * (known + unseen * avg) / c.length;
     }
-    const recent = S.attempts.filter(a => subOf(a.ch) === sub && a.mk && a.got != null && Date.now() - a.t < 45 * DAY && /^(Past paper|Board pattern paper|One mark mock|Case study)/.test(a.mode || ''));
+    const recent = S.attempts.filter(a => a.t <= t && t - a.t < 45 * DAY && subOf(a.ch) === sub && a.mk && a.got != null && /^(Past paper|Board pattern paper|One mark mock|Case study)/.test(a.mode || ''));
     const mk = recent.reduce((p, a) => p + a.mk, 0), pr = mk ? recent.reduce((p, a) => p + a.got, 0) / mk : 0, w = Math.min(0.6, mk / (2 * T));
-    if (mk) { lo = (1 - w) * lo + w * pr * T; hi = (1 - w) * hi + w * pr * T; }
-    lo = Math.round(lo + inn); hi = Math.round(hi + inn);
-    const goal = GOAL[sub.id] || 90;
-    return { sub, lo, hi, mid: Math.round((lo + hi) / 2), goal, inn, innMax: 100 - T, T, coverage: st.total ? Math.round(100 * st.seen / st.total) : 0, papers: new Set(recent.map(a => a.sid)).size, paperPct: mk ? Math.round(100 * pr) : null, needT: goal - inn, n: st.A.length };
+    if (mk) { const se = 2 * Math.sqrt(Math.max(pr * (1 - pr), 0.02) / recent.length) * T * w; lo = (1 - w) * lo + w * pr * T - se; hi = (1 - w) * hi + w * pr * T + se; }
+    lo = Math.max(inn, Math.round(lo + inn)); hi = Math.min(100, Math.round(hi + inn));
+    const goal = GOAL[sub.id] || 90, n = ls.length ? S.attempts.filter(a => a.t <= t && subOf(a.ch) === sub && !a.id.endsWith('f')).length : 0;
+    return { sub, lo, hi, mid: Math.round((lo + hi) / 2), goal, inn, innMax: 100 - T, T, coverage: ls.length ? Math.round(100 * seenAll.length / ls.length) : 0, papers: new Set(recent.map(a => a.sid)).size, paperPct: mk ? Math.round(100 * pr) : null, needT: goal - inn, n };
+  }
+  /* Mocks and papers with marks, one entry per sitting: board equivalent = share of marks x theory + internal */
+  function mockSittings(sub) {
+    const by = {};
+    for (const a of S.attempts) { if (subOf(a.ch) !== sub || !a.mk || a.got == null || !/^(Past paper|Board pattern paper|One mark mock|Case study)/.test(a.mode || '')) continue; const s = by[a.sid] = by[a.sid] || { sid: a.sid, title: a.mode, t: a.t, mk: 0, got: 0, n: 0 }; s.mk += a.mk; s.got += a.got; s.n++; s.t = Math.max(s.t, a.t); }
+    return Object.values(by).filter(s => s.mk >= 10).sort((a, b) => a.t - b.t).map(s => Object.assign(s, { eq: Math.round(s.got / s.mk * sub.total + internalOf(sub)) }));
+  }
+  function estimateTrend(sub) {
+    const idx = leafIndex(sub), days = [...new Set(S.attempts.filter(a => subOf(a.ch) === sub).map(a => dayKey(a.t)))].sort().slice(-60);
+    const col = SUBCOL[sub.id], goal = GOAL[sub.id] || 90, mocks = mockSittings(sub);
+    if (days.length < 2) return `<div class="card"><h3>Estimate over time: ${esc(sub.name)}</h3><p class="small mute">The trend appears after practice on two different days. Each mock or past paper adds a dot and narrows the range.</p></div>`;
+    const noon = t => new Date(dayKey(t) + 'T12:00:00').getTime();
+    const pts = days.map(d => { const t = Math.min(Date.now(), new Date(d + 'T23:59:59').getTime()); return Object.assign(boardEstimate(sub, t, idx), { t, xt: noon(t) }); });
+    const W = 720, H = 250, L = 34, R = 12, Tp = 12, B = 28, t0 = pts[0].xt - DAY / 2, t1 = pts[pts.length - 1].xt + DAY / 2;
+    const x = t => L + (W - L - R) * (t - t0) / Math.max(1, t1 - t0), y = v => Tp + (H - Tp - B) * (1 - v / 100);
+    const band = pts.map(p => `${x(p.xt).toFixed(1)},${y(p.hi).toFixed(1)}`).concat(pts.slice().reverse().map(p => `${x(p.xt).toFixed(1)},${y(p.lo).toFixed(1)}`)).join(' ');
+    const line = pts.map(p => `${x(p.xt).toFixed(1)},${y(p.mid).toFixed(1)}`).join(' ');
+    const fmt = t => new Date(t).toLocaleDateString([], { day: 'numeric', month: 'short' });
+    const grid = [0, 25, 50, 75, 100].map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="tg"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" class="tl">${v}</text>`).join('');
+    const xl = [pts[0].xt, pts[Math.floor(pts.length / 2)].xt, pts[pts.length - 1].xt].map((t, i) => `<text x="${x(t)}" y="${H - 8}" text-anchor="${['start', 'middle', 'end'][i]}" class="tl">${fmt(t)}</text>`).join('');
+    const dots = mocks.filter(m => noon(m.t) >= t0).map(m => `<circle cx="${x(noon(m.t)).toFixed(1)}" cy="${y(m.eq).toFixed(1)}" r="5" class="md" style="fill:${col}"><title>${esc(m.title)} · ${fmt(m.t)} · ${Math.round(m.got * 2) / 2} of ${m.mk} marks · about ${m.eq}/100</title></circle>`).join('');
+    const last = pts[pts.length - 1], first = pts[0];
+    const svg = `<svg class="trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="Estimated board score for ${esc(sub.name)} from ${first.lo}-${first.hi} to ${last.lo}-${last.hi}, goal ${goal}">
+      ${grid}<line x1="${L}" x2="${W - R}" y1="${y(goal)}" y2="${y(goal)}" class="tgoal"/><text x="${W - R}" y="${y(goal) - 5}" text-anchor="end" class="tgl">Goal ${goal}</text>
+      <polygon points="${band}" style="fill:${col}" class="tband"/><polyline points="${line}" style="stroke:${col}" class="tline"/>${dots}${xl}</svg>`;
+    const list = mocks.slice(-6).reverse().map(m => `<tr><td>${fmt(m.t)}</td><td>${esc(m.title.replace(/: (Physics|Chemistry|Maths|Computer Science)$/, ''))}</td><td>${Math.round(m.got * 2) / 2} / ${m.mk}</td><td><b>${m.eq}</b> / 100</td></tr>`).join('');
+    const width = last.hi - last.lo, width0 = first.hi - first.lo;
+    return `<div class="card"><h3>Estimate over time: ${esc(sub.name)}</h3>
+      <p class="small mute" style="margin:0 0 6px">Now <b>${last.lo}–${last.hi}</b> (was ${first.lo}–${first.hi} on ${fmt(first.t)}). ${width < width0 ? `The range has narrowed from ${width0} to ${width} points.` : 'The range narrows as more topics are tried and more mocks are sat.'}</p>
+      ${svg}
+      <p class="small mute"><span class="key" style="background:${col};opacity:.35"></span>likely range <span class="key" style="background:${col}"></span>estimate <span class="key" style="background:${col};border-radius:50%"></span>a mock or past paper (its board equivalent) <span class="key tgk"></span>goal</p>
+      ${list ? `<div class="scroll"><table class="mock"><thead><tr><th>Date</th><th>Mock or paper</th><th>Marks</th><th>Board equivalent</th></tr></thead><tbody>${list}</tbody></table></div>` : '<p class="small mute">No full mocks yet. Sit a board pattern paper or a past paper to add the first dot.</p>'}</div>`;
   }
   function estimateCard(sub, compact) {
     const E = boardEstimate(sub), col = SUBCOL[sub.id], gap = E.goal - E.mid;
@@ -1433,6 +1476,7 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
       <h2>Board score estimate</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => estimateCard(sub, true)).join('')}</div>
       <p class="small mute">An estimate, not a promise. Theory comes from how well each chapter's topics are known, weighted by the chapter's board marks, pulled towards recent paper and mock scores. The low end counts untried topics as zero; the high end assumes they go as well as the tried ones. Internal marks (practicals, or internal assessment in Maths) count as full marks unless changed in Settings below. Written answers count as self-marked against the CBSE value points.</p>
+      <div style="margin-top:16px">${estimateTrend(SUB)}</div>
       <h2>Rating, streak and badges</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => ratingCard(sub, true)).join('')}</div>
       <div class="grid two" style="margin-top:16px">${challengeCard()}${badgeShelf()}</div>

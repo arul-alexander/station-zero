@@ -418,6 +418,9 @@ details.explore[open] summary{margin-bottom:10px}
 [data-theme=dark] body[data-sub=cs]{--accent:#a27cff;--accent-d:#c7b0ff;--accent-t:#231a3d}
 [data-theme=dark] body[data-sub=math]{--accent:#ff8a4c;--accent-d:#ffb48a;--accent-t:#2e1a10}
 [data-theme=dark] :where(.top,.btn,input[type=date],input[type=text],input[type=password],input[type=number],select,.cell,.qtext,.opt,.answer input,.answer select,.mpoints,.review,.chip,.tutor,.textans textarea,.textans input,.scheme,.bp-rules div,.calg i.now,.calkey.now i,.subtabs button.on,.seg button.on){background:var(--panel);color:var(--ink)}
+/* Text boxes: light rules like input[type=text]{background:#fff} outrank the :where() list above, so set them here explicitly */
+[data-theme=dark] input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),[data-theme=dark] select,[data-theme=dark] textarea{background:var(--panel);color:var(--ink);caret-color:var(--ink);border-color:var(--line2)}
+[data-theme=dark] ::placeholder{color:var(--mute);opacity:1}
 [data-theme=dark] #sync-chip{background:var(--panel);border-color:var(--line2)}[data-theme=dark] #sync-chip[data-s=off]{background:var(--accent);color:#0b1020}
 [data-theme=dark] .seg button.on,[data-theme=dark] .subtabs button.on{background:var(--panel2)}
 [data-theme=dark] #nav button{color:#c3cbd9}

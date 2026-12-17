@@ -641,7 +641,10 @@
      guardian view show the same figures. */
   /* Practice rating: chess-style. Each answer is a game against the question: a question's rating comes from its
      difficulty, the result is 1 for a clean solve, 0.5 with hints or a partial answer, 0 when wrong. */
-  const LEVELS = [[0, 'Starter'], [900, 'Explorer'], [1050, 'Solid'], [1200, 'Strong'], [1350, 'Board ready'], [1500, 'Topper']];
+  /* Level names describe practice only. None of them may sound like a verdict on the board exam: the board score
+     estimate is the separate, labelled view of that. Thresholds unchanged since v44. */
+  const LEVELS = [[0, 'Beginner'], [900, 'Developing'], [1050, 'Intermediate'], [1200, 'Proficient'], [1350, 'Advanced'], [1500, 'Expert']];
+  const lvlTag = name => 'Practice: ' + name;
   const levelOf = r => { let i = 0; while (i + 1 < LEVELS.length && r >= LEVELS[i + 1][0]) i++; return { i, name: LEVELS[i][1], next: LEVELS[i + 1] || null, floor: LEVELS[i][0] }; };
   const RATING_MIN = 10;
   function ratingLog(sub) {
@@ -677,7 +680,7 @@
     if (R.provisional) return `<div class="card rate${small ? ' small' : ''}" style="--c:${col}"><h3>${small ? esc(sub.name) : 'Practice rating'}</h3><div class="rbig mute">–</div>
       <p class="small mute">${R.n ? `Answer ${RATING_MIN - R.n} more ${sub.name} question${RATING_MIN - R.n === 1 ? '' : 's'} to get a rating.` : `Answer ${RATING_MIN} ${sub.name} questions to get a rating.`}</p></div>`;
     return `<div class="card rate${small ? ' small' : ''}" style="--c:${col}"><h3>${small ? esc(sub.name) : 'Practice rating: ' + esc(sub.name)}</h3>
-      <div class="row" style="align-items:flex-end;gap:12px"><div class="rbig">${R.r}</div><div><span class="lvl">${L.name}</span><div class="small ${R.newWeek ? 'mute' : R.delta >= 0 ? 'up' : 'down'}">${R.newWeek ? 'first week: rating settling' : (R.delta >= 0 ? '▲ +' : '▼ ') + R.delta + ' this week'}</div></div></div>
+      <div class="row" style="align-items:flex-end;gap:12px"><div class="rbig">${R.r}</div><div><span class="lvl">${lvlTag(L.name)}</span><div class="small ${R.newWeek ? 'mute' : R.delta >= 0 ? 'up' : 'down'}">${R.newWeek ? 'first week: rating settling' : (R.delta >= 0 ? '▲ +' : '▼ ') + R.delta + ' this week'}</div></div></div>
       ${small ? '' : spark(R.log, col)}
       <div class="pbar-track" style="margin-top:8px"><i style="width:${pct}%;background:${col}"></i></div>
       <p class="small mute" style="margin-top:4px">${L.next ? `${L.next[0] - R.r} points to <b>${L.next[1]}</b>` : 'Top level reached'} · best ${R.best}</p></div>`;
@@ -740,7 +743,7 @@
     out.push({ name: 'Full past paper', got: Object.values(papers).some(n => n >= 30), how: 'Sit a whole past board paper' });
     for (const sub of Object.values(SUBJECTS)) {
       const R = ratingOf(sub), st = subjectStats(sub);
-      out.push({ name: sub.name + ': Board ready', got: !R.provisional && R.best >= 1350, how: `Reach a ${sub.name} rating of 1350`, col: SUBCOL[sub.id] });
+      out.push({ name: sub.name + ' practice: Advanced', got: !R.provisional && R.best >= 1350, how: `Reach a ${sub.name} practice rating of 1350`, col: SUBCOL[sub.id] });
       for (const c of st.chapters) if (c.total && c.seen === c.total && c.v >= 80) out.push({ name: `${sub.name} Ch ${chNo(c.ch)} secure`, got: true, col: SUBCOL[sub.id] });
     }
     return out;
@@ -1230,8 +1233,9 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     if (r.length < 10) return { html: '', bind: () => {} };
     const sub = subOf(r[0].ch), col = SUBCOL[sub.id];
     const pct = xs => xs.length ? Math.round(100 * xs.reduce((p, a) => p + scoreOf(a), 0) / xs.length) : 0;
-    const areas = sub.areas.map(([name, chs]) => { const xs = r.filter(a => chs.includes(a.ch)); return { name, v: pct(xs), n: xs.length ? undefined : 0, cnt: xs.length, raw: name }; });
-    const types = sub.types.map(([name, skills]) => { const xs = r.filter(a => skills.includes(a.skill)); return { name, v: pct(xs), n: xs.length ? undefined : 0, cnt: xs.length, raw: name }; });
+    const qn = k => k + (k === 1 ? ' question' : ' questions');
+    const areas = sub.areas.map(([name, chs]) => { const xs = r.filter(a => chs.includes(a.ch)); return { name, v: pct(xs), has: xs.length > 0, sub: xs.length ? qn(xs.length) : 'none this time', cnt: xs.length, raw: name }; });
+    const types = sub.types.map(([name, skills]) => { const xs = r.filter(a => skills.includes(a.skill)); return { name, v: pct(xs), has: xs.length > 0, sub: xs.length ? qn(xs.length) : 'none this time', cnt: xs.length, raw: name }; });
     /* Facts */
     const facts = [];
     const right = r.filter(a => a.correct && a.ms > 0).sort((a, b) => a.ms - b.ms);
@@ -1242,7 +1246,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const now = pct(r);
     if (before.length >= 20) { const was = pct(before), d = now - was; facts.push([d >= 0 ? '📈' : '📉', `${now}% this session against your ${sub.name} average of ${was}%${d > 0 ? `: <b>${d} points better</b>` : d < 0 ? `: ${-d} points below, so this set was harder for you` : ''}.`]); }
     const log = ratingLog(sub), pre = log.filter(x => x.t < start), r0 = pre.length ? pre[pre.length - 1].r : 1000, r1 = log.length ? log[log.length - 1].r : 1000;
-    if (log.length >= RATING_MIN) { const d = Math.round(r1 - r0), L0 = levelOf(r0), L1 = levelOf(r1); facts.push(['♟', `Rating ${d >= 0 ? '+' + d : d} to <b>${Math.round(r1)}</b>${L1.i > L0.i ? `: new level, <b>${L1.name}</b>!` : L1.next ? ` (${L1.next[0] - Math.round(r1)} to ${L1.next[1]})` : ''}.`]); }
+    if (log.length >= RATING_MIN) { const d = Math.round(r1 - r0), L0 = levelOf(r0), L1 = levelOf(r1); facts.push(['♟', `Rating ${d >= 0 ? '+' + d : d} to <b>${Math.round(r1)}</b>${L1.i > L0.i ? `: new practice level, <b>${L1.name}</b>!` : L1.next ? ` (${L1.next[0] - Math.round(r1)} to ${L1.next[1]})` : ''}.`]); }
     const solo = r.filter(a => a.correct && !a.hints && !a.solutionViewed && a.tries <= 1).length;
     if (solo) facts.push(['🎯', `<b>${solo}</b> solved first time with no hints.`]);
     const marks = r.reduce((p, a) => p + (a.mk || 0), 0), secs = r.reduce((p, a) => p + (a.ms || 0), 0) / 1000;
@@ -1260,7 +1264,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const strong = areas.filter(x => x.cnt >= 2).sort((a, b) => b.v - a.v)[0];
     const html = `<h2>Your session at a glance</h2>
       <div class="grid two"><div class="card"><h3>By area</h3>${radar(areas, col)}</div><div class="card"><h3>By type of question</h3>${radar(types, '#ef8a2b')}</div></div>
-      <p class="small mute">Share of marks earned in this session. A dash means this session had no questions there.</p>
+      <p class="small mute">Share of marks earned in this session, from 0 to 100%, with the number of questions behind each figure. A figure from one or two questions is a hint, not a pattern. The shape is drawn only when every area or type had questions; otherwise the figures are shown as bars.</p>
       ${facts.length ? `<div class="card facts"><h3>Highlights</h3>${facts.map(([i, t]) => `<p><span class="fi">${i}</span><span>${t}</span></p>`).join('')}</div>` : ''}
       <div class="card nudge" style="--c:${col}"><h3>Go further next time</h3>
         <p>${strong && weak && strong.raw !== weak.raw ? `Strongest today: <b>${esc(strong.raw)}</b> (${strong.v}%). ` : ''}${weak ? `Biggest gain available: <b>${esc(weak.raw)}</b> at ${weak.v}%.` : ''} Next target: <b>${target} of ${r.length}</b>${target > ok ? `, ${target - ok} more than today` : ''}.</p>
@@ -1325,8 +1329,8 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     const high = leaves.filter(l => relOf(l.q) === 'H'), highSecure = high.filter(l => l.seen && l.m >= 80);
     const score = ls => ls.length ? Math.round(ls.reduce((p, l) => p + (l.seen ? l.m : 0), 0) / ls.length) : 0;
     const A = S.attempts.filter(a => subOf(a.ch) === sub && !a.id.endsWith('f'));
-    const areas = sub.areas.map(([name, chs]) => { const ls = leaves.filter(l => chs.includes(l.ch)); return { name, v: score(ls), note: ls.filter(l => l.seen).length + ' of ' + ls.length + ' topics tried' }; });
-    const types = sub.types.map(([name, skills]) => { const at = A.filter(a => skills.includes(a.skill)); return { name, v: at.length >= 3 ? Math.round(100 * at.filter(a => a.correct).length / at.length) : 0, n: at.length, note: at.length >= 3 ? at.length + ' answers' : 'not enough answers yet' }; });
+    const areas = sub.areas.map(([name, chs]) => { const ls = leaves.filter(l => chs.includes(l.ch)); const tried = ls.filter(l => l.seen).length; return { name, v: score(ls), has: true, sub: tried + '/' + ls.length + ' topics', note: tried + ' of ' + ls.length + ' topics tried' }; });
+    const types = sub.types.map(([name, skills]) => { const at = A.filter(a => skills.includes(a.skill)); return { name, v: at.length >= 3 ? Math.round(100 * at.filter(a => a.correct).length / at.length) : 0, n: at.length, has: at.length >= 3, sub: at.length >= 3 ? at.length + ' answers' : at.length ? 'only ' + at.length + ' so far' : 'none yet', note: at.length >= 3 ? at.length + ' answers' : 'not enough answers yet' }; });
     const chapters = subChs(sub).map(ch => { const ls = leaves.filter(l => l.ch === ch); return { ch, v: score(ls), seen: ls.filter(l => l.seen).length, total: ls.length }; });
     const ex = examFor(sub), days = ex ? Math.ceil((ex - Date.now()) / DAY) : null;
     return { sub, leaves, seen: seen.length, secure: secure.length, total: leaves.length, high: high.length, highSecure: highSecure.length, mastery: score(leaves), areas, types, chapters, A, days };
@@ -1386,17 +1390,32 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
       <div class="cals">${months.join('')}</div>
       <div class="calkeys">${legend}<span class="calkey now"><i></i>Today</span></div></div>`;
   }
-  function radar(axes, col) {
-    const n = axes.length, cx = 180, cy = 150, Rr = 92;
+  /* Strengths chart. axes: { name, v (0 to 100), has (enough data to plot), sub (what the value rests on) }.
+     A pentagon is drawn only when every axis has data: an axis without data drawn at the centre would read as a
+     zero, and a shape with a hole in it means nothing. Otherwise the same figures are shown as labelled bars.
+     Rings are 25, 50, 75 and 100 and are labelled on the top axis, so the shape can be read against a scale. */
+  function radar(axes, col, unit = '%') {
+    const fmt = x => x.has ? x.v + unit : '–';
+    if (axes.some(x => !x.has)) return `<div class="rbars" role="img" aria-label="${esc(axes.map(x => x.name + ' ' + (x.has ? x.v + unit : 'no data')).join(', '))}">${axes.map(x => `<div class="rbar${x.has ? '' : ' none'}">
+      <span class="rb-name">${esc(x.name)}</span><span class="rb-track">${x.has && x.v > 0 ? `<i style="width:${x.v}%;background:${col}"></i>` : ''}</span>
+      <span class="rb-val"><b>${fmt(x)}</b><small>${esc(x.sub || '')}</small></span></div>`).join('')}</div>`;
+    const narrow = window.matchMedia && matchMedia('(max-width: 520px)').matches; /* phones: smaller drawing, so the text renders larger */
+    const n = axes.length, W = narrow ? 400 : 460, H = narrow ? 290 : 310, cx = W / 2, cy = narrow ? 150 : 160, Rr = narrow ? 70 : 84;
     const pt = (i, f) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Rr * f * Math.cos(a), cy + Rr * f * Math.sin(a)]; };
     const poly = f => axes.map((x, i) => pt(i, typeof f === 'function' ? f(x) : f).map(v => v.toFixed(1)).join(',')).join(' ');
-    const lab = (x, i) => { const [px, py] = pt(i, 1.2), anchor = Math.abs(px - cx) < 12 ? 'middle' : px > cx ? 'start' : 'end'; const words = x.name.split(' '), half = Math.ceil(words.length / 2), l1 = words.length > 2 ? words.slice(0, half).join(' ') : x.name, l2 = words.length > 2 ? words.slice(half).join(' ') : '';
-      return `<text x="${px.toFixed(1)}" y="${(py - (l2 ? 6 : 0)).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" fill="#33415c">${esc(l1)}${l2 ? `<tspan x="${px.toFixed(1)}" dy="13">${esc(l2)}</tspan>` : ''}<tspan x="${px.toFixed(1)}" dy="14" font-weight="800" fill="${x.n === undefined || x.n >= 3 ? '#16203a' : '#97a3b8'}">${x.n === undefined || x.n >= 3 ? x.v : '–'}</tspan></text>`; };
-    return `<svg class="radar" viewBox="-50 0 460 310" role="img" aria-label="${esc(axes.map(x => x.name + ' ' + x.v).join(', '))}">
-      ${[0.25, 0.5, 0.75, 1].map(f => `<polygon points="${poly(f)}" fill="${f === 1 ? '#f5f7fb' : 'none'}" stroke="#d6dce7" stroke-width="1"/>`).reverse().join('')}
+    const wrap = t => { const out = []; for (const w of t.split(' ')) { if (out.length && (out[out.length - 1] + ' ' + w).length <= 14) out[out.length - 1] += ' ' + w; else out.push(w); } return out; };
+    const lab = (x, i) => {
+      const [px, py] = pt(i, 1.17), dx = px - cx, anchor = Math.abs(dx) < 12 ? 'middle' : dx > 0 ? 'start' : 'end';
+      const lines = wrap(x.name), top = py < cy - Rr * 0.5, lh = 17, block = (lines.length + 1) * lh;
+      const y0 = top ? py - block + lh : Math.abs(py - cy) < Rr * 0.6 ? py - block / 2 + lh * 0.8 : py + lh * 0.6;
+      return `<text x="${px.toFixed(1)}" y="${y0.toFixed(1)}" text-anchor="${anchor}" font-size="15" fill="#33415c">${lines.map((l, j) => `<tspan x="${px.toFixed(1)}"${j ? ` dy="${lh}"` : ''}>${esc(l)}</tspan>`).join('')}<tspan x="${px.toFixed(1)}" dy="${lh + 1}" font-size="16" font-weight="800" fill="#16203a">${fmt(x)}</tspan>${x.sub ? `<tspan font-size="13" fill="#5d6880"> · ${esc(x.sub)}</tspan>` : ''}</text>`;
+    };
+    return `<svg class="radar" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(axes.map(x => x.name + ' ' + x.v + unit).join(', '))}">
+      ${[1, 0.75, 0.5, 0.25].map(f => `<polygon points="${poly(f)}" fill="${f === 1 ? '#f5f7fb' : 'none'}" stroke="#d6dce7" stroke-width="1"/>`).join('')}
       ${axes.map((x, i) => { const [px, py] = pt(i, 1); return `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="#d6dce7"/>`; }).join('')}
-      <polygon points="${poly(x => Math.max(0.03, x.v / 100))}" fill="${col}" fill-opacity="0.28" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
-      ${axes.map((x, i) => { const [px, py] = pt(i, Math.max(0.03, x.v / 100)); return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${col}"/>`; }).join('')}
+      ${[0.5, 1].map(f => `<text x="${cx + 4}" y="${(cy - Rr * f + 11).toFixed(1)}" font-size="11" fill="#5d6880">${f * 100}</text>`).join('')}
+      <polygon points="${poly(x => x.v / 100)}" fill="${col}" fill-opacity="0.22" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
+      ${axes.map((x, i) => { const [px, py] = pt(i, x.v / 100); return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${col}"/>`; }).join('')}
       ${axes.map(lab).join('')}</svg>`;
   }
   function chapterBars(st) {
@@ -1477,13 +1496,13 @@ Recent mocks (right answers out of questions): ${f.mockList.join('; ') || 'none 
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => estimateCard(sub, true)).join('')}</div>
       <p class="small mute">An estimate, not a promise. Theory comes from how well each chapter's topics are known, weighted by the chapter's board marks, pulled towards recent paper and mock scores. The low end counts untried topics as zero; the high end assumes they go as well as the tried ones. Internal marks (practicals, or internal assessment in Maths) count as full marks unless changed in Settings below. Written answers count as self-marked against the CBSE value points.</p>
       <div style="margin-top:16px">${estimateTrend(SUB)}</div>
-      <h2>Rating, streak and badges</h2>
+      <h2>Practice rating, streak and badges</h2>
       <div class="grid four">${Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15)).map(sub => ratingCard(sub, true)).join('')}</div>
       <div class="grid two" style="margin-top:16px">${challengeCard()}${badgeShelf()}</div>
-      <p class="small mute">The rating works like a chess rating: each answer is a game against the question. A clean solve of a hard question raises it most; a wrong answer to an easy one lowers it most. Levels: ${LEVELS.slice(1).map(l => l[1] + ' ' + l[0]).join(', ')}.</p>
+      <p class="small mute">The rating works like a chess rating: each answer is a game against the question. A clean solve of a hard question raises it most; a wrong answer to an easy one lowers it most. Practice levels: ${LEVELS.map(l => l[1] + (l[0] ? ' from ' + l[0] : ' below ' + LEVELS[1][0])).join(', ')}. The levels describe practice against the app's questions, not readiness for the board exam; see the board score estimate for that.</p>
       <h2>Strengths and weak areas: ${SUB.name}</h2>
-      <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col)}<p class="small mute">Mastery from 0 to 100 across every topic in the area. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
-        <div class="card"><h3>By type of question</h3>${radar(st.types, '#ef8a2b')}<p class="small mute">Share of correct answers for each type of question. A dash means fewer than 3 answers so far.</p></div></div>
+      <div class="grid two"><div class="card"><h3>By area of the syllabus</h3>${radar(st.areas, col, '')}<p class="small mute">Mastery score from 0 to 100 across every topic in the area, with how many topics have been tried. Untried topics count as zero, so the shape grows as the syllabus is covered.</p></div>
+        <div class="card"><h3>By type of question</h3>${radar(st.types, '#ef8a2b')}<p class="small mute">Share of correct answers for each type of question, from 0 to 100%. A type needs 3 answers before it counts; until every type has 3, the figures are shown as bars.</p></div></div>
       <h2>Summary</h2>
       <div class="grid two"><div class="card summary"><h3>Progress so far</h3>${autoSummary(st)}</div>${aiSummaryCard(st)}</div>
       <h2>Chapter progress</h2><div class="card">${chapterBars(st)}</div>

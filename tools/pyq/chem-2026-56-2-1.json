@@ -1,0 +1,944 @@
+[
+ {
+  "id": "CH02-Y2026-S21-Q01",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q1",
+  "model": "E°cell = 0.80 − (−0.76) = 1.56 V and n = 2. ΔrG° = −nFE°cell = −2 × 96500 × 1.56 = −301 080 J mol-1 = −301.08 kJ mol-1.",
+  "text": "In a silver oxide-zinc cell the reaction is Zn(s) + Ag2O(s) + H2O(l) → Zn2+(aq) + 2Ag(s) + 2OH-(aq). Take E°(Ag+/Ag) = 0.80 V, E°(Zn2+/Zn) = −0.76 V and 1 F = 96500 C mol-1. The standard Gibbs energy change of the reaction is",
+  "opts": [
+   "−301.08 kJ mol-1",
+   "+310.08 kJ mol-1",
+   "−326.07 kJ mol-1",
+   "−375.06 kJ mol-1"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2026-S21-Q02",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q2",
+  "model": "Molecularity is defined only for an elementary step. A complex reaction proceeds in several steps, so its overall molecularity has no meaning; molecularity of the slowest step is what matters. Molecularity is a theoretical whole number (1, 2 or rarely 3), never zero or fractional, and more than three molecules rarely collide at once.",
+  "text": "Which statement about molecularity is correct?",
+  "opts": [
+   "It is found by experiment.",
+   "It has no meaning for a complex reaction.",
+   "It can be zero or a fraction.",
+   "Values above three are common."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2026-S21-Q03",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q3",
+  "model": "Order is the sum of the powers in the experimental rate law, not the stoichiometric coefficients: 1/2 + 1 = 1.5.",
+  "text": "For A + 2B → products the rate law is rate = k[A]^(1/2)[B]. The overall order is",
+  "opts": [
+   "1.5",
+   "1",
+   "0.5",
+   "2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2026-S21-Q04",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q4",
+  "model": "A half-filled 3d subshell is extra stable, so one 4s electron moves into 3d: [Ar] 3d^5 4s^1.",
+  "text": "The ground state electronic configuration of chromium (Z = 24) is",
+  "opts": [
+   "[Ar] 3d^4 4s^1",
+   "[Ar] 3d^4 4s^2",
+   "[Ar] 3d^5 4s^1",
+   "[Ar] 3d^5 4s^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2026-S21-Q05",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q5",
+  "model": "Ligands are named in alphabetical order (ammine before chlorido). The complex is neutral, so x + 2(0) + 2(−1) = 0 gives Pt(II): diamminedichloridoplatinum(II).",
+  "text": "The IUPAC name of [Pt(NH3)2Cl2] is",
+  "opts": [
+   "diamminedichloridoplatinum(IV)",
+   "diamminedichloridoplatinum(II)",
+   "dichloridodiammineplatinum(IV)",
+   "dichloridodiammineplatinum(II)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2026-S21-Q06",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q6",
+  "model": "A heteroleptic complex has more than one kind of ligand. Only [Co(NH3)4Cl2]+ has two kinds (NH3 and Cl-); the others carry one kind of ligand and are homoleptic.",
+  "text": "Which complex ion is heteroleptic?",
+  "opts": [
+   "[Co(NH3)6]3+",
+   "[Cr(NH3)6]3+",
+   "[Ni(H2O)6]2+",
+   "[Co(NH3)4Cl2]+"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2026-S21-Q07",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q7",
+  "model": "Butan-2-ol, CH3-CH(OH)-CH2CH3, has a carbon carrying four different groups (H, OH, CH3, C2H5). Propan-2-ol and 2-bromopropane have two identical CH3 groups on C2, and 1-bromobutane has no stereocentre.",
+  "text": "Which molecule is chiral?",
+  "opts": [
+   "Propan-2-ol",
+   "Butan-2-ol",
+   "1-Bromobutane",
+   "2-Bromopropane"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2026-S21-Q08",
+  "mch": 7,
+  "topic": "Physical properties: boiling point and solubility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q8",
+  "model": "Boiling point rises with molar mass (more van der Waals attraction), and among isomers branching lowers it. So propan-1-ol (C3) is lowest, then butan-2-ol (branched C4), then butan-1-ol (straight C4), then pentan-1-ol (C5).",
+  "text": "Which shows the correct increasing order of boiling points?",
+  "opts": [
+   "propan-1-ol, butan-1-ol, butan-2-ol, pentan-1-ol",
+   "pentan-1-ol, butan-1-ol, butan-2-ol, propan-1-ol",
+   "propan-1-ol, butan-2-ol, butan-1-ol, pentan-1-ol",
+   "butan-1-ol, butan-2-ol, propan-1-ol, pentan-1-ol"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2026-S21-Q09",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q9",
+  "model": "LiAlH4 reduces the C≡N group to CH2-NH2: CH3-C≡N + 4[H] → CH3CH2NH2 (ethylamine). The carbon count stays at two.",
+  "text": "Ethanenitrile (CH3CN) is reduced with lithium aluminium hydride. The product is",
+  "opts": [
+   "ethylamine",
+   "ethanal",
+   "propylamine",
+   "methylamine"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2026-S21-Q10",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q10",
+  "model": "DNA has A, G, C and T; RNA has A, G, C and U. Thymine is the one found only in DNA.",
+  "text": "Which base is found in DNA but not in RNA?",
+  "opts": [
+   "Guanine",
+   "Cytosine",
+   "Thymine",
+   "Adenine"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2026-S21-Q11",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q11",
+  "model": "The -COOH of one amino acid condenses with the -NH2 of the next, losing water and forming an amide link, -CO-NH-, called the peptide bond.",
+  "text": "In a protein, the α-amino acid units are linked by",
+  "opts": [
+   "a coordinate bond",
+   "a peptide bond",
+   "a glycosidic bond",
+   "a hydrogen bond"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2026-S21-Q12",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q12",
+  "model": "The open chain explains the six-carbon straight chain (HI gives n-hexane), the carbonyl group (oxime with NH2OH) and the -CHO group (gluconic acid with bromine water). The existence of two crystalline forms, α and β, needs the cyclic hemiacetal structure with a new stereocentre at C1.",
+  "text": "Which fact about glucose can the open-chain structure NOT explain?",
+  "opts": [
+   "Heating with HI for a long time gives n-hexane.",
+   "It forms an oxime with hydroxylamine.",
+   "Bromine water oxidises it to gluconic acid.",
+   "It exists in two crystalline forms, α and β."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2026-S21-Q13",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q13",
+  "model": "Both are true. Molecularity is the number of reacting species that must collide at once in an elementary step; two HI molecules collide, so molecularity is 2. (R) is the correct explanation.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The decomposition 2HI → H2 + I2, an elementary step, has molecularity 2.<br>Reason (R): Two reactant molecules collide at the same moment in this step.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2026-S21-Q14",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q14",
+  "model": "Both are true, and (R) explains (A): a transition element has an incompletely filled d subshell in the atom or in a common ion. Zn, Cd and Hg are (n−1)d^10 ns^2 and M2+ is d^10, so they do not qualify. (CBSE also accepted option B.)",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Zinc, cadmium and mercury are not regarded as transition elements.<br>Reason (R): They have completely filled d orbitals both in the ground state and in their common oxidation states.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S21-Q15",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q15",
+  "model": "(A) is false and (R) is true. The Gabriel synthesis needs an SN2 attack of the phthalimide anion on an alkyl halide. Aryl halides resist nucleophilic substitution (partial double bond character of C-X), so aniline and other aryl amines cannot be made this way.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aromatic primary amines can be made by the Gabriel phthalimide synthesis.<br>Reason (R): Aryl halides do not undergo nucleophilic substitution with the phthalimide anion.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2026-S21-Q16",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q16",
+  "model": "(A) is true: the mild oxidant bromine water turns -CHO into -COOH, giving gluconic acid with six carbons. (R) is false: the open chain has an aldehyde group, which is exactly what gets oxidised.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Bromine water oxidises glucose to gluconic acid, which keeps all six carbons.<br>Reason (R): The open-chain structure of glucose has no carbonyl group.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2026-S21-Q17a",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q17",
+  "model": "k = (2.303/t) log([R]0/[R]) = (2.303/5 min) log(0.6/0.2) = (2.303/5) × log 3 = (2.303 × 0.48)/5 = 0.221 min-1, about 0.22 min-1.",
+  "text": "In a first order reaction the reactant concentration falls from 0.6 mol L-1 to 0.2 mol L-1 in 5 minutes. Find the rate constant. (log 3 = 0.48)",
+  "scheme": [
+   [
+    "k = (2.303/t) log([R]0/[R])",
+    0.5
+   ],
+   [
+    "k = (2.303/5) log(0.6/0.2) = (2.303/5) log 3",
+    0.5
+   ],
+   [
+    "k ≈ 0.22 min-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S21-Q17b",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q17 (OR)",
+  "model": "After three-quarters decompose, [R] = [R]0/4. t = (2.303/k) log([R]0/[R]) = (2.303/2.54 × 10^-3) × log 4 = (2.303 × 0.60)/(2.54 × 10^-3) = 1.382/2.54 × 10^3 ≈ 544 s (5.44 × 10^2 s).",
+  "text": "A first order reaction has k = 2.54 × 10^-3 s-1. How long does it take for three-quarters of the reactant to decompose? (log 4 = 0.60)",
+  "scheme": [
+   [
+    "t = (2.303/k) log([R]0/[R]) with [R] = [R]0/4",
+    0.5
+   ],
+   [
+    "t = (2.303/2.54 × 10^-3) × log 4",
+    0.5
+   ],
+   [
+    "t ≈ 544 s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S21-Q18",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q18",
+  "model": "(a) Activation energy is the minimum extra energy the reactants must absorb to form the activated complex and cross the energy barrier to products.\n(b) Units of k are (mol L-1)^(1−n) s-1. (i) n = 0: mol L-1 s-1. (ii) n = 2: L mol-1 s-1.",
+  "text": "(a) What is activation energy? (b) Give the units of the rate constant for (i) a zero order reaction and (ii) a second order reaction.",
+  "scheme": [
+   [
+    "(a) Minimum energy needed by reactants to form the activated complex (cross the energy barrier).",
+    1
+   ],
+   [
+    "(b)(i) mol L-1 s-1",
+    0.5
+   ],
+   [
+    "(b)(ii) L mol-1 s-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S21-Q19",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q19",
+  "model": "(a) Cr is 3d^5 4s^1: removing the single unpaired 4s electron is easy and leaves a stable half-filled 3d^5 set. Zn is 3d^10 4s^2: the electron must come from a paired 4s^2 pair in a very stable fully filled configuration and the nuclear charge is higher, so more energy is needed.\n(b) Any one: they show variable oxidation states; they can form intermediate complexes; their surfaces provide sites for adsorption (large surface area); they have vacant d orbitals.",
+  "text": "(a) Why is the first ionisation enthalpy of Cr lower than that of Zn? (b) Give one property of transition metals that makes them good catalysts.",
+  "scheme": [
+   [
+    "(a) Cr loses a lone 4s electron to reach stable 3d^5; Zn must lose a paired 4s electron from a stable d^10 s^2 set.",
+    1
+   ],
+   [
+    "(b) Variable oxidation states (or complex formation, large surface area, vacant d orbitals).",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S21-Q20",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q20",
+  "model": "(a) The coordination number is the number of ligand donor atoms directly bonded to the central metal atom or ion.\n(b) Optical isomerism: the three bidentate en ligands wrap around Co in a propeller shape that has no plane of symmetry, so d and l forms (non-superimposable mirror images) exist.",
+  "text": "(a) What is meant by the coordination number of a metal in a complex? (b) What type of isomerism does [Co(en)3]Cl3 show?",
+  "scheme": [
+   [
+    "(a) Number of ligand donor atoms bonded directly to the metal.",
+    1
+   ],
+   [
+    "(b) Optical isomerism.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S21-Q21",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q21",
+  "model": "(a) Number the five-carbon chain from the end nearer the double bond: CH3-CH=C(CH3)-CH(Br)-CH3. The C2=C3 double bond, a methyl on C3 and Br on C4.\n(b) In aqueous KOH, OH- acts as a nucleophile and substitutes Cl: C2H5Cl + KOH(aq) → C2H5OH + KCl. Ethanol forms. (Alcoholic KOH would instead eliminate HCl to give ethene.)",
+  "text": "(a) Draw 4-bromo-3-methylpent-2-ene. (b) What forms when chloroethane is treated with aqueous KOH?",
+  "scheme": [
+   [
+    "(a) CH3−CH=C(CH3)−CH(Br)−CH3",
+    1
+   ],
+   [
+    "(b) C2H5Cl + KOH(aq) → C2H5OH + KCl (ethanol)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2026-S21-Q22",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q22",
+  "model": "ΔTb = 353.93 − 353.23 = 0.70 K.\nΔTb = Kb × (wB × 1000)/(MB × wA), so MB = (Kb × wB × 1000)/(ΔTb × wA) = (2.52 × 1.5 × 1000)/(0.70 × 90) = 3780/63 = 60 g mol-1.",
+  "text": "Dissolving 1.5 g of a non-volatile solute in 90 g of benzene raises its boiling point from 353.23 K to 353.93 K. Find the molar mass of the solute. (Kb of benzene = 2.52 K kg mol-1)",
+  "scheme": [
+   [
+    "ΔTb = Kb × wB × 1000/(MB × wA)",
+    0.5
+   ],
+   [
+    "ΔTb = 0.70 K",
+    0.5
+   ],
+   [
+    "Substitution: 0.70 = 2.52 × 1.5 × 1000/(MB × 90)",
+    0.5
+   ],
+   [
+    "MB = 2.52 × 1.5 × 1000/(0.70 × 90)",
+    0.5
+   ],
+   [
+    "MB = 60 g mol-1 (with unit)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S21-Q23",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q23",
+  "model": "Cell reaction: Sn + 2H+ → Sn2+ + H2, n = 2.\nE°cell = 0.00 − (−0.14) = 0.14 V.\nEcell = E°cell − (0.059/2) log([Sn2+]/[H+]^2) = 0.14 − 0.0295 log(0.001/(0.01)^2) = 0.14 − 0.0295 log 10 = 0.14 − 0.0295 = 0.1105 V ≈ 0.11 V.",
+  "text": "Find the emf at 298 K of the cell Sn | Sn2+ (0.001 M) || H+ (0.01 M) | H2 (1 bar) | Pt. E°(Sn2+/Sn) = −0.14 V, E°(H+/H2) = 0.00 V.",
+  "scheme": [
+   [
+    "E°cell = 0.14 V",
+    0.5
+   ],
+   [
+    "Nernst equation: Ecell = E°cell − (0.059/2) log([Sn2+]/[H+]^2)",
+    0.5
+   ],
+   [
+    "Substitution: 0.14 − 0.0295 log(0.001/0.0001)",
+    1
+   ],
+   [
+    "Ecell ≈ 0.11 V",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S21-Q24",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q24",
+  "model": "(a)(i) 2KMnO4 → K2MnO4 + MnO2 + O2 (heat, 513 K).\n(ii) Na2Cr2O7 + 2KCl → K2Cr2O7 + 2NaCl (potassium dichromate is less soluble and crystallises out).\n(b) Because of the lanthanoid contraction their ionic radii are almost the same, so their chemical and physical properties are very similar and ordinary methods cannot tell them apart.",
+  "text": "(a) Complete and balance: (i) 2KMnO4 heated to 513 K → ? (ii) Na2Cr2O7 + 2KCl → ? (b) Why are the lanthanoids hard to separate from one another?",
+  "scheme": [
+   [
+    "(a)(i) 2KMnO4 → K2MnO4 + MnO2 + O2",
+    1
+   ],
+   [
+    "(a)(ii) Na2Cr2O7 + 2KCl → K2Cr2O7 + 2NaCl",
+    1
+   ],
+   [
+    "(b) Similar ionic sizes (lanthanoid contraction), so very similar properties.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S21-Q25",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q25",
+  "model": "(a) Both contain Co3+, 3d^6. NH3 is a strong field ligand here: Δo is larger than the pairing energy, so all six electrons pair in t2g (t2g^6 eg^0), no unpaired electrons, diamagnetic. F- is a weak field ligand: Δo is smaller than P, so electrons spread out as t2g^4 eg^2 with four unpaired electrons, paramagnetic.\n(b) With Δo &gt; P the fourth electron pairs in t2g rather than entering eg: t2g^4 eg^0 (low spin).",
+  "text": "(a) [Co(NH3)6]3+ is diamagnetic but [CoF6]3- is paramagnetic. Explain. (Co: Z = 27) (b) Write the d electron configuration of a d4 ion when Δo &gt; P.",
+  "scheme": [
+   [
+    "(a) NH3 strong field: electrons pair (t2g^6), no unpaired electrons, diamagnetic.",
+    1
+   ],
+   [
+    "F- weak field: no pairing (t2g^4 eg^2), unpaired electrons, paramagnetic.",
+    1
+   ],
+   [
+    "(b) t2g^4 eg^0",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S21-Q26",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q26",
+  "model": "(a) At high temperature bromine substitutes at the allylic carbon (next to the double bond) rather than adding across it: the product is 3-bromocyclohexene.\n(b) A racemic mixture contains equal amounts of the two enantiomers (d and l). The rotations cancel, so it is optically inactive.\n(c) The para isomer is symmetrical and packs more closely in the crystal lattice, so more energy is needed to melt it.",
+  "text": "(a) Cyclohexene is heated with Br2. Give the major product. (b) What is a racemic mixture? (c) Why does p-dichlorobenzene melt at a higher temperature than its ortho and meta isomers?",
+  "scheme": [
+   [
+    "(a) 3-Bromocyclohexene (allylic substitution).",
+    1
+   ],
+   [
+    "(b) Equimolar mixture of two enantiomers; zero optical rotation.",
+    1
+   ],
+   [
+    "(c) Para isomer is symmetrical and packs better in the crystal lattice.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S21-Q27",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q27",
+  "model": "(a) Rosenmund: an acyl chloride is hydrogenated over Pd on BaSO4 (poisoned catalyst) to an aldehyde: C6H5COCl + H2 → C6H5CHO + HCl.\n(b) Cannizzaro: an aldehyde with no α-hydrogen, heated with concentrated alkali, disproportionates: 2HCHO + conc. KOH → CH3OH + HCOOK.\n(c) HVZ: a carboxylic acid with an α-hydrogen reacts with Cl2 (or Br2) and red phosphorus, then water, to give the α-halo acid: CH3COOH → (i) Cl2/red P, (ii) H2O → ClCH2COOH.",
+  "text": "Write one reaction to illustrate each: (a) Rosenmund reduction, (b) Cannizzaro reaction, (c) Hell-Volhard-Zelinsky reaction.",
+  "scheme": [
+   [
+    "(a) RCOCl + H2 (Pd-BaSO4) → RCHO + HCl",
+    1
+   ],
+   [
+    "(b) 2HCHO + conc. KOH → CH3OH + HCOOK",
+    1
+   ],
+   [
+    "(c) RCH2COOH + X2/red P, then H2O → RCH(X)COOH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S21-Q28a",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q28",
+  "model": "(a) A carbohydrate that reduces Fehling's solution or Tollens' reagent (it has a free aldehyde or ketone group in the open form).\n(b)(i) Fibrous proteins: polypeptide chains run side by side, held by hydrogen and disulphide bonds, giving fibres; insoluble in water (keratin, myosin). Globular proteins: chains coil into a spherical shape; usually water soluble (insulin, albumin).\n(ii) Nucleoside = base + sugar. Nucleotide = base + sugar + phosphate (a nucleoside joined to phosphoric acid at C5').",
+  "text": "(a) What is a reducing sugar? (b) Distinguish between: (i) fibrous and globular proteins; (ii) a nucleoside and a nucleotide.",
+  "scheme": [
+   [
+    "(a) Reduces Fehling's or Tollens' reagent.",
+    1
+   ],
+   [
+    "(b)(i) Fibrous: parallel chains forming fibres; globular: chains coiled into spheres.",
+    1
+   ],
+   [
+    "(b)(ii) Nucleoside = base + sugar; nucleotide = base + sugar + phosphate.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S21-Q28b",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q28 (OR)",
+  "model": "(a) The -CHO group forms an oxime: CHO-(CHOH)4-CH2OH + NH2OH → CH(=N-OH)-(CHOH)4-CH2OH + H2O.\n(b) All five -OH groups are acetylated: glucose pentaacetate, CHO-(CHOCOCH3)4-CH2OCOCH3.\n(c) Nitric acid oxidises both ends, -CHO and -CH2OH, to -COOH: saccharic (glucaric) acid, HOOC-(CHOH)4-COOH.",
+  "text": "Write the reaction of glucose with: (a) hydroxylamine, NH2OH; (b) acetic anhydride, (CH3CO)2O; (c) concentrated nitric acid.",
+  "scheme": [
+   [
+    "(a) Glucose oxime, CH(=NOH)(CHOH)4CH2OH",
+    1
+   ],
+   [
+    "(b) Glucose pentaacetate",
+    1
+   ],
+   [
+    "(c) Saccharic acid, HOOC(CHOH)4COOH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2026-S21-Q29",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q29",
+  "model": "(a) π = iCRT = i (wB/MB)(1/V) RT, with T = 300 K.\n0.70 = 2.59 × (wB/111) × (1/2.46) × 0.082 × 300\nwB = (0.70 × 111 × 2.46)/(2.59 × 0.082 × 300) = 191.1/63.7 ≈ 3.0 g.\n(b) Osmosis (water enters the raisins through the skin, which acts as a semipermeable membrane).\nOR (b) It is measured at room temperature and its magnitude is large even for very dilute solutions, so it suits macromolecules such as proteins and polymers that decompose on heating.\n(c) Reverse osmosis.",
+  "text": "Read the passage, then answer.<br>In osmosis, solvent molecules pass through a semipermeable membrane from a dilute solution into a more concentrated one. Osmotic pressure is a colligative property. If a pressure larger than the osmotic pressure is applied to the solution side, solvent flows the other way: reverse osmosis. Two solutions with the same osmotic pressure are isotonic; the one with lower osmotic pressure is hypotonic and the one with higher osmotic pressure is hypertonic. Fluid inside blood cells is isotonic with 0.9% (mass/volume) NaCl, called normal saline, which is safe for intravenous injection. Osmotic pressure also explains why food is preserved with salt or sugar.<br>(a) How much CaCl2 (i = 2.59) must be dissolved in 2.46 L of water to give an osmotic pressure of 0.70 atm at 27 °C? (R = 0.082 L atm K-1 mol-1, molar mass of CaCl2 = 111 g mol-1) [2]<br>(b) Raisins placed in water swell. Name the process. [1]<br>OR (b) Why is osmotic pressure preferred over other colligative properties for finding molar masses? [1]<br>(c) Which process is used to desalinate sea water? [1]",
+  "scheme": [
+   [
+    "(a) π = i(wB/MB)(RT/V)",
+    0.5
+   ],
+   [
+    "Substitution with T = 300 K",
+    0.5
+   ],
+   [
+    "wB ≈ 3 g",
+    1
+   ],
+   [
+    "(b) Osmosis (OR: large value even for dilute solutions, measured at room temperature)",
+    1
+   ],
+   [
+    "(c) Reverse osmosis",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S21-Q30",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q30",
+  "model": "(a)(i) LiAlH4 reduces the amide C=O to CH2: CH3CONH2 → CH3CH2NH2 (ethanamine).\n(ii) Fe/HCl reduces -NO2 to -NH2: 4-nitrotoluene → 4-methylaniline (p-toluidine), CH3-C6H4-NH2.\n(b) Primary amines have two N-H hydrogens and are associated by intermolecular hydrogen bonding; tertiary amines have no N-H, so they cannot hydrogen bond with each other.\n(c)(i) Tertiary: N carries the aryl group and two methyl groups, no H. (ii) Primary: -NH2.\nOR (c) Butan-1-ol. Oxygen is more electronegative than nitrogen, so the O-H...O hydrogen bonds with water are stronger.",
+  "text": "Read the passage, then answer.<br>As in NH3, the nitrogen of an amine is trivalent with a lone pair; it is sp3 hybridised and the molecule is pyramidal. Lower aliphatic amines dissolve in water by hydrogen bonding with water; solubility falls as the hydrocarbon part grows, and higher amines are insoluble. Amines are less soluble than alcohols because nitrogen is less electronegative than oxygen. Boiling points of isomeric amines follow 1° &gt; 2° &gt; 3°, because hydrogen bonding is strongest in primary amines (two N-H hydrogens) and absent in tertiary amines (no N-H). Amines can be made from nitro compounds, nitriles and amides.<br>(a) Complete: (i) CH3CONH2 treated with (i) LiAlH4, (ii) H2O; (ii) 4-nitrotoluene (NO2 and CH3 para on a benzene ring) treated with Fe + HCl. [2]<br>(b) Why do primary amines boil higher than tertiary amines? [1]<br>(c) Classify as primary, secondary or tertiary: (i) 2-(dimethylamino)naphthalene, a naphthalene ring carrying -N(CH3)2; (ii) 2-naphthylamine, a naphthalene ring carrying -NH2. [1]<br>OR (c) Which is more soluble in water, butan-1-amine or butan-1-ol? [1]",
+  "scheme": [
+   [
+    "(a)(i) CH3CH2NH2",
+    1
+   ],
+   [
+    "(a)(ii) 4-Methylaniline, CH3C6H4NH2",
+    1
+   ],
+   [
+    "(b) Primary amines are hydrogen bonded; tertiary amines have no N−H.",
+    1
+   ],
+   [
+    "(c) (i) Tertiary, (ii) Primary (OR: butan-1-ol)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S21-Q31a",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q31",
+  "model": "(a)(i) Reduce with NaBH4 (or H2/Ni) to propan-2-ol, then dehydrate with conc. H2SO4 at about 443 K: CH3COCH3 → CH3CH(OH)CH3 → CH3CH=CH2.\n(ii) Convert to the acid chloride with SOCl2, then Rosenmund reduction (H2, Pd-BaSO4): C6H5COOH → C6H5COCl → C6H5CHO.\n(iii) Friedel-Crafts acylation with CH3COCl and anhydrous AlCl3 gives acetophenone; the -COCH3 group is meta directing, so nitration with conc. HNO3 + conc. H2SO4 gives m-nitroacetophenone.\n(b)(i) Bulky alkyl groups hinder attack and push electrons onto the carbonyl carbon: di-tert-butyl ketone, then acetone, then acetaldehyde (most reactive).\n(ii) Only compounds with an α-hydrogen: CH3CHO and cyclohexanone. HCHO and C6H5CHO have no α-hydrogen.",
+  "text": "(a) How would you carry out these conversions? (i) Propanone to propene (ii) Benzoic acid to benzaldehyde (iii) Benzene to m-nitroacetophenone (b)(i) Arrange by increasing reactivity towards HCN: acetone (CH3)2C=O, di-tert-butyl ketone ((CH3)3C)2C=O, acetaldehyde CH3CHO. (ii) Which of these undergo aldol condensation: HCHO, C6H5CHO, CH3CHO, cyclohexanone?",
+  "scheme": [
+   [
+    "(a)(i) Reduce to propan-2-ol, then dehydrate (conc. H2SO4, heat).",
+    1
+   ],
+   [
+    "(a)(ii) SOCl2, then H2/Pd-BaSO4 (Rosenmund).",
+    1
+   ],
+   [
+    "(a)(iii) CH3COCl/AlCl3, then conc. HNO3 + H2SO4.",
+    1
+   ],
+   [
+    "(b)(i) Di-tert-butyl ketone, acetone, acetaldehyde.",
+    1
+   ],
+   [
+    "(b)(ii) CH3CHO and cyclohexanone.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S21-Q31b",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q31 (OR)",
+  "model": "(a)(i) Iodoform test (I2 + NaOH, warm): acetophenone, C6H5COCH3, gives a yellow precipitate of CHI3; benzophenone has no CH3CO- group and does not.\n(ii) Tollens' test: propanal (an aldehyde) gives a silver mirror; propanone does not. (Fehling's solution also works.)\n(iii) Iodoform test: pentan-2-one (CH3CO-) gives yellow CHI3; pentan-3-one does not.\n(b)(i) CH2FCOOH. The -I effect of F pulls electron density away and stabilises the carboxylate anion.\n(ii) CH3CH2CH3 (only weak dispersion forces), then CH3OCH3 and CH3CHO (polar; CH3CHO is more polar), then CH3CH2OH (hydrogen bonded, highest).",
+  "text": "(a) Give a chemical test to distinguish: (i) acetophenone and benzophenone; (ii) propanal and propanone; (iii) pentan-2-one and pentan-3-one. (b)(i) Which is the stronger acid, CH2FCOOH or CH3COOH, and why? (ii) Arrange by increasing boiling point: CH3OCH3, CH3CH2CH3, CH3CH2OH, CH3CHO.",
+  "scheme": [
+   [
+    "(a)(i) Iodoform test: acetophenone gives yellow CHI3.",
+    1
+   ],
+   [
+    "(a)(ii) Tollens' test: propanal gives a silver mirror.",
+    1
+   ],
+   [
+    "(a)(iii) Iodoform test: pentan-2-one gives yellow CHI3.",
+    1
+   ],
+   [
+    "(b)(i) CH2FCOOH, due to the −I effect of F.",
+    1
+   ],
+   [
+    "(b)(ii) CH3CH2CH3, CH3OCH3, CH3CHO, CH3CH2OH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S21-Q32a",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q32",
+  "model": "(a) Λ°m = 50.1 + 76.5 = 126.6 S cm2 mol-1.\nΛm = κ × 1000/M = (1.06 × 10^-2 × 1000)/0.1 = 106 S cm2 mol-1.\nα = Λm/Λ°m = 106/126.6 = 0.837 (83.7%).\n(b)(i) Zn is oxidised (anode) and electrons flow from Zn to Ag, so current flows from the silver electrode to the zinc electrode in the external circuit (cathode to anode).\n(ii) In a primary battery the reaction happens once and the cell cannot be recharged (dry cell). A secondary battery can be recharged by passing current the other way and used again (lead storage battery).",
+  "text": "(a) A 0.1 mol L-1 NaCl solution has conductivity 1.06 × 10^-2 S cm-1. Find its molar conductivity and degree of dissociation. (λ°(Na+) = 50.1 and λ°(Cl-) = 76.5 S cm2 mol-1) (b)(i) In the cell 2Ag+(aq) + Zn(s) → 2Ag(s) + Zn2+(aq), E°cell = +1.56 V. Which way does current flow in the external circuit? (ii) How does a primary battery differ from a secondary battery?",
+  "scheme": [
+   [
+    "Λ°m = 126.6 S cm2 mol-1",
+    0.5
+   ],
+   [
+    "Λm = κ × 1000/M",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "Λm = 106 S cm2 mol-1",
+    0.5
+   ],
+   [
+    "α = Λm/Λ°m",
+    0.5
+   ],
+   [
+    "α ≈ 0.837",
+    0.5
+   ],
+   [
+    "(b)(i) Current from Ag to Zn (cathode to anode).",
+    1
+   ],
+   [
+    "(b)(ii) Primary: used once; secondary: rechargeable.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S21-Q32b",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q32 (OR)",
+  "model": "(a) Cell constant G* = κR = 1.29 × 10^-2 × 100 = 1.29 cm-1.\nκ(0.01 M) = G*/R = 1.29/300 = 4.3 × 10^-3 S cm-1.\nΛm = κ × 1000/M = (4.3 × 10^-3 × 1000)/0.01 = 430 S cm2 mol-1.\n(b)(i) Any two: no pollution (the product is water); high efficiency (about 70%); runs continuously while fuel is supplied.\n(ii) The overall reaction, Zn(Hg) + HgO(s) → ZnO(s) + Hg(l), involves no ion in solution whose concentration changes during use, so the voltage stays at about 1.35 V.",
+  "text": "(a) A conductivity cell filled with 0.1 M KCl (conductivity 1.29 × 10^-2 S cm-1) has resistance 100 Ω. Filled with 0.01 mol L-1 KCl, its resistance is 300 Ω. Find the conductivity and molar conductivity of the 0.01 mol L-1 solution. (b)(i) Give two advantages of the H2-O2 fuel cell. (ii) Why does a mercury cell give a constant voltage throughout its life?",
+  "scheme": [
+   [
+    "G* = κR",
+    0.5
+   ],
+   [
+    "G* = 1.29 cm-1",
+    0.5
+   ],
+   [
+    "κ = G*/R",
+    0.5
+   ],
+   [
+    "κ = 4.3 × 10^-3 S cm-1",
+    0.5
+   ],
+   [
+    "Λm = κ × 1000/M",
+    0.5
+   ],
+   [
+    "Λm = 430 S cm2 mol-1",
+    0.5
+   ],
+   [
+    "(b)(i) Two advantages, e.g. pollution free, high efficiency",
+    1
+   ],
+   [
+    "(b)(ii) No ion in solution changes concentration during use.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2026-S21-Q33a",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q33",
+  "model": "A reacts with Na, so it is an alcohol: A = ethanol, C2H5OH.\n2C2H5OH + 2Na → 2C2H5ONa (B, sodium ethoxide) + H2.\nEthanol is oxidised to CH3CHO and gives the iodoform test: C2H5OH + 4I2 + 6NaOH → CHI3 (C, iodoform, yellow) + HCOONa + 5NaI + 5H2O.\nAt 413 K with H2SO4, two molecules condense: 2C2H5OH → C2H5-O-C2H5 (D, ethoxyethane) + H2O.\nExcess HI cleaves the ether completely: C2H5OC2H5 + 2HI → 2C2H5I (E, iodoethane) + H2O.",
+  "text": "Compound A, C2H6O, reacts with sodium to give B and hydrogen gas. A gives C with iodine and sodium hydroxide. With H2SO4 at 413 K, A gives D, C4H10O. D reacts with excess HI to give E. Identify A to E and write all the reactions.",
+  "scheme": [
+   [
+    "A = ethanol, C2H5OH",
+    1
+   ],
+   [
+    "B = sodium ethoxide, C2H5ONa",
+    0.5
+   ],
+   [
+    "C = iodoform, CHI3",
+    0.5
+   ],
+   [
+    "D = ethoxyethane, C2H5OC2H5",
+    0.5
+   ],
+   [
+    "E = iodoethane, C2H5I",
+    0.5
+   ],
+   [
+    "Reaction with Na",
+    0.5
+   ],
+   [
+    "Iodoform reaction",
+    0.5
+   ],
+   [
+    "Dehydration to ether at 413 K",
+    0.5
+   ],
+   [
+    "Cleavage by excess HI",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2026-S21-Q33b",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/2/1",
+  "pq": "Q33 (OR)",
+  "model": "(a)(i) Bromine water (aqueous Br2).\n(ii) Hydroboration-oxidation: B2H6, then H2O2/OH- (anti-Markovnikov addition of water).\n(iii) NaBH4 or LiAlH4 (or H2 with Ni, Pd or Pt).\n(b) Step 1: the alkene's π electrons take H+ from H3O+, forming a carbocation (the more stable one): &gt;C=C&lt; + H3O+ → &gt;CH-C+&lt; + H2O.\nStep 2: water attacks the carbocation as a nucleophile, giving a protonated alcohol, &gt;CH-C(OH2+)&lt;.\nStep 3: the protonated alcohol loses H+ to water, giving the alcohol &gt;CH-C(OH)&lt; and regenerating H3O+.",
+  "text": "(a) Name the reagents for: (i) phenol to 2,4,6-tribromophenol; (ii) propene to propan-1-ol; (iii) butan-2-one to butan-2-ol. (b) Explain the mechanism of the acid-catalysed hydration of an alkene to an alcohol.",
+  "scheme": [
+   [
+    "(a)(i) Aqueous Br2",
+    1
+   ],
+   [
+    "(a)(ii) B2H6, then H2O2/OH−",
+    1
+   ],
+   [
+    "(a)(iii) NaBH4 / LiAlH4 / H2 with Ni",
+    1
+   ],
+   [
+    "(b) Protonation of the alkene to a carbocation",
+    1
+   ],
+   [
+    "Nucleophilic attack of water",
+    0.5
+   ],
+   [
+    "Deprotonation to the alcohol",
+    0.5
+   ]
+  ]
+ }
+]

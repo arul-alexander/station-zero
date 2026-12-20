@@ -1,0 +1,936 @@
+[
+ {
+  "id": "CH06-Y2026-S31-Q01",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q1",
+  "model": "In 4-chlorotoluene the Cl is on the benzene ring. The C-Cl bond has partial double bond character (resonance with the ring), carbon is sp2, and the electron-rich ring repels the nucleophile, so aryl halides are very unreactive. Benzyl chloride, chloromethane and chlorocyclohexane all have Cl on an sp3 carbon and react readily.",
+  "text": "Which compound is the least reactive towards nucleophilic substitution?",
+  "opts": [
+   "Benzyl chloride, C6H5CH2Cl",
+   "4-Chlorotoluene (Cl on the ring, CH3 para to it)",
+   "Chloromethane, CH3Cl",
+   "Chlorocyclohexane"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2026-S31-Q02",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q2",
+  "model": "Step 1 (fast): the alcohol is protonated. Step 2 (slow, rate determining): the protonated alcohol loses water to form a carbocation. Step 3 (fast): H+ is lost to give the alkene.",
+  "text": "In the acid-catalysed dehydration of an alcohol, the intermediate formed in the slowest step is a",
+  "opts": [
+   "protonated alcohol",
+   "carbanion",
+   "free radical",
+   "carbocation"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2026-S31-Q03",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q3",
+  "model": "Three sulphate ions carry −6, so each of the two complex ions is [Co(en)3]3+. en is neutral, so Co is +3.",
+  "text": "The oxidation number of cobalt in [Co(en)3]2(SO4)3 is",
+  "opts": [
+   "+3",
+   "+2",
+   "+4",
+   "+6"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2026-S31-Q04",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q4",
+  "model": "Primary valencies are ionisable and equal the oxidation state; they are satisfied by negative ions. Secondary valencies are non-ionisable, equal the coordination number, and are satisfied by neutral molecules or negative ions.",
+  "text": "In Werner's theory, the primary valencies of the central metal",
+  "opts": [
+   "are satisfied by neutral molecules or negative ions",
+   "equal its coordination number",
+   "are satisfied by negative ions",
+   "are non-ionisable"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2026-S31-Q05",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q5",
+  "model": "Hinsberg's reagent, benzenesulphonyl chloride: the secondary amine forms N,N-diethylbenzenesulphonamide (an insoluble solid), while the tertiary amine has no N-H and does not react. CHCl3/KOH works only for primary amines; Lucas reagent is for alcohols; NaOH/I2 is the iodoform test.",
+  "text": "Which reagent distinguishes diethylamine, (C2H5)2NH, from triethylamine, (C2H5)3N?",
+  "opts": [
+   "CHCl3 + KOH",
+   "C6H5SO2Cl",
+   "Conc. HCl + ZnCl2",
+   "NaOH + I2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2026-S31-Q06",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q6",
+  "model": "In benzylamine the -NH2 is on a CH2 group, not the ring, so its lone pair is not delocalised into the ring; it behaves like an aliphatic amine. In the anilines the lone pair is delocalised into the ring. Among them, -NO2 weakens and -CH3 slightly strengthens the base, but all are far weaker than benzylamine.",
+  "text": "Which is the strongest base?",
+  "opts": [
+   "4-Nitroaniline, O2N-C6H4-NH2",
+   "Benzylamine, C6H5-CH2NH2",
+   "4-Methylaniline, H3C-C6H4-NH2",
+   "Aniline, C6H5-NH2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2026-S31-Q07",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q7",
+  "model": "Dichromate and chromate are interconverted by pH: Cr2O7^2- + 2OH- → 2CrO4^2- + H2O. Chromium stays at +6.",
+  "text": "In aqueous alkaline solution, the dichromate ion Cr2O7^2- changes into",
+  "opts": [
+   "Cr^3+",
+   "CrO4^2-",
+   "CrO",
+   "CrO3"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2026-S31-Q08",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q8",
+  "model": "A minimum boiling azeotrope means the vapour pressure of the mixture is higher than expected: water-ethanol attractions are weaker than those in the pure liquids, which is positive deviation from Raoult's law.",
+  "text": "The water-ethanol azeotrope boils at a lower temperature than either pure water or pure ethanol. This mixture shows",
+  "opts": [
+   "positive deviation from Raoult's law",
+   "negative deviation from Raoult's law",
+   "no deviation from Raoult's law",
+   "ideal behaviour"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2026-S31-Q09",
+  "mch": 1,
+  "topic": "Types of solutions and concentration terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q9",
+  "model": "2.0 mol solute in 1 kg water; water = 1000/18 = 55.5 mol. x = 2/(2 + 55.5) = 0.0348.",
+  "text": "The mole fraction of the solute in a 2.0 molal aqueous solution is about",
+  "opts": [
+   "1.87",
+   "0.347",
+   "0.0347",
+   "0.00347"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2026-S31-Q10",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q10",
+  "model": "At the cathode water is reduced in preference to Na+: 2H2O + 2e- → H2 + 2OH-, so H2 is evolved. (At the anode of a very dilute solution, water is oxidised to O2, not Cl2.) Note: the board's option C said O2 at the anode, which is also true, so the app changes that option to Cl2 to leave one correct answer.",
+  "text": "A very dilute aqueous NaCl solution is electrolysed with platinum electrodes. Which statement is correct?",
+  "opts": [
+   "H2 is evolved at the anode.",
+   "Na is deposited at the cathode.",
+   "Cl2 is the main product at the anode.",
+   "H2 is evolved at the cathode."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2026-S31-Q11",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q11",
+  "model": "Rate = −(1/3) d[A]/dt = +(1/2) d[B]/dt, so d[B]/dt = −(2/3) d[A]/dt.",
+  "text": "For the reaction 3A → 2B, the rate d[B]/dt equals",
+  "opts": [
+   "−(3/2) d[A]/dt",
+   "−(2/3) d[A]/dt",
+   "−(1/3) d[A]/dt",
+   "+2 d[A]/dt"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2026-S31-Q12",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q12",
+  "model": "Maltose is two α-D-glucose units. Sucrose gives glucose + fructose, lactose gives glucose + galactose, and galactose is a monosaccharide that does not hydrolyse.",
+  "text": "Which carbohydrate gives only glucose on hydrolysis?",
+  "opts": [
+   "Sucrose",
+   "Galactose",
+   "Lactose",
+   "Maltose"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2026-S31-Q13",
+  "mch": 4,
+  "topic": "Lanthanoids and the lanthanoid contraction",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q13",
+  "model": "(A) is true; (R) is false. Because of the lanthanoid contraction, Hf (5d) has almost the same radius as Zr (4d), about 160 and 159 pm, so their chemistry is nearly identical and they are hard to separate.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Zirconium and hafnium are very hard to separate.<br>Reason (R): Zr and Hf have very different atomic radii.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S31-Q14",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q14",
+  "model": "(A) is false and (R) is true. The CH3 group releases electrons, destabilising the phenoxide ion, so 4-methylphenol is the weaker acid and phenol the stronger one.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenol is a weaker acid than 4-methylphenol.<br>Reason (R): An electron-releasing group on the ring makes phenol less acidic.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2026-S31-Q15",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q15",
+  "model": "Both are true, but (R) does not explain (A). The real reason is that aryl halides do not undergo nucleophilic substitution with the phthalimide anion.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aromatic primary amines cannot be made by the Gabriel phthalimide synthesis.<br>Reason (R): The Gabriel phthalimide synthesis is used to make primary aliphatic amines.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2026-S31-Q16",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q16",
+  "model": "Both are true. Order applies to any reaction (unlike molecularity, which is for elementary steps). That order is an experimental quantity is true but is not why it applies to both kinds of reaction. CBSE's answer is B.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Order of reaction applies to both elementary and complex reactions.<br>Reason (R): Order of reaction is found by experiment.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2026-S31-Q17",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q17",
+  "model": "(a) 2-Bromo-2-methylpropane, (CH3)3C-Br: it forms the most stable (tertiary) carbocation.\n(b) 1-Bromo-2-methylpropane, (CH3)2CH-CH2-Br. Wurtz reaction joins two isobutyl groups: 2(CH3)2CHCH2Br + 2Na → (CH3)2CH-CH2-CH2-CH(CH3)2 + 2NaBr.",
+  "text": "For C4H9Br, give the isomer that (a) is most reactive towards SN1 substitution; (b) gives 2,5-dimethylhexane with sodium in dry ether.",
+  "scheme": [
+   [
+    "(a) (CH3)3CBr",
+    1
+   ],
+   [
+    "(b) (CH3)2CHCH2Br (Wurtz coupling)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S31-Q18",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q18",
+  "model": "Overall order = 1 + 3/2 = 5/2.\nNo. For an elementary reaction the order equals the molecularity, which must be a whole number. A fractional order shows the reaction proceeds through more than one step.",
+  "text": "For A + B → products, rate = k[A][B]^(3/2). Give the overall order. Can this be an elementary reaction? Why?",
+  "scheme": [
+   [
+    "Order = 5/2",
+    0.5
+   ],
+   [
+    "No",
+    0.5
+   ],
+   [
+    "Elementary: order = molecularity, which cannot be fractional.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2026-S31-Q19",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q19",
+  "model": "KCl is a non-volatile electrolyte that dissociates into K+ and Cl- (i ≈ 2). It lowers the vapour pressure of water, so the boiling point rises (elevation is proportional to the number of particles).\nMethanol is more volatile than water (boils at 338 K). It adds its own vapour, so the solution's vapour pressure is higher than water's and it boils at a lower temperature. (CBSE also accepts: methanol breaks water-water hydrogen bonding.)",
+  "text": "Adding 1 mol of KCl to 1 L of water raises its boiling point, but adding 1 mol of methanol lowers it. Explain.",
+  "scheme": [
+   [
+    "KCl: non-volatile, dissociates into more particles, lowers vapour pressure, raises b.p.",
+    1
+   ],
+   [
+    "Methanol: volatile, raises vapour pressure (breaks water-water H-bonds), lowers b.p.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S31-Q20a",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q20",
+  "model": "(i) Sulphate is −2, en is neutral, Cl is −1: x − 2 = +2, so Pt(IV). Dichloridobis(ethane-1,2-diamine)platinum(IV) sulphate.\n(ii) The anion is [CoF4]^2-: x − 4 = −2, Co(II). Anionic complexes end in -ate: ammonium tetrafluoridocobaltate(II).",
+  "text": "Give the IUPAC names of (i) [PtCl2(en)2]SO4 and (ii) (NH4)2[CoF4].",
+  "scheme": [
+   [
+    "(i) Dichloridobis(ethane-1,2-diamine)platinum(IV) sulphate",
+    1
+   ],
+   [
+    "(ii) Ammonium tetrafluoridocobaltate(II)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S31-Q20b",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q20 (OR)",
+  "model": "(i) A ligand with two different donor atoms, either of which can bind the metal. Example: NO2- (via N, nitrito-N, or via O, nitrito-O); also SCN-/NCS-.\n(ii) A compound of two salts crystallised in a fixed ratio that dissociates completely into simple ions in water. Example: Mohr's salt, FeSO4·(NH4)2SO4·6H2O, or potash alum.",
+  "text": "Define, with one example each: (i) ambidentate ligand; (ii) double salt.",
+  "scheme": [
+   [
+    "(i) Definition",
+    0.5
+   ],
+   [
+    "Example: NO2- / SCN-",
+    0.5
+   ],
+   [
+    "(ii) Definition",
+    0.5
+   ],
+   [
+    "Example: Mohr's salt / potash alum",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S31-Q21",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q21",
+  "model": "(a) Heating glucose with HI for a long time gives n-hexane, so all six carbons are in a straight chain.\n(b) With acetic anhydride glucose forms a stable pentaacetate, so it has five -OH groups; since the acetate is stable, they are on different carbons.",
+  "text": "What evidence shows that glucose has (a) a straight chain of carbon atoms; (b) five -OH groups on different carbon atoms?",
+  "scheme": [
+   [
+    "(a) HI gives n-hexane.",
+    1
+   ],
+   [
+    "(b) Acetic anhydride gives a stable pentaacetate.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S31-Q22",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q22",
+  "model": "Radioactive decay is first order. k = 0.693/t½ = 0.693/(1.5 × 10^10) year-1.\nt = (2.303/k) log(100/75) = (2.303 × 1.5 × 10^10/0.693) × (log 4 − log 3) = 4.985 × 10^10 × 0.12 ≈ 6.0 × 10^9 years.",
+  "text": "A radioactive element has a half-life of 1.5 × 10^10 years. How long does it take for its activity to fall to 75% of the original? (log 2 = 0.30, log 3 = 0.48, log 4 = 0.60)",
+  "scheme": [
+   [
+    "k = 0.693/t½",
+    0.5
+   ],
+   [
+    "k = 0.693/(1.5 × 10^10) year-1",
+    0.5
+   ],
+   [
+    "t = (2.303/k) log(100/75)",
+    1
+   ],
+   [
+    "t ≈ 6 × 10^9 years",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S31-Q23",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q23",
+  "model": "Kohlrausch's law: the limiting molar conductivity of an electrolyte is the sum of the limiting molar conductivities of its cation and anion, Λ°m = ν+λ°+ + ν−λ°−.\nCurves: for a strong electrolyte (e.g. KCl), Λm rises gently and in a straight line as √c falls, so the line can be extended to c = 0 to read Λ°m. For a weak electrolyte (e.g. CH3COOH), Λm stays low and then rises very steeply at low concentration (dissociation increases sharply), and the curve becomes almost parallel to the Λm axis. It does not give a clear intercept, so Λ°m is found from Kohlrausch's law instead.",
+  "text": "State Kohlrausch's law of independent migration of ions. Using the shape of the molar conductivity against √c curves, explain why Λ°m of a weak electrolyte cannot be found by extrapolation, as it can for a strong electrolyte.",
+  "scheme": [
+   [
+    "Statement of Kohlrausch's law",
+    1
+   ],
+   [
+    "Curves: straight line for strong, steep rise for weak",
+    1
+   ],
+   [
+    "Weak electrolyte curve runs almost parallel to the Λm axis, no clear intercept",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2026-S31-Q24",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q24",
+  "model": "ΔTf = Kf × (wB × 1000)/(MB × wA) = 1.86 × (31 × 1000)/(62 × 600) = 1.86 × 0.833 = 1.55 K.\nFreezing point = 0 − 1.55 = −1.55 °C (271.6 K).",
+  "text": "An antifreeze is made by dissolving 31 g of ethylene glycol (M = 62 g mol-1) in 600 g of water. Find the freezing point of the solution. (Kf of water = 1.86 K kg mol-1)",
+  "scheme": [
+   [
+    "ΔTf = Kf × wB × 1000/(MB × wA)",
+    0.5
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "ΔTf = 1.55 K",
+    0.5
+   ],
+   [
+    "Tf = −1.55 °C (271.6 K)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S31-Q25a",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q25",
+  "model": "Ni2+ is 3d^8.\n(i) Cl- is weak field and cannot pair the d electrons: sp3 (tetrahedral). CN- is strong field and pairs them, freeing one 3d orbital: dsp2 (square planar).\n(ii) [Ni(CN)4]^2- uses an inner (3d) orbital, so it is an inner orbital complex; [NiCl4]^2- uses only 4s and 4p, so it is an outer orbital complex. (Strictly, 'outer orbital' is used for octahedral sp3d2 complexes; this is the board's usage.)\n(iii) [NiCl4]^2- has two unpaired electrons, paramagnetic; [Ni(CN)4]^2- has none, diamagnetic.",
+  "text": "For [NiCl4]^2- and [Ni(CN)4]^2- (Ni: Z = 28): (i) give the hybridisation in each; (ii) which is an inner orbital complex and which an outer orbital complex? (iii) compare their magnetic behaviour.",
+  "scheme": [
+   [
+    "(i) [NiCl4]2−: sp3",
+    0.5
+   ],
+   [
+    "[Ni(CN)4]2−: dsp2",
+    0.5
+   ],
+   [
+    "(ii) [NiCl4]2−: outer orbital",
+    0.5
+   ],
+   [
+    "[Ni(CN)4]2−: inner orbital",
+    0.5
+   ],
+   [
+    "(iii) [NiCl4]2−: paramagnetic",
+    0.5
+   ],
+   [
+    "[Ni(CN)4]2−: diamagnetic",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S31-Q25b",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q25 (OR)",
+  "model": "(i) Any two: haemoglobin (iron), chlorophyll (magnesium), vitamin B12 (cobalt), carboxypeptidase A and carbonic anhydrase (zinc).\n(ii) A di- or polydentate ligand binding one metal ion forms a ring (chelate) and a complex more stable than one with comparable monodentate ligands. Example: [Co(en)3]^3+ is more stable than [Co(NH3)6]^3+; EDTA complexes are another example.\n(iii) In tetrahedral complexes Δt is only about 4/9 of Δo, which is almost always smaller than the pairing energy P, so electrons enter the higher orbitals rather than pair.",
+  "text": "(i) Name two coordination compounds important in biological systems. (ii) What is the chelate effect? Give an example. (iii) Why are low spin tetrahedral complexes rarely formed?",
+  "scheme": [
+   [
+    "(i) Two examples, e.g. haemoglobin, chlorophyll",
+    1
+   ],
+   [
+    "(ii) Chelate effect: extra stability from ring formation by a polydentate ligand",
+    0.5
+   ],
+   [
+    "Example, e.g. [Co(en)3]3+",
+    0.5
+   ],
+   [
+    "(iii) Δt is small, less than P",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S31-Q26",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q26",
+  "model": "(a) The -I effect of Cl deactivates the ring, but its +R effect (lone pair donation) raises electron density at the ortho and para positions and stabilises the carbocation intermediate for attack there, so substitution goes ortho/para.\n(b) The C-O bond in phenol has partial double bond character from resonance and is stronger than a single bond, so -OH is not replaced.\n(c) In air and light chloroform is slowly oxidised to the very poisonous gas phosgene, COCl2: 2CHCl3 + O2 → 2COCl2 + 2HCl. Dark, full, closed bottles keep out light and air.",
+  "text": "Give reasons: (a) Chlorine is electron withdrawing, yet in electrophilic substitution of chlorobenzene it directs to ortho and para positions. (b) Aryl halides cannot be made by treating phenol with concentrated halogen acids or phosphorus halides. (c) Chloroform is stored in closed, dark coloured bottles.",
+  "scheme": [
+   [
+    "(a) +R effect stabilises the ortho/para intermediate.",
+    1
+   ],
+   [
+    "(b) C−O bond has partial double bond character.",
+    1
+   ],
+   [
+    "(c) Forms poisonous phosgene in air and light.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S31-Q27",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q27",
+  "model": "(a) Sandmeyer: C6H5N2+Cl- with CuCl/HCl → C6H5Cl + N2.\n(b) Reduce with hypophosphorous acid: C6H5N2+Cl- + H3PO2 + H2O → C6H6 + N2 + H3PO3 + HCl. (Ethanol also works.)\n(c) Sandmeyer with cyanide: C6H5N2+Cl- with CuCN/KCN → C6H5CN + N2.",
+  "text": "How would you obtain from benzenediazonium chloride: (a) chlorobenzene; (b) benzene; (c) benzonitrile? Give equations.",
+  "scheme": [
+   [
+    "(a) CuCl/HCl → C6H5Cl + N2",
+    1
+   ],
+   [
+    "(b) H3PO2 + H2O → C6H6 + N2",
+    1
+   ],
+   [
+    "(c) CuCN/KCN → C6H5CN + N2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S31-Q28",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q28",
+  "model": "C7H6O2 is benzoic acid, so B has a phenyl group on a carbonyl carbon. B is a ketone (2,4-DNP positive, no Tollens'/Fehling's) without a CH3CO- group (no iodoform), and has no C=C (bromine water not decolourised).\nA = propanenitrile, CH3CH2CN. B = propiophenone (1-phenylpropan-1-one), C6H5COCH2CH3. C = benzoic acid, C6H5COOH.\nCH3CH2C≡N + C6H5MgBr → CH3CH2C(=NMgBr)C6H5 → (H3O+) → CH3CH2COC6H5 + NH3 + Mg(OH)Br.",
+  "text": "Compound A, C3H5N, reacts with C6H5MgBr and then hydrolysis to give B. B gives an orange-red precipitate with 2,4-DNP but no iodoform test; it does not reduce Tollens' or Fehling's reagent and does not decolourise bromine water. Strong oxidation of B with chromic acid gives an acid C, C7H6O2. Identify A, B and C, and write the reaction of A with C6H5MgBr and hydrolysis.",
+  "scheme": [
+   [
+    "A = CH3CH2CN",
+    1
+   ],
+   [
+    "B = C6H5COCH2CH3",
+    0.5
+   ],
+   [
+    "Reaction of A with C6H5MgBr and hydrolysis",
+    0.5
+   ],
+   [
+    "C = C6H5COOH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S31-Q29",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q29",
+  "model": "(a) Proteins: α-amino acids. Nucleic acids: nucleotides. In fibrous proteins the polypeptide chains run parallel and are held by hydrogen and disulphide bonds into fibres (keratin, myosin); in globular proteins the chains coil into a spherical shape (insulin, albumin).\n(b) Thymine, 2-deoxyribose (a pentose sugar) and phosphoric acid.\nOR (b) DNA is double stranded with 2-deoxyribose and thymine; RNA is single stranded with ribose and uracil (any one).\n(c) Fat-soluble: A, D, E or K. Water-soluble: B group or C.",
+  "text": "Read the passage, then answer.<br>Living systems are built from biomolecules such as carbohydrates, proteins, nucleic acids and lipids; vitamins and minerals also play key roles. Proteins are polymers of α-amino acids and are classed by shape as fibrous or globular. Vitamins are accessory food factors, either fat-soluble or water-soluble, and their deficiency causes disease. Nucleic acids, DNA and RNA, are polymers of nucleotides (base + pentose sugar + phosphate) and carry characters from parents to offspring.<br>(a) Name the building units of proteins and of nucleic acids. How do fibrous and globular proteins differ in structure? [2]<br>(b) What does a DNA nucleotide containing thymine give on hydrolysis? [1]<br>OR (b) Give one structural difference between DNA and RNA. [1]<br>(c) Give one fat-soluble and one water-soluble vitamin. [1]",
+  "scheme": [
+   [
+    "(a) α-Amino acids; nucleotides",
+    1
+   ],
+   [
+    "Fibrous: parallel chains forming fibres; globular: coiled into spheres",
+    1
+   ],
+   [
+    "(b) Thymine + 2-deoxyribose + phosphoric acid (OR one DNA/RNA difference)",
+    1
+   ],
+   [
+    "(c) Fat-soluble: A/D/E/K",
+    0.5
+   ],
+   [
+    "Water-soluble: B/C",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2026-S31-Q30",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q30",
+  "model": "(a)(i) PCC (pyridinium chlorochromate) or CrO3 in anhydrous medium. (ii) Acidified or alkaline KMnO4 (or acidified K2Cr2O7).\n(b) Phenol + NaOH → sodium phenoxide; with CO2 (about 400 K, 4-7 atm) it gives sodium salicylate, and acid then gives salicylic acid, o-HO-C6H4-COOH.\n(c) The carbon carrying -OH has no hydrogen (no α-H), so it cannot lose H to form C=O without breaking C-C bonds.\nOR (c) The tertiary carbocation forms easily (SN1), so iodide goes to the tertiary group: (CH3)3C-I + C2H5OH.",
+  "text": "Read the passage, then answer.<br>Alcohols boil higher than hydrocarbons, ethers and haloalkanes of similar molar mass. Mild oxidants convert primary alcohols to aldehydes and strong ones to carboxylic acids; secondary alcohols give ketones, and tertiary alcohols resist oxidation. Ethers are made by dehydrating alcohols or by the Williamson synthesis, and their C-O bond is cleaved by hydrogen halides. The -OH group of phenol activates the ring and directs electrophiles ortho and para by resonance; in NaOH, phenol forms the even more reactive phenoxide ion, which undergoes Kolbe's reaction.<br>(a) Name the reagent for: (i) oxidising a primary alcohol to an aldehyde; (ii) oxidising a primary alcohol to a carboxylic acid. [2]<br>(b) Write the reaction in Kolbe's reaction. [1]<br>(c) Why are tertiary alcohols resistant to oxidation? [1]<br>OR (c) Give the products when (CH3)3C-O-C2H5 reacts with HI. [1]",
+  "scheme": [
+   [
+    "(a)(i) PCC / CrO3",
+    1
+   ],
+   [
+    "(a)(ii) Acidified KMnO4",
+    1
+   ],
+   [
+    "(b) Phenoxide + CO2, then H+ → salicylic acid",
+    1
+   ],
+   [
+    "(c) No α-hydrogen (OR: (CH3)3CI + C2H5OH)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S31-Q31a",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q31",
+  "model": "(i)(I) Fe: it has more unpaired d electrons, giving stronger metallic bonding.\n(II) Ti3+: it is 3d^1, so d-d transitions are possible; Sc3+ is 3d^0 and colourless.\n(III) Zn: the third electron must come from the very stable 3d^10 of Zn2+, whereas Cr2+ (3d^4) loses one to reach stable t2g^3, 3d^3.\n(ii)(I) MnO4- + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O.\n(II) 2MnO4- + 10I- + 16H+ → 2Mn2+ + 5I2 + 8H2O.",
+  "text": "(i) Which of each pair has the stated property? Give reasons. (I) Fe or Cu: higher melting point. (II) Ti3+ or Sc3+: coloured in aqueous solution. (III) Cr or Zn: higher third ionisation enthalpy. (ii) Write ionic equations for the oxidising action of MnO4- in acid on (I) Fe2+ and (II) I-.",
+  "scheme": [
+   [
+    "(I) Fe, more unpaired electrons",
+    1
+   ],
+   [
+    "(II) Ti3+, one unpaired 3d electron",
+    1
+   ],
+   [
+    "(III) Zn, stable 3d10 in Zn2+",
+    1
+   ],
+   [
+    "(ii)(I) MnO4− + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O",
+    1
+   ],
+   [
+    "(ii)(II) 2MnO4− + 10I− + 16H+ → 2Mn2+ + 5I2 + 8H2O",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S31-Q31b",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q31 (OR)",
+  "model": "(i) A = MnO2, B = K2MnO4 (potassium manganate), C = KMnO4.\n2MnO2 + 4KOH + O2 → 2K2MnO4 + 2H2O.\nMnO4^2- → MnO4^- + e- (electrolytic oxidation in alkali).\n(ii) Manganate is unstable in acid and disproportionates into permanganate and MnO2: 3MnO4^2- + 4H+ → 2MnO4^- + MnO2 + 2H2O. This is a disproportionation reaction.",
+  "text": "(i) A black-brown solid A, fused with KOH in air, gives a dark green compound B. Electrolytic oxidation of B in alkaline solution gives a dark purple compound C. Identify A, B and C and write the reactions. (ii) What happens when an acidified solution of B stands for some time? Give the equation and name the type of reaction.",
+  "scheme": [
+   [
+    "2MnO2 + 4KOH + O2 → 2K2MnO4 + 2H2O",
+    1
+   ],
+   [
+    "MnO4^2− → MnO4^− (electrolytic oxidation)",
+    0.5
+   ],
+   [
+    "A = MnO2, B = K2MnO4, C = KMnO4",
+    1.5
+   ],
+   [
+    "(ii) 3MnO4^2− + 4H+ → 2MnO4^− + MnO2 + 2H2O",
+    1
+   ],
+   [
+    "Changes to permanganate",
+    0.5
+   ],
+   [
+    "Disproportionation",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S31-Q32a",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q32",
+  "model": "(i)(I) With one equivalent of alcohol a hemiacetal forms: CH3CH(OH)OCH3 (1-methoxyethanol).\n(II) Cannizzaro reaction: C6H5CH2OH (benzyl alcohol) + C6H5COONa (sodium benzoate).\n(III) Dehydration to ethanoic anhydride, (CH3CO)2O.\n(ii) Iodoform test (I2 + NaOH, warm): ethanal (CH3CHO) gives a yellow precipitate of CHI3; propanal does not.\n(iii) PCC (pyridinium chlorochromate), which stops at the aldehyde and does not touch the C=C.",
+  "text": "(i) Give the product(s) when: (I) 1 mol of ethanal reacts with 1 mol of CH3OH in dry HCl; (II) benzaldehyde is treated with concentrated NaOH; (III) ethanoic acid is heated with P2O5. (ii) Give a simple chemical test to distinguish ethanal from propanal. (iii) Name the reagent that converts allyl alcohol to propenal.",
+  "scheme": [
+   [
+    "(I) CH3CH(OH)OCH3",
+    1
+   ],
+   [
+    "(II) C6H5CH2OH",
+    0.5
+   ],
+   [
+    "C6H5COONa",
+    0.5
+   ],
+   [
+    "(III) (CH3CO)2O",
+    1
+   ],
+   [
+    "(ii) Iodoform test: ethanal gives yellow CHI3",
+    1
+   ],
+   [
+    "(iii) PCC",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S31-Q32b",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q32 (OR)",
+  "model": "(i) (CH3)2C=N-NH-CO-NH2.\n(ii) The carbonyl group is electron withdrawing, and the carbanion (enolate) left after losing an α-H is resonance stabilised.\n(iii) (CH3)3C-CO-CH3, then CH3COCH3, then CH3CHO. Bulky, electron-releasing alkyl groups make attack harder.\n(iv) Toluene + CrO2Cl2 in CS2 gives a chromium complex; hydrolysis (H3O+) gives benzaldehyde: C6H5CH3 → C6H5CH(OCrOHCl2)2 → C6H5CHO.\n(v) Clemmensen reduction turns -CHO into -CH3: methylcyclohexane.",
+  "text": "(i) Draw the semicarbazone of acetone. (ii) Why are α-hydrogens of aldehydes and ketones acidic? (iii) Arrange by increasing reactivity towards HCN: CH3COCH3, CH3CHO, (CH3)3C-CO-CH3. (iv) Write the Etard reaction. (v) Give the product when cyclohexanecarbaldehyde (C6H11-CHO) reacts with Zn(Hg)/conc. HCl.",
+  "scheme": [
+   [
+    "(i) (CH3)2C=N−NH−CO−NH2",
+    1
+   ],
+   [
+    "(ii) Electron-withdrawing C=O / resonance-stabilised conjugate base",
+    1
+   ],
+   [
+    "(iii) (CH3)3CCOCH3, CH3COCH3, CH3CHO",
+    1
+   ],
+   [
+    "(iv) Toluene + CrO2Cl2, then H3O+ → benzaldehyde",
+    1
+   ],
+   [
+    "(v) Methylcyclohexane",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S31-Q33a",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q33",
+  "model": "(i) E = E° − (0.059/2) log(1/[Zn2+]) = −0.76 − 0.0295 log(1/0.01) = −0.76 − 0.0295 × 2 = −0.819 V.\n(ii) Anode: Zn → Zn2+ + 2e-. Cathode: MnO2 + NH4+ + e- → MnO(OH) + NH3. Overall: Zn + 2MnO2 + 2NH4+ → Zn2+ + 2MnO(OH) + 2NH3.\n(iii) At equilibrium Ecell = 0, so it carries no information; E°cell is a constant for the reaction and E°cell = (0.059/n) log Kc.",
+  "text": "(i) Find the electrode potential at 25 °C of a zinc electrode in 0.01 M ZnSO4. E°(Zn2+/Zn) = −0.76 V. (ii) Write the anode, cathode and overall reactions in a dry cell. (iii) Why is the equilibrium constant Kc related to E°cell and not to Ecell?",
+  "scheme": [
+   [
+    "(i) Nernst equation",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "E = −0.819 V",
+    1
+   ],
+   [
+    "(ii) Anode and cathode reactions",
+    1
+   ],
+   [
+    "Overall reaction",
+    1
+   ],
+   [
+    "(iii) Ecell = 0 at equilibrium; E°cell is constant",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S31-Q33b",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2026 · 56/3/1",
+  "pq": "Q33 (OR)",
+  "model": "(i) Λ°m = 349.6 + 40.9 = 390.5 S cm2 mol-1.\nΛm = κ × 1000/c = (3.905 × 10^-5 × 1000)/0.001 = 39.05 S cm2 mol-1.\nα = Λm/Λ°m = 39.05/390.5 = 0.1.\n(ii)(I) The overall reaction involves no ion in solution whose concentration changes during use.\n(II) It completes the internal circuit and keeps both half-cells electrically neutral (and it removes the liquid junction potential).",
+  "text": "(i) 0.001 M acetic acid has conductivity 3.905 × 10^-5 S cm-1. Find its molar conductivity and degree of dissociation. λ°(CH3COO-) = 40.9, λ°(H+) = 349.6 S cm2 mol-1. (ii) Give reasons: (I) a mercury cell gives a constant voltage throughout its life; (II) a salt bridge is needed in a galvanic cell.",
+  "scheme": [
+   [
+    "Λ°m = 390.5 S cm2 mol-1",
+    0.5
+   ],
+   [
+    "Λm = κ × 1000/c",
+    1
+   ],
+   [
+    "Λm = 39.05 S cm2 mol-1",
+    0.5
+   ],
+   [
+    "α = Λm/Λ°m",
+    0.5
+   ],
+   [
+    "α = 0.1",
+    0.5
+   ],
+   [
+    "(I) No ion whose concentration changes",
+    1
+   ],
+   [
+    "(II) Completes the circuit, keeps neutrality",
+    1
+   ]
+  ]
+ }
+]

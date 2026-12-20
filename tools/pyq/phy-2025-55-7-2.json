@@ -1,0 +1,365 @@
+[
+ {
+  "same": "C11-Y2025-S71-Q08",
+  "pq": "Q4"
+ },
+ {
+  "same": "C06-Y2025-S71-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "C14-Y2025-S71-Q09",
+  "pq": "Q6"
+ },
+ {
+  "same": "C03-Y2025-S71-Q02",
+  "pq": "Q7"
+ },
+ {
+  "same": "C07-Y2025-S71-Q05",
+  "pq": "Q8"
+ },
+ {
+  "same": "C07-Y2025-S71-Q04",
+  "pq": "Q9"
+ },
+ {
+  "same": "C13-Y2025-S71-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2025-S71-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C09-Y2025-S71-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "C04-Y2025-S71-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2025-S71-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C08-Y2025-S71-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S71-Q20",
+  "pq": "Q18"
+ },
+ {
+  "same": "C09-Y2025-S71-Q18a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C09-Y2025-S71-Q18b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C12-Y2025-S71-Q27",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2025-S71-Q23a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C04-Y2025-S71-Q23b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S71-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C09-Y2025-S71-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C03-Y2025-S71-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-S71-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2025-S71-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S71-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2025-S71-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2025-S71-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2025-S71-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2025-S72-Q01",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q1",
+  "model": "There is no field inside a conductor's cavity with no charge in it: E = 0. Then V does not change inside, so it equals the (non-zero) surface potential V_0 everywhere.",
+  "text": "At a point inside a charged hollow metal sphere, the electric field E and potential V are",
+  "opts": [
+   "E = 0, V = 0",
+   "E = 0, V = V_0 (a constant)",
+   "E ≠ 0, V ≠ 0",
+   "E = E_0 (a constant), V = 0"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2025-S72-Q02",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q2",
+  "model": "L = ε/(dI/dt). Volt = [ML^2T^-3A^-1], so L = [ML^2T^-3A^-1] × [T]/[A] = [ML^2T^-2A^-2].",
+  "text": "The dimensions of self-inductance are",
+  "opts": [
+   "[MLT^-2A^-2]",
+   "[ML^2T^-1A^-1]",
+   "[ML^-1T^-2A^-2]",
+   "[ML^2T^-2A^-2]"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2025-S72-Q03",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q3",
+  "model": "The current splits between the quarter arc and the three-quarter arc in inverse ratio to their resistances (lengths): I_1 : I_2 = 3 : 1. Each arc's field at O is ∝ current × arc length, so they are equal, and the two arcs carry current in opposite senses round O. They cancel: B = 0.",
+  "text": "Current I enters a circular wire loop of radius R at A and leaves at B, where A and B are a quarter-circle apart (radii OA and OB at right angles). The field at the centre O is",
+  "opts": [
+   "μ_0I/R",
+   "zero",
+   "μ_0I/(2R)",
+   "μ_0I/(4R)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C13-Y2025-S72-Q10",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q10",
+  "model": "R = R_0A^(1/3): (27/64)^(1/3) = 3/4.",
+  "text": "Two nuclei A and B have mass numbers 27 and 64. The ratio of their radii R_A/R_B is",
+  "opts": [
+   "27/64",
+   "64/27",
+   "4/3",
+   "3/4"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2025-S72-Q17",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q17",
+  "model": "(i) Series: the same current flows in both. I = neAv_d, so v_1/v_2 = A_2/A_1.\n(ii) Parallel: the same voltage across the same length, so the same field E = V/l. v_d = eEτ/m is the same: ratio 1 : 1.",
+  "text": "Two wires of the same material and the same length l have cross-sections A_1 and A_2. Find the ratio of the electron drift velocities in them when they are joined to a cell (i) in series, (ii) in parallel.",
+  "scheme": [
+   [
+    "(i) v_1/v_2 = A_2/A_1",
+    1
+   ],
+   [
+    "(ii) 1 : 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S72-Q19",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q19",
+  "model": "I_max/I_min = (a_1 + a_2)^2/(a_1 − a_2)^2 = 25/9, so (a_1 + a_2)/(a_1 − a_2) = 5/3.\n3a_1 + 3a_2 = 5a_1 − 5a_2, so a_1 = 4a_2.\nI_1/I_2 = (a_1/a_2)^2 = 16 : 1.",
+  "text": "In Young's double-slit experiment the ratio of intensities at maxima and minima is 25 : 9. Find the ratio of the intensities of the two interfering waves.",
+  "scheme": [
+   [
+    "I_max/I_min in terms of amplitudes",
+    1
+   ],
+   [
+    "a_1/a_2 = 4, I_1 : I_2 = 16 : 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2025-S72-Q21",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q21",
+  "model": "Mass defect Δm = 2m_H + 2m_n − m(He) = 2.015650 + 2.017330 − 4.002603 = 0.030377 u.\nBinding energy = 0.030377 × 931.5 ≈ 28.3 MeV. Per nucleon: 28.3/4 ≈ 7.07 MeV.",
+  "text": "Find the binding energy per nucleon (in MeV) of a He-4 nucleus. m(He-4) = 4.002603 u, m_n = 1.008665 u, m_H = 1.007825 u, 1 u = 931.5 MeV/c^2.",
+  "scheme": [
+   [
+    "Δm = 0.030377 u",
+    0.5
+   ],
+   [
+    "BE ≈ 28.3 MeV",
+    1
+   ],
+   [
+    "≈ 7.07 MeV per nucleon",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S72-Q23",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q23",
+  "model": "(a) Light comes in photons of energy hν. A photon gives all its energy to one electron; part (the work function φ_0) frees it from the metal and the rest is kinetic energy: K_max = hν − φ_0. No emission if hν &lt; φ_0.\n(b) Photon energy = 1240/330 ≈ 3.76 eV. Mo (4.17 eV) and Ni (5.15 eV) show no emission; K and Na do.\nMoving the laser closer raises the intensity: more photoelectrons per second from K and Na (bigger current), with the same maximum kinetic energy. Mo and Ni still emit nothing.",
+  "text": "(a) Briefly explain Einstein's photoelectric equation.<br>(b) Work functions: K 2.3 eV, Na 2.75 eV, Mo 4.17 eV, Ni 5.15 eV. Light of wavelength 330 nm from a laser 1 m away falls on them. Which metals show no photoelectric emission? What happens if the laser is moved to 50 cm away?",
+  "scheme": [
+   [
+    "(a) Equation explained",
+    1
+   ],
+   [
+    "(b) Photon energy 3.76 eV; Mo and Ni no emission",
+    1
+   ],
+   [
+    "Closer: more electrons, same K_max; Mo, Ni still none",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2025-S72-Q25",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q25",
+  "model": "(a) By accelerated (for example oscillating) charges. An oscillating charge makes an oscillating electric field, which makes an oscillating magnetic field, and so on: the wave travels out at the frequency of the oscillation.\n(b)(i) Microwaves: about 0.1 m to 1 mm; radar, microwave ovens, communication.\n(ii) Ultraviolet: about 400 nm to 1 nm; water purification, sterilising instruments, LASIK eye surgery.",
+  "text": "(a) How are electromagnetic waves produced?<br>(b) Give the wavelength range and one use of (i) microwaves, (ii) ultraviolet waves.",
+  "scheme": [
+   [
+    "(a) Accelerated charges",
+    1
+   ],
+   [
+    "(b)(i) Microwaves range and use",
+    1
+   ],
+   [
+    "(ii) UV range and use",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2025-S72-Q26",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q26",
+  "model": "(a) Field at the centre of the outer coil: B = μ_0I/(2r_2), nearly uniform over the small inner coil.\nFlux through the inner coil: Φ = Bπr_1^2 = μ_0πr_1^2I/(2r_2). M = Φ/I = μ_0πr_1^2/(2r_2).\n(b) |ε| = L ΔI/Δt: 0.4 = L × (4 × 10^-3/50 × 10^-3) = 0.08L, so L = 5 H.",
+  "text": "(a) Two concentric, coaxial circular coils have radii r_1 and r_2 (r_2 ≫ r_1). Current I flows in the outer coil. Derive their mutual inductance.<br>(b) The current in a solenoid falls steadily from 6 mA to 2 mA in 50 ms, inducing an average emf of 0.4 V. Find its self-inductance.",
+  "scheme": [
+   [
+    "(a) B = μ_0I/(2r_2)",
+    0.5
+   ],
+   [
+    "Flux through inner coil",
+    0.5
+   ],
+   [
+    "M = μ_0πr_1^2/(2r_2)",
+    0.5
+   ],
+   [
+    "(b) L = ε/(ΔI/Δt)",
+    0.5
+   ],
+   [
+    "L = 5 H",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-S72-Q28",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/2",
+  "pq": "Q28",
+  "model": "(a) Separation r = 10 cm. U = kq_1q_2/r = 9 × 10^9 × (−5 × 10^-6)(2 × 10^-6)/0.1 = −0.9 J. Work needed = 0 − (−0.9) = 0.9 J.\n(b) External potential V = A/r (from E = −dV/dr). V at 4 cm: 8 × 10^4/0.04 = 2 × 10^6 V; at 6 cm: 8 × 10^4/0.06 ≈ 1.33 × 10^6 V.\nU = q_1V_1 + q_2V_2 + kq_1q_2/r = (−5 × 10^-6)(2 × 10^6) + (2 × 10^-6)(1.33 × 10^6) − 0.9 = −10 + 2.67 − 0.9 ≈ −8.23 J.",
+  "text": "Charges −5 μC and 2 μC sit in free space at (−4 cm, 0) and (6 cm, 0).<br>(a) How much work is needed to separate them to infinity?<br>(b) If the pair were placed in an external field E = A/r^2 (radial from the origin, A = 8 × 10^4 N C^-1 m^2), find the electrostatic potential energy of the system.",
+  "scheme": [
+   [
+    "(a) U = −0.9 J",
+    0.5
+   ],
+   [
+    "Work = 0.9 J",
+    0.5
+   ],
+   [
+    "(b) V = A/r",
+    0.5
+   ],
+   [
+    "U = q_1V_1 + q_2V_2 + U_12",
+    0.5
+   ],
+   [
+    "U ≈ −8.23 J",
+    1
+   ]
+  ]
+ }
+]

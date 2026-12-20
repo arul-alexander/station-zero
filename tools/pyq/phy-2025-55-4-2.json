@@ -1,0 +1,384 @@
+[
+ {
+  "same": "C05-Y2025-S41-Q04",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2025-S41-Q12",
+  "pq": "Q8"
+ },
+ {
+  "same": "C14-Y2025-S41-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C09-Y2025-S41-Q08",
+  "pq": "Q10"
+ },
+ {
+  "same": "C11-Y2025-S41-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "C11-Y2025-S41-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C11-Y2025-S41-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C10-Y2025-S41-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C07-Y2025-S41-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2025-S41-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S41-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2025-S41-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-S41-Q17b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C11-Y2025-S41-Q27",
+  "pq": "Q22"
+ },
+ {
+  "same": "C08-Y2025-S41-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2025-S41-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C03-Y2025-S41-Q22a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C03-Y2025-S41-Q22b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C12-Y2025-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C06-Y2025-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C07-Y2025-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2025-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C01-Y2025-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2025-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2025-S42-Q01",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q1",
+  "model": "The field makes 30° with the x-axis (cos θ = √3/2). τ = pE sin θ = 1.0 × 10^-12 × 2.0 × 10^4 × ½ = 1.0 × 10^-8 N m.",
+  "text": "A dipole of moment 1.0 × 10^-12 C m lies along the x-axis. A field of 2.0 × 10^4 N/C is switched on along the unit vector (√3/2) î + (1/2) ĵ. The size of the torque on the dipole at that instant is",
+  "opts": [
+   "0.5 × 10^-8 N m",
+   "1.0 × 10^-8 N m",
+   "2.0 × 10^-8 N m",
+   "4.0 × 10^-8 N m"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2025-S42-Q02",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q2",
+  "model": "Electrons drift only millimetres per second, but the electric field is set up through the whole circuit almost instantly (near the speed of light). It pushes the free electrons already present in the filament everywhere at once.",
+  "text": "When a switch is closed, the bulb's filament glows almost at once because",
+  "opts": [
+   "electrons from the source rush through the empty filament",
+   "the filament may be old, with low resistance",
+   "the electric field is set up across the filament instantly and pushes its electrons",
+   "free electrons in the filament move at the speed of light"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2025-S42-Q03",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q3",
+  "model": "F = qv × B = qv_0 î × (B_1 ĵ + B_2 k̂) = qv_0(B_1 k̂ − B_2 ĵ). |F| = qv_0√(B_1^2 + B_2^2).",
+  "text": "A particle of charge q moves with velocity v_0 î into a magnetic field B = B_1 ĵ + B_2 k̂. The size of the force on it is",
+  "opts": [
+   "qv_0(B_1 + B_2)",
+   "q√(v_0(B_1 + B_2))",
+   "qv_0√(B_1^2 + B_2^2)",
+   "q√(v_0(B_1^2 + B_2^2))"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C05-Y2025-S42-Q05",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q5",
+  "model": "Diamagnetic materials are weakly magnetised opposite to the applied field, so χ is negative.",
+  "text": "Materials with negative magnetic susceptibility are",
+  "opts": [
+   "diamagnetic",
+   "paramagnetic",
+   "ferromagnetic",
+   "non-magnetic"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C06-Y2025-S42-Q06",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q6",
+  "model": "|ε| = L dI/dt: 1.5 = L × (2/4 × 10^-3) = 500L, so L = 3 × 10^-3 H = 3 mH.",
+  "text": "The current in a coil falls steadily from 8 A to 6 A in 4 ms and an emf of 1.5 V is induced. The self-inductance is",
+  "opts": [
+   "6 mH",
+   "12 mH",
+   "3 mH",
+   "9 mH"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2025-S42-Q07",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q7",
+  "model": "I_d = ε_0A dE/dt = 8.85 × 10^-12 × 2.5 × 10^-3 × 4 × 10^6 = 8.85 × 10^-8 A.",
+  "text": "The field between the plates of a parallel plate capacitor (plate area 2.5 × 10^-3 m^2) changes at 4 × 10^6 V m^-1 s^-1. The displacement current between the plates is",
+  "opts": [
+   "1.8 × 10^-5 A",
+   "3.47 × 10^-6 A",
+   "8.85 × 10^-8 A",
+   "6.32 × 10^-4 A"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2025-S42-Q18",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q18",
+  "model": "Coincidence: n × 600 = m × 400 with the smallest whole numbers: n = 2 for 600 nm (m = 3 for 400 nm).\nx = nλD/d = 2 × 600 × 10^-9 × 1.5/(1.5 × 10^-3) = 1.2 × 10^-3 m = 1.2 mm.",
+  "text": "In a double-slit experiment the slits are 1.5 mm apart and are lit by a mixture of 600 nm and 400 nm light. The screen is 1.5 m away. Find the smallest distance from the central maximum where bright fringes of the two wavelengths coincide.",
+  "scheme": [
+   [
+    "n × 600 = (n + 1) × 400, n = 2",
+    1
+   ],
+   [
+    "x = nλD/d",
+    0.5
+   ],
+   [
+    "x = 1.2 mm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S42-Q19",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q19",
+  "model": "1/f = (n_2/n_1 − 1)(1/R_1 − 1/R_2) with R_1 = 10 cm, R_2 = ∞.\n1/f = (1.5/1.25 − 1)/10 = 0.2/10 = 1/50, so f = 50 cm.",
+  "text": "Find the focal length of a plano-convex lens (refractive index 1.5, radius of curvature 10 cm) when it is placed in a liquid of refractive index 1.25.",
+  "scheme": [
+   [
+    "Lens maker's formula relative to the liquid",
+    0.5
+   ],
+   [
+    "R_2 = ∞",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "f = 50 cm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S42-Q20",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q20",
+  "model": "1/λ = R(1/1^2 − 1/n^2) (Lyman series).\nLongest: n = 2 → 1: 1/λ_max = 3R/4. Shortest: n = ∞ → 1: 1/λ_min = R.\nλ_min/λ_max = (1/R)/(4/3R) = 3/4.",
+  "text": "Electrons in hydrogen jump from higher levels down to the ground state. Find the ratio of the shortest to the longest wavelength emitted.",
+  "scheme": [
+   [
+    "Rydberg formula",
+    0.5
+   ],
+   [
+    "λ_max for 2 → 1",
+    0.5
+   ],
+   [
+    "λ_min for ∞ → 1",
+    0.5
+   ],
+   [
+    "Ratio 3 : 4",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S42-Q23",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q23",
+  "model": "(a) The magnetic field makes the particle circle in the plane perpendicular to B. The electric field, along B, accelerates it steadily along B. Together: a helix of constant radius whose pitch keeps increasing.\n(b) B = μ_0NI/l = μ_0nI.\n(i) No change: B does not depend on the radius.\n(ii) No change: N/l (turns per unit length) stays the same.",
+  "text": "(a) A charge q moving with velocity v enters a uniform magnetic field B perpendicular to v. A uniform electric field E is also switched on along B. Describe the path and sketch it.<br>(b) How does the field inside a long solenoid change if (i) the radius of its turns is increased, (ii) both its length and its total number of turns are doubled?",
+  "scheme": [
+   [
+    "(a) Helical path with increasing pitch, explained",
+    1
+   ],
+   [
+    "Sketch",
+    1
+   ],
+   [
+    "(b)(i) No change",
+    0.5
+   ],
+   [
+    "(ii) No change",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2025-S42-Q24",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q24",
+  "model": "(a) Magnetic flux Φ = B·A is the total field passing normally through an area (a scalar, in Wb). The magnetic field B at a point is the vector that gives the force on a moving charge or current there (in T).\n(b) As the south pole approaches, the flux through the coil increases, so by Faraday's law an emf and current are induced.\nBy Lenz's law the current opposes the approach: the near face of the coil becomes a south pole, so the current flows clockwise as seen from the magnet.",
+  "text": "(a) Distinguish between the magnetic flux through an area and the magnetic field at a point.<br>(b) A bar magnet lies along the axis of a closed coil, with its south pole facing the coil. The magnet is moved towards the coil. Explain how a current is induced in the coil and in which direction.",
+  "scheme": [
+   [
+    "(a) Flux vs field",
+    1
+   ],
+   [
+    "(b) Changing flux induces current (Faraday)",
+    1
+   ],
+   [
+    "Near face becomes S pole: clockwise as seen from the magnet (Lenz)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S42-Q26",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/2",
+  "pq": "Q26",
+  "model": "(a) A wavefront is the locus of points that oscillate in the same phase. After a convex lens, the plane wavefront becomes a spherical wavefront converging to the focus.\n(b) Wavefront AB meets the surface at A. In the time τ the edge B travels BC = v_1τ to the surface at C; meanwhile a secondary wavelet from A spreads into the rarer medium to radius AE = v_2τ (v_2 &gt; v_1). The tangent CE from C to this wavelet is the refracted wavefront.\nsin i = BC/AC = v_1τ/AC and sin r = AE/AC = v_2τ/AC.\nsin i/sin r = v_1/v_2 = n_2/n_1, so n_1 sin i = n_2 sin r (Snell's law); here r &gt; i.",
+  "text": "(a) Define a wavefront. A plane wavefront passes through a convex lens: draw the refracted wavefront.<br>(b) A plane wave in one medium strikes a plane surface separating it from a rarer medium. Draw the diagram and use Huygens' principle to verify Snell's law.",
+  "scheme": [
+   [
+    "(a) Definition",
+    0.5
+   ],
+   [
+    "Converging spherical wavefront",
+    0.5
+   ],
+   [
+    "(b) Diagram",
+    0.5
+   ],
+   [
+    "sin i and sin r from triangles",
+    1
+   ],
+   [
+    "n_1 sin i = n_2 sin r",
+    0.5
+   ]
+  ]
+ }
+]

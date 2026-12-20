@@ -1,0 +1,335 @@
+[
+ {
+  "same": "C06-Y2025-S61-Q07",
+  "pq": "Q2"
+ },
+ {
+  "same": "C07-Y2025-S61-Q08",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2025-S61-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "C10-Y2025-S61-Q09",
+  "pq": "Q6"
+ },
+ {
+  "same": "C03-Y2025-S61-Q02",
+  "pq": "Q7"
+ },
+ {
+  "same": "C04-Y2025-S61-Q05",
+  "pq": "Q8"
+ },
+ {
+  "same": "C13-Y2025-S61-Q12",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2025-S61-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2025-S61-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "C09-Y2025-S61-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C13-Y2025-S61-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C08-Y2025-S61-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S61-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2025-S61-Q18a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C06-Y2025-S61-Q24a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C06-Y2025-S61-Q24b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C04-Y2025-S61-Q23",
+  "pq": "Q27"
+ },
+ {
+  "same": "C08-Y2025-S61-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "C14-Y2025-S61-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-S61-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-S61-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2025-S61-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S61-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2025-S61-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2025-S61-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C07-Y2025-S61-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C05-Y2025-S61-Q04",
+  "pq": "Q11"
+ },
+ {
+  "same": "C09-Y2025-S61-Q18b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "id": "C03-Y2025-S62-Q01",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q1",
+  "model": "Stretching to double length at constant volume makes R four times larger. P = V^2/R, so the power becomes P/4.",
+  "text": "A wire of resistance R across an ideal battery uses power P. It is stretched to twice its length and connected across the same battery. The power now is",
+  "opts": [
+   "P/4",
+   "P/2",
+   "P",
+   "2P"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2025-S62-Q03",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q3",
+  "model": "F = I L × B = 2 × 0.1 î × (0.6 ĵ + 0.8 k̂) = 0.2(0.6 k̂ − 0.8 ĵ) = (−0.16 ĵ + 0.12 k̂) N.",
+  "text": "A straight conductor carries 2 A in the +x direction. A uniform field B = (0.6 ĵ + 0.8 k̂) T is switched on. The force on 10 cm of the conductor is",
+  "opts": [
+   "(0.12 ĵ − 0.16 k̂) N",
+   "(−0.16 ĵ + 0.12 k̂) N",
+   "(−0.12 ĵ + 0.16 k̂) N",
+   "(0.16 ĵ − 0.12 k̂) N"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2025-S62-Q10",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q10",
+  "model": "λ = 1.227/√V nm = 1.227/√5 ≈ 0.55 nm.",
+  "text": "The de Broglie wavelength of an electron with kinetic energy 5 eV is about",
+  "opts": [
+   "0.75 nm",
+   "1.2 nm",
+   "2.4 nm",
+   "0.55 nm"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2025-S62-Q17",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q17",
+  "model": "V = E − Ir: a straight line falling from V = E at I = 0.\nThe intercept on the V axis gives E; the size of the slope gives r (r = −ΔV/ΔI).",
+  "text": "A cell of emf E and internal resistance r drives current through a variable external resistance R. Sketch the terminal voltage V against the current I. Explain how to find E and r from the graph.",
+  "scheme": [
+   [
+    "Graph of V against I",
+    1
+   ],
+   [
+    "E = intercept on V axis",
+    0.5
+   ],
+   [
+    "r = slope",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S62-Q19",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q19",
+  "model": "Each photon's momentum reverses, so the momentum given per second is 2 × (P/c).\nF = 2P/c = 2 × 5 × 10^-3/(3 × 10^8) ≈ 3.3 × 10^-11 N. (The wavelength and area are not needed.)",
+  "text": "A 5 mW laser beam of wavelength 500 nm falls normally on a perfectly reflecting surface of area 1 mm^2 and bounces straight back. Find the force on the surface.",
+  "scheme": [
+   [
+    "F = 2P/c (rate of momentum change)",
+    1
+   ],
+   [
+    "F ≈ 3.3 × 10^-11 N",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S62-Q20",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q20",
+  "model": "At minimum deviation the ray passes symmetrically: i = e and r_1 = r_2 = r.\nr_1 + r_2 = A gives r = A/2.\ni + e = A + δ gives i = (A + δ)/2.",
+  "text": "A ray enters face AB of a prism of angle A and leaves through AC. The prism is at minimum deviation, with deviation δ. Find (i) the angle of incidence, (ii) the angle of refraction at AB.",
+  "scheme": [
+   [
+    "(i) i = (A + δ)/2",
+    1
+   ],
+   [
+    "(ii) r = A/2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-S62-Q22",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q22",
+  "model": "(a) Drift velocity: the average velocity with which free electrons move through a conductor under an applied electric field.\n(b) Field E = V/l. Acceleration a = eE/m, so v_d = eEτ/m = eVτ/(ml).\nI = neAv_d, so J = I/A = nev_d = ne^2τV/(ml) (= ne^2τE/m).",
+  "text": "(a) Define the drift velocity of conduction electrons in a conductor.<br>(b) A conductor of length l and cross-section A is connected across an ideal battery of emf V. Derive the current density in terms of the relaxation time τ.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) v_d = eEτ/m",
+    1
+   ],
+   [
+    "J = ne^2τV/(ml)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S62-Q24",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q24",
+  "model": "The ray bends towards the normal on entering, travels a distance d/cos r inside, and leaves parallel to the incident ray but shifted sideways.\nLateral shift x = (path inside) × sin(i − r) = d sin(i − r)/cos r.\nThe shift is least (zero) at normal incidence, i = 0 (it is also small for a thin slab).",
+  "text": "A ray falls at angle i on a parallel-sided glass slab of thickness d and is refracted at angle r. Draw its path through and out of the slab. Derive the lateral shift. When is the shift least?",
+  "scheme": [
+   [
+    "Ray diagram",
+    1
+   ],
+   [
+    "x = d sin(i − r)/cos r",
+    1.5
+   ],
+   [
+    "Least for i = 0",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S62-Q25",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q25",
+  "model": "A narrow beam of 5.5 MeV alpha particles from a radioactive source fell on a thin gold foil in vacuum. A movable zinc sulphide screen and microscope counted the particles scattered at each angle θ.\nGraph: the count is very large at small angles and falls steeply as θ increases (∝ 1/sin^4(θ/2)), but a few particles come back at angles near 180°.\nMost particles pass almost straight through, so the atom is mostly empty. The rare large-angle (even backward) scattering needs a very strong force, so all the positive charge and nearly all the mass must sit in a tiny central region: the nucleus.",
+  "text": "Describe briefly the Geiger-Marsden scattering experiment. Sketch how the number of scattered particles detected varies with scattering angle. How did this graph lead to the discovery of the nucleus?",
+  "scheme": [
+   [
+    "Description of the experiment",
+    1
+   ],
+   [
+    "Graph",
+    1
+   ],
+   [
+    "Conclusion: tiny dense positive nucleus",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2025-S62-Q26",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/2",
+  "pq": "Q26",
+  "model": "Q = [2m(C-12) − m(Ne-20) − m(He-4)] × 931 MeV\n= (24.000000 − 19.992439 − 4.002603) × 931 = 0.004958 × 931 ≈ 4.62 MeV.\nQ is positive, so energy is released: exothermic.",
+  "text": "Find the Q value of the reaction C-12 + C-12 → Ne-20 + He-4. Is it exothermic or endothermic? Masses: C-12 = 12.000000 u, Ne-20 = 19.992439 u, He-4 = 4.002603 u; 1 u = 931 MeV/c^2.",
+  "scheme": [
+   [
+    "Mass difference 0.004958 u",
+    1
+   ],
+   [
+    "Q ≈ 4.62 MeV",
+    1
+   ],
+   [
+    "Exothermic",
+    1
+   ]
+  ]
+ }
+]

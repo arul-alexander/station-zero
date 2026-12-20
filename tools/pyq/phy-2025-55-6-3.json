@@ -1,0 +1,343 @@
+[
+ {
+  "same": "C10-Y2025-S61-Q09",
+  "pq": "Q2"
+ },
+ {
+  "same": "C06-Y2025-S61-Q07",
+  "pq": "Q4"
+ },
+ {
+  "same": "C13-Y2025-S61-Q12",
+  "pq": "Q5"
+ },
+ {
+  "same": "C07-Y2025-S61-Q08",
+  "pq": "Q6"
+ },
+ {
+  "same": "C04-Y2025-S61-Q06",
+  "pq": "Q7"
+ },
+ {
+  "same": "C03-Y2025-S61-Q02",
+  "pq": "Q8"
+ },
+ {
+  "same": "C05-Y2025-S61-Q04",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2025-S61-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C08-Y2025-S61-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C13-Y2025-S61-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C09-Y2025-S61-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2025-S61-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S61-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2025-S61-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C08-Y2025-S61-Q25",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2025-S61-Q23",
+  "pq": "Q24"
+ },
+ {
+  "same": "C06-Y2025-S61-Q24a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C06-Y2025-S61-Q24b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S61-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C14-Y2025-S61-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2025-S61-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C01-Y2025-S61-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C07-Y2025-S61-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C07-Y2025-S61-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S61-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2025-S61-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C04-Y2025-S61-Q05",
+  "pq": "Q11"
+ },
+ {
+  "same": "C09-Y2025-S61-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "id": "C03-Y2025-S63-Q01",
+  "mch": 3,
+  "topic": "Kirchhoff's rules",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q1",
+  "model": "S closed: B to C = 3R ∥ 6R = 2R, so V_AB = V × 2R/(2R + 2R) = V/2.\nS open: B to C = 6R, so V_AB = V × 2R/(8R) = V/4.\nRatio = (V/2)/(V/4) = 2.",
+  "text": "A battery of emf V (no internal resistance) is connected between A and C. From A a resistor 2R goes to B. Between B and C there are two parallel branches: 3R with a switch S, and 4R and 2R in series. Find the ratio of the potential difference across AB with S closed to that with S open.",
+  "opts": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2025-S63-Q03",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q3",
+  "model": "The force qE is perpendicular to v at the start, so it curves the path in the x-y plane with radius of curvature r = mv^2/F = mv^2/(qE).",
+  "text": "A particle of mass m and charge q moving with velocity v î enters a uniform electric field E ĵ. At first it tends to move on a circle of radius",
+  "opts": [
+   "mv/(qE) in the x-y plane",
+   "mv^2/(qE^2) in the x-z plane",
+   "mv^2/(qE) in the x-y plane",
+   "mv/(qE^2) in the y-z plane"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2025-S63-Q10",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q10",
+  "model": "For both, λ = h/p. The same wavelength means the same linear momentum (their energies and speeds differ).",
+  "text": "A photon and an electron have the same wavelength. They must have the same",
+  "opts": [
+   "energy",
+   "angular momentum",
+   "velocity",
+   "linear momentum"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2025-S63-Q18",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q18",
+  "model": "(a) Each electron moves randomly at high thermal speed (about 10^5 m/s), with an average velocity of zero. The drift velocity is the small average velocity (mm/s) superposed on this by the applied field; it causes the current.\n(b) I = neAv_d, so A = I/(nev_d) = 3.4/(8.5 × 10^28 × 1.6 × 10^-19 × 2 × 10^-4) = 1.25 × 10^-6 m^2.",
+  "text": "(a) What is the difference between the velocity and the drift velocity of electrons in a current-carrying conductor?<br>(b) A copper wire of uniform cross-section carries 3.4 A. The electron drift velocity is 0.2 mm/s and copper has 8.5 × 10^28 free electrons per m^3. Find the cross-sectional area.",
+  "scheme": [
+   [
+    "(a) Random velocity vs drift velocity",
+    1
+   ],
+   [
+    "(b) A = I/(nev_d)",
+    0.5
+   ],
+   [
+    "A = 1.25 × 10^-6 m^2",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S63-Q20",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q20",
+  "model": "After acceleration through V, a particle of charge q has K = qV.\nAt closest approach K = (1/4πε_0)Ze·q/r_0, so r_0 = (1/4πε_0)Ze·q/(qV) = Ze/(4πε_0V).\nThe charge cancels, so r_0 is the same for the alpha particle (2e) and the deuteron (e).",
+  "text": "An alpha particle and a deuteron are accelerated through the same potential difference and then fired head-on at a target nucleus. Their distances of closest approach turn out equal. Show why.",
+  "scheme": [
+   [
+    "K = qV",
+    0.5
+   ],
+   [
+    "r_0 = kZeq/K",
+    0.5
+   ],
+   [
+    "r_0 = kZe/V, independent of q",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S63-Q21",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q21",
+  "model": "Light escapes only where the angle of incidence is below the critical angle: sin C = 1/√2, C = 45°.\nRadius of the escape circle r = h tan C = 30 × 1 = 30 cm, so the disc's diameter is 60 cm.",
+  "text": "A tank holds a liquid of refractive index √2 to a height of 30 cm, with a tiny bulb at the bottom. Find the diameter of the smallest opaque disc, floating centrally on the surface, that blocks all the light leaving the surface.",
+  "scheme": [
+   [
+    "C = 45°",
+    0.5
+   ],
+   [
+    "r = h tan C",
+    0.5
+   ],
+   [
+    "Diameter 60 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2025-S63-Q23",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q23",
+  "model": "(a) Fission: a heavy nucleus splits into two middle-mass nuclei, e.g. U-235 + n → Ba-141 + Kr-92 + 3n + about 200 MeV (used in reactors).\nFusion: light nuclei join into a heavier one at very high temperature, e.g. four protons → He-4 + 2e+ + 2ν + 26.7 MeV in the Sun, or H-2 + H-3 → He-4 + n + 17.6 MeV.\n(b) U is large and positive at very small separations (repulsive core), falls to a minimum of about −100 MeV near 0.8 fm, then rises to zero within a few fm.",
+  "text": "(a) Distinguish between nuclear fission and nuclear fusion, discussing one example of each.<br>(b) Sketch the potential energy of a pair of nucleons against their separation.",
+  "scheme": [
+   [
+    "(a) Fission with example",
+    1
+   ],
+   [
+    "Fusion with example",
+    1
+   ],
+   [
+    "(b) Graph",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S63-Q25",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q25",
+  "model": "(a) f = −10 cm. m = −v/u = −2, so v = 2u.\n1/v + 1/u = 1/f: 1/(2u) + 1/u = 3/(2u) = −1/10, so u = −15 cm and v = −30 cm.\nObject 15 cm in front; a real, inverted image 30 cm in front of the mirror.\n(b) Yes. Every part of the mirror forms a complete image; with less reflecting area, the image is just less bright.",
+  "text": "(a) A concave mirror has radius of curvature 20 cm. Where must an object be placed to give a magnification of −2? Where is the image?<br>(b) If the silvering is removed from a small central part of a concave mirror, will it still form an image? Justify.",
+  "scheme": [
+   [
+    "(a) v = 2u, mirror formula",
+    1
+   ],
+   [
+    "u = −15 cm, v = −30 cm",
+    1
+   ],
+   [
+    "(b) Yes, full image, less bright",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-S63-Q26",
+  "mch": 3,
+  "topic": "Kirchhoff's rules",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q26",
+  "model": "Junction rule: the total current into a junction equals the total current out (charge is conserved). Loop rule: round any closed loop the sum of emfs equals the sum of IR drops (energy is conserved).\nTake V_L = 0 and V_R = x. Currents from L to R: top (5 − x)/2, middle (10 − x)/1; bottom from R to L: x/2.\nJunction R: (5 − x)/2 + (10 − x) = x/2, so 25 = 4x and x = 6.25 V.\nTop: (5 − 6.25)/2 = −0.625 A: 5/8 A flows from R to L through the 5 V cell. Middle: 3.75 A (15/4 A) from L to R. Bottom: 3.125 A (25/8 A) from R to L. Check: 3.75 = 0.625 + 3.125.\nNote: the CBSE marking scheme takes the 5 V cell the other way round and gets 35/8 A, 25/4 A and 15/8 A; the printed figure shows both cells facing the same way.",
+  "text": "State Kirchhoff's rules. Use them to find the current in each branch of this circuit: three branches join a left junction L to a right junction R. Top: a 5 V cell and a 2 Ω resistor; middle: a 10 V cell and a 1 Ω resistor; bottom: a 2 Ω resistor. Both cells have their positive terminal towards R and no internal resistance.",
+  "scheme": [
+   [
+    "Statement of both rules",
+    1
+   ],
+   [
+    "Loop or junction equations",
+    1
+   ],
+   [
+    "Currents 5/8 A, 15/4 A and 25/8 A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S63-Q27",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/6/3",
+  "pq": "Q27",
+  "model": "(i) L = nh/2π = 2 × 6.63 × 10^-34/(2π) ≈ 2.1 × 10^-34 J s.\n(ii) r_n = n^2r_1 = 4 × 0.5 = 2 Å.\n(iii) K = 13.6/n^2 eV = 13.6/4 = 3.4 eV (≈ 5.4 × 10^-19 J).",
+  "text": "An electron in a hydrogen atom moves in the second Bohr orbit. Find (i) its angular momentum, (ii) the orbit radius, (iii) its kinetic energy. Take the first orbit radius as 0.5 Å.",
+  "scheme": [
+   [
+    "(i) L ≈ 2.1 × 10^-34 J s",
+    1
+   ],
+   [
+    "(ii) r = 2 Å",
+    1
+   ],
+   [
+    "(iii) K = 3.4 eV",
+    1
+   ]
+  ]
+ }
+]

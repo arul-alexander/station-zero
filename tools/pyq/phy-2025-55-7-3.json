@@ -1,0 +1,343 @@
+[
+ {
+  "same": "C14-Y2025-S71-Q09",
+  "pq": "Q2"
+ },
+ {
+  "same": "C13-Y2025-S71-Q12",
+  "pq": "Q5"
+ },
+ {
+  "same": "C06-Y2025-S71-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2025-S71-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "C07-Y2025-S71-Q04",
+  "pq": "Q8"
+ },
+ {
+  "same": "C06-Y2025-S71-Q03",
+  "pq": "Q9"
+ },
+ {
+  "same": "C07-Y2025-S71-Q05",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2025-S71-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C08-Y2025-S71-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C04-Y2025-S71-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2025-S71-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C09-Y2025-S71-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2025-S71-Q18a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C09-Y2025-S71-Q18b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S71-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "C14-Y2025-S71-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2025-S71-Q23a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C04-Y2025-S71-Q23b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "C12-Y2025-S71-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "C03-Y2025-S71-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C09-Y2025-S71-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C04-Y2025-S71-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2025-S71-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2025-S71-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S71-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2025-S71-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C06-Y2025-S72-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2025-S71-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "id": "C02-Y2025-S73-Q01",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q1",
+  "model": "The right plate of the 20 μF capacitor has +50 μC, so the isolated left plates of the 12 μF and 8 μF together hold −50 μC. They share it in the ratio 12 : 8 (same voltage): the 12 μF left plate has −30 μC, so its right plate has +30 μC.",
+  "text": "A 20 μF capacitor is in series with a parallel pair (12 μF and 8 μF), which is in series with a 4 μF capacitor, left to right. The left plate of the 20 μF capacitor carries −50 μC. The charge on the right plate of the 12 μF capacitor is",
+  "opts": [
+   "20 μC",
+   "−20 μC",
+   "30 μC",
+   "−30 μC"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2025-S73-Q03",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q3",
+  "model": "Heat produced = I^2Rt. Doubling I gives four times the heat, so a rise of about 4 × 0.5 = 2.0 °C.",
+  "text": "A steady current I flows through a conductor at room temperature for a time t and its temperature rises by 0.5 °C. With current 2I for the same time (starting at room temperature), the temperature rise is about",
+  "opts": [
+   "1.0 °C",
+   "1.5 °C",
+   "2.0 °C",
+   "4.0 °C"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2025-S73-Q10",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q10",
+  "model": "Ground-state energy is −13.6 eV, so the ionisation energy is 13.6 eV.",
+  "text": "The least energy needed to free an electron from the ground state of hydrogen is",
+  "opts": [
+   "3.4 eV",
+   "less than 3.4 eV",
+   "13.6 eV",
+   "between 3.4 eV and 13.6 eV"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2025-S73-Q17",
+  "mch": 3,
+  "topic": "The Wheatstone bridge",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q17",
+  "model": "10/20 = 20/40, so the bridge is balanced and no current flows in the 5 Ω resistor.\nR = (10 + 20) ∥ (20 + 40) = 30 × 60/90 = 20 Ω.\nI = 6/20 = 0.3 A.",
+  "text": "Find the current through the 6 V battery (no internal resistance). The battery is connected between A and D. From A: 10 Ω to B and 20 Ω to C. From B: 20 Ω to D; from C: 40 Ω to D. A 5 Ω resistor joins B and C.",
+  "scheme": [
+   [
+    "Balanced bridge recognised",
+    1
+   ],
+   [
+    "R = 20 Ω",
+    0.5
+   ],
+   [
+    "I = 0.3 A",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S73-Q18",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q18",
+  "model": "Phase difference φ = (2π/λ)(λ/6) = π/3.\nI = I_0 cos^2(φ/2) = I_0 cos^2(π/6) = I_0 × 3/4 = 3I_0/4.",
+  "text": "In Young's experiment the central maximum has intensity I_0. Find the intensity where the path difference between the waves is λ/6.",
+  "scheme": [
+   [
+    "φ = π/3",
+    0.5
+   ],
+   [
+    "I = I_0 cos^2(φ/2)",
+    0.5
+   ],
+   [
+    "I = 3I_0/4",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S73-Q19",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q19",
+  "model": "Distance of closest approach: the least distance from the nucleus reached by a particle fired head-on, where it momentarily stops and all its kinetic energy has become electric potential energy.\nK = (1/4πε_0)(Ze)(2e)/r_0, so r_0 = 2Ze^2/(4πε_0K).",
+  "text": "Define 'distance of closest approach'. An alpha particle of kinetic energy K is fired at a thin gold foil (atomic number Z). Derive the distance of closest approach.",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "r_0 = 2Ze^2/(4πε_0K)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2025-S73-Q23",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q23",
+  "model": "(a) Curved surface: E is parallel to it, so no flux. Face at x = 5 cm: E points outwards, flux = EA = 100 × π(0.02)^2 ≈ 0.126 N m^2/C. Face at x = −5 cm: E = −100 î also points outwards there, flux ≈ 0.126.\nNet flux ≈ 0.251 N m^2/C (= 0.08π).\n(b) q = ε_0Φ = 8.85 × 10^-12 × 0.251 ≈ 2.2 × 10^-12 C.",
+  "text": "The field is E = 100 î N/C for x &gt; 0 and E = −100 î N/C for x &lt; 0. A right circular cylinder of length 10 cm and radius 2 cm lies along the x-axis with its flat faces at x = −5 cm and x = 5 cm. Find (a) the net outward flux through it, (b) the net charge inside.",
+  "scheme": [
+   [
+    "Zero flux through curved surface",
+    0.5
+   ],
+   [
+    "Flux through each face",
+    1
+   ],
+   [
+    "(a) Net ≈ 0.251 N m^2/C",
+    0.5
+   ],
+   [
+    "(b) q ≈ 2.2 × 10^-12 C",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S73-Q24",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q24",
+  "model": "(a) Each electron absorbs one photon. K_max = hν − φ_0 depends on the photon energy hν, not on how many photons arrive.\n(b) Higher intensity means more photons per second, so more electrons are emitted per second: a larger current.\n(c) eV_0 = hν − φ_0, so V_0 = (h/e)ν − φ_0/e: a straight line with slope h/e.",
+  "text": "Give reasons: (a) The maximum kinetic energy of photoelectrons does not depend on the intensity of the light. (b) The photoelectric current rises with the intensity. (c) The stopping potential varies linearly with the frequency of the light for a given surface.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2025-S73-Q26",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q26",
+  "model": "(a) X-rays: about 10^16 to 10^20 Hz.\n(b) Infrared: about 10^12 to 10^14 Hz.\n(c) Radio waves: about 10^5 to 10^9 Hz.",
+  "text": "Name the electromagnetic radiation and give its frequency range: (a) used to photograph bones, (b) given out by hot bodies, (c) used in television communication.",
+  "scheme": [
+   [
+    "(a) X-rays with range",
+    1
+   ],
+   [
+    "(b) Infrared with range",
+    1
+   ],
+   [
+    "(c) Radio waves with range",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2025-S73-Q27",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/7/3",
+  "pq": "Q27",
+  "model": "(a) The current lags the voltage by π/2, so X is an ideal inductor. Reactance X_L = ωL = 2πfL.\n(b) X_L ∝ f: a straight line through the origin.\n(c) Two sine curves over one cycle, the current curve reaching each peak a quarter cycle after the voltage curve.",
+  "text": "A source V = V_0 sin ωt is connected to an element X, and the current is I = I_0 sin(ωt − π/2).<br>(a) Identify X and write its reactance.<br>(b) Sketch how its reactance varies with frequency.<br>(c) Sketch the voltage and current against time over one cycle.",
+  "scheme": [
+   [
+    "(a) Inductor, X_L = ωL",
+    1
+   ],
+   [
+    "(b) Straight line through origin",
+    1
+   ],
+   [
+    "(c) V and I curves with I lagging by π/2",
+    1
+   ]
+  ]
+ }
+]

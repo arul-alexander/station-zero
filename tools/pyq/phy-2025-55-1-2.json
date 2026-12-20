@@ -1,0 +1,368 @@
+[
+ {
+  "same": "C04-Y2025-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "C06-Y2025-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C13-Y2025-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2025-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2025-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C14-Y2025-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C04-Y2025-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C06-Y2025-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C10-Y2025-Q18a",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2025-Q18b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "C14-Y2025-Q21",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-Q22a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C08-Y2025-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2025-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C13-Y2025-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2025-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-Q33b",
+  "pq": "Q31"
+ },
+ {
+  "same": "C02-Y2025-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2025-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2025-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2025-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C03-Y2025-Q22b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C09-Y2025-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C04-Y2025-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2025-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2025-S12-Q01",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q1",
+  "model": "W = QΔV depends only on the potential difference between the start and end points, not on the path's length or shape. Path C crosses the most equipotentials, so ΔV and the work are greatest along C.",
+  "text": "Curved equipotential surfaces at 10 V, 15 V, 20 V and 25 V are drawn. A charge Q starting at one point is moved along four paths A, B, C and D, which end on different surfaces; path C ends on the surface whose potential differs most from the starting point. The work done on the charge is greatest along",
+  "opts": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2025-S12-Q02",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q2",
+  "model": "R = ρL/(πr^2). Same radius and half the length gives R/2. (Twice the length gives 2R; twice the radius gives R/4; half the radius gives 4R.)",
+  "text": "A wire of length L and radius r has resistance R. Which wire of the same material has resistance R/2?",
+  "opts": [
+   "Same radius, twice the length",
+   "Same radius, half the length",
+   "Same length, twice the radius",
+   "Same length, half the radius"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2025-S12-Q04",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q4",
+  "model": "e = NA ΔB/Δt. ΔB is the same (30 mT) both times, so e ∝ 1/Δt: e_1/e_2 = 40/20 = 2.",
+  "text": "A 300-turn coil of diameter 15 mm sits with its plane perpendicular to a 30 mT field. The field falls steadily to zero in 20 ms, then rises steadily back to 30 mT in 40 ms. If the induced emfs in the two intervals are e_1 and e_2, e_1/e_2 is",
+  "opts": [
+   "1/2",
+   "1",
+   "2",
+   "4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2025-S12-Q07",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q7",
+  "model": "All electromagnetic waves travel at c in vacuum. X-rays have much shorter wavelengths and so much higher frequencies than microwaves.",
+  "text": "Going from microwaves to X-rays in the electromagnetic spectrum (in vacuum), how do the speed, wavelength and frequency change?",
+  "opts": [
+   "Speed same, wavelength decreases, frequency same",
+   "Speed same, wavelength decreases, frequency increases",
+   "Speed increases, wavelength increases, frequency decreases",
+   "Speed same, wavelength increases, frequency same"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2025-S12-Q08",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q8",
+  "model": "TIR needs light going from the optically denser (slower) medium, which is medium 1. sin C = n_2/n_1 = v_1/v_2, so the angle of incidence must exceed sin^-1(v_1/v_2).",
+  "text": "Light travels at v_1 in medium 1 and v_2 (&gt; v_1) in medium 2. For total internal reflection at their boundary, the light must travel in",
+  "opts": [
+   "medium 1, at an angle greater than sin^-1(v_1/v_2)",
+   "medium 1, at an angle greater than cos^-1(v_1/v_2)",
+   "medium 2, at an angle greater than sin^-1(v_1/v_2)",
+   "medium 2, at an angle greater than cos^-1(v_1/v_2)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2025-S12-Q09",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q9",
+  "model": "Photon energy hν = 6.62 × 10^-34 × 5 × 10^14 = 3.31 × 10^-19 J. N = P/(hν) = 3.31 × 10^-3/3.31 × 10^-19 = 10^16 per second.",
+  "text": "A source gives out 3.31 mW of monochromatic light of frequency 5.0 × 10^14 Hz. On average, the number of photons emitted per second is",
+  "opts": [
+   "10^16",
+   "10^24",
+   "10^10",
+   "10^20"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-S12-Q17",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q17",
+  "model": "For a uniform conductor of length l and area A: E = V/l and j = I/A.\nE = ρj gives V/l = ρI/A, so V = (ρl/A)I = RI: Ohm's law, with R = ρl/A a constant.\nOhm's law fails when V is not proportional to I, e.g. when ρ depends on the current or field (a filament heating up, a semiconductor diode), when the relation depends on the direction of V (diode), or when V-I is not single-valued (GaAs).",
+  "text": "Show that E = ρj leads to Ohm's law. Give one condition under which Ohm's law does not hold for a material.",
+  "scheme": [
+   [
+    "E = V/l, j = I/A",
+    0.5
+   ],
+   [
+    "V = (ρl/A)I = RI",
+    0.5
+   ],
+   [
+    "One condition of non-ohmic behaviour",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S12-Q19",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q19",
+  "model": "n_2/v − n_1/u = (n_2 − n_1)/R with u = −R/2, n_1 = 1, n_2 = 1.5.\n1.5/v + 2/R = 0.5/R, so 1.5/v = −1.5/R and v = −R.\nThe image is a distance R from the surface on the same side as the object (in air): virtual.",
+  "text": "A convex spherical surface of radius R separates air from glass (refractive index 1.5). A point source in air is R/2 from the surface. Find the position and nature of the image.",
+  "scheme": [
+   [
+    "Formula with signs",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "v = −R",
+    0.5
+   ],
+   [
+    "Virtual",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S12-Q20",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q20",
+  "model": "E_n = −13.6/n^2 eV = −3.4 eV gives n = 2.\nL = nh/2π = 2 × 6.63 × 10^-34/(2π) = h/π ≈ 2.11 × 10^-34 J s.",
+  "text": "An electron in a Bohr orbit of hydrogen has energy −3.4 eV. Find its angular momentum.",
+  "scheme": [
+   [
+    "n = 2",
+    1
+   ],
+   [
+    "L = nh/2π ≈ 2.11 × 10^-34 J s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S12-Q23",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q23",
+  "model": "(a) m = NIA, directed along the normal to the coil (right-hand rule); unit A m^2.\n(b) τ = mB sin θ. Turning through 90° changes sin θ to cos θ: mB sin θ = 0.12 and mB cos θ = 0.05.\nmB = √(0.12^2 + 0.05^2) = 0.13 N m. m = 60 × 2 × 1.5 × 10^-3 = 0.18 A m^2.\nB = 0.13/0.18 ≈ 0.72 T.",
+  "text": "(a) Define the magnetic moment of a current-carrying coil and give its SI unit.<br>(b) A coil of 60 turns and area 1.5 × 10^-3 m^2 carries 2 A and lies in a vertical plane in a uniform horizontal field. The torque on it is 0.12 N m. After the coil is turned through 90° about its vertical diameter, the torque is 0.05 N m. Find the field strength.",
+  "scheme": [
+   [
+    "(a) Definition and unit",
+    1
+   ],
+   [
+    "(b) τ_1 = mB sin θ, τ_2 = mB cos θ",
+    1
+   ],
+   [
+    "B ≈ 0.72 T",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2025-S12-Q24",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q24",
+  "model": "Current I_2 in S_2 gives B_2 = μ_0n_2I_2 inside it. Flux linkage with S_1: N_1Φ_1 = (n_1l)(πr_1^2)(μ_0n_2I_2). M_12 = N_1Φ_1/I_2 = μ_0n_1n_2πr_1^2l.\nCurrent I_1 in S_1 gives B_1 = μ_0n_1I_1 inside S_1 only (zero outside it). Flux linkage with S_2: (n_2l)(πr_1^2)(μ_0n_1I_1). M_21 = μ_0n_1n_2πr_1^2l.\nSo M_12 = M_21.",
+  "text": "Two long coaxial solenoids S_1 (inner, radius r_1) and S_2 (outer, radius r_2), each of length l ≫ r_2, have n_1 and n_2 turns per unit length. Derive the mutual inductance M_12 of S_1 with respect to S_2, and show that M_21 = M_12.",
+  "scheme": [
+   [
+    "Field of S_2 and flux through S_1",
+    1
+   ],
+   [
+    "M_12 = μ_0n_1n_2πr_1^2l",
+    1
+   ],
+   [
+    "M_21 found equal",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S12-Q26",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/2",
+  "pq": "Q26",
+  "model": "(a) eV_0 = hν − φ_0, so ν = (e/h)V_0 + φ_0/h: a straight line with slope e/h. Its intercept on the V_0 axis (extended to ν = 0) is −φ_0/e, which gives the work function (and the intercept on the ν axis gives the threshold frequency).\n(b)(i) p = √(2mK) = √(2 × 9.1 × 10^-31 × 80 × 1.6 × 10^-19) ≈ 4.8 × 10^-24 kg m/s.\n(ii) λ = h/p = 6.63 × 10^-34/4.8 × 10^-24 ≈ 1.37 × 10^-10 m.",
+  "text": "(a) Plot the frequency ν of the incident light against the stopping potential V_0 for a given photoemissive surface. What does the intercept on the V_0 axis tell you?<br>(b) Find (i) the momentum, (ii) the de Broglie wavelength of an electron with kinetic energy 80 eV.",
+  "scheme": [
+   [
+    "(a) Graph",
+    1
+   ],
+   [
+    "Intercept gives work function",
+    0.5
+   ],
+   [
+    "(b)(i) p ≈ 4.8 × 10^-24 kg m/s",
+    0.75
+   ],
+   [
+    "(ii) λ ≈ 1.37 Å",
+    0.75
+   ]
+  ]
+ }
+]

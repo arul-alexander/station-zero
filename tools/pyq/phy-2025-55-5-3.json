@@ -1,0 +1,355 @@
+[
+ {
+  "same": "C02-Y2025-S51-Q01",
+  "pq": "Q4"
+ },
+ {
+  "same": "C03-Y2025-S51-Q03",
+  "pq": "Q5"
+ },
+ {
+  "same": "C04-Y2025-S51-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "C04-Y2025-S51-Q05",
+  "pq": "Q7"
+ },
+ {
+  "same": "C08-Y2025-S51-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "C08-Y2025-S51-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "C11-Y2025-S51-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "C10-Y2025-S51-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C13-Y2025-S51-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "C12-Y2025-S51-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C14-Y2025-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C12-Y2025-S51-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2025-S51-Q18a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C10-Y2025-S51-Q18b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C11-Y2025-S51-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "C02-Y2025-S51-Q28a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C01-Y2025-S51-Q28b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S51-Q22",
+  "pq": "Q27"
+ },
+ {
+  "same": "C14-Y2025-S51-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "C04-Y2025-S51-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C11-Y2025-S51-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2025-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C03-Y2025-S51-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C03-Y2025-S51-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C06-Y2025-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C06-Y2025-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C08-Y2025-S51-Q08",
+  "pq": "Q9"
+ },
+ {
+  "id": "C10-Y2025-S53-Q01",
+  "mch": 10,
+  "topic": "Refraction of plane waves; wavelength in a medium",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q1",
+  "model": "λ_water = λ_air/n = 720 × 3/4 = 540 nm.",
+  "text": "Light of wavelength 720 nm in air enters water (refractive index 4/3). Its wavelength in water is",
+  "opts": [
+   "540 nm",
+   "480 nm",
+   "420 nm",
+   "720 nm"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C07-Y2025-S53-Q02",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q2",
+  "model": "X_C = 1/(2πfC). Doubling f and C divides X_C by 4: X/4.",
+  "text": "A capacitor C has reactance X in an ac circuit. If both the capacitance and the supply frequency are doubled, the reactance becomes",
+  "opts": [
+   "4X",
+   "2X",
+   "X/2",
+   "X/4"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C02-Y2025-S53-Q03",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q3",
+  "model": "Each corner is l/√2 from the centre. V = 4 × Q/(4πε_0 × l/√2) = √2Q/(πε_0l). W = QV = √2Q^2/(πε_0l).",
+  "text": "Charges Q sit at the four corners of a square of side l. The work needed to bring another charge Q from infinity to the centre is",
+  "opts": [
+   "Q^2/(πε_0l)",
+   "√2Q^2/(πε_0l)",
+   "Q^2/(2πε_0l)",
+   "zero"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2025-S53-Q17",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q17",
+  "model": "B to D: (2 + 4) = 6 Ω in parallel with 3 Ω = 2 Ω.\nB to E via D: 2 + 8 = 10 Ω, in parallel with 40 Ω: 10 × 40/50 = 8 Ω.\nA to F: 7 + 8 + 5 = 20 Ω.",
+  "text": "Find the effective resistance between A and F. A 7 Ω resistor joins A to B and a 5 Ω resistor joins E to F. Between B and E: B to C 2 Ω, C to D 4 Ω, B to D 3 Ω (diagonal), D to E 8 Ω, and B to E directly 40 Ω.",
+  "scheme": [
+   [
+    "B to D = 2 Ω",
+    0.5
+   ],
+   [
+    "B to E = 8 Ω",
+    1
+   ],
+   [
+    "Total 20 Ω",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S53-Q18",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q18",
+  "model": "dB = (μ_0/4π) I (dl × r)/r^3, with dl = 0.01 î m, r = 3î + 4ĵ, r = 5 m.\ndl × r = 0.01 × 4 (î × ĵ) = 0.04 k̂.\ndB = 10^-7 × 5 × 0.04/125 = 1.6 × 10^-10 T, along +k̂ (the +z direction).",
+  "text": "A wire along the x-axis carries 5 A in the +x direction. Find the magnetic field at r = (3î + 4ĵ) m due to a 1 cm element of the wire centred at the origin.",
+  "scheme": [
+   [
+    "Biot-Savart law in vector form",
+    0.5
+   ],
+   [
+    "dl × r = 0.04 k̂",
+    0.5
+   ],
+   [
+    "1.6 × 10^-10 T along +z",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S53-Q19",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q19",
+  "model": "Distance of closest approach: the smallest distance from the nucleus reached by a charged particle fired head-on, where all its kinetic energy has turned into electric potential energy.\nK = kZe·e/r_0, so r_0 = kZe^2/K = 9 × 10^9 × 79 × (1.6 × 10^-19)^2/(3.95 × 10^6 × 1.6 × 10^-19) = 9 × 10^9 × 79 × 1.6 × 10^-19/(3.95 × 10^6) ≈ 2.9 × 10^-14 m.",
+  "text": "Define 'distance of closest approach'. A 3.95 MeV proton heads straight at a nucleus with Z = 79. Find its distance of closest approach.",
+  "scheme": [
+   [
+    "Definition",
+    0.5
+   ],
+   [
+    "K = kZe^2/r_0",
+    0.5
+   ],
+   [
+    "r_0 ≈ 2.9 × 10^-14 m",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-S53-Q22",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q22",
+  "model": "(a) More charge means a larger potential difference and field between the plates. Beyond the dielectric strength of the medium the field ionises it and charge leaks through (breakdown), so the charge cannot be increased indefinitely.\n(b) Charge Q = CV is shared equally: each has Q/2 at V/2.\nInitial energy ½CV^2. Final: 2 × ½C(V/2)^2 = ¼CV^2. Ratio = 1 : 2.",
+  "text": "(a) 'There is a limit to the charge a given capacitor can store.' Explain.<br>(b) A capacitor is charged by a battery to voltage V, disconnected, and joined across an identical uncharged capacitor. Find the ratio of the total energy stored afterwards to the energy stored at first.",
+  "scheme": [
+   [
+    "(a) Dielectric breakdown",
+    1
+   ],
+   [
+    "(b) Common potential V/2",
+    0.5
+   ],
+   [
+    "Energies",
+    1
+   ],
+   [
+    "Ratio 1 : 2",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S53-Q23",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q23",
+  "model": "(a) Waves bend noticeably round obstacles comparable in size to their wavelength. Sound wavelengths (about a metre) are comparable to the wall, so sound diffracts round it. Light wavelengths (about 500 nm) are tiny compared with the wall, so light hardly bends.\n(b) First minimum: a sin θ = λ, so y = λD/a = 750 × 10^-9 × 1.0/(1.5 × 10^-3) = 5 × 10^-4 m = 0.5 mm.",
+  "text": "(a) 'You cannot see a person on the other side of a boundary wall, but you can hear them.' Explain.<br>(b) Light of wavelength 750 nm falls normally on a slit 1.5 mm wide, and the pattern is seen on a screen 1.0 m away. Find the distance from the central maximum of the nearest point of zero intensity.",
+  "scheme": [
+   [
+    "(a) Diffraction depends on wavelength vs obstacle size",
+    1
+   ],
+   [
+    "(b) a sin θ = λ, y = λD/a",
+    1
+   ],
+   [
+    "y = 0.5 mm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C05-Y2025-S53-Q24",
+  "mch": 5,
+  "topic": "Torque and potential energy of a magnetic dipole in a uniform field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q24",
+  "model": "(a)(i) U = −mB cos 0° = −5 × 0.4 = −2 J.\n(ii) W = U_final − U_initial = −mB cos 180° − (−mB) = 2mB = 4 J.\n(b) U = −mB cos θ is least (−mB) at θ = 0°, when the moment points along the field: the stable position.",
+  "text": "A bar magnet of magnetic moment 5 J/T points along a uniform 0.4 T field. (a) Find (i) its potential energy, (ii) the work needed to turn it through 180°. (b) In which position is its potential energy least?",
+  "scheme": [
+   [
+    "(a)(i) U = −2 J",
+    1
+   ],
+   [
+    "(ii) W = 4 J",
+    1
+   ],
+   [
+    "(b) θ = 0°, aligned with the field",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S53-Q25",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/3",
+  "pq": "Q25",
+  "model": "Critical angle: sin i_c = 1/√2, i_c = 45°.\nThe ray enters AC undeviated and meets the mirrored face BC at 30° incidence; it reflects at 30°. It then meets face AB at 60° incidence, more than 45°, so it is totally internally reflected. It now travels perpendicular to AC and leaves through AC undeviated.\n(b) The ray comes out travelling exactly opposite to the way it went in: deviation = 180°.",
+  "text": "A right-angled prism ABC (refractive index √2), with the right angle at B, 60° at A and 30° at C, rests with face BC on a plane mirror. A ray falls normally on the face AC. (a) Trace its path through the prism. (b) Find the deviation it suffers.",
+  "scheme": [
+   [
+    "i_c = 45°",
+    0.5
+   ],
+   [
+    "Reflection at the mirror",
+    0.5
+   ],
+   [
+    "Total internal reflection at AB",
+    1
+   ],
+   [
+    "Exits AC normally (path traced)",
+    0.5
+   ],
+   [
+    "(b) Deviation 180°",
+    0.5
+   ]
+  ]
+ }
+]

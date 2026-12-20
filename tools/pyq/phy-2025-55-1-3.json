@@ -1,0 +1,356 @@
+[
+ {
+  "same": "C04-Y2025-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "C06-Y2025-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C14-Y2025-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "C13-Y2025-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2025-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C12-Y2025-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C06-Y2025-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2025-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C10-Y2025-Q18a",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2025-Q18b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "C14-Y2025-Q21",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-Q22b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C08-Y2025-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2025-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C13-Y2025-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2025-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-Q33b",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2025-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2025-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2025-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2025-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2025-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "C03-Y2025-Q22a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2025-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2025-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2025-S13-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q1",
+  "model": "a = F/m = kQq/(mr^2) ∝ 1/r^2: very large close to Q and falling off steeply, getting closer and closer to zero as r grows.",
+  "text": "A charge Q is held fixed. Another charge q is placed near it and released. Which graph shows how the acceleration of q varies with its distance r from Q?",
+  "opts": [
+   "A curve falling steeply and levelling towards zero (a ∝ 1/r^2)",
+   "Nearly flat at first, then dropping sharply",
+   "A straight line falling to zero",
+   "A curve rising to a peak and then falling"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-S13-Q02",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q2",
+  "model": "In parallel both have the same voltage V. v_d = eEτ/m = eVτ/(ml), so v_d ∝ 1/l and does not depend on the radius. v_A/v_B = l_B/l_A = 2.",
+  "text": "Conductors A and B of the same material have lengths in the ratio 1 : 2 and radii in the ratio 2 : 3. Connected in parallel across a battery, the ratio v_A/v_B of their electron drift velocities is",
+  "opts": [
+   "2",
+   "1/2",
+   "3/2",
+   "8/9"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C07-Y2025-S13-Q04",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q4",
+  "model": "V_s = 240/20 = 12 V, so I_s = 12/6 = 2 A and the power is 24 W. For an ideal transformer V_pI_p = V_sI_s, so I_p = 24/240 = 0.10 A.",
+  "text": "An ideal transformer has a primary to secondary turns ratio of 20 : 1. 240 V ac is applied to the primary and a 6.0 Ω resistor is connected to the secondary. The current drawn from the source is",
+  "opts": [
+   "4.0 A",
+   "3.8 A",
+   "0.97 A",
+   "0.10 A"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2025-S13-Q07",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q7",
+  "model": "X-rays have a shorter wavelength (higher frequency), so each photon carries more energy and penetrates and ionises tissue more.",
+  "text": "X-rays harm the human body more than ultraviolet radiation because X-rays",
+  "opts": [
+   "have a lower frequency than ultraviolet",
+   "have a shorter wavelength than ultraviolet",
+   "travel faster than ultraviolet in air",
+   "are mechanical waves"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2025-S13-Q08",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q8",
+  "model": "Light escapes inside a circle where the angle of incidence is below C, sin C = 1/n. Radius r = H tan C = H/√(n^2 − 1). Area = πr^2 = πH^2/(n^2 − 1).",
+  "text": "A point source sits at the bottom of a tank filled to depth H with a liquid of refractive index n. The area of the surface through which light can come out is",
+  "opts": [
+   "πH^2/(n − 1)",
+   "πH^2/(n^2 − 1)",
+   "πH^2/√(n^2 − 1)",
+   "πH^2/(n^2 + 1)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2025-S13-Q09",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q9",
+  "model": "K_max = eV_0 = 2.5 eV. (The work function is not needed.)",
+  "text": "In a photoelectric experiment with a metal of work function 2.1 eV, the stopping potential is 2.5 V. The maximum kinetic energy of the photoelectrons is",
+  "opts": [
+   "0.4 eV",
+   "2.1 eV",
+   "2.5 eV",
+   "4.6 eV"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2025-S13-Q17",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q17",
+  "model": "Each reversed cell cancels a correct one: net emf = (n − 4)E. Total resistance nr, so I = (n − 4)E/(nr).\nIn the reversed cell X the current is driven against its emf (it is being charged), so V_X = E + Ir = E + (n − 4)E/n = 2(n − 2)E/n.",
+  "text": "n identical cells, each of emf E and internal resistance r, are joined in series, but two of them, X and Y, are connected the wrong way round. Find the potential difference across cell X.",
+  "scheme": [
+   [
+    "Net emf (n − 4)E and I = (n − 4)E/(nr)",
+    1
+   ],
+   [
+    "V = E + Ir",
+    0.5
+   ],
+   [
+    "V = 2(n − 2)E/n",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S13-Q19",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q19",
+  "model": "1/f = (n_g/n_w − 1)(1/R_1 − 1/R_2) = (1.5/1.33 − 1)(1/17 + 1/17) = 0.128 × 0.118 ≈ 0.0150 per cm.\nf ≈ 66.5 cm (still converging).",
+  "text": "A biconvex glass lens has both faces of radius 17 cm. Find its focal length in water. Refractive indices: glass 1.5, water 1.33.",
+  "scheme": [
+   [
+    "Lens maker's formula relative to water",
+    1
+   ],
+   [
+    "f ≈ 66.5 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S13-Q20",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q20",
+  "model": "E_n = −13.6/n^2: −1.51 eV is n = 3 and −3.40 eV is n = 2.\nr_n = n^2 r_1: r_3 = 9 × 0.53 = 4.77 Å, r_2 = 4 × 0.53 = 2.12 Å.\nThe radius decreases by 2.65 Å.",
+  "text": "An electron in hydrogen falls from the −1.51 eV level to the −3.40 eV level. Find the change in its orbit radius. The ground-state radius is 0.53 Å.",
+  "scheme": [
+   [
+    "n = 3 and n = 2",
+    1
+   ],
+   [
+    "Change = 5 × 0.53 = 2.65 Å (decrease)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S13-Q23",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q23",
+  "model": "(a) B = μ_0I/(2πd). With the current along −x and the point on the +y side, the direction is (−î) × ĵ = −k̂: B = −(μ_0I/2πd) k̂.\n(b) F_m = q v × B = q(−v î) × (−(μ_0I/2πd) k̂) = q v (μ_0I/2πd)(î × k̂) = −(μ_0Iqv/2πd) ĵ (towards the wire).\n(c) Undeviated: qE + F_m = 0, so E = (μ_0Iv/2πd) ĵ.",
+  "text": "A long straight wire lies along the x-axis and carries current I in the −x direction. A particle of charge q is a distance d above it (on the +y side) and moves with velocity v in the −x direction. A uniform electric field E is applied so that the particle carries on undeviated. In terms of î, ĵ and k̂, find (a) the magnetic field B at the particle, (b) the magnetic force F_m on it, (c) the electric field E.",
+  "scheme": [
+   [
+    "(a) B = −(μ_0I/2πd) k̂",
+    1
+   ],
+   [
+    "(b) F_m = −(μ_0Iqv/2πd) ĵ",
+    1
+   ],
+   [
+    "(c) E = (μ_0Iv/2πd) ĵ",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2025-S13-Q24",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q24",
+  "model": "Take the current phasor i = i_m sin(ωt + φ) as reference. V_R = i_mR is in phase with it, V_L = i_mX_L leads it by 90°, and V_C = i_mX_C lags it by 90°.\nV_L and V_C are opposite, giving (V_L − V_C) perpendicular to V_R. The supply phasor is their sum: v_m^2 = V_R^2 + (V_C − V_L)^2 = i_m^2[R^2 + (X_C − X_L)^2].\nImpedance Z = v_m/i_m = √(R^2 + (X_C − X_L)^2).\nPhase: tan φ = (X_C − X_L)/R, the angle between the voltage and the current.",
+  "text": "A source v = v_m sin ωt drives a series LCR circuit. Draw the phasor diagram and use it to find the impedance and the phase difference between the voltage and the current.",
+  "scheme": [
+   [
+    "Phasor diagram",
+    1
+   ],
+   [
+    "Z = √(R^2 + (X_C − X_L)^2)",
+    1
+   ],
+   [
+    "tan φ = (X_C − X_L)/R",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S13-Q26",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/1/3",
+  "pq": "Q26",
+  "model": "(a) Any three: (1) there is a threshold frequency below which no electrons come out, however intense the light; (2) the maximum kinetic energy depends on frequency, not on intensity; (3) emission starts instantly, with no time lag, even in dim light.\n(b) V_0 = (h/e)ν − φ_0/e, so slope = h/e. h = 4.12 × 10^-15 × 1.6 × 10^-19 ≈ 6.59 × 10^-34 J s.",
+  "text": "(a) Name three results of photoelectric experiments that the wave theory of light cannot explain.<br>(b) Millikan found the slope of his stopping-potential against frequency graph to be 4.12 × 10^-15 V s. Find Planck's constant from it.",
+  "scheme": [
+   [
+    "(a) Three features",
+    1.5
+   ],
+   [
+    "(b) slope = h/e",
+    0.5
+   ],
+   [
+    "h ≈ 6.59 × 10^-34 J s",
+    1
+   ]
+  ]
+ }
+]

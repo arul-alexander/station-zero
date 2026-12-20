@@ -1,0 +1,372 @@
+[
+ {
+  "same": "C01-Y2025-S21-Q08",
+  "pq": "Q3"
+ },
+ {
+  "same": "C04-Y2025-S22-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C06-Y2025-S21-Q06",
+  "pq": "Q8"
+ },
+ {
+  "same": "C14-Y2025-S22-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "C12-Y2025-S21-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2025-S22-Q12",
+  "pq": "Q12"
+ },
+ {
+  "same": "C07-Y2025-S21-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C10-Y2025-S21-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C14-Y2025-S22-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C12-Y2025-S21-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S21-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2025-S21-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-S21-Q17b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C13-Y2025-S21-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "C14-Y2025-S21-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "C04-Y2025-S21-Q23a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C04-Y2025-S21-Q23b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S21-Q26",
+  "pq": "Q28"
+ },
+ {
+  "same": "C11-Y2025-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C04-Y2025-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C04-Y2025-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2025-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S21-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2025-S21-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2025-S23-Q01",
+  "mch": 1,
+  "topic": "Field of a dipole on axial and equatorial lines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q1",
+  "model": "A dipole moment points from −q to +q. D_1: qa î. D_2: qa ĵ. Net: qa(î + ĵ).",
+  "text": "Two identical dipoles lie in the x-y plane. Dipole D_1 has −q at (0, 0) and +q at (a, 0). Dipole D_2 has −q at (0, a) and +q at (0, 2a). The net dipole moment of the pair is",
+  "opts": [
+   "qa(î + ĵ)",
+   "−qa(î + ĵ)",
+   "qa(î − ĵ)",
+   "−qa(î − ĵ)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-S23-Q02",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q2",
+  "model": "The ideal voltmeter draws no current, so the ammeter current flows through 24 Ω: V = 24I. Only 12 V and 0.5 A satisfy this.",
+  "text": "An ideal ammeter is in series with a 24 Ω resistor, and an ideal voltmeter is connected across the resistor. A source of internal resistance 3 Ω is connected to the circuit. Which pair of readings (voltmeter, ammeter) is possible?",
+  "opts": [
+   "12.0 V, 2.0 A",
+   "2.0 V, 0.5 A",
+   "6.0 V, 2.0 A",
+   "12 V, 0.5 A"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C05-Y2025-S23-Q04",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q4",
+  "model": "A diamagnetic material is magnetised against the applied field and moves from stronger to weaker field: it is expelled.",
+  "text": "A material placed in a uniform magnetic field is pushed out of it. The material is",
+  "opts": [
+   "non-magnetic",
+   "diamagnetic",
+   "paramagnetic",
+   "ferromagnetic"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2025-S23-Q05",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q5",
+  "model": "As the rod nears the poles it closes the gap in the magnetic path, so the flux through the coil rises. By Lenz's law a current flows in one direction only, making a field that opposes this rise. It is not alternating and not zero.\nNote: the board's figure fixes the winding, and its key is 'anticlockwise'; the options here describe the current without the figure.",
+  "text": "A soft iron rod falls onto the two poles of a U-shaped permanent magnet. A coil is wound on one arm of the magnet. While the rod is falling, the current in the coil is",
+  "opts": [
+   "zero, because the magnet is permanent",
+   "in one direction, with its field opposing the rise in flux",
+   "alternating",
+   "in one direction, with its field aiding the rise in flux"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C07-Y2025-S23-Q07",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q7",
+  "model": "V_s/V_p = N_s/N_p: 1 V per turn. 120 V needs 120 turns: P to S = 20 + 40 + 60 = 120.",
+  "text": "A step-up transformer has 20 turns on its input AB. The output winding is tapped at P, Q, R and S, with 20 turns between P and Q, 40 turns between Q and R and 60 turns between R and S. 20 V is applied across AB. Between which terminals is the output 120 V?",
+  "opts": [
+   "P and Q",
+   "Q and S",
+   "P and R",
+   "P and S"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C09-Y2025-S23-Q09",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q9",
+  "model": "Lens: 1/f_l = (n − 1)/R. Light passes the lens twice and reflects off a plane mirror (power 0): P = 2/f_l = 2(n − 1)/R. f = R/(2(n − 1)).",
+  "text": "The plane face of a plano-convex lens is silvered. The lens material has refractive index n and its curved surface has radius R. It behaves as a concave mirror of focal length",
+  "opts": [
+   "R/n",
+   "R/(n − 1)",
+   "nR",
+   "R/(2(n − 1))"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C10-Y2025-S23-Q18",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q18",
+  "model": "Angular width θ = λ/d. θ = 0.2 × π/180 = 3.49 × 10^-3 rad.\nd = λ/θ = 500 × 10^-9/3.49 × 10^-3 ≈ 1.43 × 10^-4 m ≈ 0.14 mm.",
+  "text": "In a double-slit experiment the angular width of a fringe on the screen is 0.2°. The wavelength used is 500 nm. Find the separation of the slits.",
+  "scheme": [
+   [
+    "θ = λ/d",
+    0.5
+   ],
+   [
+    "θ in radians",
+    0.5
+   ],
+   [
+    "d ≈ 1.43 × 10^-4 m",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S23-Q19",
+  "mch": 9,
+  "topic": "Thin lens formula and magnification",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q19",
+  "model": "O acts as a virtual object: u = +10 cm, f = −15 cm.\n1/v = 1/f + 1/u = −1/15 + 1/10 = 1/30, v = +30 cm.\nOO' = 30 − 10 = 20 cm, away from the lens.",
+  "text": "A beam of light converges towards a point O. A concave lens of focal length 15 cm is placed in its path 10 cm before O. The beam now converges at O'. Find the size and direction of the shift OO'.",
+  "scheme": [
+   [
+    "Lens formula with u = +10, f = −15",
+    0.5
+   ],
+   [
+    "v = 30 cm",
+    0.5
+   ],
+   [
+    "Shift 20 cm",
+    0.5
+   ],
+   [
+    "Away from the lens",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S23-Q20",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q20",
+  "model": "(i) φ_0 = hc/λ_0 = (6.63 × 10^-34 × 3 × 10^8)/(450 × 10^-9 × 1.6 × 10^-19) ≈ 2.76 eV.\n(ii) hν = hc/λ = 4.97 eV for 250 nm. K_max = 4.97 − 2.76 ≈ 2.21 eV.",
+  "text": "The threshold wavelength of a metal is 450 nm. Find (i) its work function in eV and (ii) the maximum energy, in eV, of photoelectrons ejected by 250 nm light.",
+  "scheme": [
+   [
+    "(i) φ_0 ≈ 2.76 eV",
+    1
+   ],
+   [
+    "(ii) K_max ≈ 2.21 eV",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-S23-Q22",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q22",
+  "model": "(a) Conductivity σ is the reciprocal of resistivity: σ = 1/ρ = J/E.\nIn a field E each electron accelerates at eE/m, so the drift speed is v_d = eEτ/m. Current I = neAv_d, so J = I/A = ne^2τE/m.\nσ = J/E = ne^2τ/m.\n(b) ρ = m/(ne^2τ). In a metal n hardly changes with temperature. As temperature rises the ions vibrate more, collisions are more frequent and τ falls, so ρ increases.",
+  "text": "(a) Define electrical conductivity. Derive an expression for the conductivity of a conductor in terms of the number density and relaxation time of its free electrons.<br>(b) Use this expression to explain how the resistivity of a conductor changes with temperature.",
+  "scheme": [
+   [
+    "Definition",
+    0.5
+   ],
+   [
+    "v_d = eEτ/m",
+    0.5
+   ],
+   [
+    "σ = ne^2τ/m",
+    1
+   ],
+   [
+    "(b) τ falls with temperature, ρ rises",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2025-S23-Q24",
+  "mch": 7,
+  "topic": "Resonance in a series LCR circuit",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q24",
+  "model": "(a) The current I is common. V_R is in phase with I, V_L leads I by 90°, V_C lags I by 90°. The resultant: V^2 = V_R^2 + (V_L − V_C)^2 = I^2[R^2 + (X_L − X_C)^2].\nZ = √(R^2 + (X_L − X_C)^2), with X_L = ωL, X_C = 1/(ωC).\n(b) At one frequency X_L = X_C; then Z = R (the least), and the current is largest. This is resonance.\nω_0 = 1/√(LC), so f_0 = 1/(2π√(LC)).",
+  "text": "(a) An ac voltage is applied across a series LCR circuit. Draw the phasor diagram and obtain the impedance of the circuit.<br>(b) Explain resonance in a series LCR circuit and write the resonant frequency.",
+  "scheme": [
+   [
+    "Phasor diagram",
+    1
+   ],
+   [
+    "Z = √(R^2 + (X_L − X_C)^2)",
+    1
+   ],
+   [
+    "Resonance explained",
+    0.5
+   ],
+   [
+    "f_0 = 1/(2π√(LC))",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2025-S23-Q25",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/3",
+  "pq": "Q25",
+  "model": "(a) Intensity ∝ amplitude^2, so m = n^2.\n(b)(i) White: it reflects almost all the light, so the momentum of the light reverses and the change in momentum (hence pressure) is greatest, about 2I/c.\n(ii) Black: it absorbs almost all the light, so the change in momentum is only the incoming momentum, about I/c: the least.",
+  "text": "(a) The amplitude of a light wave is made n times larger, and its intensity becomes m times larger. How are n and m related?<br>(b) White light falls in turn on three identical surfaces: black, yellow and white. On which surface is the pressure of the light (i) greatest and (ii) least? Justify.",
+  "scheme": [
+   [
+    "(a) m = n^2",
+    1
+   ],
+   [
+    "(b)(i) White, with reason",
+    1
+   ],
+   [
+    "(ii) Black, with reason",
+    1
+   ]
+  ]
+ }
+]

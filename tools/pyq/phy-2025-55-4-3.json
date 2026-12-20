@@ -1,0 +1,372 @@
+[
+ {
+  "same": "C05-Y2025-S41-Q04",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2025-S41-Q12",
+  "pq": "Q8"
+ },
+ {
+  "same": "C09-Y2025-S41-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2025-S41-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "C11-Y2025-S41-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2025-S41-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C10-Y2025-S41-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2025-S41-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C14-Y2025-S41-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C07-Y2025-S41-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2025-S41-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2025-S41-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-S41-Q17b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S41-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "C11-Y2025-S41-Q27",
+  "pq": "Q25"
+ },
+ {
+  "same": "C03-Y2025-S41-Q22a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C03-Y2025-S41-Q22b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C08-Y2025-S41-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "C12-Y2025-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2025-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2025-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2025-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2025-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2025-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C06-Y2025-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C07-Y2025-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2025-S43-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q1",
+  "model": "On −q: attraction towards Q of size Qq/(4πε_0r^2) along the line, and qE perpendicular to it. tan θ = qE/(Qq/(4πε_0r^2)) = 4πε_0Er^2/Q, so θ = tan^-1(4πε_0Er^2/Q).",
+  "text": "Point charges Q and −q are a distance r apart in free space. A uniform field E is applied perpendicular to the line joining them. What angle does the net force on −q make with the line joining Q and −q?",
+  "opts": [
+   "tan^-1(4πε_0Er^2/Q)",
+   "cot^-1(4πε_0Er^2/Q)",
+   "tan^-1(QE/(4πε_0r^2))",
+   "cot^-1(QE/(4πε_0r^2))"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-S43-Q02",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q2",
+  "model": "R = ρl/A. A: 2l/(A/2) = 4(l/A). B: l/A. C: (l/2)/(2A) = (1/4)(l/A). So R_A &gt; R_B &gt; R_C.",
+  "text": "Wires A, B and C of the same material have (length, cross-section) = (2l, A/2), (l, A) and (l/2, 2A). Their resistances satisfy",
+  "opts": [
+   "R_A &gt; R_B &gt; R_C",
+   "R_B &gt; R_C &gt; R_A",
+   "R_C &gt; R_A &gt; R_B",
+   "R_A &gt; R_C &gt; R_B"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2025-S43-Q03",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q3",
+  "model": "F = q(v × B) ∝ ĵ × î = −k̂: along the negative z-axis (for positive q).",
+  "text": "A particle of charge q moves along the y-axis in a uniform magnetic field pointing along the x-axis. The magnetic force on it points along the",
+  "opts": [
+   "x-axis",
+   "y-axis",
+   "z-axis",
+   "negative z-axis"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C05-Y2025-S43-Q05",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q5",
+  "model": "μ &lt; μ_0 means μ_r &lt; 1: diamagnetic. Copper is diamagnetic; sodium and aluminium are paramagnetic and iron is ferromagnetic.",
+  "text": "Which substance has a magnetic permeability less than that of free space?",
+  "opts": [
+   "Sodium",
+   "Iron",
+   "Aluminium",
+   "Copper"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2025-S43-Q06",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q6",
+  "model": "|ε| = dΦ/dt = 10t + 4 = 14 V at t = 1 s. I = 14/14 = 1.0 A.",
+  "text": "The flux through a closed coil is Φ = 5t^2 + 4t − 2 (Φ in Wb, t in s). The circuit's resistance is 14 Ω. The induced current at t = 1 s is",
+  "opts": [
+   "0.5 A",
+   "1.0 A",
+   "1.5 A",
+   "2.0 A"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C08-Y2025-S43-Q07",
+  "mch": 8,
+  "topic": "Speed of EM waves and the relations c = fλ, E0 = c B0",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q7",
+  "model": "E_0 = cB_0 = 3 × 10^8 × 6.0 × 10^-4 = 1.8 × 10^5 V/m.",
+  "text": "In an electromagnetic wave in free space the magnetic field amplitude is 6.0 × 10^-4 T. The electric field amplitude is",
+  "opts": [
+   "2 × 10^4 V/m",
+   "1.5 × 10^12 V/m",
+   "1.8 × 10^5 V/m",
+   "0.3 × 10^4 V/m"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2025-S43-Q18",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q18",
+  "model": "β = λD/d, so Δβ = λΔD/d.\nλ = Δβ × d/ΔD = 0.09 × 10^-3 × 2 × 10^-3/0.30 = 6 × 10^-7 m = 600 nm.",
+  "text": "In Young's experiment the screen is moved 30 cm closer to the slits and the fringe width changes by 0.09 mm. The slit separation is 2 mm. Find the wavelength.",
+  "scheme": [
+   [
+    "Δβ = λΔD/d",
+    1
+   ],
+   [
+    "λ = 600 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S43-Q19",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q19",
+  "model": "1/f = (μ − 1)(1/R + 1/R) = 2(μ − 1)/R. For f = R: 2(μ − 1) = 1, so μ = 1.5.\nWith one face flat: 1/f' = (μ − 1)/R = 0.5/R, so f' = 2R.",
+  "text": "Both faces of a biconvex lens have radius of curvature R. Find the condition for its focal length to equal R. If one face is ground flat, what is the new focal length?",
+  "scheme": [
+   [
+    "Lens maker's formula",
+    0.5
+   ],
+   [
+    "μ = 1.5",
+    0.5
+   ],
+   [
+    "Plano-convex 1/f' = (μ − 1)/R",
+    0.5
+   ],
+   [
+    "f' = 2R",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2025-S43-Q20",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q20",
+  "model": "r_n ∝ n^2: r_3 ∝ 9, r_2 ∝ 4.\nChange = (4 − 9)/9 × 100% ≈ −55.6%: the radius decreases by about 55.6%.",
+  "text": "In Bohr's model of hydrogen, find the percentage change in the orbit radius when the electron moves from n = 3 to n = 2.",
+  "scheme": [
+   [
+    "r ∝ n^2",
+    1
+   ],
+   [
+    "Decrease of about 55.6%",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S43-Q23",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q23",
+  "model": "(a) When the particle is at rest, or moves parallel or antiparallel to the field (sin θ = 0).\n(b) Forces on the two sides perpendicular to the wire are equal and opposite and cancel.\nMN (parallel current, at l): attraction F_1 = μ_0I_1I_2l/(2πl) = μ_0I_1I_2/(2π).\nKP (opposite current, at 2l): repulsion F_2 = μ_0I_1I_2l/(2π·2l) = μ_0I_1I_2/(4π).\nNet force = F_1 − F_2 = μ_0I_1I_2/(4π), towards the wire.",
+  "text": "(a) When does a charged particle feel no force in a magnetic field?<br>(b) A square loop MNPK of side l carries current I_2 and lies in the same plane as a long straight wire carrying I_1. Side MN is parallel to the wire at a distance l from it, and side KP is at 2l. The current in MN flows in the same direction as I_1. Find the size of the magnetic force of the wire on the loop.",
+  "scheme": [
+   [
+    "(a) Rest, or v parallel to B",
+    1
+   ],
+   [
+    "(b) Force on MN",
+    0.5
+   ],
+   [
+    "Force on KP",
+    0.5
+   ],
+   [
+    "Net μ_0I_1I_2/(4π)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2025-S43-Q24",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q24",
+  "model": "(a) Field inside: B = μ_0NI/l. Flux linkage: NΦ = N × BA = μ_0N^2AI/l. Since NΦ = LI, L = μ_0N^2A/l.\n(b) |ε| = L dI/dt, so the slope of each line is L. Coil 1 has the steeper line, so the larger self-inductance.",
+  "text": "(a) Derive the self-inductance of a long solenoid of length l, cross-section A and N turns.<br>(b) A graph of induced emf |ε| against the rate of change of current dI/dt gives straight lines through the origin for coils 1 and 2, coil 1 being the steeper. Which coil has the larger self-inductance and why?",
+  "scheme": [
+   [
+    "(a) B = μ_0NI/l",
+    0.5
+   ],
+   [
+    "Flux linkage",
+    0.5
+   ],
+   [
+    "L = μ_0N^2A/l",
+    1
+   ],
+   [
+    "(b) Coil 1: slope = L",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S43-Q26",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/4/3",
+  "pq": "Q26",
+  "model": "(a)(i) Path difference = nλ (n = 0, 1, 2, ...). (ii) Path difference = (n + ½)λ.\nNo: two separate sodium lamps are not coherent; their phase difference changes randomly, so no steady pattern forms.\n(b) β = λD/d. Red light has a longer wavelength than green, so the fringe width increases.",
+  "text": "(a) State the conditions, in terms of wavelength, for light from two coherent sources to interfere (i) constructively, (ii) destructively. Do they apply to light from two separate sodium lamps? Give a reason.<br>(b) In Young's experiment green light is replaced by red light of the same intensity. How does the fringe width change? Justify.",
+  "scheme": [
+   [
+    "(a)(i) nλ",
+    0.5
+   ],
+   [
+    "(ii) (n + ½)λ",
+    0.5
+   ],
+   [
+    "Not for two lamps: not coherent",
+    1
+   ],
+   [
+    "(b) Fringe width increases, β ∝ λ",
+    1
+   ]
+  ]
+ }
+]

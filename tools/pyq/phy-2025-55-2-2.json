@@ -1,0 +1,416 @@
+[
+ {
+  "same": "C06-Y2025-S21-Q06",
+  "pq": "Q3"
+ },
+ {
+  "same": "C12-Y2025-S21-Q10",
+  "pq": "Q8"
+ },
+ {
+  "same": "C01-Y2025-S21-Q08",
+  "pq": "Q10"
+ },
+ {
+  "same": "C10-Y2025-S21-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C07-Y2025-S21-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C12-Y2025-S21-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2025-S21-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2025-S21-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2025-S21-Q17b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S21-Q26",
+  "pq": "Q23"
+ },
+ {
+  "same": "C04-Y2025-S21-Q23a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C04-Y2025-S21-Q23b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S21-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C13-Y2025-S21-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "C11-Y2025-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C09-Y2025-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2025-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2025-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2025-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2025-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C02-Y2025-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C04-Y2025-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2025-S22-Q01",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q1",
+  "model": "P is now inside a hollow conductor. Charges on the conductor rearrange so that the field everywhere inside the cavity is zero.",
+  "text": "Two identical point charges sit at vertices A and B of an equilateral triangle of side l. The field at the third vertex P has size E. A hollow conducting sphere of radius l/4 is now placed with its centre at P. The field at P becomes",
+  "opts": [
+   "E",
+   "E/2",
+   "2E",
+   "zero"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2025-S22-Q02",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q2",
+  "model": "Open: V = E = 12 V. Closed: I = 12/(9.5 + 0.5) = 1.2 A, V = 12 − 1.2 × 0.5 = 11.4 V. Ratio = 12/11.4 ≈ 1.05.",
+  "text": "A 12 V battery of internal resistance 0.5 Ω is connected through a key to a 9.5 Ω resistor. The ratio of the battery's terminal voltage with the key open to that with the key closed is",
+  "opts": [
+   "1.05",
+   "1",
+   "0.95",
+   "1.1"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C05-Y2025-S22-Q04",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q4",
+  "model": "A diamagnetic material is magnetised opposite to the applied field whichever pole it faces, and is pushed towards weaker field: it is repelled by both poles.",
+  "text": "A diamagnetic substance is brought near the north pole and then near the south pole of a bar magnet. It is",
+  "opts": [
+   "repelled by the north pole and attracted by the south pole",
+   "attracted by the north pole and repelled by the south pole",
+   "attracted by both poles",
+   "repelled by both poles"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2025-S22-Q05",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q5",
+  "model": "L_1 = μ_0n_1^2πr_1^2l and M = μ_0n_1n_2πr_1^2l (only the inner area links both). L_1/M = n_1/n_2.",
+  "text": "Two long solenoids of radii r_1 and r_2 (&gt; r_1), with n_1 and n_2 turns per unit length, are wound coaxially one over the other. The ratio of the inner solenoid's self-inductance to their mutual inductance is",
+  "opts": [
+   "n_1/n_2",
+   "n_2/n_1",
+   "n_1r_1^2/(n_2r_2^2)",
+   "n_2r_1^2/(n_1r_2^2)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2025-S22-Q06",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q6",
+  "model": "dB = (μ_0/4π) I (dl × r)/r^3 with dl = 0.01 î, r = î + ĵ, r = √2 m. dl × r = 0.01 k̂.\ndB = 10^-7 × 0.01/(2√2) k̂ = (5.0/√2) × 10^-10 k̂ T.",
+  "text": "A 1 cm piece of conductor carrying 1 A along the x direction lies centred at the origin. Its magnetic field at (1 m, 1 m, 0) is",
+  "opts": [
+   "1.0 × 10^-9 k̂ T",
+   "−1.0 × 10^-9 k̂ T",
+   "(5.0/√2) × 10^-10 k̂ T",
+   "−(5.0/√2) × 10^-10 k̂ T"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2025-S22-Q07",
+  "mch": 6,
+  "topic": "AC generator",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q7",
+  "model": "ω = 2π × 0.5 = π rad/s. ε_0 = NBAω = 100 × 0.02 × 0.1 × π ≈ 0.63 V.",
+  "text": "An ac generator coil of 100 turns, each of area 0.1 m^2, turns at half a revolution per second in a 0.02 T field. The peak emf is",
+  "opts": [
+   "0.31 V",
+   "0.20 V",
+   "0.63 V",
+   "0.10 V"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2025-S22-Q09",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q9",
+  "model": "A mirror works by reflection; f = R/2 depends only on its shape, not on the surrounding medium. It stays f.",
+  "text": "A concave mirror has focal length f in air. Immersed in a liquid of refractive index 5/3, its focal length becomes",
+  "opts": [
+   "5f/3",
+   "3f/5",
+   "2f/3",
+   "f"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2025-S22-Q11",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q11",
+  "model": "High resistance means reverse bias. The depletion layer is an insulating region between two conducting regions, so the diode behaves like a capacitor.\nNote: the board printed 'a resistor' as option (A) and accepted both (A) and (C); option (A) is replaced here so that only one answer is right.",
+  "text": "When the resistance measured between the p and n ends of a p-n junction diode is high, the diode can act as",
+  "opts": [
+   "an amplifier",
+   "an inductor",
+   "a capacitor",
+   "a switch"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2025-S22-Q12",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q12",
+  "model": "E_n = −13.6/n^2: n^2 = 13.6/0.544 = 25, so n = 5.",
+  "text": "The ground-state energy of hydrogen is −13.6 eV. In the orbit with quantum number n the energy is −0.544 eV. n is",
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2025-S22-Q16",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q16",
+  "model": "Both are true and R explains A: forward bias narrows the depletion layer and reverse bias widens it, so its thickness is not fixed.",
+  "text": "Assertion (A): The thickness of the depletion layer in a semiconductor diode is not fixed.<br>Reason (R): The depletion layer thickness depends on several factors, such as the bias applied.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C10-Y2025-S22-Q18",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q18",
+  "model": "Wavefront AB meets the boundary at A. While B travels BC = v_1τ to the boundary, the wavelet from A spreads into medium 2 to radius AE = v_2τ. The tangent CE is the refracted wavefront.\nsin i = BC/AC = v_1τ/AC; sin r = AE/AC = v_2τ/AC.\nsin i/sin r = v_1/v_2 = n_2/n_1, so n_1 sin i = n_2 sin r.",
+  "text": "Use Huygens' principle to show refraction of a plane wave at a plane boundary and prove Snell's law.",
+  "scheme": [
+   [
+    "Diagram with refracted wavefront",
+    1
+   ],
+   [
+    "sin i/sin r = v_1/v_2 = n_2/n_1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S22-Q19",
+  "mch": 9,
+  "topic": "Thin lens formula and magnification",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q19",
+  "model": "Lens A: u = −30 cm, 1/v = 1/10 − 1/30 = 1/15, v = +15 cm: a real image at the 65 cm mark.\nLens B: this image is 5 cm in front of B, u = −5 cm. 1/v = 1/10 − 1/5 = −1/10, v = −10 cm.\nThe final image is at the 60 cm mark (10 cm in front of B): virtual. Magnification (−0.5) × (2) = −1: inverted and the same size as the object.",
+  "text": "Two convex lenses A and B, each of focal length 10.0 cm, stand on an optical bench at the 50.0 cm and 70.0 cm marks. An object is at the 20.0 cm mark. Find the position and nature of the final image.",
+  "scheme": [
+   [
+    "Image by A at 65 cm",
+    1
+   ],
+   [
+    "Final image at 60 cm, virtual",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2025-S22-Q20",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q20",
+  "model": "K_max = hν − φ_0: 0.5 eV and 2.5 eV.\nv ∝ √K, so v_1/v_2 = √(0.5/2.5) = 1/√5.",
+  "text": "Photons of energy 2.5 eV and then 4.5 eV fall on a metal of work function 2.0 eV. Find the ratio of the maximum speeds of the emitted electrons.",
+  "scheme": [
+   [
+    "K_1 = 0.5 eV, K_2 = 2.5 eV",
+    1
+   ],
+   [
+    "v_1 : v_2 = 1 : √5",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2025-S22-Q22",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q22",
+  "model": "(a) Resistivity is the resistance of a conductor of unit length and unit cross-section (ρ = RA/l). For metals ρ = ρ_0[1 + α(T − T_0)]: it rises with temperature. Graph for copper: rising almost linearly over a wide range, curving and levelling off to a small value at very low temperatures.\n(b)(i) I = E/(R + r). With a small E, a large I is possible only if r is small.\n(ii) If a high-voltage battery were short-circuited, a small r would let a dangerously large current flow; a large r limits the current to a safe value.",
+  "text": "(a) Define the resistivity of a conductor. How does it depend on temperature? Sketch the resistivity of copper against temperature.<br>(b) Justify: (i) a low-voltage battery that must supply a large current needs a low internal resistance; (ii) a high-voltage battery must have a large internal resistance.",
+  "scheme": [
+   [
+    "(a) Definition",
+    0.5
+   ],
+   [
+    "Temperature dependence",
+    0.5
+   ],
+   [
+    "Graph",
+    1
+   ],
+   [
+    "(b)(i)",
+    0.5
+   ],
+   [
+    "(ii)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2025-S22-Q24",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q24",
+  "model": "Peak value i_0: the largest value the current reaches in a cycle. Rms value: the steady current that would produce the same heating in a resistor as the ac does on average.\ni = i_0 sin ωt. Mean of i^2 over a cycle: (1/T)∫ i_0^2 sin^2 ωt dt = (i_0^2/2T)∫(1 − cos 2ωt) dt = i_0^2/2 (the cosine averages to zero).\ni_rms = √(mean of i^2) = i_0/√2 ≈ 0.707i_0.",
+  "text": "Distinguish between the peak value and the rms value of an alternating current. Derive the rms value in terms of the peak value.",
+  "scheme": [
+   [
+    "Definitions",
+    1
+   ],
+   [
+    "Average of i^2 = i_0^2/2",
+    1.5
+   ],
+   [
+    "i_rms = i_0/√2",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2025-S22-Q25",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/2/2",
+  "pq": "Q25",
+  "model": "(a) By accelerated (for example oscillating) charges; the changing electric and magnetic fields sustain each other and travel outwards.\n(b) E × B points along the direction of travel (up). With E west: west × south = up (taking east x, north y, up z: (−x̂) × (−ŷ) = ẑ). So B points south.\n(c) Shortest radio wavelength ≈ 0.1 m; longest gamma wavelength ≈ 10^-12 m. Ratio ≈ 10^11.",
+  "text": "(a) How is an electromagnetic wave produced?<br>(b) An electromagnetic wave travels vertically upwards. At one instant its electric field points west. Which way does its magnetic field point then?<br>(c) Estimate the ratio of the shortest wavelength of radio waves to the longest wavelength of gamma rays.",
+  "scheme": [
+   [
+    "(a) Accelerated charges",
+    1
+   ],
+   [
+    "(b) South",
+    1
+   ],
+   [
+    "(c) About 10^11",
+    1
+   ]
+  ]
+ }
+]

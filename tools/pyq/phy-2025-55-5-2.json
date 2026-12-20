@@ -1,0 +1,335 @@
+[
+ {
+  "same": "C08-Y2025-S51-Q07",
+  "pq": "Q1"
+ },
+ {
+  "same": "C02-Y2025-S51-Q02",
+  "pq": "Q3"
+ },
+ {
+  "same": "C10-Y2025-S51-Q11",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2025-S51-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C03-Y2025-S51-Q03",
+  "pq": "Q7"
+ },
+ {
+  "same": "C08-Y2025-S51-Q09",
+  "pq": "Q8"
+ },
+ {
+  "same": "C11-Y2025-S51-Q12",
+  "pq": "Q9"
+ },
+ {
+  "same": "C04-Y2025-S51-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "C12-Y2025-S51-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C12-Y2025-S51-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C13-Y2025-S51-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2025-S51-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2025-S51-Q18a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2025-S51-Q18b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C11-Y2025-S51-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "C02-Y2025-S51-Q28a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C01-Y2025-S51-Q28b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C14-Y2025-S51-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "C14-Y2025-S51-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "C11-Y2025-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C04-Y2025-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C06-Y2025-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C06-Y2025-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2025-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2025-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C03-Y2025-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2025-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C08-Y2025-S51-Q08",
+  "pq": "Q11"
+ },
+ {
+  "id": "C02-Y2025-S52-Q02",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q2",
+  "model": "3/6 = 6/12, so the bridge is balanced: C and D are at the same potential and the 1 μF capacitor holds no charge.\nUpper path: 3 and 6 in series = 2 μF. Lower path: 6 and 12 in series = 4 μF. In parallel: 6 μF.",
+  "text": "Find the effective capacitance between A and B. From A, 3 μF goes to C and 6 μF goes to D. From C, 6 μF goes to B; from D, 12 μF goes to B. A 1 μF capacitor joins C and D.",
+  "opts": [
+   "4/3 μF",
+   "2 μF",
+   "3/2 μF",
+   "6 μF"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2025-S52-Q06",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q6",
+  "model": "It raises the voltage and, since the power stays (nearly) the same, lowers the current: low voltage, large current in; high voltage, small current out.",
+  "text": "A step-up transformer converts",
+  "opts": [
+   "high voltage, large current to low voltage, small current",
+   "high voltage, small current to low voltage, small current",
+   "low voltage, large current to high voltage, small current",
+   "low voltage, small current to high voltage, large current"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2025-S52-Q10",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q10",
+  "model": "Shift = t(1 − 1/μ) = 6(1 − 2/3) = 2 cm.",
+  "text": "A glass slab (μ = 1.5) 6 cm thick lies on a printed page. The letters appear raised by",
+  "opts": [
+   "2 cm",
+   "1 cm",
+   "4 cm",
+   "3 cm"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2025-S52-Q18",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q18",
+  "model": "The volume is unchanged, so doubling the length halves the cross-section: R = ρl/A becomes ρ(2l)/(A/2) = 4R.\n4X = 40, so X = 10 Ω.",
+  "text": "A wire of resistance X ohm is slowly stretched to twice its length. Its new resistance is 40 Ω. Find X.",
+  "scheme": [
+   [
+    "New area A/2, R' = 4R",
+    1
+   ],
+   [
+    "X = 10 Ω",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S52-Q19",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q19",
+  "model": "B = μ_0NI/(2r) = 4π × 10^-7 × 200 × 0.40/(2 × 0.04) ≈ 1.26 × 10^-3 T.\nA clockwise current seen from above gives a field pointing vertically downwards at the centre (right-hand rule).",
+  "text": "A flat circular coil of 200 turns, each of radius 4.0 cm, lies horizontally and carries 0.40 A clockwise (seen from above). Find the size and direction of the magnetic field at its centre.",
+  "scheme": [
+   [
+    "B = μ_0NI/2r",
+    0.5
+   ],
+   [
+    "B ≈ 1.26 × 10^-3 T",
+    1
+   ],
+   [
+    "Vertically downward",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2025-S52-Q20",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q20",
+  "model": "(a) When nucleons bind together, binding energy is released; by E = mc^2 this energy comes from mass, so the nucleus has less mass than its separate parts (the mass defect).\n(b) A strong, attractive nuclear force acts between all nucleons (p-p, n-n, n-p). Over short distances (a few fm) it is much stronger than the Coulomb repulsion, so it holds the nucleus together.",
+  "text": "(a) Why is a nucleus always lighter than the total mass of its free protons and neutrons?<br>(b) How is the Coulomb repulsion between protons in a nucleus overcome?",
+  "scheme": [
+   [
+    "(a) Mass defect equals binding energy released",
+    1
+   ],
+   [
+    "(b) Strong short-range nuclear force",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2025-S52-Q24",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q24",
+  "model": "Charge Q = CV stays fixed; C = ε_0A/d becomes C' = C/2.\n(a) V' = Q/C' = 2V.\n(b) E = σ/ε_0 = Q/(ε_0A) = V/d: unchanged.\n(c) W = U' − U = Q^2/(2C') − Q^2/(2C) = Q^2/(2C) = ½CV^2 = ε_0AV^2/(2d).",
+  "text": "A capacitor with plate area A and separation d is charged by a battery to voltage V. The battery is disconnected and the plates are slowly pulled apart to separation 2d. Find (a) the new potential difference, (b) the field between the plates, (c) the work done in pulling the plates apart.",
+  "scheme": [
+   [
+    "(a) V' = 2V",
+    1
+   ],
+   [
+    "(b) E = V/d unchanged",
+    1
+   ],
+   [
+    "(c) W = ε_0AV^2/(2d)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2025-S52-Q25",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q25",
+  "model": "A plane wavefront AB meets the mirror MN at A at angle i. In the time τ that B takes to reach C on the mirror (BC = vτ), a secondary wavelet from A spreads out to radius AE = vτ. The tangent CE from C to this wavelet is the reflected wavefront.\nTriangles ABC and CEA are right-angled, share AC, and have BC = AE. So they are congruent, and ∠BAC = ∠ECA: i = r.\nThe incident ray, reflected ray and normal all lie in the plane of the diagram.",
+  "text": "Use Huygens' principle to describe the reflection of a plane wavefront at a reflecting surface, and so prove the laws of reflection.",
+  "scheme": [
+   [
+    "Diagram with incident and reflected wavefronts",
+    1
+   ],
+   [
+    "Congruent triangles",
+    1
+   ],
+   [
+    "i = r",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2025-S52-Q26",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q26",
+  "model": "Refraction at the surface at B, from glass (n_1 = 1.5) into air (n_2 = 1). Take B as origin and light travelling from P towards B as positive.\nu = −(7 + 1.75) = −8.75 cm; R = −7 cm (centre on the incoming side).\nn_2/v − n_1/u = (n_2 − n_1)/R: 1/v + 1.5/8.75 = −0.5/(−7). 1/v = 0.0714 − 0.1714 = −0.1, v = −10 cm.\nThe image is virtual, 10 cm from B inside the sphere (3 cm from C, beyond P on the A side).",
+  "text": "An air bubble is trapped at P inside a glass sphere (n = 1.5) of radius 7 cm, on the diameter AB, with P 1.75 cm from the centre C towards A. Find the nature and position of the image seen from B, and draw a ray diagram.",
+  "scheme": [
+   [
+    "Formula with signs",
+    1
+   ],
+   [
+    "v = −10 cm",
+    1
+   ],
+   [
+    "Virtual image, with ray diagram",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2025-S52-Q27",
+  "mch": 4,
+  "topic": "Ampere's circuital law, straight wire and solenoid",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 55/5/2",
+  "pq": "Q27",
+  "model": "(a) Take a circular Amperian loop of radius r centred on the wire. By symmetry B has the same size everywhere on it and is tangent to it.\n∮B·dl = B × 2πr = μ_0I, so B = μ_0I/(2πr).\n(b) The wire has high symmetry, so Ampere's law gives B in one step. Biot-Savart would need an integration over the whole infinite length.",
+  "text": "(a) Use Ampere's law to derive the magnetic field of an infinitely long straight wire carrying current.<br>(b) Why is Ampere's law used for this rather than the Biot-Savart law?",
+  "scheme": [
+   [
+    "(a) Amperian loop and symmetry",
+    1
+   ],
+   [
+    "B = μ_0I/(2πr)",
+    1
+   ],
+   [
+    "(b) Symmetry makes Ampere's law simpler",
+    1
+   ]
+  ]
+ }
+]

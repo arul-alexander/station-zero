@@ -1,0 +1,389 @@
+[
+{
+"same": "MA10-Y2026-S31-Q15",
+"pq": "Q1"
+},
+{
+"same": "MA11-Y2026-S31-Q16",
+"pq": "Q2"
+},
+{
+"id": "MA11-Y2026-S33-Q03",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q3",
+"text": "Lines \\(l_1\\) and \\(l_2\\) have direction ratios \\(\\langle1,0,0\\rangle\\) and \\(\\langle0,-1,0\\rangle\\). Direction ratios of a line perpendicular to both are",
+"model": "\\(\\hat i\\times(-\\hat j)=-\\hat k\\), so \\(\\langle0,0,-1\\rangle\\). (The lines are along the \\(x\\)- and \\(y\\)-axes, so the answer is along the \\(z\\)-axis.)",
+"opts": [
+"\\(\\langle1,1,0\\rangle\\)",
+"\\(\\langle0,0,-1\\rangle\\)",
+"\\(\\langle1,1,1\\rangle\\)",
+"\\(\\langle1,0,-1\\rangle\\)"
+],
+"ans": 1
+},
+{
+"same": "MA13-Y2026-S31-Q18",
+"pq": "Q4"
+},
+{
+"id": "MA02-Y2026-S33-Q05",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q5",
+"text": "Find the domain of \\(\\cos^{-1}(4x+1)\\).",
+"model": "\\(-1\\le4x+1\\le1\\iff-2\\le4x\\le0\\iff-\\dfrac12\\le x\\le0\\).",
+"opts": [
+"[−1, 1]",
+"[−3, 5]",
+"[−4, 4]",
+"\\(\\left[-\\dfrac12,0\\right]\\)"
+],
+"ans": 3
+},
+{
+"same": "MA04-Y2026-S31-Q02",
+"pq": "Q6"
+},
+{
+"same": "MA03-Y2026-S31-Q03",
+"pq": "Q7"
+},
+{
+"id": "MA03-Y2026-S33-Q08",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q8",
+"text": "\\(\\begin{bmatrix}2&1\\end{bmatrix}X=\\begin{bmatrix}3&4&5\\end{bmatrix}\\). What is the order of \\(X\\)?",
+"model": "A \\(1\\times2\\) matrix times \\(X\\) gives \\(1\\times3\\), so \\(X\\) has 2 rows and 3 columns.",
+"opts": [
+"\\(3\\times1\\)",
+"\\(2\\times3\\)",
+"\\(1\\times2\\)",
+"\\(1\\times3\\)"
+],
+"ans": 1
+},
+{
+"same": "MA03-Y2026-S31-Q05",
+"pq": "Q9"
+},
+{
+"id": "MA04-Y2026-S33-Q10",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q10",
+"text": "\\(A\\) is \\(3\\times3\\) and \\(A(\\operatorname{adj}A)=\\begin{bmatrix}3&0&0\\\\0&3&0\\\\0&0&3\\end{bmatrix}\\). Find \\(|2A|\\).",
+"model": "\\(A(\\operatorname{adj}A)=|A|I\\), so \\(|A|=3\\). For order 3, \\(|2A|=2^3|A|=24\\).",
+"opts": [
+"6",
+"54",
+"12",
+"24"
+],
+"ans": 3
+},
+{
+"same": "MA05-Y2026-S31-Q07",
+"pq": "Q11"
+},
+{
+"id": "MA05-Y2026-S33-Q12",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q12",
+"text": "If \\(2\\cos^{-1}x=y\\), then \\(\\dfrac{dy}{dx}=\\)",
+"model": "\\(\\dfrac{dy}{dx}=-\\dfrac2{\\sqrt{1-x^2}}\\). Here \\(x=\\cos\\dfrac y2\\) with \\(\\dfrac y2\\in[0,\\pi]\\), so \\(\\sqrt{1-x^2}=\\sin\\dfrac y2\\) and \\(\\dfrac{dy}{dx}=-2\\operatorname{cosec}\\dfrac y2\\).",
+"opts": [
+"\\(-2\\sin^{-1}x\\)",
+"\\(-\\dfrac12\\sin\\dfrac y2\\)",
+"\\(\\dfrac{-1}{\\sqrt{1-2x^2}}\\)",
+"\\(-2\\operatorname{cosec}\\dfrac y2\\)"
+],
+"ans": 3
+},
+{
+"same": "MA06-Y2026-S31-Q09",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2026-S33-Q14",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int\\frac{\\cos x}{\\sqrt{\\sin^2x+1}}\\,dx=\\)",
+"model": "Put \\(t=\\sin x\\): \\(\\displaystyle\\int\\frac{dt}{\\sqrt{t^2+1}}=\\log\\left|t+\\sqrt{t^2+1}\\right|+C\\).",
+"opts": [
+"\\(\\tan^{-1}(\\sin x)+C\\)",
+"\\(\\sin^{-1}(\\sin x)+C\\)",
+"\\(\\log\\left|\\sin x+\\sqrt{1+\\sin^2x}\\right|+C\\)",
+"\\(\\log\\left|\\sin x-\\sqrt{\\sin^2x+1}\\right|+C\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2026-S31-Q11",
+"pq": "Q15"
+},
+{
+"same": "MA08-Y2026-S31-Q12",
+"pq": "Q16"
+},
+{
+"same": "MA09-Y2026-S31-Q13",
+"pq": "Q17"
+},
+{
+"same": "MA10-Y2026-S31-Q14",
+"pq": "Q18"
+},
+{
+"same": "MA09-Y2026-S31-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA10-Y2026-S31-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA11-Y2026-S31-Q25a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA11-Y2026-S31-Q25b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA05-Y2026-S23-Q23",
+"pq": "Q22"
+},
+{
+"id": "MA06-Y2026-S33-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q23",
+"text": "Find the sub-interval of \\((0,\\infty)\\) on which \\(f(x)=x\\log x\\) is increasing.",
+"model": "\\(\\log x+1>0\\) exactly when \\(x>e^{-1}\\). So \\(f\\) increases on \\(\\left(\\dfrac1e,\\infty\\right)\\) and decreases on \\(\\left(0,\\dfrac1e\\right)\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\log x+1\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\iff x>\\dfrac1e\\): increasing on \\(\\left(\\dfrac1e,\\infty\\right)\\)",
+1
+]
+]
+},
+{
+"same": "MA02-Y2026-S31-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA01-Y2026-S31-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2026-S31-Q24",
+"pq": "Q25"
+},
+{
+"same": "MA13-Y2026-S31-Q31",
+"pq": "Q26"
+},
+{
+"same": "MA07-Y2026-S31-Q26a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA07-Y2026-S31-Q26b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA07-Y2026-S33-Q28",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q28",
+"text": "Evaluate \\(\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin^2x}{1+\\sin2x}\\,dx\\).",
+"model": "\\(\\sin2x\\) is unchanged by \\(x\\to\\dfrac\\pi2-x\\), so the two forms add to \\(\\displaystyle\\int_0^{\\pi/2}\\frac{dx}{(\\sin x+\\cos x)^2}=1\\). Hence \\(I=\\dfrac12\\).",
+"scheme": [
+[
+"Replace \\(x\\) by \\(\\dfrac\\pi2-x\\): \\(I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\cos^2x}{1+\\sin2x}\\,dx\\); add: \\(2I=\\displaystyle\\int_0^{\\pi/2}\\frac{dx}{1+\\sin2x}\\)",
+1
+],
+[
+"\\(1+\\sin2x=(\\sin x+\\cos x)^2\\), so \\(2I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\sec^2x}{(1+\\tan x)^2}dx=\\left[-\\frac1{1+\\tan x}\\right]_0^{\\pi/2}=1\\)",
+1.5
+],
+[
+"\\(I=\\dfrac12\\)",
+0.5
+]
+]
+},
+{
+"same": "MA07-Y2026-S31-Q28a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2026-S31-Q28b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA09-Y2026-S13-Q30a",
+"pq": "Q30 (a)"
+},
+{
+"id": "MA09-Y2026-S33-Q30b",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q30 (b) (OR)",
+"text": "Solve \\(\\sin x\\cos y\\,dx+\\cos x\\sin y\\,dy=0\\), given \\(y=\\dfrac\\pi4\\) when \\(x=0\\).",
+"model": "Separating gives \\(\\sec x\\sec y=c\\). At \\(x=0\\), \\(\\sec\\dfrac\\pi4=\\sqrt2\\), so the solution is \\(\\sec x\\sec y=\\sqrt2\\) (equivalently \\(\\cos x\\cos y=\\dfrac1{\\sqrt2}\\)).",
+"scheme": [
+[
+"Divide by \\(\\cos x\\cos y\\): \\(\\tan x\\,dx+\\tan y\\,dy=0\\)",
+1
+],
+[
+"\\(\\log|\\sec x|+\\log|\\sec y|=\\log|c|\\), i.e. \\(\\sec x\\sec y=c\\)",
+1
+],
+[
+"\\(x=0,\\ y=\\dfrac\\pi4\\Rightarrow c=\\sqrt2\\): \\(\\sec x\\sec y=\\sqrt2\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2026-S31-Q30",
+"pq": "Q31"
+},
+{
+"same": "MA11-Y2026-S31-Q35a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2026-S31-Q35b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA01-Y2026-S33-Q33",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q33",
+"text": "\\(f:\\mathbb R_+\\to A\\), \\(f(x)=4x^2+12x+15\\), where \\(\\mathbb R_+=[0,\\infty)\\). Show that \\(f\\) is one-one, find the set \\(A\\) for which \\(f\\) is onto, and decide whether some \\(a\\in\\mathbb R_+\\) has \\(f(a)=7\\).",
+"model": "Note: the board paper wrote \\(A\\subset\\mathbb N\\), which makes \\(f\\) not a function (e.g. \\(f(0.1)\\) is not a natural number); CBSE gave full marks for any attempt. Corrected here: \\(f\\) is increasing on \\([0,\\infty)\\) (\\(f^{\\prime}=8x+12>0\\)), so it is one-one; its values fill \\([15,\\infty)\\), so \\(A=[15,\\infty)\\); and 7 is not a value.",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow(x_1-x_2)(4x_1+4x_2+12)=0\\Rightarrow x_1=x_2\\): one-one",
+2
+],
+[
+"\\(f(x)=(2x+3)^2+6\\) with \\(2x+3\\ge3\\): range \\([15,\\infty)\\), so \\(A=[15,\\infty)\\)",
+2
+],
+[
+"\\(7<15\\): no \\(a\\in\\mathbb R_+\\) has \\(f(a)=7\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2026-S33-Q34",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/3/3",
+"pq": "Q34",
+"text": "Solve graphically: maximise \\(Z=8x+8y\\) subject to \\(x-20\\le0\\), \\(2x+3y\\le120\\), \\(2x+y\\le60\\), \\(x\\ge0\\), \\(y\\ge0\\).",
+"model": "\\(2x+3y=120\\) and \\(2x+y=60\\) meet at \\((15,30)\\); \\(x=20\\) meets \\(2x+y=60\\) at \\((20,20)\\). The largest corner value is \\(Z=8(15+30)=360\\).",
+"scheme": [
+[
+"Feasible region drawn correctly",
+3
+],
+[
+"Corners \\((0,0)\\), \\((20,0)\\), \\((20,20)\\), \\((15,30)\\), \\((0,40)\\) with \\(Z\\) = 0, 160, 320, 360, 320",
+1.5
+],
+[
+"Maximum 360 at \\((15,30)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA04-Y2026-S31-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2026-S31-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA08-Y2026-S31-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2026-S31-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA13-Y2026-S31-Q37",
+"pq": "Q38"
+}
+]

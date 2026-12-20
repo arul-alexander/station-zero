@@ -1,0 +1,377 @@
+[
+{
+"id": "MA03-Y2026-S53-Q01",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q1",
+"text": "For a square matrix \\(A\\) with real entries, \\(A+A'\\) is symmetric. Which statement is then true?",
+"model": "\\((A-A')'=A'-A=-(A-A')\\) for every square matrix, so \\(A-A'\\) is skew-symmetric. \\(A\\) itself need not be either.",
+"opts": [
+"\\(A-A'\\) can never be skew-symmetric",
+"\\(A-A'\\) is skew-symmetric",
+"\\(A\\) is always symmetric",
+"\\(A\\) is always skew-symmetric"
+],
+"ans": 1
+},
+{
+"id": "MA03-Y2026-S53-Q02",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q2",
+"text": "A square matrix \\(B=[b_{ij}]_{m\\times m}\\) is called a diagonal matrix when",
+"model": "Every entry off the main diagonal is zero; the diagonal entries can be anything.",
+"opts": [
+"\\(b_{ij}=0\\) for \\(i=j\\)",
+"\\(b_{ij}=1\\) for \\(i=j\\)",
+"\\(b_{ij}=1\\) for \\(i\\ne j\\)",
+"\\(b_{ij}=0\\) for \\(i\\ne j\\)"
+],
+"ans": 3
+},
+{
+"same": "MA04-Y2026-S51-Q05",
+"pq": "Q3"
+},
+{
+"same": "MA05-Y2026-S51-Q06",
+"pq": "Q4"
+},
+{
+"same": "MA02-Y2026-S51-Q03",
+"pq": "Q5"
+},
+{
+"same": "MA03-Y2026-S51-Q04",
+"pq": "Q6"
+},
+{
+"same": "MA10-Y2026-S51-Q17",
+"pq": "Q7"
+},
+{
+"same": "MA13-Y2026-S52-Q17",
+"pq": "Q8"
+},
+{
+"same": "MA04-Y2026-S51-Q07",
+"pq": "Q9"
+},
+{
+"id": "MA07-Y2026-S53-Q10",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q10",
+"text": "\\(\\displaystyle\\int\\sqrt{\\frac{1+\\cos x}{1-\\cos x}}\\,dx=\\) (where \\(\\sin\\dfrac x2>0\\), \\(\\cos\\dfrac x2>0\\))",
+"model": "\\(\\dfrac{1+\\cos x}{1-\\cos x}=\\dfrac{2\\cos^2(x/2)}{2\\sin^2(x/2)}=\\cot^2\\dfrac x2\\), so the integral is \\(\\displaystyle\\int\\cot\\frac x2\\,dx=2\\log\\left|\\sin\\frac x2\\right|+C\\).",
+"opts": [
+"\\(2\\log\\left|\\sin\\dfrac x2\\right|+C\\)",
+"\\(\\dfrac12\\log|\\sin2x|+C\\)",
+"\\(\\log|1-\\cos2x|+C\\)",
+"\\(\\log|1+\\cos2x|+C\\)"
+],
+"ans": 0
+},
+{
+"id": "MA07-Y2026-S53-Q11",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q11",
+"text": "\\(\\displaystyle\\int_0^1(6x^2-4x+k)\\,dx=0\\). The value of \\(k\\) is",
+"model": "\\(\\left[2x^3-2x^2+kx\\right]_0^1=2-2+k=k\\), so \\(k=0\\).",
+"opts": [
+"1",
+"0",
+"2",
+"−1"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2026-S51-Q16",
+"pq": "Q12"
+},
+{
+"id": "MA09-Y2026-S53-Q13",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q13",
+"text": "For the differential equation \\(y=\\left(\\dfrac{d^2y}{dx^2}\\right)^2-\\lambda\\dfrac{dy}{dx}\\), the order and degree are",
+"model": "The highest derivative is \\(\\dfrac{d^2y}{dx^2}\\) (order 2), and it appears squared in a polynomial equation (degree 2).",
+"opts": [
+"order 2, degree 2",
+"order 2, degree 3",
+"order 1, degree 2",
+"order 2, degree 4"
+],
+"ans": 0
+},
+{
+"same": "MA12-Y2026-S51-Q15",
+"pq": "Q14"
+},
+{
+"same": "MA08-Y2026-S51-Q12",
+"pq": "Q15"
+},
+{
+"same": "MA09-Y2026-S51-Q14",
+"pq": "Q16"
+},
+{
+"same": "MA05-Y2026-S51-Q08",
+"pq": "Q17"
+},
+{
+"same": "MA06-Y2026-S51-Q09",
+"pq": "Q18"
+},
+{
+"same": "MA01-Y2026-S51-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA12-Y2026-S51-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2026-S53-Q21",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q21",
+"text": "Evaluate \\(\\tan\\left[\\cos^{-1}\\left(\\tan\\dfrac{3\\pi}4\\right)\\right]\\).",
+"model": "Work from the inside out: \\(\\tan\\dfrac{3\\pi}4=-1\\), the principal value of \\(\\cos^{-1}(-1)\\) is \\(\\pi\\), and \\(\\tan\\pi=0\\).",
+"scheme": [
+[
+"\\(\\tan\\dfrac{3\\pi}4=-1\\), and \\(\\cos^{-1}(-1)=\\pi\\)",
+1
+],
+[
+"\\(\\tan\\pi=0\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2026-S51-Q25",
+"pq": "Q22"
+},
+{
+"same": "MA06-Y2026-S43-Q23",
+"pq": "Q23"
+},
+{
+"same": "MA05-Y2026-S51-Q22a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA05-Y2026-S51-Q22b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2026-S51-Q24a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA10-Y2026-S51-Q24b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"id": "MA06-Y2026-S53-Q26",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q26",
+"text": "A cube-shaped wooden block swells in damp weather so that its volume increases at a constant rate. Show that the rate of change of its surface area varies inversely as the length of its edge.",
+"model": "From the constant volume rate, \\(\\dfrac{da}{dt}=\\dfrac k{3a^2}\\). Then \\(\\dfrac{dS}{dt}=\\dfrac{4k}a\\), which is inversely proportional to the edge \\(a\\).",
+"scheme": [
+[
+"\\(V=a^3\\), \\(\\dfrac{dV}{dt}=3a^2\\dfrac{da}{dt}=k\\) (constant)",
+1
+],
+[
+"\\(\\dfrac{da}{dt}=\\dfrac k{3a^2}\\)",
+1
+],
+[
+"\\(S=6a^2\\Rightarrow\\dfrac{dS}{dt}=12a\\dfrac{da}{dt}=\\dfrac{4k}a\\propto\\dfrac1a\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2026-S51-Q31a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA13-Y2026-S51-Q31b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA09-Y2026-S53-Q28",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q28",
+"text": "Solve \\((x-\\sin y)\\,dy+\\tan y\\,dx=0\\).",
+"model": "Treat \\(x\\) as the dependent variable: \\(\\dfrac{dx}{dy}=\\dfrac{\\sin y-x}{\\tan y}=\\cos y-x\\cot y\\). With integrating factor \\(\\sin y\\): \\(x\\sin y=\\dfrac{\\sin^2y}2+C\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dy}+x\\cot y=\\cos y\\): linear in \\(x\\)",
+1
+],
+[
+"IF \\(=e^{\\int\\cot y\\,dy}=\\sin y\\)",
+1
+],
+[
+"\\(x\\sin y=\\displaystyle\\int\\sin y\\cos y\\,dy=\\frac{\\sin^2y}2+C\\)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2026-S51-Q30a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA10-Y2026-S51-Q30b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA07-Y2026-S51-Q27a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA07-Y2026-S51-Q27b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA12-Y2026-S51-Q29",
+"pq": "Q31"
+},
+{
+"id": "MA04-Y2026-S53-Q32",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q32",
+"text": "Three students \\(A\\), \\(B\\), \\(C\\) buy art books, story books and puzzle books. \\(A\\) buys one of each for ₹21. \\(B\\) buys 4 art, 3 story and 2 puzzle books for ₹60. \\(C\\) buys 6 art, 2 story and 3 puzzle books and pays ₹10 more than \\(B\\). Use the matrix method to find the price of each type of book.",
+"model": "With \\(M=\\begin{bmatrix}1&1&1\\\\4&3&2\\\\6&2&3\\end{bmatrix}\\), \\(|M|=-5\\) and \\(X=-\\dfrac15(\\operatorname{adj}M)\\begin{bmatrix}21\\\\60\\\\70\\end{bmatrix}\\). Art book ₹5, story book ₹8, puzzle book ₹8.",
+"scheme": [
+[
+"\\(x+y+z=21\\), \\(4x+3y+2z=60\\), \\(6x+2y+3z=70\\) (\\(x,y,z\\) = price of art, story, puzzle book)",
+1
+],
+[
+"\\(|M|=-5\\ne0\\); \\(\\operatorname{adj}M=\\begin{bmatrix}5&-1&-1\\\\0&-3&2\\\\-10&4&-1\\end{bmatrix}\\)",
+2
+],
+[
+"\\(X=M^{-1}B\\): \\(x=5\\), \\(y=8\\), \\(z=8\\)",
+2
+]
+]
+},
+{
+"same": "MA05-Y2026-S51-Q33a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA05-Y2026-S51-Q33b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA08-Y2026-S53-Q34",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/5/3",
+"pq": "Q34",
+"text": "Sketch the curve \\(\\left\\{(x,y):\\dfrac{x^2}{25}+\\dfrac{y^2}{25}=1\\right\\}\\) and, using integration, find the area of the minor segment cut off by the line \\(x=\\dfrac52\\).",
+"model": "Twice the area above the axis: \\(2\\left[\\dfrac{25\\pi}4-\\left(\\dfrac{25\\sqrt3}8+\\dfrac{25\\pi}{12}\\right)\\right]=\\dfrac{25\\pi}3-\\dfrac{25\\sqrt3}4\\).",
+"scheme": [
+[
+"Circle \\(x^2+y^2=25\\) and the line \\(x=\\dfrac52\\) sketched",
+1
+],
+[
+"Area \\(=2\\displaystyle\\int_{5/2}^5\\sqrt{25-x^2}\\,dx\\)",
+1.5
+],
+[
+"\\(=2\\left[\\dfrac x2\\sqrt{25-x^2}+\\dfrac{25}2\\sin^{-1}\\dfrac x5\\right]_{5/2}^5\\)",
+1.5
+],
+[
+"\\(=25\\left(\\dfrac\\pi3-\\dfrac{\\sqrt3}4\\right)\\) square units",
+1
+]
+]
+},
+{
+"same": "MA11-Y2026-S51-Q35a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA11-Y2026-S51-Q35b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA06-Y2026-S51-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2026-S51-Q37",
+"pq": "Q37"
+},
+{
+"same": "MA01-Y2026-S51-Q36",
+"pq": "Q38"
+}
+]

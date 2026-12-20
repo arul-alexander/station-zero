@@ -1,0 +1,396 @@
+[
+{
+"id": "MA02-Y2026-S43-Q01",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q1",
+"text": "A graph runs only for \\(-1\\le x\\le1\\), falling from \\((-1,\\pi)\\) through \\(\\left(0,\\dfrac\\pi2\\right)\\) to \\((1,0)\\). It is the graph of",
+"model": "Domain \\([-1,1]\\), range \\([0,\\pi]\\), decreasing, with \\(\\cos^{-1}0=\\dfrac\\pi2\\): this is \\(\\cos^{-1}x\\).",
+"opts": [
+"\\(y=\\cos^{-1}x\\)",
+"\\(y=\\sec^{-1}x\\)",
+"\\(y=\\sin^{-1}x\\)",
+"\\(y=\\tan^{-1}x\\)"
+],
+"ans": 0
+},
+{
+"id": "MA03-Y2026-S43-Q02",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q2",
+"text": "\\(A=[a_{ij}]\\) is \\(2\\times2\\) with \\(a_{ij}=\\dfrac{(i+2j)^2}3\\). Find \\(A'\\).",
+"model": "\\(a_{11}=3\\), \\(a_{12}=\\dfrac{25}3\\), \\(a_{21}=\\dfrac{16}3\\), \\(a_{22}=12\\). Transposing swaps \\(a_{12}\\) and \\(a_{21}\\): \\(A'=\\begin{bmatrix}3&\\frac{16}3\\\\\\frac{25}3&12\\end{bmatrix}\\).",
+"opts": [
+"\\(\\begin{bmatrix}12&\\frac{25}3\\\\\\frac{16}3&3\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}12&\\frac{16}3\\\\\\frac{25}3&3\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}3&\\frac{25}3\\\\\\frac{16}3&12\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}3&\\frac{16}3\\\\\\frac{25}3&12\\end{bmatrix}\\)"
+],
+"ans": 3
+},
+{
+"same": "MA05-Y2026-S41-Q08",
+"pq": "Q3"
+},
+{
+"same": "MA08-Y2026-S41-Q11",
+"pq": "Q4"
+},
+{
+"same": "MA05-Y2026-S41-Q07",
+"pq": "Q5"
+},
+{
+"id": "MA06-Y2026-S43-Q06",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q6",
+"text": "Sand is poured into a cylindrical tank of radius 10 m at \\(314\\ \\text{m}^3/\\text{h}\\). How fast does the height of the sand rise? (Take \\(\\pi=3.14\\).)",
+"model": "\\(V=\\pi r^2h=100\\pi h\\), so \\(\\dfrac{dV}{dt}=100\\pi\\dfrac{dh}{dt}\\). Then \\(\\dfrac{dh}{dt}=\\dfrac{314}{100\\times3.14}=1\\) m/h.",
+"opts": [
+"1.1 m/h",
+"1 m/h",
+"\\(\\pi\\) m/h",
+"\\(\\dfrac\\pi2\\) m/h"
+],
+"ans": 1
+},
+{
+"same": "MA02-Y2026-S41-Q03",
+"pq": "Q7"
+},
+{
+"same": "MA04-Y2026-S41-Q04",
+"pq": "Q8"
+},
+{
+"same": "MA05-Y2026-S41-Q05",
+"pq": "Q9"
+},
+{
+"same": "MA07-Y2026-S41-Q09",
+"pq": "Q10"
+},
+{
+"same": "MA07-Y2026-S41-Q10",
+"pq": "Q11"
+},
+{
+"id": "MA09-Y2026-S43-Q12",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q12",
+"text": "Find (order + degree) of \\(y=x\\dfrac{dy}{dx}+3\\left[2-\\left(\\dfrac{dy}{dx}\\right)^2\\right]\\).",
+"model": "Only the first derivative appears (order 1), and its highest power is 2 (degree 2). Sum 3.",
+"opts": [
+"not defined",
+"3",
+"1",
+"2"
+],
+"ans": 1
+},
+{
+"same": "MA12-Y2026-S41-Q15",
+"pq": "Q13"
+},
+{
+"same": "MA10-Y2026-S41-Q17",
+"pq": "Q14"
+},
+{
+"same": "MA10-Y2026-S41-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA09-Y2026-S41-Q13",
+"pq": "Q16"
+},
+{
+"same": "MA12-Y2026-S41-Q14",
+"pq": "Q17"
+},
+{
+"id": "MA13-Y2026-S43-Q18",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q18",
+"text": "An item is available in shops A, B and C with probabilities \\(\\dfrac45\\), \\(\\dfrac34\\) and \\(\\dfrac23\\), independently. A buyer visits all three. Find the probability that the item is available in at least one shop.",
+"model": "Not available anywhere: \\(\\dfrac15\\cdot\\dfrac14\\cdot\\dfrac13=\\dfrac1{60}\\). So at least one: \\(\\dfrac{59}{60}\\).",
+"opts": [
+"\\(\\dfrac{59}{60}\\)",
+"1",
+"\\(\\dfrac1{60}\\)",
+"\\(\\dfrac9{60}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA03-Y2026-S41-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA01-Y2026-S41-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA05-Y2026-S41-Q22a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA05-Y2026-S41-Q22b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA10-Y2026-S41-Q25a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA11-Y2026-S41-Q25b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"id": "MA06-Y2026-S43-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q23",
+"text": "Find the intervals on which \\(f(x)=\\dfrac x3+\\dfrac3x\\), \\(x\\ne0\\), is increasing.",
+"model": "\\(3x^2>0\\) for \\(x\\ne0\\), so the sign of \\(f^{\\prime}\\) is the sign of \\(x^2-9\\). \\(f\\) increases for \\(|x|>3\\) and decreases on \\((-3,0)\\) and \\((0,3)\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\dfrac13-\\dfrac3{x^2}=\\dfrac{x^2-9}{3x^2}\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\iff x^2>9\\): increasing on \\((-\\infty,-3)\\) and \\((3,\\infty)\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2026-S43-Q24",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q24",
+"text": "In parallelogram \\(PQRS\\), \\(\\vec{PQ}=2\\hat i+3\\hat j+\\hat k\\) and \\(\\vec{QR}=\\hat i-2\\hat j+\\hat k\\). Find unit vectors along the diagonals \\(\\vec{PR}\\) and \\(\\vec{SQ}\\).",
+"model": "\\(\\vec{PS}=\\vec{QR}\\) in a parallelogram. So \\(\\vec{PR}=3\\hat i+\\hat j+2\\hat k\\) (length \\(\\sqrt{14}\\)) and \\(\\vec{SQ}=\\hat i+5\\hat j\\) (length \\(\\sqrt{26}\\)).",
+"scheme": [
+[
+"\\(\\vec{PR}=\\vec{PQ}+\\vec{QR}=3\\hat i+\\hat j+2\\hat k\\); unit vector \\(\\dfrac1{\\sqrt{14}}(3\\hat i+\\hat j+2\\hat k)\\)",
+1
+],
+[
+"\\(\\vec{SQ}=\\vec{PQ}-\\vec{PS}=\\vec{PQ}-\\vec{QR}=\\hat i+5\\hat j\\); unit vector \\(\\dfrac1{\\sqrt{26}}(\\hat i+5\\hat j)\\)",
+1
+]
+]
+},
+{
+"same": "MA02-Y2026-S41-Q21",
+"pq": "Q25"
+},
+{
+"same": "MA11-Y2026-S41-Q30a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA11-Y2026-S41-Q30b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA03-Y2026-S43-Q27",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q27",
+"text": "\\(A=\\begin{bmatrix}2&0&1\\\\2&1&3\\\\1&-1&0\\end{bmatrix}\\). Compute \\(A^2-5A+4I\\).",
+"model": "Multiply row by column for \\(A^2\\), then subtract \\(5A=\\begin{bmatrix}10&0&5\\\\10&5&15\\\\5&-5&0\\end{bmatrix}\\) and add \\(4I\\).",
+"scheme": [
+[
+"\\(A^2=\\begin{bmatrix}5&-1&2\\\\9&-2&5\\\\0&-1&-2\\end{bmatrix}\\)",
+1.5
+],
+[
+"\\(A^2-5A+4I=\\begin{bmatrix}-1&-1&-3\\\\-1&-3&-10\\\\-5&4&2\\end{bmatrix}\\)",
+1.5
+]
+]
+},
+{
+"same": "MA13-Y2026-S41-Q31",
+"pq": "Q28"
+},
+{
+"id": "MA12-Y2026-S43-Q29",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q29",
+"text": "Solve graphically: maximise \\(Z=20x+10y\\) subject to \\(x+2y\\le28\\), \\(3x+y\\le24\\), \\(x\\ge2\\), \\(y\\ge0\\).",
+"model": "\\(x+2y=28\\) and \\(3x+y=24\\) meet at \\((4,12)\\). The corner values are 40, 160, 200 and 170, so the maximum is 200 at \\((4,12)\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((2,0)\\), \\((8,0)\\), \\((4,12)\\), \\((2,13)\\)",
+1.5
+],
+[
+"\\(Z\\): 40, 160, 200, 170",
+1
+],
+[
+"Maximum 200 at \\((4,12)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA01-Y2026-S41-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA01-Y2026-S41-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA05-Y2026-S41-Q28a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA05-Y2026-S41-Q28b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"same": "MA07-Y2026-S41-Q32a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA07-Y2026-S41-Q32b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2026-S43-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q33",
+"text": "Using integration, find the area bounded by \\(y=5x+4\\), \\(y=0\\), \\(x=-1\\) and \\(x=1\\).",
+"model": "Using \\(\\displaystyle\\int(5x+4)\\,dx=\\frac{(5x+4)^2}{10}\\): the small triangle below the axis has area \\(\\dfrac1{10}\\) and the part above has \\(\\dfrac{81}{10}\\). Total \\(\\dfrac{82}{10}=\\dfrac{41}5\\).",
+"scheme": [
+[
+"Sketch: the line cuts the \\(x\\)-axis at \\(x=-\\dfrac45\\); below the axis on \\(\\left[-1,-\\dfrac45\\right]\\)",
+1
+],
+[
+"Area \\(=\\left|\\displaystyle\\int_{-1}^{-4/5}(5x+4)\\,dx\\right|+\\int_{-4/5}^1(5x+4)\\,dx\\)",
+1
+],
+[
+"\\(=\\dfrac1{10}+\\dfrac{81}{10}\\)",
+2
+],
+[
+"\\(=\\dfrac{41}5\\) square units",
+1
+]
+]
+},
+{
+"same": "MA09-Y2026-S41-Q34a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA09-Y2026-S41-Q34b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA11-Y2026-S43-Q35",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/4/3",
+"pq": "Q35",
+"text": "Find the length of the perpendicular from \\(P(1,2,3)\\) to the line \\(\\dfrac{x-6}3=\\dfrac{y-7}2=\\dfrac{z-7}{-2}\\), and the equation of the perpendicular through \\(P\\) and its foot.",
+"model": "With \\(\\lambda=-1\\), the foot is \\((3,5,9)\\) and \\(\\vec{PQ}=(2,3,6)\\), of length 7 units. The perpendicular line is \\(\\dfrac{x-1}2=\\dfrac{y-2}3=\\dfrac{z-3}6\\).",
+"scheme": [
+[
+"General point \\(Q(6+3\\lambda,\\,7+2\\lambda,\\,7-2\\lambda)\\); \\(\\vec{PQ}=(5+3\\lambda,\\,5+2\\lambda,\\,4-2\\lambda)\\)",
+1
+],
+[
+"\\(\\vec{PQ}\\cdot(3,2,-2)=17+17\\lambda=0\\Rightarrow\\lambda=-1\\); foot \\((3,5,9)\\)",
+2
+],
+[
+"\\(PQ=\\sqrt{4+9+36}=7\\)",
+1
+],
+[
+"Perpendicular: \\(\\dfrac{x-1}2=\\dfrac{y-2}3=\\dfrac{z-3}6\\)",
+1
+]
+]
+},
+{
+"same": "MA04-Y2026-S41-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2026-S41-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2026-S41-Q36",
+"pq": "Q38"
+}
+]

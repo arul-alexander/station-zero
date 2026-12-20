@@ -1,0 +1,431 @@
+[
+{
+"id": "MA11-Y2026-S23-Q01",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q1",
+"text": "Find the direction cosines of the line \\(\\dfrac{1-x}0=y=z\\).",
+"model": "Write it as \\(\\dfrac{x-1}0=\\dfrac y{-1}=\\dfrac z{-1}\\): direction ratios \\(0,-1,-1\\). Dividing by \\(\\sqrt2\\) gives \\(0,-\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\).",
+"opts": [
+"1, 1, 1",
+"\\(0,-\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\)",
+"1, 0, 0",
+"0, −1, −1"
+],
+"ans": 1
+},
+{
+"id": "MA01-Y2026-S23-Q05",
+"ch": 301,
+"leaf": "relation-types",
+"mch": 301,
+"topic": "relation-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q5",
+"text": "On \\(A=\\{1,2,3\\}\\), the relation \\(R=\\{(1,3),(3,3),(1,1),(2,2),(3,1)\\}\\) is",
+"model": "All of \\((1,1),(2,2),(3,3)\\) are in \\(R\\); \\((1,3)\\) and \\((3,1)\\) are both in; every chain such as \\((1,3),(3,1)\\) ends at a pair already in \\(R\\). So \\(R\\) is an equivalence relation.",
+"opts": [
+"only reflexive and symmetric",
+"reflexive only",
+"only reflexive and transitive",
+"reflexive, symmetric and transitive"
+],
+"ans": 3
+},
+{
+"id": "MA03-Y2026-S23-Q08",
+"ch": 303,
+"leaf": "equality",
+"mch": 303,
+"topic": "equality",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q8",
+"text": "\\(A=\\begin{bmatrix}\\tan x&\\cot x\\\\-\\cot x&\\tan x\\end{bmatrix}\\) and \\(A+A'=2I\\). Find \\(x\\in\\left[0,\\dfrac\\pi2\\right]\\).",
+"model": "\\(A+A'=\\begin{bmatrix}2\\tan x&0\\\\0&2\\tan x\\end{bmatrix}=2I\\), so \\(\\tan x=1\\) and \\(x=\\dfrac\\pi4\\).",
+"opts": [
+"0",
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac\\pi4\\)",
+"\\(\\dfrac\\pi2\\)"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2026-S23-Q11",
+"ch": 305,
+"leaf": "implicit",
+"mch": 305,
+"topic": "implicit",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q11",
+"text": "If \\(x+y=xy\\), find \\(\\dfrac{dy}{dx}\\).",
+"model": "\\(1+\\dfrac{dy}{dx}=y+x\\dfrac{dy}{dx}\\), so \\((1-x)\\dfrac{dy}{dx}=y-1\\) and \\(\\dfrac{dy}{dx}=\\dfrac{1-y}{x-1}\\).",
+"opts": [
+"\\(\\dfrac y{x-1}\\)",
+"\\(\\dfrac1{x-1}\\)",
+"\\(\\dfrac{y-1}{x-1}\\)",
+"\\(\\dfrac{1-y}{x-1}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA07-Y2026-S23-Q12",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q12",
+"text": "\\(\\displaystyle\\int\\frac{dx}{\\sec x+\\tan x}=\\)",
+"model": "\\(\\dfrac1{\\sec x+\\tan x}=\\dfrac{\\cos x}{1+\\sin x}\\), and the numerator is the derivative of the denominator: \\(\\log|1+\\sin x|+C\\).",
+"opts": [
+"\\(\\log|\\sec x+\\tan x|+C\\)",
+"\\(\\log|\\sec x-\\tan x|+C\\)",
+"\\(\\log|1+\\cos x|+C\\)",
+"\\(\\log|1+\\sin x|+C\\)"
+],
+"ans": 3
+},
+{
+"id": "MA09-Y2026-S23-Q15",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q15",
+"text": "The general solution of \\(x^2\\,dy+y^2\\,dx=0\\) is",
+"model": "\\(\\dfrac{dy}{y^2}=-\\dfrac{dx}{x^2}\\) gives \\(-\\dfrac1y=\\dfrac1x+c\\), i.e. \\(\\dfrac1x+\\dfrac1y=k\\).",
+"opts": [
+"\\(x^3+y^3=k\\)",
+"\\(\\dfrac1y-\\dfrac1x=k\\)",
+"\\(\\dfrac1y+\\dfrac1x=k\\)",
+"\\(\\log y^2+\\log x^2=k\\)"
+],
+"ans": 2
+},
+{
+"id": "MA11-Y2026-S23-Q21",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q21",
+"text": "On the line \\(x=\\dfrac{y-1}2=\\dfrac{z-2}3\\), find the point whose \\(y\\)-coordinate is 3 times its \\(x\\)-coordinate.",
+"model": "Setting \\(y=3x\\) gives \\(1+2\\lambda=3\\lambda\\), so \\(\\lambda=1\\) and the point is \\((1,3,5)\\).",
+"scheme": [
+[
+"General point \\((\\lambda,\\,1+2\\lambda,\\,2+3\\lambda)\\)",
+1
+],
+[
+"\\(1+2\\lambda=3\\lambda\\Rightarrow\\lambda=1\\): point \\((1,3,5)\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2026-S23-Q23",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q23",
+"text": "\\(x=e^{\\sin^{-1}t}\\) and \\(y=e^{\\cos^{-1}t}\\). Find \\(\\dfrac{dy}{dx}\\) at \\(t=\\dfrac1{\\sqrt2}\\).",
+"model": "\\(\\dfrac{dy}{dx}=-\\dfrac{e^{\\cos^{-1}t}}{e^{\\sin^{-1}t}}\\). At \\(t=\\dfrac1{\\sqrt2}\\) both exponents are \\(\\dfrac\\pi4\\), so the value is \\(-1\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dt}=\\dfrac{e^{\\sin^{-1}t}}{\\sqrt{1-t^2}}\\), \\(\\dfrac{dy}{dt}=-\\dfrac{e^{\\cos^{-1}t}}{\\sqrt{1-t^2}}\\), so \\(\\dfrac{dy}{dx}=-\\dfrac yx\\)",
+1
+],
+[
+"At \\(t=\\dfrac1{\\sqrt2}\\), \\(\\sin^{-1}t=\\cos^{-1}t=\\dfrac\\pi4\\), so \\(x=y\\) and \\(\\dfrac{dy}{dx}=-1\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2026-S23-Q27",
+"ch": 307,
+"leaf": "special",
+"mch": 307,
+"topic": "special",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q27",
+"text": "Find \\(\\displaystyle\\int\\frac{3x-1}{\\sqrt{x^2-4x}}\\,dx\\).",
+"model": "Answer: \\(3\\sqrt{x^2-4x}+5\\log\\left|x-2+\\sqrt{x^2-4x}\\right|+C\\).",
+"scheme": [
+[
+"\\(3x-1=\\dfrac32(2x-4)+5\\)",
+1
+],
+[
+"\\(\\dfrac32\\displaystyle\\int\\frac{2x-4}{\\sqrt{x^2-4x}}\\,dx=3\\sqrt{x^2-4x}\\)",
+1
+],
+[
+"\\(5\\displaystyle\\int\\frac{dx}{\\sqrt{(x-2)^2-4}}=5\\log\\left|x-2+\\sqrt{x^2-4x}\\right|\\); add \\(C\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2026-S23-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q31",
+"text": "Solve graphically: maximise \\(Z=4500x+5000y\\) subject to \\(x+y\\le250\\), \\(25x+40y\\le7000\\), \\(x\\ge0\\), \\(y\\ge0\\).",
+"model": "The lines meet where \\(x=250-y\\) and \\(6250+15y=7000\\): \\((200,50)\\). There \\(Z=900000+250000=1150000\\), the largest corner value.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,0)\\), \\((250,0)\\), \\((200,50)\\), \\((0,175)\\)",
+1.5
+],
+[
+"\\(Z\\): 0, 1125000, 1150000, 875000",
+1
+],
+[
+"Maximum 1150000 at \\((200,50)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2026-S23-Q32a",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q32 (a)",
+"text": "On \\(\\left(0,\\dfrac\\pi2\\right)\\), find where \\(f(x)=\\log(\\sin x+\\cos x)\\) is increasing and where it is decreasing.",
+"model": "The sign of \\(f^{\\prime}\\) is the sign of \\(\\cos x-\\sin x\\): positive before \\(\\dfrac\\pi4\\), negative after.",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\dfrac{\\cos x-\\sin x}{\\sin x+\\cos x}\\)",
+2
+],
+[
+"Denominator \\(>0\\) on the interval; \\(\\cos x-\\sin x=0\\) at \\(x=\\dfrac\\pi4\\)",
+1
+],
+[
+"Increasing on \\(\\left(0,\\dfrac\\pi4\\right)\\), decreasing on \\(\\left(\\dfrac\\pi4,\\dfrac\\pi2\\right)\\)",
+2
+]
+]
+},
+{
+"id": "MA06-Y2026-S23-Q32b",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q32 (b) (OR)",
+"text": "A rectangle of perimeter 30 cm is turned about one of its sides to sweep out a cylinder. Find the dimensions that give the largest volume.",
+"model": "Half the perimeter is 15. \\(V=\\pi(15x^2-x^3)\\) is largest at \\(x=10\\): the rectangle is 10 cm by 5 cm, turned about the 5 cm side (volume \\(500\\pi\\ \\text{cm}^3\\)).",
+"scheme": [
+[
+"Sides \\(x\\) (radius) and \\(15-x\\) (height): \\(V=\\pi x^2(15-x)\\)",
+2
+],
+[
+"\\(V^{\\prime}=\\pi(30x-3x^2)=0\\Rightarrow x=10\\)",
+1.5
+],
+[
+"\\(V^{\\prime\\prime}=\\pi(30-6x)<0\\) at 10: sides 10 cm and 5 cm",
+1.5
+]
+]
+},
+{
+"id": "MA02-Y2026-S23-Q33",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/2/3",
+"pq": "Q33",
+"text": "Find the domain of \\(q(x)=\\cos^{-1}(4x^2-3)\\). Then find \\(x\\) with \\(q(x)=0\\), and the range of \\(3q(x)-\\pi\\).",
+"model": "The argument must lie in \\([-1,1]\\). \\(\\cos^{-1}u=0\\) only for \\(u=1\\), giving \\(x=\\pm1\\). On the domain \\(4x^2-3\\) covers \\([-1,1]\\), so \\(q\\) covers \\([0,\\pi]\\) and \\(3q-\\pi\\) covers \\([-\\pi,2\\pi]\\).",
+"scheme": [
+[
+"\\(-1\\le4x^2-3\\le1\\iff\\dfrac12\\le x^2\\le1\\): domain \\(\\left[-1,-\\dfrac1{\\sqrt2}\\right]\\cup\\left[\\dfrac1{\\sqrt2},1\\right]\\)",
+2
+],
+[
+"\\(4x^2-3=1\\Rightarrow x=\\pm1\\)",
+1.5
+],
+[
+"\\(q\\in[0,\\pi]\\), so \\(3q-\\pi\\in[-\\pi,2\\pi]\\)",
+1.5
+]
+]
+},
+{
+"same": "MA12-Y2026-S21-Q16",
+"pq": "Q2"
+},
+{
+"same": "MA12-Y2026-S21-Q17",
+"pq": "Q3"
+},
+{
+"same": "MA13-Y2026-S21-Q18",
+"pq": "Q4"
+},
+{
+"same": "MA03-Y2026-S21-Q02",
+"pq": "Q6"
+},
+{
+"same": "MA03-Y2026-S21-Q03",
+"pq": "Q7"
+},
+{
+"same": "MA04-Y2026-S21-Q05",
+"pq": "Q9"
+},
+{
+"same": "MA04-Y2026-S21-Q06",
+"pq": "Q10"
+},
+{
+"same": "MA06-Y2026-S21-Q08",
+"pq": "Q13"
+},
+{
+"same": "MA08-Y2026-S21-Q10",
+"pq": "Q14"
+},
+{
+"same": "MA09-Y2026-S21-Q12",
+"pq": "Q16"
+},
+{
+"same": "MA10-Y2026-S21-Q13",
+"pq": "Q17"
+},
+{
+"same": "MA10-Y2026-S21-Q14",
+"pq": "Q18"
+},
+{
+"same": "MA10-Y2026-S21-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA11-Y2026-S21-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA01-Y2026-S21-Q21a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA01-Y2026-S21-Q21b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA06-Y2026-S21-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA06-Y2026-S21-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2026-S21-Q24",
+"pq": "Q25"
+},
+{
+"same": "MA13-Y2026-S21-Q31a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA13-Y2026-S21-Q31b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"same": "MA07-Y2026-S21-Q27a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA07-Y2026-S21-Q27b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA07-Y2026-S21-Q28",
+"pq": "Q29"
+},
+{
+"same": "MA09-Y2026-S21-Q29a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA09-Y2026-S21-Q29b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA11-Y2026-S21-Q35",
+"pq": "Q34"
+},
+{
+"same": "MA04-Y2026-S21-Q32a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2026-S21-Q32b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA05-Y2026-S21-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2026-S21-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA08-Y2026-S21-Q37",
+"pq": "Q38"
+}
+]

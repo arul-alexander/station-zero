@@ -1,0 +1,431 @@
+[
+{
+"id": "MA05-Y2026-S32-Q01",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q1",
+"text": "If \\(\\tan^{-1}x=y\\), then \\(\\dfrac{dy}{dx}=\\)",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac1{1+x^2}\\), and \\(1+x^2=1+\\tan^2y=\\sec^2y\\), so \\(\\dfrac{dy}{dx}=\\cos^2y\\).",
+"opts": [
+"\\((\\sec^{-1}x)^2\\)",
+"\\(\\sec^2y\\)",
+"\\(\\dfrac1{\\sqrt{1+x^2}}\\)",
+"\\(\\cos^2y\\)"
+],
+"ans": 3
+},
+{
+"same": "MA06-Y2026-S31-Q09",
+"pq": "Q2"
+},
+{
+"id": "MA07-Y2026-S32-Q03",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q3",
+"text": "\\(\\displaystyle\\int\\frac{dx}{\\sqrt{e^{-2x}-1}}=\\)",
+"model": "\\(\\sqrt{e^{-2x}-1}=\\dfrac{\\sqrt{1-e^{2x}}}{e^x}\\), so the integrand is \\(\\dfrac{e^x}{\\sqrt{1-e^{2x}}}\\). With \\(t=e^x\\) this is \\(\\displaystyle\\int\\frac{dt}{\\sqrt{1-t^2}}=\\sin^{-1}e^x+C\\).",
+"opts": [
+"\\(\\sin^{-1}e^{-x}+C\\)",
+"\\(\\log\\left|e^{-x}+\\sqrt{e^{-2x}-1}\\right|+C\\)",
+"\\(\\sin^{-1}e^x+C\\)",
+"\\(\\log\\left|e^{-x}-\\sqrt{e^{-2x}-1}\\right|+C\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2026-S31-Q11",
+"pq": "Q4"
+},
+{
+"same": "MA08-Y2026-S31-Q12",
+"pq": "Q5"
+},
+{
+"same": "MA09-Y2026-S31-Q13",
+"pq": "Q6"
+},
+{
+"same": "MA10-Y2026-S31-Q14",
+"pq": "Q7"
+},
+{
+"same": "MA10-Y2026-S31-Q15",
+"pq": "Q8"
+},
+{
+"same": "MA11-Y2026-S31-Q16",
+"pq": "Q9"
+},
+{
+"id": "MA11-Y2026-S32-Q10",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q10",
+"text": "Lines \\(l_1\\) and \\(l_2\\) have direction ratios \\(\\langle1,-2,3\\rangle\\) and \\(\\langle-2,p,-6\\rangle\\). For which \\(p\\) is \\(l_1\\parallel l_2\\)?",
+"model": "Parallel means proportional: \\(\\dfrac{-2}1=\\dfrac p{-2}=\\dfrac{-6}3=-2\\), so \\(p=4\\).",
+"opts": [
+"−4",
+"4",
+"−10",
+"10"
+],
+"ans": 1
+},
+{
+"same": "MA13-Y2026-S31-Q18",
+"pq": "Q11"
+},
+{
+"id": "MA02-Y2026-S32-Q12",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q12",
+"text": "Find the domain of \\(\\sin^{-1}(1-2x)\\).",
+"model": "\\(-1\\le1-2x\\le1\\iff0\\le2x\\le2\\iff0\\le x\\le1\\).",
+"opts": [
+"[−1, 1]",
+"[−1, 3]",
+"[−2, 2]",
+"[0, 1]"
+],
+"ans": 3
+},
+{
+"same": "MA04-Y2026-S31-Q02",
+"pq": "Q13"
+},
+{
+"same": "MA03-Y2026-S31-Q03",
+"pq": "Q14"
+},
+{
+"id": "MA03-Y2026-S32-Q15",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q15",
+"text": "\\(B\\begin{bmatrix}1&2&3\\end{bmatrix}=\\begin{bmatrix}1&2&3\\\\0&1&1\\\\2&0&1\\end{bmatrix}\\). What is the order of \\(B\\)?",
+"model": "\\(B\\) is \\(m\\times n\\) and multiplies a \\(1\\times3\\) matrix, so \\(n=1\\); the product is \\(m\\times3=3\\times3\\), so \\(m=3\\).",
+"opts": [
+"\\(1\\times3\\)",
+"\\(3\\times1\\)",
+"\\(3\\times3\\)",
+"\\(1\\times1\\)"
+],
+"ans": 1
+},
+{
+"same": "MA03-Y2026-S31-Q05",
+"pq": "Q16"
+},
+{
+"id": "MA04-Y2026-S32-Q17",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q17",
+"text": "\\(A(\\operatorname{adj}A)=\\begin{bmatrix}2026&0&0\\\\0&2026&0\\\\0&0&2026\\end{bmatrix}\\). Find \\(|\\operatorname{adj}A|\\).",
+"model": "\\(A(\\operatorname{adj}A)=|A|I\\), so \\(|A|=2026\\). For a \\(3\\times3\\) matrix \\(|\\operatorname{adj}A|=|A|^2=2026^2\\).",
+"opts": [
+"2026",
+"\\((2026)^{-1}\\)",
+"\\((2026)^{-2}\\)",
+"\\((2026)^2\\)"
+],
+"ans": 3
+},
+{
+"same": "MA05-Y2026-S31-Q07",
+"pq": "Q18"
+},
+{
+"same": "MA10-Y2026-S31-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA09-Y2026-S31-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA02-Y2026-S31-Q23a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA01-Y2026-S31-Q23b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA10-Y2026-S31-Q24",
+"pq": "Q22"
+},
+{
+"same": "MA11-Y2026-S31-Q25a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA11-Y2026-S31-Q25b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"id": "MA05-Y2026-S32-Q24",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q24",
+"text": "\\(x=e^{t+\\frac1t}\\) and \\(y=e^{t-\\frac1t}\\). Find \\(\\dfrac{dy}{dx}\\) at \\(t=-2\\).",
+"model": "\\(\\dfrac yx=e^{-2/t}\\), which is \\(e\\) at \\(t=-2\\), and \\(\\dfrac{t^2+1}{t^2-1}=\\dfrac53\\). So \\(\\dfrac{dy}{dx}=\\dfrac{5e}3\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dt}=x\\left(1-\\dfrac1{t^2}\\right)\\), \\(\\dfrac{dy}{dt}=y\\left(1+\\dfrac1{t^2}\\right)\\), so \\(\\dfrac{dy}{dx}=\\dfrac yx\\cdot\\dfrac{t^2+1}{t^2-1}\\)",
+1
+],
+[
+"At \\(t=-2\\): \\(x=e^{-5/2}\\), \\(y=e^{-3/2}\\), \\(\\dfrac{dy}{dx}=e\\cdot\\dfrac53=\\dfrac{5e}3\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2026-S32-Q25",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q25",
+"text": "Find the sub-interval of \\((0,\\infty)\\) on which \\(f(x)=x^2e^{-x}\\) is increasing.",
+"model": "On \\((0,\\infty)\\), \\(xe^{-x}>0\\), so the sign of \\(f^{\\prime}\\) is the sign of \\(2-x\\). \\(f\\) increases on \\((0,2)\\) (and decreases on \\((2,\\infty)\\)).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=e^{-x}(2x-x^2)=xe^{-x}(2-x)\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\) for \\(0<x<2\\): increasing on \\((0,2)\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2026-S31-Q28a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA07-Y2026-S31-Q28b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA09-Y2026-S32-Q27a",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q27 (a)",
+"text": "Find the general solution of \\((x^2+y^2)\\,dy=xy\\,dx\\).",
+"model": "With \\(y=vx\\): \\(v+xv_x=\\dfrac v{1+v^2}\\), so \\(xv_x=-\\dfrac{v^3}{1+v^2}\\). Integrating \\(\\left(\\dfrac1{v^3}+\\dfrac1v\\right)dv=-\\dfrac{dx}x\\) gives \\(\\log|y|-\\dfrac{x^2}{2y^2}=C\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac{xy}{x^2+y^2}\\); put \\(y=vx\\)",
+1
+],
+[
+"\\(x\\dfrac{dv}{dx}=-\\dfrac{v^3}{1+v^2}\\), so \\(\\displaystyle\\int\\frac{1+v^2}{v^3}dv=-\\int\\frac{dx}x\\)",
+1
+],
+[
+"\\(-\\dfrac1{2v^2}+\\log|v|=-\\log|x|+C\\), i.e. \\(\\log|y|-\\dfrac{x^2}{2y^2}=C\\)",
+1
+]
+]
+},
+{
+"id": "MA09-Y2026-S32-Q27b",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q27 (b) (OR)",
+"text": "Solve \\(\\dfrac{dy}{dx}-3y\\cot x=\\sin2x\\), given \\(y=2\\) when \\(x=\\dfrac\\pi2\\).",
+"model": "Multiplying by \\(\\operatorname{cosec}^3x\\): \\(\\dfrac{d}{dx}\\left(\\dfrac y{\\sin^3x}\\right)=\\dfrac{2\\cos x}{\\sin^2x}\\). So \\(y=C\\sin^3x-2\\sin^2x\\), and \\(2=C-2\\) gives \\(y=4\\sin^3x-2\\sin^2x\\).",
+"scheme": [
+[
+"IF \\(=e^{-3\\int\\cot x\\,dx}=\\dfrac1{\\sin^3x}\\)",
+1
+],
+[
+"\\(\\dfrac y{\\sin^3x}=\\displaystyle\\int\\frac{2\\cos x}{\\sin^2x}dx=-\\frac2{\\sin x}+C\\)",
+1
+],
+[
+"\\(y=-2\\sin^2x+C\\sin^3x\\); \\(y\\left(\\tfrac\\pi2\\right)=2\\Rightarrow C=4\\): \\(y=4\\sin^3x-2\\sin^2x\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2026-S31-Q30",
+"pq": "Q28"
+},
+{
+"same": "MA13-Y2026-S31-Q31",
+"pq": "Q29"
+},
+{
+"same": "MA07-Y2026-S31-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA07-Y2026-S31-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA07-Y2026-S32-Q31",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q31",
+"text": "Evaluate \\(\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{\\cos^2x}{2^x+1}\\,dx\\).",
+"model": "\\(\\dfrac1{2^{-x}+1}=\\dfrac{2^x}{1+2^x}\\), so the two forms of \\(I\\) add to \\(\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\cos^2x\\,dx=\\frac\\pi2\\). Hence \\(I=\\dfrac\\pi4\\).",
+"scheme": [
+[
+"Replace \\(x\\) by \\(-x\\): \\(I=\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{2^x\\cos^2x}{2^x+1}\\,dx\\)",
+1
+],
+[
+"Add: \\(2I=\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\cos^2x\\,dx=\\frac\\pi2\\)",
+1.5
+],
+[
+"\\(I=\\dfrac\\pi4\\)",
+0.5
+]
+]
+},
+{
+"same": "MA04-Y2026-S31-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA04-Y2026-S31-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"same": "MA11-Y2026-S31-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2026-S31-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA01-Y2026-S32-Q34",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q34",
+"text": "Show that \\(f:\\mathbb R_+\\to[-5,\\infty)\\), \\(f(x)=4x^2+4x-5\\), is one-one and onto, where \\(\\mathbb R_+=[0,\\infty)\\). Also find \\(p\\in\\mathbb R_+\\) with \\(f(p)=3\\).",
+"model": "\\(f(x)=(2x+1)^2-6\\). On \\([0,\\infty)\\), \\(2x+1\\ge1\\), so \\(f\\) is one-one, and solving \\(y=(2x+1)^2-6\\) gives \\(x=\\dfrac{\\sqrt{y+6}-1}2\\), which is \\(\\ge0\\) exactly when \\(y\\ge-5\\): onto. \\(f(p)=3\\) gives \\(p^2+p-2=0\\), so \\(p=1\\).",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow(x_1-x_2)(4x_1+4x_2+4)=0\\Rightarrow x_1=x_2\\) (as \\(x_1+x_2+1>0\\)): one-one",
+2
+],
+[
+"For \\(y\\ge-5\\): \\(x=\\dfrac{\\sqrt{y+6}-1}2\\ge0\\) and \\(f(x)=y\\): onto",
+2
+],
+[
+"\\(4p^2+4p-8=0\\Rightarrow p=1\\) (\\(p=-2\\notin\\mathbb R_+\\))",
+1
+]
+]
+},
+{
+"id": "MA12-Y2026-S32-Q35",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/3/2",
+"pq": "Q35",
+"text": "Solve graphically: maximise \\(Z=12x+18y\\) subject to \\(x+y\\le1200\\), \\(x-2y\\ge0\\), \\(x+3y\\ge600\\), \\(x\\ge0\\), \\(y\\ge0\\).",
+"model": "\\(x=2y\\) meets \\(x+y=1200\\) at \\((800,400)\\) and \\(x+3y=600\\) at \\((240,120)\\). The largest corner value is \\(Z=12(800)+18(400)=16800\\).",
+"scheme": [
+[
+"Feasible region drawn correctly",
+2
+],
+[
+"Corners \\((600,0)\\), \\((1200,0)\\), \\((800,400)\\), \\((240,120)\\)",
+1.5
+],
+[
+"\\(Z\\): 7200, 14400, 16800, 5040; maximum 16800 at \\((800,400)\\)",
+1.5
+]
+]
+},
+{
+"same": "MA13-Y2026-S31-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA08-Y2026-S31-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2026-S31-Q36",
+"pq": "Q38"
+}
+]

@@ -28,8 +28,18 @@ class Paper:
         for s in [text, model] + (it.get('opts') or []) + [s[0] for s in it.get('scheme', [])]:
             assert s.count('\\(') == s.count('\\)'), (it['id'], s)
             assert '\\\'' not in s, it['id']
-        assert not any(x['id'] == it['id'] for x in self.items), it['id']
+        assert not any(x.get('id') == it['id'] for x in self.items), it['id']
         self.items.append(it)
+    def ref(self, code, pq):
+        # id of the item asked as question pq ('Q5', 'Q23 (a)') in another written paper of the same year
+        name = f'math-{self.year}' + ('' if code == '65/1/1' else '-' + code.replace('/', '-'))
+        for x in json.load(open(os.path.join(ROOT, 'tools', 'pyq', name + '.json'))):
+            if x['pq'] == pq:
+                return x.get('id') or x['same']
+        raise KeyError((code, pq))
+    def same(self, iid, pq):
+        # sets 2 and 3: a question repeated from another paper of the year points at that item
+        self.items.append({'same': iid, 'pq': pq})
     def save(self):
         nums = {int(re.match(r'Q(\d+)', x['pq']).group(1)) for x in self.items}
         assert nums == set(range(1, 39)), sorted(set(range(1, 39)) - nums)

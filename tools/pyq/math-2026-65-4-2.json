@@ -1,0 +1,392 @@
+[
+{
+"id": "MA02-Y2026-S42-Q01",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q1",
+"text": "A graph is decreasing for all real \\(x\\), passes through \\(\\left(0,\\dfrac\\pi2\\right)\\), approaches \\(y=\\pi\\) as \\(x\\to-\\infty\\) and \\(y=0\\) as \\(x\\to\\infty\\). It is the graph of",
+"model": "\\(\\cot^{-1}x\\) is defined for every real \\(x\\), decreases, takes values in \\((0,\\pi)\\) and equals \\(\\dfrac\\pi2\\) at \\(x=0\\).",
+"opts": [
+"\\(y=\\sec^{-1}x\\)",
+"\\(y=\\cot^{-1}x\\)",
+"\\(y=\\tan^{-1}x\\)",
+"\\(y=\\operatorname{cosec}^{-1}x\\)"
+],
+"ans": 1
+},
+{
+"id": "MA03-Y2026-S42-Q02",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q2",
+"text": "\\(A=[a_{ij}]\\) is \\(2\\times2\\) with \\(a_{ij}=\\dfrac{(2i-j)^2}3\\). Find \\(A'\\).",
+"model": "\\(a_{11}=\\dfrac13\\), \\(a_{12}=0\\), \\(a_{21}=3\\), \\(a_{22}=\\dfrac43\\). So \\(A=\\begin{bmatrix}\\frac13&0\\\\3&\\frac43\\end{bmatrix}\\) and \\(A'=\\begin{bmatrix}\\frac13&3\\\\0&\\frac43\\end{bmatrix}\\).",
+"opts": [
+"\\(\\begin{bmatrix}\\frac13&3\\\\0&\\frac43\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}\\frac13&0\\\\3&\\frac43\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}\\frac43&3\\\\0&\\frac13\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}\\frac43&0\\\\3&\\frac13\\end{bmatrix}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA04-Y2026-S41-Q04",
+"pq": "Q3"
+},
+{
+"same": "MA05-Y2026-S41-Q05",
+"pq": "Q4"
+},
+{
+"same": "MA02-Y2026-S41-Q03",
+"pq": "Q5"
+},
+{
+"id": "MA06-Y2026-S42-Q06",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q6",
+"text": "A particle travels \\(S=72t+3t^2-t^3\\) in \\(t\\) seconds. When does it come to rest?",
+"model": "\\(v=\\dfrac{dS}{dt}=72+6t-3t^2=-3(t-6)(t+4)\\). It is zero at \\(t=6\\) s.",
+"opts": [
+"4 seconds",
+"6 seconds",
+"3 seconds",
+"0 seconds"
+],
+"ans": 1
+},
+{
+"same": "MA07-Y2026-S41-Q09",
+"pq": "Q7"
+},
+{
+"same": "MA07-Y2026-S41-Q10",
+"pq": "Q8"
+},
+{
+"same": "MA05-Y2026-S41-Q07",
+"pq": "Q9"
+},
+{
+"same": "MA08-Y2026-S41-Q11",
+"pq": "Q10"
+},
+{
+"same": "MA05-Y2026-S41-Q08",
+"pq": "Q11"
+},
+{
+"id": "MA09-Y2026-S42-Q12",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q12",
+"text": "Find (order + degree) of \\(4\\left(\\dfrac{d^2y}{dx^2}\\right)^2+3\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2-y\\right]=0\\).",
+"model": "The highest derivative is \\(\\dfrac{d^2y}{dx^2}\\) (order 2), raised to power 2 (degree 2). Sum 4.",
+"opts": [
+"2",
+"3",
+"not defined",
+"4"
+],
+"ans": 3
+},
+{
+"same": "MA10-Y2026-S41-Q16",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2026-S41-Q15",
+"pq": "Q14"
+},
+{
+"same": "MA10-Y2026-S41-Q17",
+"pq": "Q15"
+},
+{
+"same": "MA12-Y2026-S41-Q14",
+"pq": "Q16"
+},
+{
+"same": "MA09-Y2026-S41-Q13",
+"pq": "Q17"
+},
+{
+"id": "MA13-Y2026-S42-Q18",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q18",
+"text": "The chances of rain tomorrow in cities A, B and C are 60%, 70% and 80%, independently. Find the probability that it rains in at least one city.",
+"model": "No rain anywhere: \\(0.4\\times0.3\\times0.2=0.024\\). At least one: \\(1-0.024=0.976=\\dfrac{244}{250}\\).",
+"opts": [
+"\\(\\dfrac3{250}\\)",
+"\\(\\dfrac{244}{250}\\)",
+"1",
+"\\(\\dfrac9{10}\\)"
+],
+"ans": 1
+},
+{
+"same": "MA03-Y2026-S41-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA01-Y2026-S41-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA10-Y2026-S41-Q25a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA11-Y2026-S41-Q25b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA02-Y2026-S41-Q21",
+"pq": "Q22"
+},
+{
+"id": "MA06-Y2026-S42-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q23",
+"text": "Find where \\(f(x)=\\dfrac x{\\log x}\\), \\(x\\in(0,1)\\cup(1,\\infty)\\), is increasing.",
+"model": "The denominator \\((\\log x)^2\\) is positive on the domain, so \\(f\\) increases exactly where \\(\\log x>1\\), i.e. on \\((e,\\infty)\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\dfrac{\\log x-1}{(\\log x)^2}\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\iff\\log x>1\\iff x>e\\): increasing on \\((e,\\infty)\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2026-S42-Q24",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q24",
+"text": "\\(\\vec{AB}=2\\hat i+3\\hat j+\\hat k\\) and \\(\\vec{AC}=2\\hat i+\\hat j-\\hat k\\) are sides of \\(\\triangle ABC\\). Find the vector along the median through \\(A\\).",
+"model": "\\(\\vec{AD}=\\vec{AB}+\\dfrac12\\vec{BC}=\\dfrac12(\\vec{AB}+\\vec{AC})=2\\hat i+2\\hat j\\) (length \\(2\\sqrt2\\)).",
+"scheme": [
+[
+"Median \\(\\vec{AD}=\\dfrac12(\\vec{AB}+\\vec{AC})\\), \\(D\\) the midpoint of \\(BC\\)",
+1
+],
+[
+"\\(=\\dfrac12(4\\hat i+4\\hat j)=2\\hat i+2\\hat j\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2026-S41-Q22a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2026-S41-Q22b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA13-Y2026-S41-Q31",
+"pq": "Q26"
+},
+{
+"id": "MA03-Y2026-S42-Q27",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q27",
+"text": "\\(A=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\). Compute \\(A^2-4A-5I\\).",
+"model": "Each diagonal entry of \\(A^2\\) is \\(1+4+4=9\\), each off-diagonal entry \\(2+2+4=8\\). Subtracting \\(4A\\) and \\(5I\\) leaves the zero matrix.",
+"scheme": [
+[
+"\\(A^2=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}\\)",
+1.5
+],
+[
+"\\(A^2-4A-5I=O\\) (zero matrix)",
+1.5
+]
+]
+},
+{
+"same": "MA01-Y2026-S41-Q26a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA01-Y2026-S41-Q26b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"id": "MA12-Y2026-S42-Q29",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q29",
+"text": "Solve graphically: minimise \\(Z=20x+10y\\) subject to \\(x+2y\\le40\\), \\(3x+y\\ge30\\), \\(4x+3y\\ge60\\), \\(x,y\\ge0\\).",
+"model": "\\(3x+y=30\\) meets \\(4x+3y=60\\) at \\((6,12)\\) and \\(x+2y=40\\) at \\((4,18)\\). The smallest corner value is \\(Z=120+120=240\\) at \\((6,12)\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((15,0)\\), \\((40,0)\\), \\((4,18)\\), \\((6,12)\\)",
+1.5
+],
+[
+"\\(Z\\): 300, 800, 260, 240",
+1
+],
+[
+"Minimum 240 at \\((6,12)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA05-Y2026-S41-Q28a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA05-Y2026-S41-Q28b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA11-Y2026-S41-Q30a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA11-Y2026-S41-Q30b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"same": "MA09-Y2026-S41-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA09-Y2026-S41-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2026-S42-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q33",
+"text": "Using integration, find the area bounded by \\(y=x|x|\\), the \\(x\\)-axis and the lines \\(x=-2\\), \\(x=2\\).",
+"model": "Below the axis on \\([-2,0]\\) and above it on \\([0,2]\\), each part has area \\(\\displaystyle\\int_0^2x^2\\,dx=\\frac83\\). Total \\(\\dfrac{16}3\\).",
+"scheme": [
+[
+"Sketch: \\(y=x^2\\) for \\(x\\ge0\\), \\(y=-x^2\\) for \\(x<0\\); the region is symmetric about the origin",
+1.5
+],
+[
+"Area \\(=\\displaystyle\\int_{-2}^0x^2\\,dx+\\int_0^2x^2\\,dx=2\\int_0^2x^2\\,dx\\)",
+2
+],
+[
+"\\(=2\\cdot\\dfrac83=\\dfrac{16}3\\) square units",
+1.5
+]
+]
+},
+{
+"same": "MA07-Y2026-S41-Q32a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA07-Y2026-S41-Q32b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA11-Y2026-S42-Q35",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2026 · 65/4/2",
+"pq": "Q35",
+"text": "Find the vector and cartesian equations of the line through the point of intersection of \\(\\vec r=(\\hat i+\\hat j-\\hat k)+\\lambda(3\\hat i-\\hat j)\\) and \\(\\vec r=(4\\hat i-\\hat k)+\\mu(2\\hat i+3\\hat k)\\), parallel to \\(\\dfrac{x-1}{-2}=\\dfrac{7-y}{-3}=z\\).",
+"model": "The \\(y\\)-coordinates give \\(\\lambda=1\\) and the \\(z\\)-coordinates \\(\\mu=0\\); both lines pass through \\((4,0,-1)\\). Rewriting \\(7-y\\) as \\(-(y-7)\\) gives direction ratios \\(-2,3,1\\).",
+"scheme": [
+[
+"Equate: \\(1+3\\lambda=4+2\\mu\\), \\(1-\\lambda=0\\), \\(-1=-1+3\\mu\\)",
+1
+],
+[
+"\\(\\lambda=1\\), \\(\\mu=0\\): point \\((4,0,-1)\\)",
+1.5
+],
+[
+"Direction of the given line: \\(\\dfrac{x-1}{-2}=\\dfrac{y-7}3=\\dfrac z1\\), i.e. \\(-2\\hat i+3\\hat j+\\hat k\\)",
+1
+],
+[
+"\\(\\vec r=4\\hat i-\\hat k+t(-2\\hat i+3\\hat j+\\hat k)\\); \\(\\dfrac{x-4}{-2}=\\dfrac y3=\\dfrac{z+1}1\\)",
+1.5
+]
+]
+},
+{
+"same": "MA13-Y2026-S41-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2026-S41-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA04-Y2026-S41-Q37",
+"pq": "Q38"
+}
+]

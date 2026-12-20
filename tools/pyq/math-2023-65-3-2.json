@@ -1,0 +1,404 @@
+[
+{
+"same": "MA07-Y2023-S31-Q06",
+"pq": "Q1"
+},
+{
+"id": "MA04-Y2023-S32-Q02",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q2",
+"text": "\\(A\\) is a skew-symmetric matrix of order 3 and \\(|A|=x\\). Then \\((2023)^x\\) is",
+"model": "A skew-symmetric matrix of odd order has determinant 0, so \\(x=0\\) and \\(2023^0=1\\).",
+"opts": [
+"\\(2023\\)",
+"\\(\\dfrac1{2023}\\)",
+"\\((2023)^2\\)",
+"\\(1\\)"
+],
+"ans": 3
+},
+{
+"id": "MA07-Y2023-S32-Q03",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q3",
+"text": "\\(\\displaystyle\\int_0^2\\sqrt{4-x^2}\\,dx\\) equals",
+"model": "It is the area of a quarter circle of radius 2: \\(\\dfrac14\\pi(2)^2=\\pi\\).",
+"opts": [
+"\\(2\\log2\\)",
+"\\(-2\\log2\\)",
+"\\(\\dfrac\\pi2\\)",
+"\\(\\pi\\)"
+],
+"ans": 3
+},
+{
+"same": "MA09-Y2023-S31-Q08",
+"pq": "Q4"
+},
+{
+"same": "MA09-Y2023-S31-Q09",
+"pq": "Q5"
+},
+{
+"id": "MA11-Y2023-S32-Q06",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q6",
+"text": "\\(A(1,2,-1)\\) and \\(B(3,4,0)\\). The direction cosines of \\(\\overrightarrow{BA}\\) are",
+"model": "\\(\\overrightarrow{BA}=(-2,-2,-1)\\), length 3, so the direction cosines are \\(-\\dfrac23,-\\dfrac23,-\\dfrac13\\).",
+"opts": [
+"\\(-2,-2,-1\\)",
+"\\(-\\dfrac23,-\\dfrac23,-\\dfrac13\\)",
+"\\(2,2,1\\)",
+"\\(\\dfrac23,\\dfrac23,\\dfrac13\\)"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2023-S31-Q11",
+"pq": "Q7"
+},
+{
+"same": "MA10-Y2023-S31-Q12",
+"pq": "Q8"
+},
+{
+"id": "MA11-Y2023-S32-Q09",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q9",
+"text": "The point \\(P(a,b,0)\\) lies on the line \\(\\dfrac{x+1}2=\\dfrac{y+2}3=\\dfrac{z+3}4\\). Then \\((a,b)\\) is",
+"model": "\\(z=0\\) gives \\(\\lambda=\\dfrac34\\); then \\(a=-1+\\dfrac32=\\dfrac12\\), \\(b=-2+\\dfrac94=\\dfrac14\\).",
+"opts": [
+"\\((1,2)\\)",
+"\\(\\left(\\dfrac12,\\dfrac23\\right)\\)",
+"\\(\\left(\\dfrac12,\\dfrac14\\right)\\)",
+"\\((0,0)\\)"
+],
+"ans": 2
+},
+{
+"id": "MA13-Y2023-S32-Q10",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q10",
+"text": "For events \\(A\\) and \\(B\\), \\(P(\\bar A)=\\dfrac12\\), \\(P(\\bar B)=\\dfrac23\\) and \\(P(A\\cap B)=\\dfrac14\\). Then \\(P(\\bar A|\\bar B)\\) is",
+"model": "\\(P(A\\cup B)=\\dfrac12+\\dfrac13-\\dfrac14=\\dfrac7{12}\\), so \\(P(\\bar A\\cap\\bar B)=\\dfrac5{12}\\) and \\(P(\\bar A|\\bar B)=\\dfrac{5/12}{2/3}=\\dfrac58\\). The board paper offered \\(\\dfrac14\\) in place of \\(\\dfrac58\\), had no correct option and gave the mark for any attempt; the option is corrected here.",
+"opts": [
+"\\(\\dfrac38\\)",
+"\\(\\dfrac89\\)",
+"\\(\\dfrac18\\)",
+"\\(\\dfrac58\\)"
+],
+"ans": 3
+},
+{
+"same": "MA05-Y2023-S31-Q15",
+"pq": "Q11"
+},
+{
+"same": "MA05-Y2023-S31-Q16",
+"pq": "Q12"
+},
+{
+"same": "MA12-Y2023-S31-Q17",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2023-S31-Q18",
+"pq": "Q14"
+},
+{
+"id": "MA03-Y2023-S32-Q15",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q15",
+"text": "If \\(A=\\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}\\), then \\(B^{\\prime}A^{\\prime}\\) is",
+"model": "\\(B^{\\prime}A^{\\prime}=(AB)^{\\prime}\\) and \\(AB=\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}\\), so the answer is \\(\\begin{bmatrix}1&0\\\\1&0\\end{bmatrix}\\).",
+"opts": [
+"\\(\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}1&0\\\\1&0\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}1&1\\\\1&1\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}\\)"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2023-S31-Q02",
+"pq": "Q16"
+},
+{
+"same": "MA03-Y2023-S31-Q03",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2023-S31-Q04",
+"pq": "Q18"
+},
+{
+"same": "MA11-Y2023-S31-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2023-S31-Q19",
+"pq": "Q20"
+},
+{
+"id": "MA06-Y2023-S32-Q21",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q21",
+"text": "True or false: there is at least one \\(b\\in\\mathbb R\\), \\(b\\ne0\\), for which \\(f(x)=\\dfrac bx\\) is strictly increasing on \\(\\mathbb R-\\{0\\}\\). Justify.",
+"model": "The sign of \\(f^{\\prime}\\) depends only on the sign of \\(b\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=-\\dfrac b{x^2}\\)",
+1
+],
+[
+"For any \\(b<0\\), \\(f^{\\prime}(x)>0\\) for all \\(x\\ne0\\): true",
+1
+]
+]
+},
+{
+"same": "MA02-Y2023-S31-Q24a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2023-S31-Q24b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA05-Y2023-S31-Q25a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2023-S31-Q25b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA10-Y2023-S31-Q21",
+"pq": "Q24"
+},
+{
+"id": "MA11-Y2023-S32-Q25",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q25",
+"text": "Find \\(p\\) so that the lines \\(\\dfrac{x-1}{-2}=\\dfrac{y-4}{3p}=\\dfrac{z-3}4\\) and \\(\\dfrac{x-2}{4p}=\\dfrac{y-5}2=\\dfrac{1-z}7\\) are perpendicular.",
+"model": "Write \\(\\dfrac{1-z}7\\) as \\(\\dfrac{z-1}{-7}\\) before reading the direction ratios.",
+"scheme": [
+[
+"Direction ratios \\(-2,3p,4\\) and \\(4p,2,-7\\)",
+1
+],
+[
+"\\(-8p+6p-28=0\\Rightarrow p=-14\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S32-Q26",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q26",
+"text": "Find \\(\\displaystyle\\int\\frac{e^x}{\\sqrt{e^{2x}-4e^x-5}}\\,dx\\).",
+"model": "Substitute \\(t=e^x\\) and complete the square.",
+"scheme": [
+[
+"Put \\(e^x=t\\): \\(\\displaystyle\\int\\frac{dt}{\\sqrt{t^2-4t-5}}\\)",
+1
+],
+[
+"\\(\\displaystyle=\\int\\frac{dt}{\\sqrt{(t-2)^2-3^2}}\\)",
+1
+],
+[
+"\\(=\\log\\left|e^x-2+\\sqrt{e^{2x}-4e^x-5}\\right|+C\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2023-S31-Q29a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA07-Y2023-S31-Q29b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA12-Y2023-S32-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q28",
+"text": "Solve graphically: maximise \\(z=3x+9y\\) subject to \\(x+y\\ge10\\), \\(x+3y\\le60\\), \\(x\\le y\\), \\(x,y\\ge0\\).",
+"model": "The objective is parallel to \\(x+3y=60\\), so the maximum is reached along that whole edge.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,10)\\), \\((5,5)\\), \\((15,15)\\), \\((0,20)\\)",
+1.5
+],
+[
+"\\(z=90,\\ 60,\\ 180,\\ 180\\)",
+1
+],
+[
+"Maximum 180 at every point of the segment joining \\((15,15)\\) and \\((0,20)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2023-S31-Q31a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA13-Y2023-S31-Q31b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA09-Y2023-S31-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA09-Y2023-S31-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S32-Q31",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q31",
+"text": "Evaluate \\(\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{\\sin^{100}x}{\\sin^{100}x+\\cos^{100}x}\\,dx\\).",
+"model": "Use the even-function property, then \\(\\int_0^af(x)dx=\\int_0^af(a-x)dx\\).",
+"scheme": [
+[
+"Integrand is even: \\(I=2\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin^{100}x}{\\sin^{100}x+\\cos^{100}x}dx\\)",
+1
+],
+[
+"With \\(x\\to\\frac\\pi2-x\\), \\(\\displaystyle\\int_0^{\\pi/2}=\\frac12\\cdot\\frac\\pi2=\\frac\\pi4\\)",
+1.5
+],
+[
+"\\(I=\\dfrac\\pi2\\)",
+0.5
+]
+]
+},
+{
+"same": "MA03-Y2023-S31-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA04-Y2023-S31-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"same": "MA11-Y2023-S31-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2023-S31-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA01-Y2023-S32-Q34",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/2",
+"pq": "Q34",
+"text": "Prove that \\(f:[0,\\infty)\\to[-5,\\infty)\\), \\(f(x)=4x^2+4x-5\\), is both one-one and onto.",
+"model": "Write \\(f(x)=(2x+1)^2-6\\) to solve \\(f(x)=y\\) quickly.",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow4(x_1-x_2)(x_1+x_2+1)=0\\); \\(x_1+x_2+1>0\\) so \\(x_1=x_2\\): one-one",
+2.5
+],
+[
+"For \\(y\\ge-5\\): \\(x=\\dfrac{-1+\\sqrt{y+6}}2\\ge0\\) and \\(f(x)=y\\): onto",
+2.5
+]
+]
+},
+{
+"same": "MA08-Y2023-S31-Q33",
+"pq": "Q35"
+},
+{
+"same": "MA06-Y2023-S31-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2023-S31-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2023-S31-Q38",
+"pq": "Q38"
+}
+]

@@ -1,0 +1,381 @@
+[
+{
+"id": "MA10-Y2023-S33-Q01",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q1",
+"text": "The angle between \\(\\vec a\\) and \\(\\vec b\\) is \\(\\dfrac\\pi4\\) and \\(|\\vec a\\times\\vec b|=1\\). Then \\(\\vec a\\cdot\\vec b\\) is",
+"model": "\\(|\\vec a||\\vec b|\\sin\\dfrac\\pi4=1\\Rightarrow|\\vec a||\\vec b|=\\sqrt2\\), so \\(\\vec a\\cdot\\vec b=\\sqrt2\\cos\\dfrac\\pi4=1\\).",
+"opts": [
+"\\(-1\\)",
+"\\(1\\)",
+"\\(\\dfrac1{\\sqrt2}\\)",
+"\\(\\sqrt2\\)"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2023-S31-Q11",
+"pq": "Q2"
+},
+{
+"same": "MA10-Y2023-S31-Q12",
+"pq": "Q3"
+},
+{
+"id": "MA11-Y2023-S33-Q04",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q4",
+"text": "The line through \\((2,-1,0)\\) parallel to the line \\(\\dfrac x1=\\dfrac{y-1}2=\\dfrac{2-z}2\\) is",
+"model": "\\(\\dfrac{2-z}2=\\dfrac{z-2}{-2}\\), so the direction ratios are \\(1,2,-2\\); pass through \\((2,-1,0)\\).",
+"opts": [
+"\\(\\dfrac{x+2}1=\\dfrac{y-1}2=\\dfrac z2\\)",
+"\\(\\dfrac{x-2}1=\\dfrac{y-1}2=\\dfrac z2\\)",
+"\\(\\dfrac{x+2}1=\\dfrac{y-1}2=\\dfrac z{-2}\\)",
+"\\(\\dfrac{x-2}1=\\dfrac{y+1}2=\\dfrac z{-2}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA13-Y2023-S33-Q05",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q5",
+"text": "\\(X\\) and \\(Y\\) are independent events with \\(P(X\\cap\\bar Y)=\\dfrac25\\) and \\(P(X)=\\dfrac35\\). Then \\(P(Y)\\) is",
+"model": "\\(X\\) and \\(\\bar Y\\) are also independent: \\(\\dfrac35P(\\bar Y)=\\dfrac25\\Rightarrow P(\\bar Y)=\\dfrac23\\), so \\(P(Y)=\\dfrac13\\).",
+"opts": [
+"\\(\\dfrac23\\)",
+"\\(\\dfrac25\\)",
+"\\(\\dfrac13\\)",
+"\\(\\dfrac15\\)"
+],
+"ans": 2
+},
+{
+"same": "MA05-Y2023-S31-Q15",
+"pq": "Q6"
+},
+{
+"same": "MA05-Y2023-S31-Q16",
+"pq": "Q7"
+},
+{
+"same": "MA12-Y2023-S31-Q17",
+"pq": "Q8"
+},
+{
+"same": "MA12-Y2023-S31-Q18",
+"pq": "Q9"
+},
+{
+"id": "MA03-Y2023-S33-Q10",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q10",
+"text": "\\(A\\) and \\(B\\) are square matrices of the same order with \\((A+B)^2=A^2+B^2\\). Then",
+"model": "\\((A+B)^2=A^2+AB+BA+B^2\\), so \\(AB+BA=O\\).",
+"opts": [
+"\\(AB=BA\\)",
+"\\(AB=-BA\\)",
+"\\(AB=O\\)",
+"\\(BA=O\\)"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2023-S31-Q02",
+"pq": "Q11"
+},
+{
+"same": "MA03-Y2023-S31-Q03",
+"pq": "Q12"
+},
+{
+"same": "MA03-Y2023-S31-Q04",
+"pq": "Q13"
+},
+{
+"same": "MA04-Y2023-S31-Q05",
+"pq": "Q14"
+},
+{
+"same": "MA07-Y2023-S31-Q06",
+"pq": "Q15"
+},
+{
+"id": "MA07-Y2023-S33-Q16",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q16",
+"text": "\\(\\displaystyle\\int e^{-x}\\left(\\frac{x+1}{x^2}\\right)dx\\) is",
+"model": "\\(\\dfrac d{dx}\\left(-\\dfrac{e^{-x}}x\\right)=\\dfrac{e^{-x}}x+\\dfrac{e^{-x}}{x^2}=e^{-x}\\dfrac{x+1}{x^2}\\).",
+"opts": [
+"\\(\\dfrac{e^{-x}}x+C\\)",
+"\\(\\dfrac{e^x}x+C\\)",
+"\\(\\dfrac{e^x}{x^2}+C\\)",
+"\\(-\\dfrac{e^{-x}}x+C\\)"
+],
+"ans": 3
+},
+{
+"id": "MA07-Y2023-S33-Q17",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q17",
+"text": "The value of \\(\\displaystyle\\int_0^{\\pi/2}\\log\\tan x\\,dx\\) is",
+"model": "With \\(x\\to\\dfrac\\pi2-x\\), \\(I=\\displaystyle\\int_0^{\\pi/2}\\log\\cot x\\,dx=-I\\), so \\(I=0\\).",
+"opts": [
+"\\(\\dfrac\\pi2\\)",
+"\\(0\\)",
+"\\(-\\dfrac\\pi2\\)",
+"\\(1\\)"
+],
+"ans": 1
+},
+{
+"same": "MA09-Y2023-S31-Q09",
+"pq": "Q18"
+},
+{
+"same": "MA02-Y2023-S31-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA11-Y2023-S31-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA05-Y2023-S31-Q25a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA05-Y2023-S31-Q25b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA10-Y2023-S31-Q21",
+"pq": "Q22"
+},
+{
+"id": "MA11-Y2023-S33-Q23",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q23",
+"text": "Find the direction cosines of the line \\(5x-3=15y+7=3-10z\\).",
+"model": "Divide each expression by the coefficient of its variable so every variable has coefficient 1.",
+"scheme": [
+[
+"\\(\\dfrac{x-\\frac35}{\\frac15}=\\dfrac{y+\\frac7{15}}{\\frac1{15}}=\\dfrac{z-\\frac3{10}}{-\\frac1{10}}\\): direction ratios \\(6,2,-3\\)",
+1.5
+],
+[
+"Direction cosines \\(\\dfrac67,\\dfrac27,-\\dfrac37\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2023-S33-Q24",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q24",
+"text": "Find the points on the curve \\(6y=x^3+2\\) at which the \\(y\\)-coordinate changes 8 times as fast as the \\(x\\)-coordinate.",
+"model": "Differentiate the curve with respect to time, then use the given ratio of rates.",
+"scheme": [
+[
+"\\(6\\dfrac{dy}{dt}=3x^2\\dfrac{dx}{dt}\\); with \\(\\dfrac{dy}{dt}=8\\dfrac{dx}{dt}\\): \\(48=3x^2\\Rightarrow x=\\pm4\\)",
+1.5
+],
+[
+"Points \\((4,11)\\) and \\(\\left(-4,-\\dfrac{31}3\\right)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA02-Y2023-S31-Q24a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA02-Y2023-S31-Q24b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA13-Y2023-S31-Q31a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA13-Y2023-S31-Q31b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"same": "MA09-Y2023-S31-Q26a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA09-Y2023-S31-Q26b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-S21-Q26a",
+"pq": "Q28"
+},
+{
+"same": "MA07-Y2023-S31-Q29a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2023-S31-Q29b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S33-Q30",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q30",
+"text": "Evaluate \\(\\displaystyle\\int_1^4\\frac{dx}{\\sqrt{2x+1}-\\sqrt{2x-1}}\\).",
+"model": "Multiply top and bottom by \\(\\sqrt{2x+1}+\\sqrt{2x-1}\\); the denominator becomes 2.",
+"scheme": [
+[
+"Rationalise: \\(\\displaystyle\\int_1^4\\frac{\\sqrt{2x+1}+\\sqrt{2x-1}}2dx\\)",
+1
+],
+[
+"\\(=\\left[\\dfrac{(2x+1)^{3/2}}6+\\dfrac{(2x-1)^{3/2}}6\\right]_1^4\\)",
+1.5
+],
+[
+"\\(=\\dfrac{26+7\\sqrt7-3\\sqrt3}6\\)",
+0.5
+]
+]
+},
+{
+"id": "MA12-Y2023-S33-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q31",
+"text": "Solve graphically: minimise \\(z=x+2y\\) subject to \\(2x+y\\ge3\\), \\(x+2y\\ge6\\), \\(x,y\\ge0\\).",
+"model": "The objective line is the constraint line \\(x+2y=6\\) itself, so the minimum holds along that whole edge.",
+"scheme": [
+[
+"Unbounded feasible region drawn; corners \\((0,3)\\) and \\((6,0)\\)",
+2
+],
+[
+"\\(z=6\\) at both; \\(x+2y<6\\) has no common point with the region, so minimum \\(z=6\\) at every point of the segment joining \\((0,3)\\) and \\((6,0)\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2023-S31-Q35a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2023-S31-Q35b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA01-Y2023-S33-Q33",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/3",
+"pq": "Q33",
+"text": "Check whether \\(f:\\mathbb R\\to\\left[-\\dfrac12,\\dfrac12\\right]\\), \\(f(x)=\\dfrac x{1+x^2}\\), is one-one and onto.",
+"model": "For onto, solve \\(f(x)=y\\) for \\(x\\) and check the discriminant.",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow(x_1-x_2)(1-x_1x_2)=0\\); e.g. \\(f(2)=f\\left(\\frac12\\right)=\\frac25\\): not one-one",
+2
+],
+[
+"\\(y=\\dfrac x{1+x^2}\\Rightarrow yx^2-x+y=0\\), \\(x=\\dfrac{1\\pm\\sqrt{1-4y^2}}{2y}\\) (\\(y\\ne0\\)), real for \\(|y|\\le\\frac12\\); \\(f(0)=0\\)",
+2.5
+],
+[
+"Every \\(y\\in\\left[-\\frac12,\\frac12\\right]\\) has a preimage: onto",
+0.5
+]
+]
+},
+{
+"same": "MA08-Y2023-S31-Q33",
+"pq": "Q34"
+},
+{
+"same": "MA03-Y2023-S31-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2023-S31-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA06-Y2023-S31-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2023-S31-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2023-S31-Q38",
+"pq": "Q38"
+}
+]

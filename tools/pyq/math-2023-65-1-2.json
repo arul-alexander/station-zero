@@ -1,0 +1,431 @@
+[
+{
+"id": "MA07-Y2023-S12-Q01",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q1",
+"text": "\\(\\displaystyle\\int\\frac{1+\\tan x}{1-\\tan x}\\,dx\\) is equal to",
+"model": "\\(\\dfrac{1+\\tan x}{1-\\tan x}=\\tan\\left(\\dfrac\\pi4+x\\right)\\), and \\(\\int\\tan u\\,du=\\log|\\sec u|+C\\).",
+"opts": [
+"\\(\\sec^2\\left(\\dfrac\\pi4+x\\right)+C\\)",
+"\\(\\sec^2\\left(\\dfrac\\pi4-x\\right)+C\\)",
+"\\(\\log\\left|\\sec\\left(\\dfrac\\pi4+x\\right)\\right|+C\\)",
+"\\(\\log\\left|\\sec\\left(\\dfrac\\pi4-x\\right)\\right|+C\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2023-Q06",
+"pq": "Q2"
+},
+{
+"same": "MA09-Y2023-Q07",
+"pq": "Q3"
+},
+{
+"same": "MA10-Y2023-Q08",
+"pq": "Q4"
+},
+{
+"id": "MA11-Y2023-S12-Q05",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q5",
+"text": "If the vector \\(\\hat i-b\\hat j+\\hat k\\) is equally inclined to the coordinate axes, then \\(b\\) is",
+"model": "Equal inclination needs equal components: \\(-b=1\\), so \\(b=-1\\).",
+"opts": [
+"\\(-1\\)",
+"\\(1\\)",
+"\\(-\\sqrt3\\)",
+"\\(-\\dfrac1{\\sqrt3}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA10-Y2023-Q10",
+"pq": "Q6"
+},
+{
+"id": "MA11-Y2023-S12-Q07",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q7",
+"text": "The direction cosines of a line perpendicular to both the \\(x\\)-axis and the \\(z\\)-axis are",
+"model": "A line perpendicular to both the \\(x\\)- and \\(z\\)-axes is parallel to the \\(y\\)-axis: \\(0,1,0\\).",
+"opts": [
+"\\(1,0,1\\)",
+"\\(1,1,1\\)",
+"\\(0,0,1\\)",
+"\\(0,1,0\\)"
+],
+"ans": 3
+},
+{
+"same": "MA13-Y2023-Q12",
+"pq": "Q8"
+},
+{
+"id": "MA05-Y2023-S12-Q09",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q9",
+"text": "For what value of \\(k\\) is \\(f(x)=k(3x^2-5x)\\) for \\(x\\le0\\), \\(f(x)=\\cos x\\) for \\(x>0\\) continuous?",
+"model": "At \\(0\\): left value \\(k\\cdot0=0\\) for every \\(k\\), right limit \\(\\cos0=1\\). They never agree, so no \\(k\\) works.",
+"opts": [
+"\\(0\\)",
+"\\(1\\)",
+"\\(-\\dfrac12\\)",
+"No value"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2023-Q14",
+"pq": "Q10"
+},
+{
+"same": "MA09-Y2023-Q15",
+"pq": "Q11"
+},
+{
+"same": "MA06-Y2023-Q16",
+"pq": "Q12"
+},
+{
+"same": "MA12-Y2023-Q17",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2023-Q18",
+"pq": "Q14"
+},
+{
+"same": "MA03-Y2023-Q01",
+"pq": "Q15"
+},
+{
+"id": "MA04-Y2023-S12-Q16",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q16",
+"text": "If \\(\\left|\\dfrac{A^{-1}}2\\right|=\\dfrac1{k|A|}\\), where \\(A\\) is a \\(3\\times3\\) matrix, then \\(k\\) is",
+"model": "\\(\\left|\\frac12A^{-1}\\right|=\\left(\\frac12\\right)^3|A^{-1}|=\\dfrac1{8|A|}\\), so \\(k=8\\).",
+"opts": [
+"\\(\\dfrac18\\)",
+"\\(8\\)",
+"\\(2\\)",
+"\\(\\dfrac12\\)"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2023-Q03",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2023-Q04",
+"pq": "Q18"
+},
+{
+"same": "MA11-Y2023-Q20",
+"pq": "Q19"
+},
+{
+"id": "MA01-Y2023-S12-Q20",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q20",
+"text": "Assertion (A): The number of onto functions from a set \\(P\\) of 5 elements to a set \\(Q\\) of 2 elements is 30.<br>Reason (R): The number of onto functions from a set of \\(m\\) elements to a set of \\(n\\) elements is \\(n^m\\).",
+"model": "All functions: \\(2^5=32\\); remove the 2 constant functions: 30 onto functions, so A is true. \\(n^m\\) counts all functions, not onto ones, so R is false.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2
+},
+{
+"same": "MA10-Y2023-Q23a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA11-Y2023-Q23b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA05-Y2023-Q24",
+"pq": "Q22"
+},
+{
+"id": "MA06-Y2023-S12-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q23",
+"text": "Find the intervals in which \\(f(x)=\\log(2+x)-\\dfrac x{2+x}\\), \\(x>-2\\), is increasing or decreasing.",
+"model": "The sign of the derivative is the sign of \\(x\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\dfrac1{2+x}-\\dfrac2{(2+x)^2}=\\dfrac x{(2+x)^2}\\)",
+1
+],
+[
+"Decreasing on \\((-2,0)\\), increasing on \\((0,\\infty)\\)",
+1
+]
+]
+},
+{
+"same": "MA01-Y2023-Q21a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA02-Y2023-Q21b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA10-Y2023-S12-Q25",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q25",
+"text": "For non-zero vectors \\(\\vec a\\) and \\(\\vec b\\), if \\(|\\vec a-\\vec b|=|\\vec a+\\vec b|\\), find the angle between \\(\\vec a\\) and \\(\\vec b\\).",
+"model": "Equal diagonals of the parallelogram on \\(\\vec a,\\vec b\\) mean it is a rectangle.",
+"scheme": [
+[
+"Square both sides: \\(|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2=|\\vec a|^2+2\\vec a\\cdot\\vec b+|\\vec b|^2\\)",
+1
+],
+[
+"\\(\\vec a\\cdot\\vec b=0\\Rightarrow\\theta=\\dfrac\\pi2\\)",
+1
+]
+]
+},
+{
+"id": "MA09-Y2023-S12-Q26a",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q26 (a)",
+"text": "Find the general solution of \\(\\dfrac{dx}{dy}=\\dfrac{e^{x/y}\\left(\\frac xy-1\\right)}{1+e^{x/y}}\\).",
+"model": "Treat \\(x\\) as the dependent variable with \\(x=vy\\); the numerator \\(1+e^v\\) is the derivative of \\(v+e^v\\).",
+"scheme": [
+[
+"Homogeneous in \\(\\frac xy\\): put \\(x=vy\\), \\(\\dfrac{dx}{dy}=v+y\\dfrac{dv}{dy}\\)",
+1
+],
+[
+"\\(y\\dfrac{dv}{dy}=-\\dfrac{v+e^v}{1+e^v}\\Rightarrow\\displaystyle\\int\\frac{1+e^v}{v+e^v}dv=-\\int\\frac{dy}y\\)",
+1
+],
+[
+"\\(\\log|v+e^v|=-\\log|y|+c\\Rightarrow x+ye^{x/y}=C\\)",
+1
+]
+]
+},
+{
+"id": "MA09-Y2023-S12-Q26b",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q26 (b) (OR)",
+"text": "Find the particular solution of \\(\\dfrac{dy}{dx}+y\\cot x=\\cos^2x\\), given \\(y=0\\) when \\(x=\\dfrac\\pi2\\).",
+"model": "Linear equation with integrating factor \\(\\sin x\\); the condition gives \\(C=0\\).",
+"scheme": [
+[
+"I.F. \\(=e^{\\int\\cot x\\,dx}=\\sin x\\)",
+1
+],
+[
+"\\(y\\sin x=\\displaystyle\\int\\cos^2x\\sin x\\,dx=-\\frac{\\cos^3x}3+C\\)",
+1
+],
+[
+"\\(x=\\dfrac\\pi2\\), \\(y=0\\Rightarrow C=0\\): \\(y\\sin x=-\\dfrac{\\cos^3x}3\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2023-S12-Q27",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q27",
+"text": "Solve graphically: maximise \\(P=100x+5y\\) subject to \\(x+y\\le300\\), \\(3x+y\\le600\\), \\(y\\le x+200\\), \\(x,y\\ge0\\).",
+"model": "Find the five corners from the pairwise intersections; the largest value is at \\((200,0)\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,0)\\), \\((200,0)\\), \\((150,150)\\), \\((50,250)\\), \\((0,200)\\)",
+1.5
+],
+[
+"\\(P=0,\\ 20000,\\ 15750,\\ 6250,\\ 1000\\)",
+1
+],
+[
+"Maximum \\(P=20000\\) at \\((200,0)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2023-Q30a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA13-Y2023-Q30b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-Q31a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2023-Q31b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S12-Q30",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q30",
+"text": "Evaluate \\(\\displaystyle\\int_0^{\\pi/2}|\\sin x-\\cos x|\\,dx\\).",
+"model": "Split at \\(x=\\frac\\pi4\\), where \\(\\sin x=\\cos x\\).",
+"scheme": [
+[
+"\\(\\sin x-\\cos x<0\\) on \\(\\left[0,\\dfrac\\pi4\\right)\\), \\(>0\\) on \\(\\left(\\dfrac\\pi4,\\dfrac\\pi2\\right]\\)",
+1
+],
+[
+"\\(\\displaystyle\\int_0^{\\pi/4}(\\cos x-\\sin x)dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)dx=(\\sqrt2-1)+(\\sqrt2-1)\\)",
+1.5
+],
+[
+"\\(=2\\sqrt2-2\\)",
+0.5
+]
+]
+},
+{
+"same": "MA07-Y2023-Q27",
+"pq": "Q31"
+},
+{
+"same": "MA11-Y2023-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2023-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2023-S12-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/1/2",
+"pq": "Q33",
+"text": "Using integration, find the area of the region \\(\\{(x,y):x^2+y^2\\le1\\le x+y\\}\\).",
+"model": "The quarter circle minus the right triangle under the line.",
+"scheme": [
+[
+"Region between the line \\(x+y=1\\) and the arc of \\(x^2+y^2=1\\) in the first quadrant; sketch",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_0^1\\sqrt{1-x^2}\\,dx-\\int_0^1(1-x)\\,dx\\)",
+2
+],
+[
+"\\(=\\dfrac\\pi4-\\dfrac12\\) sq units",
+2
+]
+]
+},
+{
+"same": "MA01-Y2023-Q32",
+"pq": "Q34"
+},
+{
+"same": "MA04-Y2023-Q33a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2023-Q33b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA06-Y2023-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2023-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA05-Y2023-Q38",
+"pq": "Q38"
+}
+]

@@ -1,0 +1,404 @@
+[
+{
+"id": "MA04-Y2023-S42-Q01",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q1",
+"text": "If \\(\\begin{bmatrix}1&1&1\\\\0&1&1\\\\0&0&1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}6\\\\3\\\\2\\end{bmatrix}\\), then \\(2x+y-z\\) is",
+"model": "Back-substitute: \\(z=2\\), \\(y=1\\), \\(x=3\\); \\(2x+y-z=6+1-2=5\\).",
+"opts": [
+"\\(1\\)",
+"\\(2\\)",
+"\\(3\\)",
+"\\(5\\)"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2023-S41-Q04",
+"pq": "Q2"
+},
+{
+"same": "MA03-Y2023-S41-Q01",
+"pq": "Q3"
+},
+{
+"same": "MA03-Y2023-S41-Q03",
+"pq": "Q4"
+},
+{
+"id": "MA04-Y2023-S42-Q05",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q5",
+"text": "The value of \\(\\begin{vmatrix}2&7&1\\\\1&1&1\\\\10&8&1\\end{vmatrix}\\) is",
+"model": "\\(2(1-8)-7(1-10)+1(8-10)=-14+63-2=47\\).",
+"opts": [
+"\\(47\\)",
+"\\(-79\\)",
+"\\(49\\)",
+"\\(-51\\)"
+],
+"ans": 0
+},
+{
+"same": "MA05-Y2023-S41-Q06",
+"pq": "Q6"
+},
+{
+"id": "MA05-Y2023-S42-Q07",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q7",
+"text": "If \\(y=\\log(\\sin e^x)\\), then \\(\\dfrac{dy}{dx}\\) is",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac1{\\sin e^x}\\cdot\\cos e^x\\cdot e^x=e^x\\cot e^x\\).",
+"opts": [
+"\\(\\cot e^x\\)",
+"\\(\\operatorname{cosec}e^x\\)",
+"\\(e^x\\cot e^x\\)",
+"\\(e^x\\operatorname{cosec}e^x\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2023-S41-Q08",
+"pq": "Q8"
+},
+{
+"id": "MA07-Y2023-S42-Q09",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q9",
+"text": "\\(\\displaystyle\\int_0^4(e^{2x}+x)\\,dx\\) is",
+"model": "\\(\\left[\\dfrac{e^{2x}}2+\\dfrac{x^2}2\\right]_0^4=\\dfrac{e^8}2+8-\\dfrac12=\\dfrac{e^8+15}2\\).",
+"opts": [
+"\\(\\dfrac{15+e^8}2\\)",
+"\\(\\dfrac{16-e^8}2\\)",
+"\\(\\dfrac{e^8-15}2\\)",
+"\\(\\dfrac{-e^8-15}2\\)"
+],
+"ans": 0
+},
+{
+"same": "MA10-Y2023-S41-Q12",
+"pq": "Q10"
+},
+{
+"same": "MA10-Y2023-S41-Q13",
+"pq": "Q11"
+},
+{
+"same": "MA09-Y2023-S41-Q10",
+"pq": "Q12"
+},
+{
+"id": "MA09-Y2023-S42-Q13",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q13",
+"text": "The number of solutions of \\(\\dfrac{dy}{dx}=\\dfrac{y+1}{x-1}\\) with \\(y(1)=2\\) is",
+"model": "Written as \\((x-1)\\,dy=(y+1)\\,dx\\), the solution curves are the lines \\(y+1=C(x-1)\\) through \\((1,-1)\\) and the line \\(x=1\\). None of the lines \\(y+1=C(x-1)\\) passes through \\((1,2)\\); only \\(x=1\\) does, so there is one solution curve (the board key).",
+"opts": [
+"zero",
+"one",
+"two",
+"infinite"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2023-S41-Q14",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2023-S41-Q17",
+"pq": "Q15"
+},
+{
+"id": "MA13-Y2023-S42-Q16",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q16",
+"text": "For events \\(A\\) and \\(B\\), \\(P(A)=0.4\\), \\(P(B)=0.8\\) and \\(P(B|A)=0.6\\). Then \\(P(A\\cup B)\\) is",
+"model": "\\(P(A\\cap B)=0.4\\times0.6=0.24\\); \\(P(A\\cup B)=0.4+0.8-0.24=0.96\\).",
+"opts": [
+"\\(0.24\\)",
+"\\(0.3\\)",
+"\\(0.48\\)",
+"\\(0.96\\)"
+],
+"ans": 3
+},
+{
+"same": "MA12-Y2023-S41-Q16",
+"pq": "Q17"
+},
+{
+"same": "MA12-Y2023-S41-Q15",
+"pq": "Q18"
+},
+{
+"same": "MA02-Y2023-S41-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA11-Y2023-S41-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA06-Y2023-S42-Q21",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q21",
+"text": "Find the intervals in which \\(f(x)=2x^3-3x\\) is strictly increasing.",
+"model": "Find where \\(f^{\\prime}(x)\\) is positive.",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=6x^2-3=0\\Rightarrow x=\\pm\\dfrac1{\\sqrt2}\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\) on \\(\\left(-\\infty,-\\dfrac1{\\sqrt2}\\right)\\cup\\left(\\dfrac1{\\sqrt2},\\infty\\right)\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2023-S41-Q25a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA11-Y2023-S41-Q25b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA02-Y2023-S41-Q21a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA02-Y2023-S41-Q21b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA05-Y2023-S41-Q22",
+"pq": "Q24"
+},
+{
+"id": "MA10-Y2023-S42-Q25",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q25",
+"text": "If \\(\\vec a=4\\hat i-\\hat j+\\hat k\\) and \\(\\vec b=2\\hat i-2\\hat j+\\hat k\\), find a unit vector along \\(\\vec a\\times\\vec b\\).",
+"model": "Expand the determinant for the cross product, then divide by its length.",
+"scheme": [
+[
+"\\(\\vec a\\times\\vec b=\\hat i-2\\hat j-6\\hat k\\)",
+1
+],
+[
+"\\(|\\vec a\\times\\vec b|=\\sqrt{41}\\); unit vector \\(\\dfrac1{\\sqrt{41}}(\\hat i-2\\hat j-6\\hat k)\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S42-Q26",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q26",
+"text": "Find \\(\\displaystyle\\int\\frac{x^2}{x^2+6x+12}\\,dx\\).",
+"model": "Divide first, then split the remaining numerator into a multiple of the derivative of the denominator plus a constant.",
+"scheme": [
+[
+"\\(\\dfrac{x^2}{x^2+6x+12}=1-\\dfrac{6x+12}{x^2+6x+12}\\), \\(6x+12=3(2x+6)-6\\)",
+1
+],
+[
+"\\(\\displaystyle\\int\\frac{6x+12}{x^2+6x+12}dx=3\\log|x^2+6x+12|-\\frac6{\\sqrt3}\\tan^{-1}\\frac{x+3}{\\sqrt3}\\)",
+1.5
+],
+[
+"\\(I=x-3\\log|x^2+6x+12|+2\\sqrt3\\tan^{-1}\\dfrac{x+3}{\\sqrt3}+C\\)",
+0.5
+]
+]
+},
+{
+"id": "MA13-Y2023-S42-Q27",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q27",
+"text": "Two fair dice are thrown together. \\(X\\) is the number of sixes. Find the mean of \\(X\\).",
+"model": "Each die shows a six with probability \\(\\frac16\\), independently.",
+"scheme": [
+[
+"\\(X=0,1,2\\): \\(P=\\dfrac{25}{36},\\dfrac{10}{36},\\dfrac1{36}\\)",
+2
+],
+[
+"Mean \\(=\\dfrac{10}{36}+\\dfrac2{36}=\\dfrac13\\)",
+1
+]
+]
+},
+{
+"same": "MA09-Y2023-S41-Q29a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA09-Y2023-S41-Q29b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-S41-Q27a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2023-S41-Q27b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-S41-Q28a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA07-Y2023-S41-Q28b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA12-Y2023-S42-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q31",
+"text": "Solve graphically: maximise \\(z=-3x-5y\\) subject to \\(-2x+y\\le4\\), \\(x+y\\ge3\\), \\(x-2y\\le2\\), \\(x,y\\ge0\\).",
+"model": "For an unbounded region, confirm the candidate maximum with the open half-plane test.",
+"scheme": [
+[
+"Unbounded feasible region drawn; corners \\((0,4)\\), \\((0,3)\\), \\(\\left(\\dfrac83,\\dfrac13\\right)\\)",
+2
+],
+[
+"\\(z=-20,\\ -15,\\ -\\dfrac{29}3\\); \\(-3x-5y>-\\dfrac{29}3\\) has no common point with the region, so maximum \\(z=-\\dfrac{29}3\\) at \\(\\left(\\dfrac83,\\dfrac13\\right)\\)",
+1
+]
+]
+},
+{
+"id": "MA08-Y2023-S42-Q32",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/4/2",
+"pq": "Q32",
+"text": "Using integration, find the area of the region in the first quadrant bounded by the circle \\(x^2+y^2=16\\), the line \\(y=x\\) and the \\(y\\)-axis.",
+"model": "Integrate along \\(y\\): the region lies left of \\(x=y\\) up to the intersection, then left of the circle.",
+"scheme": [
+[
+"Intersection \\((2\\sqrt2,2\\sqrt2)\\); sketch",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_0^{2\\sqrt2}y\\,dy+\\int_{2\\sqrt2}^4\\sqrt{16-y^2}\\,dy\\)",
+1.5
+],
+[
+"\\(=4+\\left[\\dfrac y2\\sqrt{16-y^2}+8\\sin^{-1}\\dfrac y4\\right]_{2\\sqrt2}^4=4+4\\pi-4-2\\pi\\)",
+1.5
+],
+[
+"\\(=2\\pi\\) sq units",
+1
+]
+]
+},
+{
+"same": "MA11-Y2023-S41-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2023-S41-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"same": "MA01-Y2023-S41-Q34a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA01-Y2023-S41-Q34b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"same": "MA04-Y2023-S41-Q32",
+"pq": "Q35"
+},
+{
+"same": "MA13-Y2023-S41-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA05-Y2023-S41-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2023-S41-Q38",
+"pq": "Q38"
+}
+]

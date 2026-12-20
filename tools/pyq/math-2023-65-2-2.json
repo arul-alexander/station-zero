@@ -1,0 +1,431 @@
+[
+{
+"id": "MA07-Y2023-S22-Q01",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q1",
+"text": "If \\(\\dfrac d{dx}f(x)=2x+\\dfrac3x\\) and \\(f(1)=1\\), then \\(f(x)\\) is",
+"model": "\\(f(x)=x^2+3\\log|x|+C\\); \\(f(1)=1+0+C=1\\Rightarrow C=0\\).",
+"opts": [
+"\\(x^2+3\\log|x|+1\\)",
+"\\(x^2+3\\log|x|\\)",
+"\\(2-\\dfrac3{x^2}\\)",
+"\\(x^2+3\\log|x|-4\\)"
+],
+"ans": 1
+},
+{
+"same": "MA09-Y2023-S21-Q06",
+"pq": "Q2"
+},
+{
+"same": "MA09-Y2023-S21-Q07",
+"pq": "Q3"
+},
+{
+"same": "MA10-Y2023-S21-Q08",
+"pq": "Q4"
+},
+{
+"id": "MA10-Y2023-S22-Q05",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q5",
+"text": "In \\(\\triangle ABC\\), \\(\\overrightarrow{BA}=2\\vec a\\) and \\(\\overrightarrow{BC}=3\\vec b\\). Then \\(\\overrightarrow{AC}\\) is",
+"model": "\\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=-2\\vec a+3\\vec b\\).",
+"opts": [
+"\\(2\\vec a+3\\vec b\\)",
+"\\(2\\vec a-3\\vec b\\)",
+"\\(3\\vec b-2\\vec a\\)",
+"\\(-2\\vec a-3\\vec b\\)"
+],
+"ans": 2
+},
+{
+"id": "MA10-Y2023-S22-Q06",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q6",
+"text": "If \\(|\\vec a\\times\\vec b|=\\sqrt3\\) and \\(\\vec a\\cdot\\vec b=-3\\), the angle between \\(\\vec a\\) and \\(\\vec b\\) is",
+"model": "\\(\\tan\\theta=\\dfrac{\\sqrt3}{-3}=-\\dfrac1{\\sqrt3}\\) with \\(\\cos\\theta<0\\), so \\(\\theta=\\dfrac{5\\pi}6\\).",
+"opts": [
+"\\(\\dfrac{2\\pi}3\\)",
+"\\(\\dfrac\\pi6\\)",
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac{5\\pi}6\\)"
+],
+"ans": 3
+},
+{
+"id": "MA11-Y2023-S22-Q07",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q7",
+"text": "The equation of the line through the origin making angles \\(30^\\circ\\), \\(60^\\circ\\) and \\(90^\\circ\\) with the \\(x\\), \\(y\\), \\(z\\) axes is",
+"model": "Direction cosines \\(\\dfrac{\\sqrt3}2,\\dfrac12,0\\): \\(\\dfrac x{\\sqrt3/2}=\\dfrac y{1/2}=\\dfrac z0\\), i.e. \\(\\dfrac{2x}{\\sqrt3}=\\dfrac{2y}1=\\dfrac z0\\).",
+"opts": [
+"\\(\\dfrac{2x}{\\sqrt3}=\\dfrac y2=\\dfrac z0\\)",
+"\\(\\dfrac{2x}{\\sqrt3}=\\dfrac{2y}1=\\dfrac z0\\)",
+"\\(2x=\\dfrac{2y}{\\sqrt3}=\\dfrac z1\\)",
+"\\(\\dfrac{2x}{\\sqrt3}=\\dfrac{2y}1=\\dfrac z1\\)"
+],
+"ans": 1
+},
+{
+"id": "MA13-Y2023-S22-Q08",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q8",
+"text": "If \\(P(A|B)=2\\times P(B|A)\\) and \\(P(A)+P(B)=\\dfrac23\\), then \\(P(B)\\) is",
+"model": "\\(\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{2P(A\\cap B)}{P(A)}\\Rightarrow P(A)=2P(B)\\). Then \\(3P(B)=\\dfrac23\\), \\(P(B)=\\dfrac29\\).",
+"opts": [
+"\\(\\dfrac29\\)",
+"\\(\\dfrac79\\)",
+"\\(\\dfrac49\\)",
+"\\(\\dfrac59\\)"
+],
+"ans": 0
+},
+{
+"same": "MA07-Y2023-S21-Q13",
+"pq": "Q9"
+},
+{
+"same": "MA04-Y2023-S21-Q14",
+"pq": "Q10"
+},
+{
+"same": "MA05-Y2023-S21-Q15",
+"pq": "Q11"
+},
+{
+"same": "MA05-Y2023-S21-Q16",
+"pq": "Q12"
+},
+{
+"same": "MA12-Y2023-S21-Q17",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2023-S21-Q18",
+"pq": "Q14"
+},
+{
+"id": "MA03-Y2023-S22-Q15",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q15",
+"text": "\\(A\\) is a \\(2\\times3\\) matrix such that both \\(AB\\) and \\(AB^{\\prime}\\) are defined. The order of \\(B\\) is",
+"model": "\\(AB\\) defined: \\(B\\) has 3 rows. \\(AB^{\\prime}\\) defined: \\(B^{\\prime}\\) has 3 rows, so \\(B\\) has 3 columns. \\(B\\) is \\(3\\times3\\).",
+"opts": [
+"\\(2\\times2\\)",
+"\\(2\\times1\\)",
+"\\(3\\times2\\)",
+"\\(3\\times3\\)"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2023-S21-Q02",
+"pq": "Q16"
+},
+{
+"same": "MA04-Y2023-S21-Q03",
+"pq": "Q17"
+},
+{
+"same": "MA04-Y2023-S21-Q04",
+"pq": "Q18"
+},
+{
+"same": "MA11-Y2023-S21-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2023-S21-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA10-Y2023-S21-Q23",
+"pq": "Q21"
+},
+{
+"same": "MA02-Y2023-S21-Q21a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2023-S21-Q21b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"id": "MA11-Y2023-S22-Q23",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q23",
+"text": "A line is given by \\(x=ay+b\\), \\(z=cy+d\\). Find its direction ratios and a point on it.",
+"model": "Solve each equation for \\(y\\) to put the line in symmetric form.",
+"scheme": [
+[
+"\\(\\dfrac{x-b}a=\\dfrac y1=\\dfrac{z-d}c\\)",
+1
+],
+[
+"Direction ratios \\(a,1,c\\); a point \\((b,0,d)\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2023-S21-Q25a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA05-Y2023-S21-Q25b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA06-Y2023-S22-Q25",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q25",
+"text": "The circumference of a circle increases at a constant rate. Prove that the rate of change of its area is directly proportional to its radius.",
+"model": "A constant rate for the circumference fixes \\(dr/dt\\); then \\(dA/dt\\) is a constant times \\(r\\).",
+"scheme": [
+[
+"\\(C=2\\pi r\\), \\(\\dfrac{dC}{dt}=2\\pi\\dfrac{dr}{dt}=k\\Rightarrow\\dfrac{dr}{dt}=\\dfrac k{2\\pi}\\)",
+1
+],
+[
+"\\(A=\\pi r^2\\Rightarrow\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}=kr\\propto r\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2023-S21-Q28",
+"pq": "Q26"
+},
+{
+"same": "MA09-Y2023-S21-Q29a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA09-Y2023-S21-Q29b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"same": "MA13-Y2023-S21-Q30a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA13-Y2023-S21-Q30b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"id": "MA12-Y2023-S22-Q29",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q29",
+"text": "Solve graphically: maximise \\(Z=x+2y\\) subject to \\(x+2y\\ge100\\), \\(2x-y\\le0\\), \\(2x+y\\le200\\), \\(x,y\\ge0\\).",
+"model": "The region lies between the lines \\(y=2x\\) and the \\(y\\)-axis, above \\(x+2y=100\\) and below \\(2x+y=200\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,50)\\), \\((20,40)\\), \\((50,100)\\), \\((0,200)\\)",
+1.5
+],
+[
+"\\(Z=100,\\ 100,\\ 250,\\ 400\\)",
+1
+],
+[
+"Maximum \\(Z=400\\) at \\((0,200)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2023-S22-Q30a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q30 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_{-1}^1|x^4-x|\\,dx\\).",
+"model": "Split at \\(x=0\\), where \\(x^4-x\\) changes sign inside the interval.",
+"scheme": [
+[
+"\\(x^4-x\\ge0\\) on \\([-1,0]\\), \\(\\le0\\) on \\([0,1]\\)",
+1
+],
+[
+"\\(\\displaystyle\\int_{-1}^0(x^4-x)dx+\\int_0^1(x-x^4)dx=\\frac7{10}+\\frac3{10}\\)",
+1.5
+],
+[
+"\\(=1\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2023-S22-Q30b",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q30 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int\\frac{\\sin^{-1}x}{(1-x^2)^{3/2}}\\,dx\\).",
+"model": "The substitution \\(x=\\sin\\theta\\) leaves \\(\\int\\theta\\sec^2\\theta\\,d\\theta\\), a standard integration by parts.",
+"scheme": [
+[
+"Put \\(x=\\sin\\theta\\): \\(\\displaystyle\\int\\theta\\sec^2\\theta\\,d\\theta\\)",
+1
+],
+[
+"By parts: \\(\\theta\\tan\\theta+\\log|\\cos\\theta|+C\\)",
+1
+],
+[
+"\\(=\\dfrac{x\\sin^{-1}x}{\\sqrt{1-x^2}}+\\dfrac12\\log(1-x^2)+C\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S22-Q31",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q31",
+"text": "Find \\(\\displaystyle\\int e^x\\left(\\frac{1-\\sin x}{1-\\cos x}\\right)dx\\).",
+"model": "Rewrite the bracket as \\(f+f^{\\prime}\\) with \\(f=-\\cot\\frac x2\\).",
+"scheme": [
+[
+"\\(\\dfrac{1-\\sin x}{1-\\cos x}=\\dfrac1{2\\sin^2\\frac x2}-\\dfrac{2\\sin\\frac x2\\cos\\frac x2}{2\\sin^2\\frac x2}=\\dfrac12\\operatorname{cosec}^2\\dfrac x2-\\cot\\dfrac x2\\)",
+1.5
+],
+[
+"Form \\(e^x(f+f^{\\prime})\\) with \\(f=-\\cot\\dfrac x2\\)",
+1
+],
+[
+"\\(=-e^x\\cot\\dfrac x2+C\\)",
+0.5
+]
+]
+},
+{
+"same": "MA11-Y2023-S21-Q33a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2023-S21-Q33b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2023-S22-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/2/2",
+"pq": "Q33",
+"text": "Using integration, find the area of the triangle with vertices \\((-1,1)\\), \\((0,5)\\) and \\((3,2)\\).",
+"model": "Write the equations of the three sides, then integrate the upper side minus the lower side, splitting at \\(x=0\\).",
+"scheme": [
+[
+"Sides: \\(y=4x+5\\), \\(x+y=5\\), \\(4y=x+5\\); sketch",
+1.5
+],
+[
+"Area \\(=\\displaystyle\\int_{-1}^0\\left(4x+5-\\frac{x+5}4\\right)dx+\\int_0^3\\left(5-x-\\frac{x+5}4\\right)dx\\)",
+2
+],
+[
+"\\(=\\dfrac{15}8+\\dfrac{45}8=\\dfrac{15}2\\) sq units",
+1.5
+]
+]
+},
+{
+"same": "MA01-Y2023-S21-Q35",
+"pq": "Q34"
+},
+{
+"same": "MA04-Y2023-S21-Q32a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA03-Y2023-S21-Q32b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2023-S21-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2023-S21-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2023-S21-Q38",
+"pq": "Q38"
+}
+]

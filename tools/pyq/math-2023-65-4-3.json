@@ -1,0 +1,446 @@
+[
+{
+"id": "MA03-Y2023-S43-Q01",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q1",
+"text": "\\(A\\) is a \\(3\\times4\\) matrix and \\(B\\) is a matrix such that both \\(A^{\\prime}B\\) and \\(AB^{\\prime}\\) are defined. The order of \\(B\\) is",
+"model": "\\(A^{\\prime}\\) is \\(4\\times3\\), so \\(B\\) has 3 rows; \\(AB^{\\prime}\\) needs \\(B^{\\prime}\\) to have 4 rows, so \\(B\\) has 4 columns.",
+"opts": [
+"\\(3\\times4\\)",
+"\\(3\\times3\\)",
+"\\(4\\times4\\)",
+"\\(4\\times3\\)"
+],
+"ans": 0
+},
+{
+"id": "MA04-Y2023-S43-Q02",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q2",
+"text": "The triangle with vertices \\((2,-6)\\), \\((5,4)\\) and \\((k,4)\\) has area 35 sq units. Then \\(k\\) is",
+"model": "\\(\\dfrac12|2(4-4)+5(4+6)+k(-6-4)|=\\dfrac12|50-10k|=35\\Rightarrow50-10k=\\pm70\\), so \\(k=-2\\) or \\(12\\).",
+"opts": [
+"\\(12\\)",
+"\\(-2\\)",
+"\\(-12,-2\\)",
+"\\(12,-2\\)"
+],
+"ans": 3
+},
+{
+"id": "MA05-Y2023-S43-Q03",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q3",
+"text": "If \\(f(x)=2|x|+3|\\sin x|+6\\), the right hand derivative of \\(f\\) at \\(x=0\\) is",
+"model": "For small \\(x>0\\), \\(f(x)=2x+3\\sin x+6\\), whose derivative at 0 is \\(2+3=5\\).",
+"opts": [
+"\\(6\\)",
+"\\(5\\)",
+"\\(3\\)",
+"\\(2\\)"
+],
+"ans": 1
+},
+{
+"same": "MA03-Y2023-S41-Q01",
+"pq": "Q4"
+},
+{
+"same": "MA03-Y2023-S41-Q04",
+"pq": "Q5"
+},
+{
+"same": "MA03-Y2023-S41-Q02",
+"pq": "Q6"
+},
+{
+"same": "MA10-Y2023-S41-Q14",
+"pq": "Q7"
+},
+{
+"same": "MA12-Y2023-S41-Q15",
+"pq": "Q8"
+},
+{
+"same": "MA07-Y2023-S41-Q09",
+"pq": "Q9"
+},
+{
+"id": "MA10-Y2023-S43-Q10",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q10",
+"text": "The sine of the angle between \\(\\vec a=3\\hat i+\\hat j+2\\hat k\\) and \\(\\vec b=\\hat i+\\hat j+2\\hat k\\) is",
+"model": "\\(\\cos\\theta=\\dfrac8{\\sqrt{14}\\sqrt6}=\\dfrac8{\\sqrt{84}}\\), so \\(\\sin\\theta=\\sqrt{1-\\dfrac{64}{84}}=\\sqrt{\\dfrac5{21}}\\).",
+"opts": [
+"\\(\\sqrt{\\dfrac5{21}}\\)",
+"\\(\\dfrac5{\\sqrt{21}}\\)",
+"\\(\\sqrt{\\dfrac3{21}}\\)",
+"\\(\\dfrac4{\\sqrt{21}}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA09-Y2023-S41-Q11",
+"pq": "Q11"
+},
+{
+"same": "MA07-Y2023-S41-Q08",
+"pq": "Q12"
+},
+{
+"same": "MA10-Y2023-S41-Q12",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2023-S41-Q16",
+"pq": "Q14"
+},
+{
+"same": "MA05-Y2023-S41-Q07",
+"pq": "Q15"
+},
+{
+"id": "MA11-Y2023-S43-Q16",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q16",
+"text": "The point \\((x,y,0)\\) on the \\(xy\\)-plane divides the segment joining \\((1,2,3)\\) and \\((3,2,1)\\) in the ratio",
+"model": "For ratio \\(k:1\\), \\(z=\\dfrac{k+3}{k+1}=0\\Rightarrow k=-3\\): \\(3:1\\) externally.",
+"opts": [
+"\\(1:2\\) internally",
+"\\(2:1\\) internally",
+"\\(3:1\\) internally",
+"\\(3:1\\) externally"
+],
+"ans": 3
+},
+{
+"id": "MA13-Y2023-S43-Q17",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q17",
+"text": "\\(E\\) and \\(F\\) are independent, \\(P(E)=0.3\\) and \\(P(E\\cup F)=0.5\\). Then \\(P(E|F)-P(F|E)\\) is",
+"model": "\\(0.3+P(F)-0.3P(F)=0.5\\Rightarrow P(F)=\\dfrac27\\). By independence the difference is \\(P(E)-P(F)=\\dfrac3{10}-\\dfrac27=\\dfrac1{70}\\).",
+"opts": [
+"\\(\\dfrac17\\)",
+"\\(\\dfrac27\\)",
+"\\(\\dfrac3{35}\\)",
+"\\(\\dfrac1{70}\\)"
+],
+"ans": 3
+},
+{
+"same": "MA09-Y2023-S41-Q10",
+"pq": "Q18"
+},
+{
+"same": "MA11-Y2023-S41-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2023-S41-Q19",
+"pq": "Q20"
+},
+{
+"id": "MA05-Y2023-S43-Q21",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q21",
+"text": "If \\(xy=e^{x-y}\\), show that \\(\\dfrac{dy}{dx}=\\dfrac{y(x-1)}{x(y+1)}\\).",
+"model": "Logs turn the product and the exponential into sums.",
+"scheme": [
+[
+"Take logs: \\(\\log x+\\log y=x-y\\)",
+1
+],
+[
+"\\(\\dfrac1x+\\dfrac1y\\dfrac{dy}{dx}=1-\\dfrac{dy}{dx}\\Rightarrow\\dfrac{dy}{dx}\\cdot\\dfrac{y+1}y=\\dfrac{x-1}x\\)",
+1
+]
+]
+},
+{
+"same": "MA02-Y2023-S41-Q21a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2023-S41-Q21b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA10-Y2023-S41-Q24",
+"pq": "Q23"
+},
+{
+"id": "MA06-Y2023-S43-Q24",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q24",
+"text": "Find the point on the curve \\(y^2=8x\\) at which the abscissa and the ordinate change at the same rate.",
+"model": "Differentiate with respect to time and set the two rates equal.",
+"scheme": [
+[
+"\\(2y\\dfrac{dy}{dt}=8\\dfrac{dx}{dt}\\); equal rates give \\(y=4\\)",
+1
+],
+[
+"\\(x=2\\): the point \\((2,4)\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2023-S41-Q25a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA11-Y2023-S41-Q25b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S43-Q26",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q26",
+"text": "Find \\(\\displaystyle\\int\\frac{2}{(1-x)(1+x^2)}\\,dx\\).",
+"model": "Write \\(\\dfrac A{1-x}+\\dfrac{Bx+C}{1+x^2}\\) and compare coefficients.",
+"scheme": [
+[
+"\\(\\dfrac2{(1-x)(1+x^2)}=\\dfrac1{1-x}+\\dfrac{1+x}{1+x^2}\\)",
+1.5
+],
+[
+"\\(=-\\log|1-x|+\\dfrac12\\log(1+x^2)+\\tan^{-1}x+C\\)",
+1.5
+]
+]
+},
+{
+"id": "MA07-Y2023-S43-Q27a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q27 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_{1/3}^1\\frac{(x-x^3)^{1/3}}{x^4}\\,dx\\).",
+"model": "Take \\(x^3\\) out of the cube root so that \\(\\frac1{x^2}-1\\) appears.",
+"scheme": [
+[
+"\\(\\dfrac{(x-x^3)^{1/3}}{x^4}=\\dfrac1{x^3}\\left(\\dfrac1{x^2}-1\\right)^{1/3}\\); put \\(\\dfrac1{x^2}-1=t\\), \\(\\dfrac{dx}{x^3}=-\\dfrac{dt}2\\)",
+1.5
+],
+[
+"Limits \\(8\\to0\\): \\(\\dfrac12\\displaystyle\\int_0^8t^{1/3}dt=\\frac12\\cdot\\frac34\\left[t^{4/3}\\right]_0^8\\)",
+1
+],
+[
+"\\(=\\dfrac38\\cdot16=6\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2023-S43-Q27b",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q27 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_1^3\\left(|x-1|+|x-2|\\right)dx\\).",
+"model": "Split the second modulus at \\(x=2\\).",
+"scheme": [
+[
+"\\(\\displaystyle\\int_1^3(x-1)dx=2\\)",
+1
+],
+[
+"\\(\\displaystyle\\int_1^2(2-x)dx+\\int_2^3(x-2)dx=\\frac12+\\frac12=1\\)",
+1.5
+],
+[
+"Total \\(=3\\)",
+0.5
+]
+]
+},
+{
+"id": "MA12-Y2023-S43-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q28",
+"text": "Solve graphically: maximise \\(z=5x+3y\\) subject to \\(3x+5y\\le15\\), \\(5x+2y\\le10\\), \\(x,y\\ge0\\).",
+"model": "Solve the two boundary lines together for the inner corner.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,0)\\), \\((2,0)\\), \\(\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)\\), \\((0,3)\\)",
+2
+],
+[
+"\\(z=0,\\ 10,\\ \\dfrac{235}{19},\\ 9\\): maximum \\(\\dfrac{235}{19}\\) at \\(\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2023-S41-Q31",
+"pq": "Q29"
+},
+{
+"same": "MA09-Y2023-S41-Q29a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA09-Y2023-S41-Q29b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-S41-Q27a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA07-Y2023-S41-Q27b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA11-Y2023-S43-Q32a",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q32 (a)",
+"text": "Find the image of the point \\((2,-1,5)\\) in the line \\(\\dfrac{x-11}{10}=\\dfrac{y+2}{-4}=\\dfrac{z+8}{-11}\\).",
+"model": "Find the foot of the perpendicular first; the image is as far beyond it as the point is before it.",
+"scheme": [
+[
+"Foot \\(M(11+10\\lambda,-2-4\\lambda,-8-11\\lambda)\\); \\(\\overrightarrow{PM}\\perp(10,-4,-11)\\)",
+2
+],
+[
+"\\(237+237\\lambda=0\\Rightarrow\\lambda=-1\\), \\(M(1,2,3)\\)",
+1.5
+],
+[
+"\\(M\\) is the midpoint of \\(PP^{\\prime}\\): image \\((0,5,1)\\)",
+1.5
+]
+]
+},
+{
+"id": "MA11-Y2023-S43-Q32b",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/4/3",
+"pq": "Q32 (b) (OR)",
+"text": "Vertices \\(B\\) and \\(C\\) of \\(\\triangle ABC\\) lie on the line \\(\\dfrac{x+2}2=\\dfrac{y-1}1=\\dfrac z4\\). \\(A\\) is \\((1,-1,2)\\) and \\(BC=5\\). Find the area of \\(\\triangle ABC\\).",
+"model": "The height of the triangle is the distance from \\(A\\) to the line.",
+"scheme": [
+[
+"Foot \\(M(2\\lambda-2,\\lambda+1,4\\lambda)\\); \\(\\overrightarrow{AM}\\cdot(2,1,4)=0\\Rightarrow\\lambda=\\dfrac47\\)",
+2
+],
+[
+"\\(M\\left(-\\dfrac67,\\dfrac{11}7,\\dfrac{16}7\\right)\\), height \\(AM=\\dfrac{\\sqrt{497}}7\\)",
+2
+],
+[
+"Area \\(=\\dfrac12\\cdot5\\cdot\\dfrac{\\sqrt{497}}7=\\dfrac{5\\sqrt{497}}{14}\\) sq units",
+1
+]
+]
+},
+{
+"same": "MA04-Y2023-S41-Q32",
+"pq": "Q33"
+},
+{
+"same": "MA08-Y2023-S41-Q33",
+"pq": "Q34"
+},
+{
+"same": "MA01-Y2023-S41-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA01-Y2023-S41-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2023-S41-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA05-Y2023-S41-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2023-S41-Q38",
+"pq": "Q38"
+}
+]

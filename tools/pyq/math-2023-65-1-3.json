@@ -1,0 +1,427 @@
+[
+{
+"same": "MA10-Y2023-Q10",
+"pq": "Q1"
+},
+{
+"id": "MA11-Y2023-S13-Q02",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q2",
+"text": "The direction ratios of a line parallel to the \\(z\\)-axis are",
+"model": "A line parallel to the \\(z\\)-axis has direction \\(\\hat k\\): \\(\\langle0,0,1\\rangle\\).",
+"opts": [
+"\\(\\langle1,1,0\\rangle\\)",
+"\\(\\langle1,1,1\\rangle\\)",
+"\\(\\langle0,0,0\\rangle\\)",
+"\\(\\langle0,0,1\\rangle\\)"
+],
+"ans": 3
+},
+{
+"id": "MA13-Y2023-S13-Q03",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q3",
+"text": "Ashima hits a target 2 times out of 3. She tries to hit the target twice. The probability that she misses exactly once is",
+"model": "Hit then miss or miss then hit: \\(2\\cdot\\dfrac23\\cdot\\dfrac13=\\dfrac49\\).",
+"opts": [
+"\\(\\dfrac23\\)",
+"\\(\\dfrac13\\)",
+"\\(\\dfrac49\\)",
+"\\(\\dfrac19\\)"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2023-S13-Q04",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q4",
+"text": "The function \\(f(x)=|x|-x\\) is",
+"model": "\\(f\\) is \\(0\\) for \\(x\\ge0\\) and \\(-2x\\) for \\(x<0\\): continuous, with one-sided slopes \\(0\\) and \\(-2\\) at \\(0\\).",
+"opts": [
+"continuous but not differentiable at \\(x=0\\)",
+"continuous and differentiable at \\(x=0\\)",
+"neither continuous nor differentiable at \\(x=0\\)",
+"differentiable but not continuous at \\(x=0\\)"
+],
+"ans": 0
+},
+{
+"same": "MA03-Y2023-Q14",
+"pq": "Q5"
+},
+{
+"same": "MA09-Y2023-Q15",
+"pq": "Q6"
+},
+{
+"same": "MA06-Y2023-Q16",
+"pq": "Q7"
+},
+{
+"same": "MA12-Y2023-Q17",
+"pq": "Q8"
+},
+{
+"same": "MA12-Y2023-Q18",
+"pq": "Q9"
+},
+{
+"same": "MA03-Y2023-Q01",
+"pq": "Q10"
+},
+{
+"id": "MA04-Y2023-S13-Q11",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q11",
+"text": "If \\(\\begin{bmatrix}x&2\\\\3&x-1\\end{bmatrix}\\) is singular, the product of all possible values of \\(x\\) is",
+"model": "\\(x(x-1)-6=0\\Rightarrow x^2-x-6=0\\); the product of the roots is \\(-6\\).",
+"opts": [
+"\\(6\\)",
+"\\(-6\\)",
+"\\(0\\)",
+"\\(-7\\)"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2023-Q03",
+"pq": "Q12"
+},
+{
+"same": "MA03-Y2023-Q04",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2023-S13-Q14",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q14",
+"text": "A primitive of \\(\\dfrac2{1+\\cos2x}\\) is",
+"model": "\\(1+\\cos2x=2\\cos^2x\\), so the integrand is \\(\\sec^2x\\), whose primitive is \\(\\tan x\\).",
+"opts": [
+"\\(\\sec^2x\\)",
+"\\(2\\sec^2x\\tan x\\)",
+"\\(\\tan x\\)",
+"\\(-\\cot x\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2023-Q06",
+"pq": "Q15"
+},
+{
+"same": "MA09-Y2023-Q07",
+"pq": "Q16"
+},
+{
+"same": "MA10-Y2023-Q08",
+"pq": "Q17"
+},
+{
+"id": "MA10-Y2023-S13-Q18",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q18",
+"text": "For what value of \\(\\lambda\\) is the projection of \\(\\hat i+\\lambda\\hat j\\) on \\(\\hat i-\\hat j\\) equal to \\(\\sqrt2\\)?",
+"model": "Projection \\(=\\dfrac{1-\\lambda}{\\sqrt2}=\\sqrt2\\Rightarrow\\lambda=-1\\).",
+"opts": [
+"\\(-1\\)",
+"\\(1\\)",
+"\\(0\\)",
+"\\(3\\)"
+],
+"ans": 0
+},
+{
+"same": "MA02-Y2023-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA11-Y2023-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA06-Y2023-S13-Q21",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q21",
+"text": "The product of two positive numbers is 9. Find the numbers so that the sum of their squares is minimum.",
+"model": "Write the sum in one variable and use the second derivative test.",
+"scheme": [
+[
+"\\(y=\\dfrac9x\\), \\(S=x^2+\\dfrac{81}{x^2}\\); \\(S^{\\prime}=2x-\\dfrac{162}{x^3}=0\\Rightarrow x^4=81\\Rightarrow x=3\\)",
+1
+],
+[
+"\\(S^{\\prime\\prime}=2+\\dfrac{486}{x^4}>0\\): minimum; numbers \\(3\\) and \\(3\\)",
+1
+]
+]
+},
+{
+"same": "MA01-Y2023-Q21a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2023-Q21b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA10-Y2023-Q22",
+"pq": "Q23"
+},
+{
+"same": "MA10-Y2023-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA11-Y2023-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA05-Y2023-S13-Q25",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q25",
+"text": "If \\(x=\\sqrt{a^{\\tan^{-1}t}}\\) and \\(y=\\sqrt{a^{\\cot^{-1}t}}\\), show that \\(x\\dfrac{dy}{dx}+y=0\\).",
+"model": "Since \\(\\tan^{-1}t+\\cot^{-1}t=\\dfrac\\pi2\\), the product \\(xy\\) is constant.",
+"scheme": [
+[
+"\\(xy=\\sqrt{a^{\\tan^{-1}t+\\cot^{-1}t}}=\\sqrt{a^{\\pi/2}}\\), a constant",
+1
+],
+[
+"Differentiate \\(xy=\\) constant: \\(x\\dfrac{dy}{dx}+y=0\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2023-Q31a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA07-Y2023-Q31b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"same": "MA07-Y2023-Q26",
+"pq": "Q27"
+},
+{
+"id": "MA07-Y2023-S13-Q28",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q28",
+"text": "Find \\(\\displaystyle\\int\\frac{x^2}{(x^2+4)(x^2+9)}\\,dx\\).",
+"model": "Treat \\(x^2\\) as one variable for the partial fractions, then integrate each part as an inverse tangent.",
+"scheme": [
+[
+"Put \\(x^2=y\\): \\(\\dfrac y{(y+4)(y+9)}=-\\dfrac45\\cdot\\dfrac1{y+4}+\\dfrac95\\cdot\\dfrac1{y+9}\\)",
+1.5
+],
+[
+"\\(=-\\dfrac25\\tan^{-1}\\dfrac x2+\\dfrac35\\tan^{-1}\\dfrac x3+C\\)",
+1.5
+]
+]
+},
+{
+"id": "MA09-Y2023-S13-Q29a",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q29 (a)",
+"text": "Find the general solution of \\(\\dfrac{dy}{dx}-\\dfrac{2y}x=\\sin\\dfrac1x\\).",
+"model": "Linear equation with integrating factor \\(x^{-2}\\); the remaining integral is a direct substitution \\(t=1/x\\).",
+"scheme": [
+[
+"I.F. \\(=e^{-\\int\\frac2xdx}=\\dfrac1{x^2}\\)",
+1
+],
+[
+"\\(\\dfrac y{x^2}=\\displaystyle\\int\\frac1{x^2}\\sin\\frac1x\\,dx\\); with \\(t=\\dfrac1x\\): \\(=-\\int\\sin t\\,dt=\\cos\\frac1x\\)",
+1.5
+],
+[
+"\\(y=x^2\\cos\\dfrac1x+Cx^2\\)",
+0.5
+]
+]
+},
+{
+"id": "MA09-Y2023-S13-Q29b",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q29 (b) (OR)",
+"text": "Find the particular solution of \\(\\dfrac{dy}{dx}=\\sin(x+y)+\\sin(x-y)\\), given \\(y=0\\) when \\(x=\\dfrac\\pi4\\).",
+"model": "Combine the sines into a product; the variables then separate.",
+"scheme": [
+[
+"\\(\\sin(x+y)+\\sin(x-y)=2\\sin x\\cos y\\Rightarrow\\sec y\\,dy=2\\sin x\\,dx\\)",
+1
+],
+[
+"\\(\\log|\\sec y+\\tan y|=-2\\cos x+C\\)",
+1
+],
+[
+"\\(x=\\dfrac\\pi4,\\ y=0\\Rightarrow C=\\sqrt2\\): \\(\\log|\\sec y+\\tan y|=\\sqrt2-2\\cos x\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2023-S13-Q30",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q30",
+"text": "Solve graphically: maximise \\(z=600x+400y\\) subject to \\(x+2y\\le12\\), \\(2x+y\\le12\\), \\(x+1.25y\\ge5\\), \\(x,y\\ge0\\).",
+"model": "The two upper constraints meet at \\((4,4)\\), which gives the largest value.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((5,0)\\), \\((6,0)\\), \\((4,4)\\), \\((0,6)\\), \\((0,4)\\)",
+1.5
+],
+[
+"\\(z=3000,\\ 3600,\\ 4000,\\ 2400,\\ 1600\\)",
+1
+],
+[
+"Maximum \\(z=4000\\) at \\((4,4)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2023-Q30a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA13-Y2023-Q30b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"same": "MA04-Y2023-Q33a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA04-Y2023-Q33b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"same": "MA11-Y2023-Q34a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2023-Q34b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA08-Y2023-S13-Q34",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/1/3",
+"pq": "Q34",
+"text": "Using integration, find the area of the region bounded by the lines \\(y=4x+5\\), \\(x+y=5\\) and \\(4y=x+5\\).",
+"model": "Find the three vertices, then integrate the top line minus the bottom line, splitting at \\(x=0\\) where the top line changes.",
+"scheme": [
+[
+"Vertices \\((-1,1)\\), \\((0,5)\\), \\((3,2)\\); sketch",
+1.5
+],
+[
+"Area \\(=\\displaystyle\\int_{-1}^0\\left(4x+5-\\frac{x+5}4\\right)dx+\\int_0^3\\left(5-x-\\frac{x+5}4\\right)dx\\)",
+2
+],
+[
+"\\(=\\dfrac{15}8+\\dfrac{45}8=\\dfrac{15}2\\) sq units",
+1.5
+]
+]
+},
+{
+"same": "MA01-Y2023-Q32",
+"pq": "Q35"
+},
+{
+"same": "MA06-Y2023-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2023-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA05-Y2023-Q38",
+"pq": "Q38"
+}
+]

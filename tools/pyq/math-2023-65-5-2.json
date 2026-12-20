@@ -1,0 +1,427 @@
+[
+{
+"same": "MA02-Y2023-S51-Q02",
+"pq": "Q1"
+},
+{
+"same": "MA01-Y2023-S51-Q01",
+"pq": "Q2"
+},
+{
+"same": "MA03-Y2023-S51-Q04",
+"pq": "Q3"
+},
+{
+"id": "MA03-Y2023-S52-Q04",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q4",
+"text": "\\(A=[a_{ij}]\\) is a square matrix of order 2 with \\(a_{ij}=1\\) when \\(i\\ne j\\) and \\(a_{ij}=0\\) when \\(i=j\\). Then \\(A^2\\) is",
+"model": "\\(A=\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}\\) swaps the two rows, so \\(A^2=I\\).",
+"opts": [
+"\\(\\begin{bmatrix}1&0\\\\1&0\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}1&1\\\\1&0\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA04-Y2023-S52-Q05",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q5",
+"text": "The value of \\(\\begin{vmatrix}6&0&-1\\\\2&1&4\\\\1&1&3\\end{vmatrix}\\) is",
+"model": "\\(6(3-4)-0+(-1)(2-1)=-6-1=-7\\).",
+"opts": [
+"\\(10\\)",
+"\\(8\\)",
+"\\(7\\)",
+"\\(-7\\)"
+],
+"ans": 3
+},
+{
+"same": "MA05-Y2023-S51-Q07",
+"pq": "Q6"
+},
+{
+"same": "MA05-Y2023-S51-Q06",
+"pq": "Q7"
+},
+{
+"same": "MA06-Y2023-S51-Q09",
+"pq": "Q8"
+},
+{
+"id": "MA05-Y2023-S52-Q09",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q9",
+"text": "The function \\(f(x)=x|x|\\), \\(x\\in\\mathbb R\\), is differentiable",
+"model": "\\(f(x)=x^2\\) for \\(x\\ge0\\) and \\(-x^2\\) for \\(x<0\\); both one-sided derivatives at 0 are 0, so \\(f\\) is differentiable everywhere.",
+"opts": [
+"only at \\(x=0\\)",
+"only at \\(x=1\\)",
+"in \\(\\mathbb R\\)",
+"in \\(\\mathbb R-\\{0\\}\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2023-S51-Q10",
+"pq": "Q10"
+},
+{
+"id": "MA07-Y2023-S52-Q11",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q11",
+"text": "The value of \\(\\displaystyle\\int_0^{\\pi/4}\\sin2x\\,dx\\) is",
+"model": "\\(\\left[-\\dfrac{\\cos2x}2\\right]_0^{\\pi/4}=0+\\dfrac12=\\dfrac12\\).",
+"opts": [
+"\\(0\\)",
+"\\(1\\)",
+"\\(\\dfrac12\\)",
+"\\(-\\dfrac12\\)"
+],
+"ans": 2
+},
+{
+"same": "MA09-Y2023-S51-Q12",
+"pq": "Q12"
+},
+{
+"same": "MA10-Y2023-S51-Q13",
+"pq": "Q13"
+},
+{
+"id": "MA10-Y2023-S52-Q14",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q14",
+"text": "A unit vector \\(\\hat a\\) makes equal acute angles with the coordinate axes. The projection of \\(\\hat a\\) on \\(\\vec b=5\\hat i+7\\hat j-\\hat k\\) is",
+"model": "\\(\\hat a=\\dfrac1{\\sqrt3}(\\hat i+\\hat j+\\hat k)\\); projection \\(=\\dfrac{5+7-1}{\\sqrt3\\cdot\\sqrt{75}}=\\dfrac{11}{15}\\).",
+"opts": [
+"\\(\\dfrac{11}{15}\\)",
+"\\(\\dfrac{11}{5\\sqrt3}\\)",
+"\\(\\dfrac45\\)",
+"\\(\\dfrac3{5\\sqrt3}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA11-Y2023-S51-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA11-Y2023-S51-Q15",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2023-S51-Q17",
+"pq": "Q17"
+},
+{
+"id": "MA13-Y2023-S52-Q18",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q18",
+"text": "\\(A\\) and \\(B\\) are independent with \\(P(A)=\\dfrac13\\) and \\(P(B)=\\dfrac14\\). Then \\(P(B^{\\prime}|A)\\) is",
+"model": "\\(B^{\\prime}\\) is independent of \\(A\\), so \\(P(B^{\\prime}|A)=P(B^{\\prime})=\\dfrac34\\).",
+"opts": [
+"\\(\\dfrac14\\)",
+"\\(\\dfrac18\\)",
+"\\(\\dfrac34\\)",
+"\\(1\\)"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2023-S51-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA13-Y2023-S51-Q19",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2023-S52-Q21",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q21",
+"text": "Draw the graph of the principal value branch of \\(f(x)=\\cos^{-1}x\\).",
+"model": "Reflect the graph of \\(\\cos x\\) on \\([0,\\pi]\\) in the line \\(y=x\\).",
+"scheme": [
+[
+"Domain \\([-1,1]\\), range \\([0,\\pi]\\); points \\((-1,\\pi)\\), \\((0,\\frac\\pi2)\\), \\((1,0)\\)",
+1
+],
+[
+"Correct decreasing curve drawn",
+1
+]
+]
+},
+{
+"same": "MA10-Y2023-S51-Q24a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA10-Y2023-S51-Q24b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA05-Y2023-S51-Q22a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2023-S51-Q22b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA08-Y2023-S51-Q23",
+"pq": "Q24"
+},
+{
+"id": "MA11-Y2023-S52-Q25",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q25",
+"text": "Find the angle between the lines \\(\\vec r=2\\hat i-5\\hat j+\\hat k+\\lambda(3\\hat i+2\\hat j+6\\hat k)\\) and \\(\\vec r=7\\hat i-6\\hat k+\\mu(\\hat i+2\\hat j+2\\hat k)\\).",
+"model": "Use only the direction vectors of the two lines.",
+"scheme": [
+[
+"\\(\\cos\\theta=\\dfrac{3+4+12}{7\\cdot3}=\\dfrac{19}{21}\\)",
+1.5
+],
+[
+"\\(\\theta=\\cos^{-1}\\dfrac{19}{21}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA04-Y2023-S52-Q26",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q26",
+"text": "Using determinants, find the area of \\(\\triangle PQR\\) with \\(P(3,1)\\), \\(Q(9,3)\\), \\(R(5,7)\\). Also find the equation of line \\(PQ\\) using determinants.",
+"model": "A point \\((x,y)\\) lies on \\(PQ\\) when the triangle it forms with \\(P\\) and \\(Q\\) has zero area.",
+"scheme": [
+[
+"Area \\(=\\dfrac12\\left|3(3-7)+9(7-1)+5(1-3)\\right|=16\\) sq units",
+1.5
+],
+[
+"\\(\\begin{vmatrix}x&y&1\\\\3&1&1\\\\9&3&1\\end{vmatrix}=0\\Rightarrow-2x+6y=0\\), i.e. \\(x-3y=0\\)",
+1.5
+]
+]
+},
+{
+"same": "MA05-Y2023-S51-Q27a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA05-Y2023-S51-Q27b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S52-Q28a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q28 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_{-\\pi/4}^{\\pi/4}\\frac{\\cos2x}{1+\\cos2x}\\,dx\\).",
+"model": "Write \\(1+\\cos2x=2\\cos^2x\\).",
+"scheme": [
+[
+"\\(\\dfrac{\\cos2x}{1+\\cos2x}=1-\\dfrac1{2\\cos^2x}=1-\\dfrac12\\sec^2x\\)",
+1
+],
+[
+"\\(\\left[x-\\dfrac12\\tan x\\right]_{-\\pi/4}^{\\pi/4}\\)",
+1
+],
+[
+"\\(=\\dfrac\\pi2-1\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S52-Q28b",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q28 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int e^{x^2}(x^5+2x^3)\\,dx\\).",
+"model": "After \\(t=x^2\\) the bracket is \\(t^2\\) plus its derivative.",
+"scheme": [
+[
+"Put \\(x^2=t\\): \\(\\dfrac12\\displaystyle\\int e^t(t^2+2t)\\,dt\\)",
+1
+],
+[
+"Form \\(e^t(f+f^{\\prime})\\) with \\(f=t^2\\): \\(\\dfrac12t^2e^t\\)",
+1.5
+],
+[
+"\\(=\\dfrac12x^4e^{x^2}+C\\)",
+0.5
+]
+]
+},
+{
+"id": "MA08-Y2023-S52-Q29",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q29",
+"text": "Using integration, find the area of the minor segment of the circle \\(x^2+y^2=4\\) cut off by the line \\(x=1\\).",
+"model": "The segment is symmetric about the \\(x\\)-axis; double the part above it.",
+"scheme": [
+[
+"Area \\(=2\\displaystyle\\int_1^2\\sqrt{4-x^2}\\,dx\\)",
+1
+],
+[
+"\\(=2\\left[\\dfrac x2\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac x2\\right]_1^2=2\\left[\\pi-\\dfrac{\\sqrt3}2-\\dfrac\\pi3\\right]\\)",
+1.5
+],
+[
+"\\(=\\dfrac{4\\pi}3-\\sqrt3\\) sq units",
+0.5
+]
+]
+},
+{
+"same": "MA11-Y2023-S51-Q31",
+"pq": "Q30"
+},
+{
+"same": "MA11-Y2023-S51-Q30a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA10-Y2023-S51-Q30b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA07-Y2023-S52-Q32",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/5/2",
+"pq": "Q32",
+"text": "Evaluate \\(\\displaystyle\\int_0^\\pi\\frac x{1+\\sin x}\\,dx\\).",
+"model": "Use \\(\\int_0^af(x)dx=\\int_0^af(a-x)dx\\) to remove the \\(x\\), then rationalise.",
+"scheme": [
+[
+"\\(I=\\displaystyle\\int_0^\\pi\\frac{\\pi-x}{1+\\sin x}dx\\Rightarrow2I=\\pi\\int_0^\\pi\\frac{dx}{1+\\sin x}\\)",
+2
+],
+[
+"\\(\\dfrac1{1+\\sin x}=\\dfrac{1-\\sin x}{\\cos^2x}=\\sec^2x-\\sec x\\tan x\\)",
+1.5
+],
+[
+"\\(\\displaystyle\\int_0^\\pi\\frac{dx}{1+\\sin x}=\\left[\\tan x-\\sec x\\right]_0^\\pi=2\\), so \\(I=\\pi\\)",
+1.5
+]
+]
+},
+{
+"same": "MA06-Y2023-S51-Q32a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA06-Y2023-S51-Q32b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"same": "MA13-Y2023-S51-Q35a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA13-Y2023-S51-Q35b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"same": "MA12-Y2023-S51-Q34",
+"pq": "Q35"
+},
+{
+"same": "MA04-Y2023-S51-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA01-Y2023-S51-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA09-Y2023-S51-Q38",
+"pq": "Q38"
+}
+]

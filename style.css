@@ -478,3 +478,70 @@ details.explore[open] summary{margin-bottom:10px}
 .trend .tband{fill-opacity:.22}.trend .tline{fill:none;stroke-width:2.5;stroke-linejoin:round}
 .trend .md{stroke:var(--panel);stroke-width:2}
 .key.tgk{background:none;border-top:2px dashed var(--ink);height:0;border-radius:0;width:14px}
+
+/* ---------- v62: clearer subject switcher, header theme switch, polish for both themes ---------- */
+/* Solid colour of each subject, used by the active subject button and the "Studying" badge */
+body{--sub-solid:#2f5bea}
+body[data-sub=chem]{--sub-solid:#0b8a6b}body[data-sub=math]{--sub-solid:#c2410c}body[data-sub=cs]{--sub-solid:#6d3fd8}
+[data-theme=dark] body{--sub-solid:#3d66f0}
+[data-theme=dark] body[data-sub=chem]{--sub-solid:#0f8f6f}[data-theme=dark] body[data-sub=math]{--sub-solid:#d2541a}[data-theme=dark] body[data-sub=cs]{--sub-solid:#7a4ee6}
+
+/* Header: a frosted bar with a stripe in the current subject's colour */
+.top{background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);box-shadow:inset 0 -3px 0 var(--sub-solid);transition:box-shadow .25s}
+[data-theme=dark] .top{background:color-mix(in srgb,var(--panel) 90%,transparent)}
+
+/* Subject switcher: the subject you are in is a filled button in its own colour; the others stay quiet */
+#subj{gap:4px;padding:4px;background:var(--panel2);border:1px solid var(--line)}
+#subj button{color:var(--mute);transition:background .15s,color .15s,box-shadow .15s}
+#subj button:hover:not(.on){color:var(--ink);background:color-mix(in srgb,var(--panel) 70%,transparent)}
+#subj button.on{color:#fff;font-weight:700;box-shadow:0 2px 8px color-mix(in srgb,var(--sub-solid) 45%,transparent)}
+#subj button.on[data-sub=phy]{background:#2f5bea}#subj button.on[data-sub=chem]{background:#0b8a6b}#subj button.on[data-sub=math]{background:#c2410c}#subj button.on[data-sub=cs]{background:#6d3fd8}
+[data-theme=dark] #subj button.on[data-sub=phy]{background:#3d66f0}[data-theme=dark] #subj button.on[data-sub=chem]{background:#0f8f6f}[data-theme=dark] #subj button.on[data-sub=math]{background:#d2541a}[data-theme=dark] #subj button.on[data-sub=cs]{background:#7a4ee6}
+#subj button.on .dot{background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+[data-theme=dark] #subj button .dot{filter:brightness(1.35)}[data-theme=dark] #subj button.on .dot{filter:none}
+
+/* "Studying: Chemistry" badge at the top of the sidebar */
+.subjnow{display:flex;flex-direction:column;gap:1px;margin:2px 0 6px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--sub-solid) 12%,var(--panel));border-left:4px solid var(--sub-solid)}
+.subjnow small{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.subjnow b{font-size:18px;color:color-mix(in srgb,var(--sub-solid) 80%,var(--ink));letter-spacing:-.01em}
+.subjnow:empty{display:none}
+[data-theme=dark] .subjnow{background:color-mix(in srgb,var(--sub-solid) 20%,var(--panel))}
+[data-theme=dark] .subjnow b{color:color-mix(in srgb,var(--sub-solid) 35%,#fff)}
+
+/* Theme switch in the header */
+.iconbtn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer}
+.iconbtn:hover{border-color:var(--faint)}
+.iconbtn svg{display:block;flex:none}
+.iconbtn .i-sun{display:none}
+[data-theme=dark] .iconbtn .i-sun{display:block}[data-theme=dark] .iconbtn .i-moon{display:none}
+.seg+.iconbtn{margin-left:4px}
+
+/* Calmer surfaces, clearer hierarchy */
+.card{border-radius:16px;transition:border-color .15s,box-shadow .15s}
+button.card:hover,.refcard:hover,.cell:hover{box-shadow:0 4px 14px rgba(16,24,40,.08)}
+h1{letter-spacing:-.02em}
+.pagehead .eyebrow,.eyebrow{color:color-mix(in srgb,var(--sub-solid) 85%,var(--ink))}
+#nav button{transition:background .12s,color .12s}
+#nav button.on{box-shadow:inset 3px 0 0 var(--sub-solid)}
+
+/* Dark theme: deeper base, softer borders, lifted cards */
+[data-theme=dark]{--bg:#0c111c;--panel:#151c2a;--panel2:#1f2838;--line:#243045;--line2:#34415a;--sh:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.18)}
+[data-theme=dark] .card{background:linear-gradient(180deg,color-mix(in srgb,var(--panel) 96%,#fff),var(--panel))}
+[data-theme=dark] button.card:hover,[data-theme=dark] .refcard:hover,[data-theme=dark] .cell:hover{box-shadow:0 6px 18px rgba(0,0,0,.35)}
+[data-theme=dark] .iconbtn{background:var(--panel2)}
+
+@media (max-width:1000px){
+  .subjnow{display:none}
+  #nav button.on{box-shadow:inset 0 -3px 0 var(--sub-solid)}
+}
+@media (max-width:700px){
+  .iconbtn{padding:5px 9px;min-height:32px}.iconbtn .tlabel{display:none}
+  .top #theme-btn{margin-left:auto}
+  #theme-btn+#sync-chip{margin-left:0}
+  #subj{padding:3px}
+  #nav button.on{box-shadow:none;color:var(--sub-solid)}
+  #nav button.on i{color:var(--sub-solid)}
+}
+@media (prefers-reduced-motion:reduce){.top,#subj button,.card,#nav button{transition:none}}
+/* The subject you are in stands out among the four countdown cards */
+.card.tracker.cur{border-color:var(--sub-solid);box-shadow:0 0 0 1px var(--sub-solid),var(--sh)}

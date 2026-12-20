@@ -12,6 +12,10 @@
   /* Theme: light, dark or the device setting. Saved per device (not synced): a shared family PC may differ from a phone. */
   function applyTheme() { const t = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dark ? '#0f1522' : '#ffffff'; }
   applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
+  /* Header switch: one tap flips between light and dark (an explicit choice). Settings still offers Match this device. */
+  function themeButton() { const b = document.getElementById('theme-btn'); if (!b) return; const dark = document.documentElement.dataset.theme === 'dark'; const next = dark ? 'light' : 'dark'; b.setAttribute('aria-label', 'Switch to ' + next + ' theme'); b.title = 'Switch to ' + next + ' theme'; b.querySelector('.tlabel').textContent = dark ? 'Light' : 'Dark'; const sel = document.getElementById('theme'); if (sel) sel.value = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); }
+  { const b = document.getElementById('theme-btn'); if (b) b.addEventListener('click', () => { const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('sz-theme', next); } catch (e) {} applyTheme(); themeButton(); }); }
+  themeButton(); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', themeButton);
   /* ---------- subjects ----------
      Each subject is a pack: its chapters, board marks, exam date and practice modes. Chapter numbers are unique
      across subjects (Computer Science uses 101 onwards), so one saved history holds every subject. */
@@ -477,7 +481,8 @@
     const phone = matchMedia('(max-width:700px)').matches, grp = { reference: 'chapters', notebook: 'mock' };
     document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.view === view || (phone && grp[view] === b.dataset.view)));
     const open = MIS().filter(m => m.status !== 'closed').length;
-    document.querySelectorAll('#subj button').forEach(b => b.classList.toggle('on', b.dataset.sub === SUB.id));
+    document.querySelectorAll('#subj button').forEach(b => { const on = b.dataset.sub === SUB.id; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    { const sn = $('#subj-now'); if (sn) sn.innerHTML = `<small>Studying</small><b>${SUB.name}</b>`; }
     $('#nb-count').textContent = open || '';
     if (!S.profile.name && view !== 'setup') return renderSetup();
     ({ home: renderHome, blueprint: renderBlueprint, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, play: renderPlay, setup: renderSetup })[view]();
@@ -1355,7 +1360,7 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     return `<div class="grid four">${subs.map(sub => { const st = subjectStats(sub); const d = st.days;
       /* The ring fills as the exam approaches, over a 120 day run-in */
       const col = d == null ? '#d0d8e5' : d <= 14 ? '#e0605e' : d <= 45 ? '#e3a52d' : '#4f7cf0';
-      return `<div class="card tracker"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
+      return `<div class="card tracker${sub === SUB ? ' cur' : ''}"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
         <div class="tracker-body"><h3>${sub.name}</h3><p class="small mute">${examDate(sub) ? 'Paper on ' + new Date(examDate(sub) + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Exam date not set'}</p>
         ${pbar('Topics tried', st.seen, st.total, '#4f7cf0')}${pbar('Topics secure', st.secure, st.total, '#26a066')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ef8a2b')}</div></div>`; }).join('')}</div>`;
   }
@@ -1595,7 +1600,7 @@ Mastery scores are practice indicators, not predicted board marks.`;
     $('#exam').addEventListener('change', e => { S.profile[SUB.examKey] = e.target.value; save(); toast('Exam date saved'); });
     app.querySelectorAll('.inmk').forEach(i => i.addEventListener('change', e => { const sub = SUBJECTS[i.dataset.sub]; S.profile.internal = Object.assign({}, S.profile.internal, { [sub.id]: Math.max(0, Math.min(100 - sub.total, Math.round(+e.target.value || 0))) }); save(); toast(`Saved: ${sub.name} ${internalOf(sub)} of ${100 - sub.total}`); }));
     $('#theme').value = localStorage.getItem('sz-theme') || 'auto';
-    $('#theme').addEventListener('change', e => { localStorage.setItem('sz-theme', e.target.value); applyTheme(); toast('Theme saved on this device'); });
+    $('#theme').addEventListener('change', e => { localStorage.setItem('sz-theme', e.target.value); applyTheme(); themeButton(); toast('Theme saved on this device'); });
   }
 
   /* ---------- adaptive settings (guardians edit, the student sees them) ---------- */

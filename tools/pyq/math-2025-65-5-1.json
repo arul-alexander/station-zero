@@ -1,0 +1,1113 @@
+[
+{
+"id": "MA03-Y2025-S51-Q01",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q1",
+"text": "If \\(A=\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}\\), then \\(A^3=\\)",
+"model": "\\(A=5I\\), so \\(A^3=125I\\).",
+"opts": [
+"\\(3\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}125&0&0\\\\0&125&0\\\\0&0&125\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}15&0&0\\\\0&15&0\\\\0&0&15\\end{bmatrix}\\)",
+"\\(\\begin{bmatrix}5^3&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}\\)"
+],
+"ans": 1
+},
+{
+"id": "MA13-Y2025-S51-Q02",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q2",
+"text": "\\(P(A\\cup B)=0.9\\) and \\(P(A\\cap B)=0.4\\). Find \\(P(A')+P(B')\\).",
+"model": "\\(P(A)+P(B)=P(A\\cup B)+P(A\\cap B)=1.3\\). So \\(P(A')+P(B')=2-1.3=0.7\\).",
+"opts": [
+"0.3",
+"1",
+"1.3",
+"0.7"
+],
+"ans": 3
+},
+{
+"id": "MA03-Y2025-S51-Q03",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q3",
+"text": "\\(A=\\begin{bmatrix}1&2&3\\\\-4&3&7\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}4&3\\\\-1&2\\\\0&5\\end{bmatrix}\\). Which is correct?",
+"model": "\\(A\\) is \\(2\\times3\\) and \\(B\\) is \\(3\\times2\\): \\(AB\\) is \\(2\\times2\\) and \\(BA\\) is \\(3\\times3\\).",
+"opts": [
+"only \\(AB\\) is defined",
+"only \\(BA\\) is defined",
+"\\(AB\\) and \\(BA\\) are both defined",
+"neither \\(AB\\) nor \\(BA\\) is defined"
+],
+"ans": 2
+},
+{
+"id": "MA04-Y2025-S51-Q04",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q4",
+"text": "\\(\\begin{vmatrix}2x&5\\\\12&x\\end{vmatrix}=\\begin{vmatrix}6&-5\\\\4&3\\end{vmatrix}\\). Find \\(x\\).",
+"model": "\\(2x^2-60=18+20=38\\), so \\(x^2=49\\) and \\(x=\\pm7\\).",
+"opts": [
+"3",
+"7",
+"±7",
+"±3"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2025-S51-Q05",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q5",
+"text": "\\(f(x)=\\begin{cases}\\dfrac{\\sin^2ax}{x^2},&x\\ne0\\\\1,&x=0\\end{cases}\\) is continuous at \\(x=0\\). Find \\(a\\).",
+"model": "\\(\\dfrac{\\sin^2ax}{x^2}=a^2\\left(\\dfrac{\\sin ax}{ax}\\right)^2\\to a^2\\). So \\(a^2=1\\), \\(a=\\pm1\\).",
+"opts": [
+"1",
+"−1",
+"±1",
+"0"
+],
+"ans": 2
+},
+{
+"id": "MA04-Y2025-S51-Q06",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q6",
+"text": "\\(A=[a_{ij}]\\) is a \\(3\\times3\\) diagonal matrix with \\(a_{11}=1\\), \\(a_{22}=5\\), \\(a_{33}=-2\\). Then \\(|A|=\\)",
+"model": "The determinant of a diagonal matrix is the product of its diagonal: \\(1\\times5\\times(-2)=-10\\).",
+"opts": [
+"0",
+"−10",
+"10",
+"1"
+],
+"ans": 1
+},
+{
+"id": "MA02-Y2025-S51-Q07",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q7",
+"text": "The principal value of \\(\\cot^{-1}\\left(-\\dfrac1{\\sqrt3}\\right)\\) is",
+"model": "\\(\\cot^{-1}(-x)=\\pi-\\cot^{-1}x\\), and \\(\\cot^{-1}\\dfrac1{\\sqrt3}=\\dfrac\\pi3\\). So \\(\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}3\\) (in the range \\((0,\\pi)\\)).",
+"opts": [
+"\\(-\\dfrac\\pi3\\)",
+"\\(-\\dfrac{2\\pi}3\\)",
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac{2\\pi}3\\)"
+],
+"ans": 3
+},
+{
+"id": "MA04-Y2025-S51-Q08",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q8",
+"text": "\\(\\begin{bmatrix}4+x&x-1\\\\-2&3\\end{bmatrix}\\) is singular. Find \\(x\\).",
+"model": "\\(3(4+x)+2(x-1)=10+5x=0\\), so \\(x=-2\\).",
+"opts": [
+"0",
+"1",
+"−2",
+"−4"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2025-S51-Q09",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q9",
+"text": "For the greatest integer function \\(f(x)=[x]\\), which is correct?",
+"model": "\\([x]\\) jumps from 1 to 2 at \\(x=2\\): not continuous, so not differentiable.",
+"opts": [
+"continuous but not differentiable at \\(x=2\\)",
+"neither continuous nor differentiable at \\(x=2\\)",
+"continuous and differentiable at \\(x=2\\)",
+"not continuous but differentiable at \\(x=2\\)"
+],
+"ans": 1
+},
+{
+"id": "MA06-Y2025-S51-Q10",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q10",
+"text": "The slope of the curve \\(y=-x^3+3x^2+8x-20\\) is greatest at the point",
+"model": "Slope \\(m=-3x^2+6x+8\\), with \\(m'=-6x+6=0\\) at \\(x=1\\) and \\(m''=-6<0\\): a maximum. At \\(x=1\\), \\(y=-1+3+8-20=-10\\).",
+"opts": [
+"\\((1,-10)\\)",
+"\\((1,10)\\)",
+"\\((10,1)\\)",
+"\\((-10,1)\\)"
+],
+"ans": 0
+},
+{
+"id": "MA07-Y2025-S51-Q11",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q11",
+"text": "\\(\\displaystyle\\int\\sqrt{1+\\sin x}\\,dx=\\)",
+"model": "\\(1+\\sin x=\\left(\\sin\\dfrac x2+\\cos\\dfrac x2\\right)^2\\). Integrating \\(\\sin\\dfrac x2+\\cos\\dfrac x2\\) gives \\(-2\\cos\\dfrac x2+2\\sin\\dfrac x2+C\\).",
+"opts": [
+"\\(2\\left(-\\sin\\dfrac x2+\\cos\\dfrac x2\\right)+C\\)",
+"\\(2\\left(\\sin\\dfrac x2-\\cos\\dfrac x2\\right)+C\\)",
+"\\(-2\\left(\\sin\\dfrac x2+\\cos\\dfrac x2\\right)+C\\)",
+"\\(2\\left(\\sin\\dfrac x2+\\cos\\dfrac x2\\right)+C\\)"
+],
+"ans": 1
+},
+{
+"id": "MA07-Y2025-S51-Q12",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q12",
+"text": "\\(\\displaystyle\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}\\,dx=\\)",
+"model": "With \\(t=\\sin x\\): \\(\\displaystyle\\int_0^1e^tdt=e-1\\).",
+"opts": [
+"0",
+"\\(1-e\\)",
+"\\(e-1\\)",
+"e"
+],
+"ans": 2
+},
+{
+"id": "MA08-Y2025-S51-Q13",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q13",
+"text": "The area enclosed by \\(y=x|x|\\), the \\(x\\)-axis and \\(x=-2\\), \\(x=2\\) is",
+"model": "The curve is \\(-x^2\\) for \\(x<0\\) and \\(x^2\\) for \\(x\\ge0\\); the two pieces have equal area. \\(2\\displaystyle\\int_0^2x^2dx=\\dfrac{16}3\\). (The signed integral is 0, but area counts both parts.)",
+"opts": [
+"\\(\\dfrac83\\)",
+"\\(\\dfrac{16}3\\)",
+"0",
+"8"
+],
+"ans": 1
+},
+{
+"id": "MA09-Y2025-S51-Q14",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q14",
+"text": "The integrating factor of \\(\\left(\\dfrac{e^{-2\\sqrt x}}{\\sqrt x}-\\dfrac y{\\sqrt x}\\right)\\dfrac{dx}{dy}=1\\) is",
+"model": "Rewrite: \\(\\dfrac{dy}{dx}+\\dfrac{y}{\\sqrt x}=\\dfrac{e^{-2\\sqrt x}}{\\sqrt x}\\). IF \\(=e^{\\int x^{-1/2}dx}=e^{2\\sqrt x}\\).",
+"opts": [
+"\\(e^{-1/\\sqrt x}\\)",
+"\\(e^{2/\\sqrt x}\\)",
+"\\(e^{2\\sqrt x}\\)",
+"\\(e^{-2\\sqrt x}\\)"
+],
+"ans": 2
+},
+{
+"id": "MA09-Y2025-S51-Q15",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q15",
+"text": "Find the sum of the order and degree of \\(\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]^3=\\dfrac{d^2y}{dx^2}\\).",
+"model": "Highest derivative \\(y''\\) appears to power 1: order 2, degree 1. Sum 3.",
+"opts": [
+"2",
+"\\(\\dfrac52\\)",
+"3",
+"4"
+],
+"ans": 2
+},
+{
+"id": "MA12-Y2025-S51-Q16",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q16",
+"text": "For \\(Z=3x+2y\\) with \\(x+2y\\le10\\), \\(3x+y\\le15\\), \\(x,y\\ge0\\): the lines meet the axes at \\(A(0,5)\\), \\(B(0,15)\\), \\(D(10,0)\\), \\(E(5,0)\\), and each other at \\(C(4,3)\\); \\(O\\) is the origin. The feasible region is",
+"model": "Both are \"\\(\\le\\)\" constraints, so the region is on the origin side of both lines: bounded by \\(O\\), \\(A(0,5)\\) on \\(x+2y=10\\), \\(C(4,3)\\), and \\(E(5,0)\\) on \\(3x+y=15\\).",
+"opts": [
+"\\(ABC\\)",
+"\\(AOEC\\)",
+"\\(CED\\)",
+"the open region \\(BCD\\)"
+],
+"ans": 1
+},
+{
+"id": "MA10-Y2025-S51-Q17",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q17",
+"text": "\\(\\vec a\\) is the position vector of \\((2,-3)\\). If \\(\\overrightarrow{AB}=\\vec a\\) and \\(A=(-4,5)\\), then \\(B=\\)",
+"model": "\\(B=A+\\vec a=(-4+2,\\,5-3)=(-2,2)\\).",
+"opts": [
+"\\((-2,-2)\\)",
+"\\((2,-2)\\)",
+"\\((-2,2)\\)",
+"\\((2,2)\\)"
+],
+"ans": 2
+},
+{
+"id": "MA10-Y2025-S51-Q18",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q18",
+"text": "\\((\\vec a-\\vec b)\\cdot(\\vec a+\\vec b)=512\\) and \\(|\\vec a|=3|\\vec b|\\). Find \\(|\\vec a|\\) and \\(|\\vec b|\\).",
+"model": "\\(|\\vec a|^2-|\\vec b|^2=9|\\vec b|^2-|\\vec b|^2=8|\\vec b|^2=512\\), so \\(|\\vec b|=8\\), \\(|\\vec a|=24\\).",
+"opts": [
+"48 and 16",
+"3 and 1",
+"24 and 8",
+"6 and 2"
+],
+"ans": 2
+},
+{
+"id": "MA12-Y2025-S51-Q19",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q19",
+"text": "Assertion (A): Minimise \\(Z=50x+70y\\) subject to \\(2x+y\\ge8\\), \\(x+2y\\ge10\\), \\(x,y\\ge0\\). The feasible region is unbounded with corners \\(A(0,8)\\), \\(B(2,4)\\), \\(C(10,0)\\), and \\(Z\\) has minimum value 380 at \\(B(2,4)\\).<br>Reason (R): The region \\(50x+70y<380\\) has no point in common with the feasible region.",
+"model": "\\(Z(A)=560\\), \\(Z(B)=380\\), \\(Z(C)=500\\). For an unbounded region the smallest corner value 380 is the minimum only if the open half-plane \\(50x+70y<380\\) misses the region, which it does. So (R) is exactly why (A) holds.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0
+},
+{
+"id": "MA01-Y2025-S51-Q20",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q20",
+"text": "Assertion (A): \\(A=\\{x\\in\\mathbb R:-1\\le x\\le1\\}\\) and \\(f:A\\to A\\), \\(f(x)=x^2\\). Then \\(f\\) is not onto.<br>Reason (R): For \\(y=-1\\in A\\), \\(x=\\pm\\sqrt{-1}\\notin A\\).",
+"model": "\\(x^2\\ge0\\), so negative values such as \\(-1\\) are never reached. (R) gives that missing value, which explains (A).",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 0
+},
+{
+"id": "MA02-Y2025-S51-Q21",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q21",
+"text": "Find the domain of \\(f(x)=\\cos^{-1}(x^2-4)\\).",
+"model": "Need \\(-1\\le x^2-4\\le1\\), i.e. \\(3\\le x^2\\le5\\): \\(x\\in[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]\\).",
+"scheme": [
+[
+"\\(-1\\le x^2-4\\le1\\)",
+1
+],
+[
+"\\(3\\le x^2\\le5\\)",
+0.5
+],
+[
+"\\(x\\in[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S51-Q22",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q22",
+"text": "The surface area of a spherical balloon increases at 5 mm²/s. Find the rate at which its volume increases when the radius is 8 mm.",
+"model": "\\(\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}=5\\), so \\(\\dfrac{dr}{dt}=\\dfrac5{8\\pi r}\\). \\(\\dfrac{dV}{dt}=4\\pi r^2\\cdot\\dfrac5{8\\pi r}=\\dfrac{5r}2=20\\) mm³/s at \\(r=8\\).",
+"scheme": [
+[
+"\\(S=4\\pi r^2\\Rightarrow\\dfrac{dr}{dt}=\\dfrac5{8\\pi r}\\)",
+0.5
+],
+[
+"\\(\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}=\\dfrac52r\\)",
+1
+],
+[
+"\\(20\\) mm³/s",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2025-S51-Q23a",
+"ch": 305,
+"leaf": "product-quotient",
+"mch": 305,
+"topic": "product-quotient",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q23 (a)",
+"text": "Differentiate \\(\\dfrac{\\sin x}{\\sqrt{\\cos x}}\\) with respect to \\(x\\).",
+"model": "\\(\\dfrac{\\sqrt{\\cos x}\\cos x-\\sin x\\cdot\\frac{-\\sin x}{2\\sqrt{\\cos x}}}{\\cos x}=\\dfrac{2\\cos^2x+\\sin^2x}{2(\\cos x)^{3/2}}=\\dfrac{1+\\cos^2x}{2(\\cos x)^{3/2}}\\).",
+"scheme": [
+[
+"Quotient rule",
+1.5
+],
+[
+"\\(\\dfrac{1+\\cos^2x}{2(\\cos x)^{3/2}}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2025-S51-Q23b",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q23 (b) (OR)",
+"text": "If \\(y=5\\cos x-3\\sin x\\), prove that \\(\\dfrac{d^2y}{dx^2}+y=0\\).",
+"model": "\\(y'=-5\\sin x-3\\cos x\\), \\(y''=-5\\cos x+3\\sin x=-y\\). So \\(y''+y=0\\).",
+"scheme": [
+[
+"\\(y'=-5\\sin x-3\\cos x\\)",
+1
+],
+[
+"\\(y''=-5\\cos x+3\\sin x=-y\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2025-S51-Q24a",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q24 (a)",
+"text": "Find a vector of magnitude 5 perpendicular to both \\(3\\hat i-2\\hat j+\\hat k\\) and \\(4\\hat i+3\\hat j-2\\hat k\\).",
+"model": "\\(\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\3&-2&1\\\\4&3&-2\\end{vmatrix}=\\hat i+10\\hat j+17\\hat k\\), magnitude \\(\\sqrt{390}\\). Answer: \\(\\pm\\dfrac5{\\sqrt{390}}(\\hat i+10\\hat j+17\\hat k)\\).",
+"scheme": [
+[
+"\\(\\vec a\\times\\vec b=\\hat i+10\\hat j+17\\hat k\\)",
+0.5
+],
+[
+"\\(|\\vec a\\times\\vec b|=\\sqrt{390}\\)",
+0.5
+],
+[
+"Unit vector \\(\\dfrac{1}{\\sqrt{390}}(\\hat i+10\\hat j+17\\hat k)\\)",
+0.5
+],
+[
+"\\(\\dfrac5{\\sqrt{390}}(\\hat i+10\\hat j+17\\hat k)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA10-Y2025-S51-Q24b",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q24 (b) (OR)",
+"text": "\\(\\vec a\\cdot\\vec b=\\vec a\\cdot\\vec c\\) and \\(\\vec a\\times\\vec b=\\vec a\\times\\vec c\\), with \\(\\vec a\\ne\\vec0\\). Show that \\(\\vec b=\\vec c\\).",
+"model": "Let \\(\\vec d=\\vec b-\\vec c\\). Then \\(\\vec a\\cdot\\vec d=0\\) and \\(\\vec a\\times\\vec d=\\vec0\\). If \\(\\vec d\\ne\\vec0\\) it would be both perpendicular and parallel to the non-zero \\(\\vec a\\), which is impossible. So \\(\\vec d=\\vec0\\), \\(\\vec b=\\vec c\\).",
+"scheme": [
+[
+"\\(\\vec a\\cdot(\\vec b-\\vec c)=0\\): \\(\\vec b=\\vec c\\) or \\(\\vec a\\perp(\\vec b-\\vec c)\\)",
+1
+],
+[
+"\\(\\vec a\\times(\\vec b-\\vec c)=\\vec0\\): \\(\\vec b=\\vec c\\) or \\(\\vec a\\parallel(\\vec b-\\vec c)\\)",
+0.5
+],
+[
+"Cannot be both, so \\(\\vec b=\\vec c\\)",
+0.5
+]
+]
+},
+{
+"id": "MA10-Y2025-S51-Q25",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q25",
+"text": "Two lanterns hang on a straight wire from \\(A(4,1,-2)\\) to \\(B(6,2,-3)\\) at the points that trisect \\(AB\\). Find their coordinates.",
+"model": "\\(P=\\dfrac{2A+B}3=\\left(\\dfrac{14}3,\\dfrac43,-\\dfrac73\\right)\\) and \\(Q=\\dfrac{A+2B}3=\\left(\\dfrac{16}3,\\dfrac53,-\\dfrac83\\right)\\).",
+"scheme": [
+[
+"\\(P\\) divides \\(AB\\) in \\(1:2\\): \\(\\left(\\dfrac{14}3,\\dfrac43,-\\dfrac73\\right)\\)",
+1
+],
+[
+"\\(Q\\) divides \\(AB\\) in \\(2:1\\): \\(\\left(\\dfrac{16}3,\\dfrac53,-\\dfrac83\\right)\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2025-S51-Q26",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q26",
+"text": "Find the values of \\(a\\) for which \\(f(x)=\\sqrt3\\sin x-\\cos x-2ax+6\\) is decreasing on \\(\\mathbb R\\).",
+"model": "\\(f'(x)=\\sqrt3\\cos x+\\sin x-2a=2\\cos\\left(x-\\dfrac\\pi6\\right)-2a\\). For \\(f'\\le0\\) everywhere we need \\(a\\ge\\cos\\left(x-\\frac\\pi6\\right)\\) for all \\(x\\), i.e. \\(a\\ge1\\).",
+"scheme": [
+[
+"\\(f'(x)=\\sqrt3\\cos x+\\sin x-2a\\le0\\)",
+1
+],
+[
+"\\(2\\cos\\left(x-\\dfrac\\pi6\\right)\\le2a\\)",
+1
+],
+[
+"\\(a\\ge1\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S51-Q27a",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q27 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{2x}{(x^2+3)(x^2-5)}\\,dx\\).",
+"model": "With \\(t=x^2\\): \\(\\displaystyle\\int\\frac{dt}{(t+3)(t-5)}=\\frac18\\int\\left(\\frac1{t-5}-\\frac1{t+3}\\right)dt=\\frac18\\log\\left|\\frac{x^2-5}{x^2+3}\\right|+C\\).",
+"scheme": [
+[
+"Put \\(x^2=t\\)",
+0.5
+],
+[
+"\\(\\displaystyle\\int\\left(-\\frac1{8(t+3)}+\\frac1{8(t-5)}\\right)dt\\)",
+1
+],
+[
+"\\(\\dfrac18\\left[\\log|t-5|-\\log|t+3|\\right]\\)",
+1
+],
+[
+"\\(\\dfrac18\\log\\left|\\dfrac{x^2-5}{x^2+3}\\right|+C\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2025-S51-Q27b",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q27 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_1^4\\left(|x-2|+|x-4|\\right)dx\\).",
+"model": "\\(\\displaystyle\\int_1^4|x-2|dx=\\frac12+2=\\frac52\\) (split at 2). On \\([1,4]\\), \\(|x-4|=4-x\\): \\(\\displaystyle\\int_1^4(4-x)dx=\\frac92\\). Total 7.",
+"scheme": [
+[
+"\\(\\displaystyle\\int_1^2(2-x)dx+\\int_2^4(x-2)dx-\\int_1^4(x-4)dx\\)",
+1.5
+],
+[
+"Evaluating",
+1
+],
+[
+"\\(\\dfrac12+2+\\dfrac92=7\\)",
+0.5
+]
+]
+},
+{
+"id": "MA09-Y2025-S51-Q28",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q28",
+"text": "Find the particular solution of \\(\\left[x\\sin^2\\left(\\dfrac yx\\right)-y\\right]dx+x\\,dy=0\\), given \\(y=\\dfrac\\pi4\\) when \\(x=1\\).",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac yx-\\sin^2\\dfrac yx\\). With \\(y=vx\\): \\(x\\dfrac{dv}{dx}=-\\sin^2v\\), so \\(\\cot v=\\log|x|+c\\). At \\(x=1\\), \\(v=\\dfrac\\pi4\\): \\(c=1\\). Solution: \\(\\cot\\dfrac yx=\\log|x|+1\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac yx-\\sin^2\\dfrac yx\\); put \\(y=vx\\)",
+1
+],
+[
+"\\(-\\displaystyle\\int\\csc^2v\\,dv=\\int\\frac{dx}x\\Rightarrow\\cot v=\\log|x|+c\\)",
+1
+],
+[
+"\\(c=1\\): \\(\\cot\\dfrac yx=\\log|x|+1\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2025-S51-Q29",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q29",
+"text": "Find the point(s) giving the maximum of \\(Z=5x+10y\\) subject to \\(x+2y\\le120\\), \\(x+y\\ge60\\), \\(x-2y\\ge0\\), \\(x,y\\ge0\\).",
+"model": "Corners: \\(A(60,30)\\) (\\(x+2y=120\\) meets \\(x=2y\\)): 600; \\(B(120,0)\\): 600; \\(C(60,0)\\): 300; \\(D(40,20)\\) (\\(x+y=60\\) meets \\(x=2y\\)): 400. The maximum 600 occurs at \\(A\\) and \\(B\\), so at every point of segment \\(AB\\) (which lies on \\(x+2y=120\\), parallel to \\(Z\\)).",
+"scheme": [
+[
+"Correct graph and feasible region",
+1.5
+],
+[
+"Corners \\((60,30),(120,0),(60,0),(40,20)\\) with \\(Z\\)",
+1
+],
+[
+"Max 600 at every point of the segment from \\((60,30)\\) to \\((120,0)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA10-Y2025-S51-Q30a",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q30 (a)",
+"text": "\\(\\vec a+\\vec b+\\vec c=\\vec0\\) with \\(|\\vec a|=3\\), \\(|\\vec b|=5\\), \\(|\\vec c|=7\\). Find the angle between \\(\\vec a\\) and \\(\\vec b\\).",
+"model": "\\(\\vec a+\\vec b=-\\vec c\\), so \\(|\\vec a|^2+|\\vec b|^2+2\\vec a\\cdot\\vec b=49\\): \\(\\vec a\\cdot\\vec b=\\dfrac{15}2=15\\cos\\theta\\). \\(\\cos\\theta=\\dfrac12\\), \\(\\theta=\\dfrac\\pi3\\).",
+"scheme": [
+[
+"\\(|\\vec a+\\vec b|=|\\vec c|\\)",
+1
+],
+[
+"\\(9+25+2\\vec a\\cdot\\vec b=49\\)",
+1
+],
+[
+"\\(\\cos\\theta=\\dfrac12,\\ \\theta=\\dfrac\\pi3\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2025-S51-Q30b",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q30 (b) (OR)",
+"text": "\\(\\vec a\\), \\(\\vec b\\) are unit vectors at angle \\(\\theta\\). Prove that \\(\\dfrac12|\\vec a-\\vec b|=\\sin\\dfrac\\theta2\\).",
+"model": "\\(|\\vec a-\\vec b|^2=1+1-2\\cos\\theta=4\\sin^2\\dfrac\\theta2\\). Since \\(0\\le\\frac\\theta2\\le\\frac\\pi2\\), \\(\\sin\\frac\\theta2\\ge0\\), so \\(|\\vec a-\\vec b|=2\\sin\\dfrac\\theta2\\).",
+"scheme": [
+[
+"\\(|\\vec a|=|\\vec b|=1\\)",
+0.5
+],
+[
+"\\(|\\vec a-\\vec b|^2=2-2\\cos\\theta\\)",
+1.5
+],
+[
+"\\(=4\\sin^2\\dfrac\\theta2\\)",
+0.5
+],
+[
+"Take square roots",
+0.5
+]
+]
+},
+{
+"id": "MA13-Y2025-S51-Q31a",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q31 (a)",
+"text": "A student buys a colouring book with probability 0.7 and a box of colours with probability 0.2. The probability that she buys the colouring book, given that she buys the box of colours, is 0.3. Find the probability that she (i) buys both; (ii) buys the box of colours given that she buys the colouring book.",
+"model": "(i) \\(P(A\\cap B)=P(A|B)P(B)=0.3\\times0.2=0.06\\). (ii) \\(P(B|A)=\\dfrac{0.06}{0.7}=\\dfrac3{35}\\).",
+"scheme": [
+[
+"\\(P(A)=0.7,\\ P(B)=0.2,\\ P(A|B)=0.3\\)",
+1
+],
+[
+"(i) \\(P(A\\cap B)=0.06\\)",
+1
+],
+[
+"(ii) \\(P(B|A)=\\dfrac{0.06}{0.7}=\\dfrac3{35}\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S51-Q31b",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q31 (b) (OR)",
+"text": "A fruit box has 6 apples and 4 oranges. A person draws a fruit three times, replacing it each time. Find (i) the probability distribution of the number of oranges drawn; (ii) its expectation.",
+"model": "Each draw gives an orange with probability \\(\\dfrac25\\). \\(P(0)=\\left(\\frac35\\right)^3=\\dfrac{27}{125}\\), \\(P(1)=3\\cdot\\frac25\\cdot\\frac9{25}=\\dfrac{54}{125}\\), \\(P(2)=3\\cdot\\frac4{25}\\cdot\\frac35=\\dfrac{36}{125}\\), \\(P(3)=\\dfrac8{125}\\). \\(E(X)=\\dfrac{54+72+24}{125}=\\dfrac65\\).",
+"scheme": [
+[
+"\\(P(\\text{orange})=\\dfrac25\\), \\(X=0,1,2,3\\)",
+1
+],
+[
+"(i) \\(\\dfrac{27}{125},\\dfrac{54}{125},\\dfrac{36}{125},\\dfrac8{125}\\)",
+1
+],
+[
+"(ii) \\(E(X)=\\dfrac{150}{125}=\\dfrac65\\)",
+1
+]
+]
+},
+{
+"id": "MA08-Y2025-S51-Q32",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q32",
+"text": "Sketch \\(y=x^2\\). Using integration, find the area bounded by \\(y=9\\), \\(x=0\\) and \\(y=x^2\\) (first quadrant).",
+"model": "Slice horizontally: from the \\(y\\)-axis to \\(x=\\sqrt y\\), for \\(0\\le y\\le9\\). Area \\(=\\displaystyle\\int_0^9\\sqrt y\\,dy=\\frac23\\cdot27=18\\) sq units.",
+"scheme": [
+[
+"Correct figure and shading",
+1.5
+],
+[
+"Area \\(=\\displaystyle\\int_0^9\\sqrt y\\,dy\\)",
+1.5
+],
+[
+"\\(\\dfrac23\\left[y^{3/2}\\right]_0^9\\)",
+1
+],
+[
+"\\(18\\) sq units",
+1
+]
+]
+},
+{
+"id": "MA04-Y2025-S51-Q33",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q33",
+"text": "A workshop made 45 pieces of furniture (chairs, tables, beds) in a day. Beds exceeded chairs by 8, and beds plus chairs were twice the tables. Using the matrix method, find the number of each.",
+"model": "\\(A=\\begin{bmatrix}1&1&1\\\\-1&0&1\\\\1&-2&1\\end{bmatrix}\\), \\(|A|=6\\), \\(A^{-1}=\\dfrac16\\begin{bmatrix}2&-3&1\\\\2&0&-2\\\\2&3&1\\end{bmatrix}\\). \\(X=A^{-1}\\begin{bmatrix}45\\\\8\\\\0\\end{bmatrix}=\\dfrac16\\begin{bmatrix}66\\\\90\\\\114\\end{bmatrix}\\): 11 chairs, 15 tables and 19 beds.",
+"scheme": [
+[
+"\\(x+y+z=45,\\ -x+z=8,\\ x-2y+z=0\\)",
+1.5
+],
+[
+"\\(|A|=6\\ne0\\)",
+0.5
+],
+[
+"\\(X=A^{-1}B\\)",
+0.5
+],
+[
+"\\(A^{-1}=\\dfrac16\\begin{bmatrix}2&-3&1\\\\2&0&-2\\\\2&3&1\\end{bmatrix}\\)",
+1.5
+],
+[
+"11 chairs, 15 tables, 19 beds",
+1
+]
+]
+},
+{
+"id": "MA05-Y2025-S51-Q34a",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q34 (a)",
+"text": "For a positive constant \\(a\\), differentiate \\(a^{t+\\frac1t}\\) with respect to \\(\\left(t+\\dfrac1t\\right)^a\\) (\\(t\\ne0\\)).",
+"model": "\\(\\dfrac{du}{dt}=a^{t+1/t}\\log a\\left(1-\\dfrac1{t^2}\\right)\\) and \\(\\dfrac{dv}{dt}=a\\left(t+\\dfrac1t\\right)^{a-1}\\left(1-\\dfrac1{t^2}\\right)\\). Dividing: \\(\\dfrac{du}{dv}=\\dfrac{a^{t+1/t}\\log a}{a\\left(t+\\frac1t\\right)^{a-1}}\\) (for \\(t\\ne\\pm1\\)).",
+"scheme": [
+[
+"\\(\\dfrac{du}{dt}=a^{t+\\frac1t}\\log a\\left(1-\\dfrac1{t^2}\\right)\\)",
+2
+],
+[
+"\\(\\dfrac{dv}{dt}=a\\left(t+\\dfrac1t\\right)^{a-1}\\left(1-\\dfrac1{t^2}\\right)\\)",
+2
+],
+[
+"\\(\\dfrac{du}{dv}=\\dfrac{a^{t+\\frac1t}\\log a}{a\\left(t+\\frac1t\\right)^{a-1}}\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2025-S51-Q34b",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q34 (b) (OR)",
+"text": "Find \\(\\dfrac{dy}{dx}\\) if \\(y^x+x^y+x^x=a^b\\), where \\(a\\), \\(b\\) are constants.",
+"model": "Differentiate each power by logs: \\(\\dfrac{d}{dx}y^x=y^x\\left(\\log y+\\dfrac xy y'\\right)\\), \\(\\dfrac{d}{dx}x^y=x^y\\left(\\dfrac yx+y'\\log x\\right)\\), \\(\\dfrac{d}{dx}x^x=x^x(1+\\log x)\\). Their sum is 0, so \\(\\dfrac{dy}{dx}=-\\dfrac{x^x(1+\\log x)+y^x\\log y+yx^{y-1}}{xy^{x-1}+x^y\\log x}\\).",
+"scheme": [
+[
+"\\(u=y^x,\\ v=x^y,\\ w=x^x\\); \\(u'+v'+w'=0\\)",
+1
+],
+[
+"\\(u'=y^x\\left(\\dfrac xy y'+\\log y\\right)\\)",
+1
+],
+[
+"\\(v'=x^y\\left(\\dfrac yx+\\log x\\,y'\\right)\\)",
+1
+],
+[
+"\\(w'=x^x(1+\\log x)\\)",
+1
+],
+[
+"\\(y'=-\\dfrac{x^x(1+\\log x)+y^x\\log y+yx^{y-1}}{xy^{x-1}+x^y\\log x}\\)",
+1
+]
+]
+},
+{
+"id": "MA11-Y2025-S51-Q35a",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q35 (a)",
+"text": "Find the foot of the perpendicular from \\((1,1,4)\\) to the line \\(\\dfrac{x+2}5=\\dfrac{y+1}2=\\dfrac{-z+4}{-3}\\).",
+"model": "\\(\\dfrac{-z+4}{-3}=\\dfrac{z-4}3\\), so a point is \\((5\\lambda-2,\\,2\\lambda-1,\\,3\\lambda+4)\\) and the direction is \\(\\langle5,2,3\\rangle\\). \\(\\overrightarrow{PM}\\cdot\\langle5,2,3\\rangle=38\\lambda-19=0\\), \\(\\lambda=\\dfrac12\\). Foot \\(\\left(\\dfrac12,0,\\dfrac{11}2\\right)\\).",
+"scheme": [
+[
+"General point \\(M(5\\lambda-2,2\\lambda-1,3\\lambda+4)\\)",
+1
+],
+[
+"\\(\\overrightarrow{PM}=\\langle5\\lambda-3,2\\lambda-2,3\\lambda\\rangle\\)",
+1
+],
+[
+"\\(5(5\\lambda-3)+2(2\\lambda-2)+3(3\\lambda)=0\\)",
+1
+],
+[
+"\\(\\lambda=\\dfrac12\\)",
+1
+],
+[
+"\\(M\\left(\\dfrac12,0,\\dfrac{11}2\\right)\\)",
+1
+]
+]
+},
+{
+"id": "MA11-Y2025-S51-Q35b",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q35 (b) (OR)",
+"text": "Find the points on the line \\(\\dfrac{x-1}3=\\dfrac{y+1}2=\\dfrac{z-4}3\\) at a distance \\(2\\sqrt2\\) units from \\((-1,-1,2)\\).",
+"model": "A point is \\((3\\lambda+1,\\,2\\lambda-1,\\,3\\lambda+4)\\). Distance squared to \\((-1,-1,2)\\): \\((3\\lambda+2)^2+4\\lambda^2+(3\\lambda+2)^2=22\\lambda^2+24\\lambda+8=8\\), so \\(\\lambda=0\\) or \\(-\\dfrac{12}{11}\\). Points \\((1,-1,4)\\) and \\(\\left(-\\dfrac{25}{11},-\\dfrac{35}{11},\\dfrac8{11}\\right)\\).",
+"scheme": [
+[
+"\\(P(3\\lambda+1,2\\lambda-1,3\\lambda+4)\\)",
+1
+],
+[
+"\\((3\\lambda+2)^2+(2\\lambda)^2+(3\\lambda+2)^2=8\\)",
+1.5
+],
+[
+"\\(22\\lambda^2+24\\lambda=0\\Rightarrow\\lambda=0,-\\dfrac{12}{11}\\)",
+1
+],
+[
+"\\((1,-1,4)\\) and \\(\\left(-\\dfrac{25}{11},-\\dfrac{35}{11},\\dfrac8{11}\\right)\\)",
+1.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S51-Q36",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q36",
+"text": "<b>Wooden box.</b> A closed cuboidal box has a square base of side \\(x\\) m, height \\(y\\) m and a fixed volume \\(V\\). The carpenter wants the least surface area \\(S\\).<br>(i) Express \\(S\\) in terms of \\(x\\) and \\(V\\). [1]<br>(ii) Find \\(\\dfrac{dS}{dx}\\). [1]<br>(iii)(a) Find the relation between \\(x\\) and \\(y\\) for least surface area. [2]<br>OR (iii)(b) If instead \\(S\\) is fixed, the volume is \\(V=\\dfrac14(Sx-2x^3)\\). Show that \\(V\\) is greatest for \\(x=\\sqrt{\\dfrac S6}\\). [2]",
+"model": "(i) \\(V=x^2y\\), so \\(y=\\dfrac V{x^2}\\) and \\(S=2x^2+4xy=2x^2+\\dfrac{4V}x\\). (ii) \\(\\dfrac{dS}{dx}=4x-\\dfrac{4V}{x^2}\\). (iii)(a) Zero when \\(V=x^3\\), i.e. \\(x^2y=x^3\\), \\(y=x\\); \\(S''=4+\\dfrac{8V}{x^3}>0\\): a minimum (a cube). (iii)(b) \\(V'=\\dfrac14(S-6x^2)=0\\) at \\(x=\\sqrt{\\dfrac S6}\\), and \\(V''=-3x<0\\): a maximum.",
+"scheme": [
+[
+"(i) \\(S=2x^2+\\dfrac{4V}x\\)",
+1
+],
+[
+"(ii) \\(\\dfrac{dS}{dx}=4\\left(x-\\dfrac V{x^2}\\right)\\)",
+1
+],
+[
+"(iii)(a) \\(V=x^3\\Rightarrow y=x\\); \\(S''>0\\) (or (b): \\(V'=0\\) at \\(x=\\sqrt{S/6}\\), \\(V''<0\\))",
+2
+]
+]
+},
+{
+"id": "MA01-Y2025-S51-Q37",
+"ch": 301,
+"leaf": "relation-types",
+"mch": 301,
+"topic": "relation-types",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q37",
+"text": "<b>Roll numbers.</b> \\(A\\) is the set of 30 students of a Class XII section, and \\(f:A\\to\\mathbb N\\), \\(f(x)=\\) roll number of \\(x\\) (roll numbers 1 to 30).<br>(i) Is \\(f\\) bijective? [1]<br>(ii) Give reasons for your answer to (i). [1]<br>(iii)(a) For seating in pairs, \\(R=\\{(x,y):\\) roll numbers satisfy \\(y=3x\\}\\). List \\(R\\). Is it reflexive, symmetric, transitive? [2]<br>OR (iii)(b) \\(R=\\{(x,y):y=x^3\\}\\) on the roll numbers. List \\(R\\). Is \\(R\\) a function? [2]",
+"model": "(i) No. (ii) It is one-one, but the range \\(\\{1,\\dots,30\\}\\) is not all of \\(\\mathbb N\\), so it is not onto. (iii)(a) \\(R=\\{(1,3),(2,6),(3,9),(4,12),(5,15),(6,18),(7,21),(8,24),(9,27),(10,30)\\}\\). Not reflexive (\\((1,1)\\notin R\\)); not symmetric (\\((1,3)\\in R\\), \\((3,1)\\notin R\\)); not transitive (\\((1,3),(3,9)\\in R\\) but \\((1,9)\\notin R\\)). (iii)(b) \\(R=\\{(1,1),(2,8),(3,27)\\}\\); roll numbers 4 to 30 have no image, so \\(R\\) is not a function on the set.",
+"scheme": [
+[
+"(i) No",
+1
+],
+[
+"(ii) Range \\(\\{1,\\dots,30\\}\\ne\\mathbb N\\): not onto",
+1
+],
+[
+"(iii)(a) \\(R=\\{(1,3),(2,6),\\dots,(10,30)\\}\\): none of the three (or (b): \\(\\{(1,1),(2,8),(3,27)\\}\\), not a function)",
+2
+]
+]
+},
+{
+"id": "MA13-Y2025-S51-Q38",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/5/1",
+"pq": "Q38",
+"text": "<b>Mixed seeds.</b> A gardener bought 10 brinjal, 12 cabbage and 8 radish seeds, which germinate with probabilities 25%, 35% and 40%. The seeds got mixed and were sown at random.<br>(i) Find the probability that a randomly chosen seed germinates. [2]<br>(ii) Given that the chosen seed germinates, find the probability that it is a cabbage seed. [2]",
+"model": "(i) \\(P(G)=\\dfrac{10(0.25)+12(0.35)+8(0.4)}{30}=\\dfrac{2.5+4.2+3.2}{30}=\\dfrac{9.9}{30}=\\dfrac{33}{100}\\). (ii) \\(P(C|G)=\\dfrac{4.2}{9.9}=\\dfrac{14}{33}\\).",
+"scheme": [
+[
+"\\(P(B)=\\dfrac{10}{30},\\ P(C)=\\dfrac{12}{30},\\ P(R)=\\dfrac8{30}\\)",
+1
+],
+[
+"(i) \\(\\dfrac{990}{3000}=\\dfrac{33}{100}\\)",
+1
+],
+[
+"(ii) Bayes setup",
+1
+],
+[
+"\\(\\dfrac{420}{990}=\\dfrac{14}{33}\\)",
+1
+]
+]
+}
+]

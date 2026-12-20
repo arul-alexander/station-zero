@@ -1,0 +1,1121 @@
+[
+{
+"id": "MA02-Y2025-S41-Q01",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q1",
+"text": "The principal value of \\(\\sin^{-1}\\left(\\sin\\left(-\\dfrac{10\\pi}3\\right)\\right)\\) is",
+"model": "\\(-\\dfrac{10\\pi}3=-4\\pi+\\dfrac{2\\pi}3\\), so \\(\\sin\\left(-\\dfrac{10\\pi}3\\right)=\\sin\\dfrac{2\\pi}3=\\dfrac{\\sqrt3}2\\), and \\(\\sin^{-1}\\dfrac{\\sqrt3}2=\\dfrac\\pi3\\).",
+"opts": [
+"\\(-\\dfrac{2\\pi}3\\)",
+"\\(-\\dfrac\\pi3\\)",
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac{2\\pi}3\\)"
+],
+"ans": 2
+},
+{
+"id": "MA03-Y2025-S41-Q02",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q2",
+"text": "Square matrices \\(A\\), \\(B\\) of the same order have \\(AB=A\\) and \\(BA=B\\). Then \\(A^2+B^2=\\)",
+"model": "\\(A^2=(AB)A=A(BA)=AB=A\\) and \\(B^2=(BA)B=B(AB)=BA=B\\). So \\(A^2+B^2=A+B\\).",
+"opts": [
+"\\(A+B\\)",
+"\\(BA\\)",
+"\\(2(A+B)\\)",
+"\\(2BA\\)"
+],
+"ans": 0
+},
+{
+"id": "MA01-Y2025-S41-Q03",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q3",
+"text": "For real \\(x\\), \\(f(x)=x^3+5x+1\\). Then",
+"model": "\\(f'(x)=3x^2+5>0\\), so \\(f\\) is strictly increasing (one-one). As a cubic it goes from \\(-\\infty\\) to \\(\\infty\\) continuously, so it takes every real value (onto).",
+"opts": [
+"\\(f\\) is one-one but not onto \\(\\mathbb R\\)",
+"\\(f\\) is onto \\(\\mathbb R\\) but not one-one",
+"\\(f\\) is one-one and onto \\(\\mathbb R\\)",
+"\\(f\\) is neither one-one nor onto \\(\\mathbb R\\)"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2025-S41-Q04",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q4",
+"text": "If \\(y=\\sin^{-1}x\\), then \\((1-x^2)\\dfrac{d^2y}{dx^2}=\\)",
+"model": "\\(y'=\\dfrac1{\\sqrt{1-x^2}}\\), \\(y''=\\dfrac{x}{(1-x^2)^{3/2}}\\). So \\((1-x^2)y''=\\dfrac x{\\sqrt{1-x^2}}=xy'\\).",
+"opts": [
+"\\(x\\dfrac{dy}{dx}\\)",
+"\\(-x\\dfrac{dy}{dx}\\)",
+"\\(x^2\\dfrac{dy}{dx}\\)",
+"\\(-x^2\\dfrac{dy}{dx}\\)"
+],
+"ans": 0
+},
+{
+"id": "MA06-Y2025-S41-Q05",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q5",
+"text": "For which \\(\\lambda\\) is \\(f(x)=\\sin x-\\cos x-\\lambda x+C\\) decreasing for all real \\(x\\)?",
+"model": "\\(f'(x)=\\cos x+\\sin x-\\lambda\\le0\\) for all \\(x\\). The largest value of \\(\\cos x+\\sin x\\) is \\(\\sqrt2\\), so \\(\\lambda\\ge\\sqrt2\\).",
+"opts": [
+"\\(1<\\lambda<\\sqrt2\\)",
+"\\(\\lambda\\ge1\\)",
+"\\(\\lambda\\ge\\sqrt2\\)",
+"\\(\\lambda<1\\)"
+],
+"ans": 2
+},
+{
+"id": "MA11-Y2025-S41-Q06",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q6",
+"text": "\\(P\\) lies on the segment joining \\((3,6,-1)\\) and \\((6,2,-2)\\), and its \\(y\\)-coordinate is 4. Its \\(z\\)-coordinate is",
+"model": "Points are \\((3+3t,\\,6-4t,\\,-1-t)\\). \\(6-4t=4\\) gives \\(t=\\dfrac12\\), so \\(z=-\\dfrac32\\).",
+"opts": [
+"\\(-\\dfrac32\\)",
+"0",
+"1",
+"\\(\\dfrac32\\)"
+],
+"ans": 0
+},
+{
+"id": "MA04-Y2025-S41-Q07",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q7",
+"text": "\\(M\\), \\(N\\) are square matrices of order 3 with \\(\\det M=m\\) and \\(MN=mI\\). Then \\(\\det N=\\)",
+"model": "\\(\\det(MN)=\\det(mI)=m^3\\), so \\(m\\det N=m^3\\) and \\(\\det N=m^2\\).",
+"opts": [
+"−1",
+"1",
+"\\(-m^2\\)",
+"\\(m^2\\)"
+],
+"ans": 3
+},
+{
+"id": "MA05-Y2025-S41-Q08",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q8",
+"text": "\\(f(x)=\\begin{cases}3x-2,&0<x\\le1\\\\2x^2+ax,&1<x<2\\end{cases}\\) is continuous on \\((0,2)\\). Find \\(a\\).",
+"model": "At \\(x=1\\): \\(3-2=1\\) must equal \\(2+a\\), so \\(a=-1\\).",
+"opts": [
+"−4",
+"\\(-\\dfrac72\\)",
+"−2",
+"−1"
+],
+"ans": 3
+},
+{
+"id": "MA01-Y2025-S41-Q09",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q9",
+"text": "\\(f:\\mathbb N\\to W\\), \\(f(n)=\\dfrac n2\\) if \\(n\\) is even, \\(0\\) if \\(n\\) is odd. Then \\(f\\) is",
+"model": "Every whole number is hit: 0 by any odd \\(n\\), and \\(k\\ge1\\) by \\(n=2k\\). Not injective: \\(f(1)=f(3)=0\\).",
+"opts": [
+"injective only",
+"surjective only",
+"a bijection",
+"neither surjective nor injective"
+],
+"ans": 1
+},
+{
+"id": "MA03-Y2025-S41-Q10",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q10",
+"text": "The matrix \\(\\begin{bmatrix}0&1&-2\\\\-1&0&-7\\\\2&7&0\\end{bmatrix}\\) is",
+"model": "Zero diagonal and \\(a_{ji}=-a_{ij}\\): \\(A'=-A\\).",
+"opts": [
+"a diagonal matrix",
+"a symmetric matrix",
+"a skew-symmetric matrix",
+"a scalar matrix"
+],
+"ans": 2
+},
+{
+"id": "MA10-Y2025-S41-Q11",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q11",
+"text": "Sides \\(AB\\) and \\(AC\\) of \\(\\triangle ABC\\) are \\(\\hat j+\\hat k\\) and \\(3\\hat i-\\hat j+4\\hat k\\). The length of the median through \\(A\\) is",
+"model": "Median \\(=\\dfrac{\\overrightarrow{AB}+\\overrightarrow{AC}}2=\\dfrac{3\\hat i+5\\hat k}2\\), length \\(\\dfrac{\\sqrt{34}}2\\).",
+"opts": [
+"\\(2\\sqrt2\\)",
+"\\(\\sqrt{18}\\)",
+"\\(\\dfrac{\\sqrt{34}}2\\)",
+"\\(\\dfrac{\\sqrt{48}}2\\)"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2025-S41-Q12",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q12",
+"text": "\\(f(x)=\\begin{cases}x,&x\\le1\\\\5,&x>1\\end{cases}\\) is <b>not</b> continuous at",
+"model": "At \\(x=1\\) the left value is 1 and the right limit is 5.",
+"opts": [
+"\\(x=0\\)",
+"\\(x=1\\)",
+"\\(x=2\\)",
+"\\(x=5\\)"
+],
+"ans": 1
+},
+{
+"id": "MA06-Y2025-S41-Q13",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q13",
+"text": "If \\(f(x)=2x+\\cos x\\), then \\(f\\)",
+"model": "\\(f'(x)=2-\\sin x\\ge1>0\\) for all \\(x\\).",
+"opts": [
+"has a maximum at \\(x=\\pi\\)",
+"has a minimum at \\(x=\\pi\\)",
+"is an increasing function",
+"is a decreasing function"
+],
+"ans": 2
+},
+{
+"id": "MA07-Y2025-S41-Q14",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int\\frac{\\cos2x-\\cos2\\alpha}{\\cos x-\\cos\\alpha}\\,dx=\\)",
+"model": "\\(\\cos2x-\\cos2\\alpha=2(\\cos^2x-\\cos^2\\alpha)\\), so the integrand is \\(2(\\cos x+\\cos\\alpha)\\), giving \\(2(\\sin x+x\\cos\\alpha)+C\\).",
+"opts": [
+"\\(2(\\sin x+x\\cos\\alpha)+C\\)",
+"\\(2(\\sin x-x\\cos\\alpha)+C\\)",
+"\\(2(\\sin x+2x\\cos\\alpha)+C\\)",
+"\\(2(\\sin x+\\sin\\alpha)+C\\)"
+],
+"ans": 0
+},
+{
+"id": "MA07-Y2025-S41-Q15",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q15",
+"text": "\\(\\displaystyle\\int_0^1\\frac{dx}{e^x+e^{-x}}=\\)",
+"model": "\\(\\displaystyle\\int\\frac{e^x}{1+e^{2x}}dx=\\tan^{-1}e^x\\); from 0 to 1: \\(\\tan^{-1}e-\\dfrac\\pi4\\).",
+"opts": [
+"\\(-\\dfrac\\pi4\\)",
+"\\(\\dfrac\\pi4\\)",
+"\\(\\tan^{-1}e-\\dfrac\\pi4\\)",
+"\\(\\tan^{-1}e\\)"
+],
+"ans": 2
+},
+{
+"id": "MA09-Y2025-S41-Q16",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q16",
+"text": "The order and degree of \\(\\left(\\dfrac{d^2y}{dx^2}\\right)^2+\\left(\\dfrac{dy}{dx}\\right)^2=x\\sin\\left(\\dfrac{dy}{dx}\\right)\\) are",
+"model": "Order 2 (\\(y''\\)). The term \\(\\sin(y')\\) means it is not a polynomial in the derivatives, so the degree is not defined.",
+"opts": [
+"order 2, degree 2",
+"order 2, degree 1",
+"order 2, degree not defined",
+"order 1, degree not defined"
+],
+"ans": 2
+},
+{
+"id": "MA08-Y2025-S41-Q17",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q17",
+"text": "The area enclosed by \\(y=\\sqrt x\\), \\(x=0\\), \\(x=4\\) and the \\(x\\)-axis is",
+"model": "\\(\\displaystyle\\int_0^4\\sqrt x\\,dx=\\frac23\\cdot8=\\frac{16}3\\).",
+"opts": [
+"\\(\\dfrac{16}9\\)",
+"\\(\\dfrac{32}9\\)",
+"\\(\\dfrac{16}3\\)",
+"\\(\\dfrac{32}3\\)"
+],
+"ans": 2
+},
+{
+"id": "MA12-Y2025-S41-Q18",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q18",
+"text": "The corner points of a feasible region are \\((0,2)\\), \\((3,0)\\), \\((6,0)\\), \\((6,8)\\), \\((0,5)\\). For \\(Z=ax+by\\) (\\(a,b>0\\)), the minimum of \\(Z\\) occurs at both \\((0,2)\\) and \\((3,0)\\). Then",
+"model": "\\(Z(0,2)=2b\\) and \\(Z(3,0)=3a\\) must be equal: \\(3a=2b\\). The other corners then give larger values. (The board paper said \"maximum\", but with \\(a,b>0\\) the corner \\((6,8)\\) always gives a larger \\(Z\\); \"minimum\" makes the question consistent.)",
+"opts": [
+"\\(a=b\\)",
+"\\(a=3b\\)",
+"\\(b=6a\\)",
+"\\(3a=2b\\)"
+],
+"ans": 3
+},
+{
+"id": "MA13-Y2025-S41-Q19",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q19",
+"text": "Assertion (A): If \\(P(A\\cap B)=0\\), then \\(A\\) and \\(B\\) are independent.<br>Reason (R): Two events are independent if the occurrence of one does not affect the occurrence of the other.",
+"model": "(A) is false: independence needs \\(P(A\\cap B)=P(A)P(B)\\); with \\(P(A),P(B)>0\\), \\(P(A\\cap B)=0\\) means they are mutually exclusive, hence dependent. (R) describes independence correctly.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3
+},
+{
+"id": "MA12-Y2025-S41-Q20",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q20",
+"text": "Assertion (A): If the feasible region of an LPP is empty, the LPP has no solution.<br>Reason (R): The feasible region is the region that satisfies all the constraints.",
+"model": "Both are true. (R) is the definition of the feasible region; (A) follows because an optimal solution must be feasible, which (R) alone does not state.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 1
+},
+{
+"id": "MA04-Y2025-S41-Q21",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q21",
+"text": "\\(A\\), \\(B\\) are square matrices of order 3 with \\(\\det A=3\\) and \\(\\det B=-4\\). Find \\(\\det(-6AB)\\).",
+"model": "\\(|kM|=k^3|M|\\) for order 3, and \\(|AB|=|A||B|\\). So \\(\\det(-6AB)=(-216)(3)(-4)=2592\\).",
+"scheme": [
+[
+"\\(|-6AB|=(-6)^3|A||B|\\)",
+1
+],
+[
+"\\(=-216\\times3\\times(-4)=2592\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2025-S41-Q22a",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q22 (a)",
+"text": "For which values of \\(a\\) is \\(f(x)=2x^2-ax+3\\) increasing on \\([2,4]\\)? Is there a least such value?",
+"model": "\\(f'(x)=4x-a\\), smallest at \\(x=2\\): \\(8-a\\). Need \\(8-a\\ge0\\), so \\(a\\le8\\). Every smaller \\(a\\) also works, so there is no least value (the greatest is 8).",
+"scheme": [
+[
+"\\(f'(x)=4x-a\\ge8-a\\) on \\([2,4]\\)",
+1
+],
+[
+"\\(8-a\\ge0\\Rightarrow a\\le8\\)",
+0.5
+],
+[
+"No least value of \\(a\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S41-Q22b",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q22 (b) (OR)",
+"text": "If \\(f(x)=x+\\dfrac1x\\), \\(x\\ge1\\), show that \\(f\\) is increasing.",
+"model": "\\(f'(x)=\\dfrac{x^2-1}{x^2}\\ge0\\) for \\(x\\ge1\\) (zero only at \\(x=1\\)), so \\(f\\) is increasing.",
+"scheme": [
+[
+"\\(f'(x)=1-\\dfrac1{x^2}=\\dfrac{x^2-1}{x^2}\\)",
+1
+],
+[
+"\\(\\ge0\\) for \\(x\\ge1\\): increasing",
+1
+]
+]
+},
+{
+"id": "MA02-Y2025-S41-Q23a",
+"ch": 302,
+"leaf": "properties",
+"mch": 302,
+"topic": "properties",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q23 (a)",
+"text": "Simplify \\(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\).",
+"model": "With \\(x=\\tan\\theta\\), \\(\\theta\\in\\left(-\\frac\\pi2,\\frac\\pi2\\right)\\): \\(\\sqrt{1+x^2}=\\sec\\theta\\), so the expression is \\(\\sin^{-1}(\\sin\\theta)=\\theta=\\tan^{-1}x\\).",
+"scheme": [
+[
+"Put \\(x=\\tan\\theta\\)",
+0.5
+],
+[
+"\\(\\sin^{-1}\\left(\\dfrac{\\tan\\theta}{\\sec\\theta}\\right)=\\sin^{-1}(\\sin\\theta)\\)",
+1
+],
+[
+"\\(=\\tan^{-1}x\\)",
+0.5
+]
+]
+},
+{
+"id": "MA02-Y2025-S41-Q23b",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q23 (b) (OR)",
+"text": "Find the domain of \\(\\sin^{-1}\\sqrt{x-1}\\).",
+"model": "Need \\(x-1\\ge0\\) and \\(\\sqrt{x-1}\\le1\\), so \\(0\\le x-1\\le1\\): domain \\([1,2]\\).",
+"scheme": [
+[
+"\\(0\\le\\sqrt{x-1}\\le1\\)",
+1
+],
+[
+"\\(1\\le x\\le2\\)",
+1
+]
+]
+},
+{
+"id": "MA08-Y2025-S41-Q24",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q24",
+"text": "Using integration, find the area bounded by the curve \\(\\dfrac{x^2}9+\\dfrac{y^2}4=1\\) and the \\(x\\)-axis (the upper half).",
+"model": "Upper half: \\(y=\\dfrac23\\sqrt{9-x^2}\\). Area \\(=2\\displaystyle\\int_0^3\\frac23\\sqrt{9-x^2}dx=\\frac43\\cdot\\frac92\\cdot\\frac\\pi2=3\\pi\\) sq units.",
+"scheme": [
+[
+"Correct figure",
+0.5
+],
+[
+"\\(2\\times\\dfrac23\\displaystyle\\int_0^3\\sqrt{9-x^2}dx\\)",
+0.5
+],
+[
+"\\(\\dfrac43\\left[\\dfrac x2\\sqrt{9-x^2}+\\dfrac92\\sin^{-1}\\dfrac x3\\right]_0^3\\)",
+0.5
+],
+[
+"\\(3\\pi\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S41-Q25",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q25",
+"text": "For \\(y=5x-2x^3\\), \\(x\\) increases at 2 units/s. How fast is the slope of the curve changing when \\(x=2\\)?",
+"model": "\\(m=\\dfrac{dy}{dx}=5-6x^2\\), \\(\\dfrac{dm}{dt}=-12x\\dfrac{dx}{dt}=-24x\\). At \\(x=2\\): \\(-48\\). The slope is decreasing at 48 units per second.",
+"scheme": [
+[
+"Slope \\(m=5-6x^2\\)",
+0.5
+],
+[
+"\\(\\dfrac{dm}{dt}=-12x\\dfrac{dx}{dt}=-24x\\)",
+1
+],
+[
+"At \\(x=2\\): \\(-48\\); decreasing at 48 units/s",
+0.5
+]
+]
+},
+{
+"id": "MA01-Y2025-S41-Q26a",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q26 (a)",
+"text": "\\(f:\\mathbb R^+\\to\\mathbb R\\), \\(f(x)=\\log_ax\\) (\\(a>0\\), \\(a\\ne1\\)). Prove that \\(f\\) is a bijection.",
+"model": "One-one: \\(\\log_ax_1=\\log_ax_2\\) gives \\(a^{\\log_ax_1}=a^{\\log_ax_2}\\), so \\(x_1=x_2\\). Onto: for any real \\(y\\), \\(x=a^y>0\\) and \\(\\log_a(a^y)=y\\). So \\(f\\) is a bijection.",
+"scheme": [
+[
+"One-one: \\(\\log_ax_1=\\log_ax_2\\Rightarrow x_1=x_2\\)",
+1.5
+],
+[
+"Onto: for each \\(y\\in\\mathbb R\\), \\(x=a^y\\in\\mathbb R^+\\)",
+1.5
+]
+]
+},
+{
+"id": "MA01-Y2025-S41-Q26b",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q26 (b) (OR)",
+"text": "\\(A=\\{1,2,3\\}\\), \\(B=\\{4,5,6\\}\\), \\(R=\\{(x,y):x+y=6,\\ x\\in A,\\ y\\in B\\}\\). (i) Write the elements of \\(R\\). (ii) Is \\(R\\) a function? (iii) Find its domain and range.",
+"model": "(i) \\(1+5=6\\), \\(2+4=6\\), and \\(3+3\\) needs \\(3\\in B\\), which fails: \\(R=\\{(1,5),(2,4)\\}\\). (ii) Not a function from \\(A\\) to \\(B\\), since 3 has no image. (iii) Domain \\(\\{1,2\\}\\), range \\(\\{4,5\\}\\).",
+"scheme": [
+[
+"(i) \\(R=\\{(1,5),(2,4)\\}\\)",
+1
+],
+[
+"(ii) Not a function: 3 has no image",
+1
+],
+[
+"(iii) Domain \\(\\{1,2\\}\\), range \\(\\{4,5\\}\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2025-S41-Q27a",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q27 (a)",
+"text": "Find \\(k\\) so that \\(f(x)=\\begin{cases}\\dfrac{x^2-2x-3}{x+1},&x\\ne-1\\\\k,&x=-1\\end{cases}\\) is continuous at \\(x=-1\\).",
+"model": "\\(x^2-2x-3=(x-3)(x+1)\\), so the limit at \\(-1\\) is \\(-4\\). Continuity needs \\(k=-4\\).",
+"scheme": [
+[
+"\\(\\lim\\dfrac{(x-3)(x+1)}{x+1}=-4\\)",
+2
+],
+[
+"\\(f(-1)=k\\)",
+0.5
+],
+[
+"\\(k=-4\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2025-S41-Q27b",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q27 (b) (OR)",
+"text": "Check whether \\(f(x)=x|x|\\) is differentiable at \\(x=0\\).",
+"model": "Left: \\(\\dfrac{f(-h)-f(0)}{-h}=\\dfrac{-h^2}{-h}=h\\to0\\). Right: \\(\\dfrac{h^2}h=h\\to0\\). Both are 0, so \\(f\\) is differentiable at 0 with \\(f'(0)=0\\).",
+"scheme": [
+[
+"\\(f(x)=-x^2\\) (\\(x\\le0\\)), \\(x^2\\) (\\(x>0\\))",
+1
+],
+[
+"LHD \\(=\\lim\\dfrac{-h^2}{-h}=0\\)",
+1
+],
+[
+"RHD \\(=0\\); equal, so differentiable",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S41-Q28",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q28",
+"text": "Evaluate \\(\\displaystyle\\int_{\\pi/2}^{\\pi}e^x\\left(\\frac{1-\\sin x}{1-\\cos x}\\right)dx\\).",
+"model": "\\(\\dfrac{1-2\\sin\\frac x2\\cos\\frac x2}{2\\sin^2\\frac x2}=\\dfrac12\\csc^2\\dfrac x2-\\cot\\dfrac x2\\). With \\(f=-\\cot\\frac x2\\), \\(f'=\\frac12\\csc^2\\frac x2\\), so the integrand is \\(e^x(f+f')\\) and the integral is \\(\\left[-e^x\\cot\\dfrac x2\\right]_{\\pi/2}^{\\pi}=0+e^{\\pi/2}\\cot\\dfrac\\pi4=e^{\\pi/2}\\).",
+"scheme": [
+[
+"\\(\\dfrac{1-\\sin x}{1-\\cos x}=\\dfrac12\\csc^2\\dfrac x2-\\cot\\dfrac x2\\)",
+1
+],
+[
+"\\(I=-\\left[e^x\\cot\\dfrac x2\\right]_{\\pi/2}^{\\pi}\\)",
+1
+],
+[
+"\\(e^{\\pi/2}\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S41-Q29a",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q29 (a)",
+"text": "Find the probability distribution of the number of boys in families with three children, assuming a boy and a girl are equally likely.",
+"model": "The 8 equally likely families GGG, GGB, ... give \\(P(X=0)=\\dfrac18\\), \\(P(X=1)=\\dfrac38\\), \\(P(X=2)=\\dfrac38\\), \\(P(X=3)=\\dfrac18\\).",
+"scheme": [
+[
+"\\(X=0,1,2,3\\)",
+0.5
+],
+[
+"\\(P(\\text{boy})=P(\\text{girl})=\\dfrac12\\)",
+0.5
+],
+[
+"\\(P(X)=\\dfrac18,\\dfrac38,\\dfrac38,\\dfrac18\\)",
+2
+]
+]
+},
+{
+"id": "MA13-Y2025-S41-Q29b",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q29 (b) (OR)",
+"text": "A coin is tossed twice. \\(X\\) = number of heads minus number of tails. Find the probability distribution of \\(X\\) and its mean.",
+"model": "TT gives \\(-2\\), HT or TH gives 0, HH gives 2: \\(P(X=-2)=\\dfrac14\\), \\(P(X=0)=\\dfrac12\\), \\(P(X=2)=\\dfrac14\\). Mean \\(=-\\dfrac12+0+\\dfrac12=0\\).",
+"scheme": [
+[
+"\\(X=-2,0,2\\)",
+0.5
+],
+[
+"\\(P=\\dfrac14,\\dfrac12,\\dfrac14\\)",
+1.5
+],
+[
+"Mean \\(=0\\)",
+1
+]
+]
+},
+{
+"id": "MA11-Y2025-S41-Q30",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q30",
+"text": "Find the distance of \\((-1,-5,-10)\\) from the point of intersection of \\(\\dfrac{x-1}2=\\dfrac{y-2}3=\\dfrac{z-3}4\\) and \\(\\dfrac{x-4}5=\\dfrac{y-1}2=z\\).",
+"model": "\\(2\\lambda+1=5\\mu+4\\) and \\(3\\lambda+2=2\\mu+1\\) give \\(\\lambda=\\mu=-1\\), and \\(4\\lambda+3=\\mu\\) checks: the lines meet at \\((-1,-1,-1)\\). Distance to \\((-1,-5,-10)\\): \\(\\sqrt{0+16+81}=\\sqrt{97}\\).",
+"scheme": [
+[
+"General points \\((2\\lambda+1,3\\lambda+2,4\\lambda+3)\\) and \\((5\\mu+4,2\\mu+1,\\mu)\\)",
+1
+],
+[
+"\\(\\lambda=\\mu=-1\\)",
+1
+],
+[
+"Point \\((-1,-1,-1)\\)",
+0.5
+],
+[
+"Distance \\(\\sqrt{97}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA12-Y2025-S41-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q31",
+"text": "Solve graphically: maximise \\(Z=100x+50y\\) subject to \\(3x+y\\le600\\), \\(x+y\\le300\\), \\(y\\le x+200\\), \\(x,y\\ge0\\).",
+"model": "Corners: \\(O(0,0)\\): 0; \\(A(0,200)\\): 10000; \\(B(50,250)\\) (\\(y=x+200\\) meets \\(x+y=300\\)): 17500; \\(C(150,150)\\) (\\(x+y=300\\) meets \\(3x+y=600\\)): 22500; \\(D(200,0)\\): 20000. Maximum 22500 at \\(x=150,\\ y=150\\).",
+"scheme": [
+[
+"Correct graph and shading",
+1.5
+],
+[
+"Corner table",
+1
+],
+[
+"Max \\(22500\\) at \\((150,150)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA04-Y2025-S41-Q32",
+"ch": 304,
+"leaf": "inverse",
+"mch": 304,
+"topic": "inverse",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q32",
+"text": "If \\(A\\) is a \\(3\\times3\\) invertible matrix, show that \\((kA)^{-1}=\\dfrac1kA^{-1}\\) for any scalar \\(k\\ne0\\). Hence find \\((3A)^{-1}\\) for \\(A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}\\).",
+"model": "\\((kA)\\left(\\dfrac1kA^{-1}\\right)=\\dfrac kk(AA^{-1})=I\\), so \\((kA)^{-1}=\\dfrac1kA^{-1}\\). Here \\(|A|=2(3)+1(-1)+1(-1)=4\\), \\(\\operatorname{adj}A=\\begin{bmatrix}3&1&-1\\\\1&3&1\\\\-1&1&3\\end{bmatrix}\\), so \\((3A)^{-1}=\\dfrac13\\cdot\\dfrac14\\operatorname{adj}A=\\dfrac1{12}\\begin{bmatrix}3&1&-1\\\\1&3&1\\\\-1&1&3\\end{bmatrix}\\).",
+"scheme": [
+[
+"\\((kA)\\left(\\dfrac1kA^{-1}\\right)=I\\)",
+1
+],
+[
+"\\(|A|=4\\ne0\\)",
+1
+],
+[
+"\\(\\operatorname{adj}A=\\begin{bmatrix}3&1&-1\\\\1&3&1\\\\-1&1&3\\end{bmatrix}\\)",
+2
+],
+[
+"\\(A^{-1}=\\dfrac14\\operatorname{adj}A\\)",
+0.5
+],
+[
+"\\((3A)^{-1}=\\dfrac1{12}\\operatorname{adj}A\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S41-Q33",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q33",
+"text": "A plant's height \\(y\\) cm after \\(x\\) days of sunlight is \\(y=4x-\\dfrac12x^2\\). (i) Find the rate of growth with respect to sunlight. (ii) After how many days is the plant tallest, and what is the maximum height?",
+"model": "(i) \\(\\dfrac{dy}{dx}=4-x\\) cm per day. (ii) Zero at \\(x=4\\), and \\(\\dfrac{d^2y}{dx^2}=-1<0\\): a maximum after 4 days, of height \\(16-8=8\\) cm.",
+"scheme": [
+[
+"(i) \\(\\dfrac{dy}{dx}=4-x\\) cm/day",
+2
+],
+[
+"(ii) \\(\\dfrac{dy}{dx}=0\\Rightarrow x=4\\)",
+1
+],
+[
+"\\(\\dfrac{d^2y}{dx^2}=-1<0\\)",
+1
+],
+[
+"Max height \\(y(4)=8\\) cm",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S41-Q34a",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q34 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{\\cos x}{(4+\\sin^2x)(5-4\\cos^2x)}\\,dx\\).",
+"model": "\\(5-4\\cos^2x=1+4\\sin^2x\\). With \\(t=\\sin x\\): \\(\\dfrac1{(4+t^2)(1+4t^2)}=-\\dfrac{1/15}{4+t^2}+\\dfrac{4/15}{1+4t^2}\\) (treat \\(t^2\\) as one unknown). Integrating: \\(-\\dfrac1{30}\\tan^{-1}\\left(\\dfrac{\\sin x}2\\right)+\\dfrac2{15}\\tan^{-1}(2\\sin x)+C\\).",
+"scheme": [
+[
+"\\(5-4\\cos^2x=1+4\\sin^2x\\)",
+1
+],
+[
+"Put \\(\\sin x=t\\)",
+0.5
+],
+[
+"\\(-\\dfrac1{15}\\displaystyle\\int\\frac{dt}{4+t^2}+\\frac4{15}\\int\\frac{dt}{1+4t^2}\\)",
+2
+],
+[
+"\\(-\\dfrac1{30}\\tan^{-1}\\dfrac t2+\\dfrac2{15}\\tan^{-1}2t\\)",
+1
+],
+[
+"In terms of \\(x\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2025-S41-Q34b",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q34 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_0^\\pi\\frac{dx}{a^2\\cos^2x+b^2\\sin^2x}\\) (\\(a,b>0\\)).",
+"model": "The integrand is unchanged by \\(x\\to\\pi-x\\), so \\(I=2\\displaystyle\\int_0^{\\pi/2}\\frac{\\sec^2x\\,dx}{a^2+b^2\\tan^2x}\\). With \\(t=\\tan x\\): \\(2\\displaystyle\\int_0^\\infty\\frac{dt}{a^2+b^2t^2}=\\frac2{ab}\\left[\\tan^{-1}\\frac{bt}a\\right]_0^\\infty=\\frac2{ab}\\cdot\\frac\\pi2=\\frac\\pi{ab}\\).",
+"scheme": [
+[
+"\\(=2\\displaystyle\\int_0^{\\pi/2}\\)",
+0.5
+],
+[
+"Divide by \\(\\cos^2x\\): \\(\\dfrac{\\sec^2x}{a^2+b^2\\tan^2x}\\)",
+1
+],
+[
+"\\(\\tan x=t\\)",
+0.5
+],
+[
+"\\(2\\displaystyle\\int_0^\\infty\\frac{dt}{a^2+b^2t^2}\\)",
+0.5
+],
+[
+"\\(\\dfrac2{b^2}\\cdot\\dfrac ba\\left[\\tan^{-1}\\dfrac{bt}a\\right]_0^\\infty\\)",
+1.5
+],
+[
+"\\(\\dfrac\\pi{ab}\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2025-S41-Q35a",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q35 (a)",
+"text": "Show that the area of a parallelogram whose diagonals are \\(\\vec a\\) and \\(\\vec b\\) is \\(\\dfrac12|\\vec a\\times\\vec b|\\). Find the area of the parallelogram with diagonals \\(2\\hat i-\\hat j+\\hat k\\) and \\(\\hat i+3\\hat j-\\hat k\\).",
+"model": "If the diagonals are \\(\\vec a\\) and \\(\\vec b\\), the sides are \\(\\dfrac{\\vec a+\\vec b}2\\) and \\(\\dfrac{\\vec a-\\vec b}2\\). Area \\(=\\dfrac14|(\\vec a-\\vec b)\\times(\\vec a+\\vec b)|=\\dfrac14|\\vec a\\times\\vec b-\\vec b\\times\\vec a|=\\dfrac12|\\vec a\\times\\vec b|\\). Here \\(\\vec a\\times\\vec b=-2\\hat i+3\\hat j+7\\hat k\\), so the area is \\(\\dfrac{\\sqrt{62}}2\\) sq units.",
+"scheme": [
+[
+"Sides \\(\\dfrac12(\\vec a-\\vec b)\\) and \\(\\dfrac12(\\vec a+\\vec b)\\)",
+0.5
+],
+[
+"\\(\\dfrac14|(\\vec a-\\vec b)\\times(\\vec a+\\vec b)|=\\dfrac14|2\\vec a\\times\\vec b|\\)",
+1.5
+],
+[
+"\\(\\vec a\\times\\vec b=-2\\hat i+3\\hat j+7\\hat k\\)",
+2
+],
+[
+"\\(|\\vec a\\times\\vec b|=\\sqrt{62}\\)",
+0.5
+],
+[
+"Area \\(\\dfrac{\\sqrt{62}}2\\)",
+0.5
+]
+]
+},
+{
+"id": "MA11-Y2025-S41-Q35b",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q35 (b) (OR)",
+"text": "Find, in vector and Cartesian form, the line through \\((1,2,-4)\\) perpendicular to \\(\\dfrac{x-8}3=\\dfrac{y+19}{-16}=\\dfrac{z-10}7\\) and \\(\\vec r=15\\hat i+29\\hat j+5\\hat k+\\mu(3\\hat i+8\\hat j-5\\hat k)\\).",
+"model": "A direction perpendicular to both is \\(\\vec b_1\\times\\vec b_2=24\\hat i+36\\hat j+72\\hat k=12(2\\hat i+3\\hat j+6\\hat k)\\). Line: \\(\\vec r=\\hat i+2\\hat j-4\\hat k+t(2\\hat i+3\\hat j+6\\hat k)\\), or \\(\\dfrac{x-1}2=\\dfrac{y-2}3=\\dfrac{z+4}6\\).",
+"scheme": [
+[
+"First line in vector form",
+1
+],
+[
+"\\(\\vec b_1=3\\hat i-16\\hat j+7\\hat k,\\ \\vec b_2=3\\hat i+8\\hat j-5\\hat k\\)",
+1
+],
+[
+"\\(\\vec b_1\\times\\vec b_2=24\\hat i+36\\hat j+72\\hat k\\)",
+1
+],
+[
+"\\(\\vec r=\\hat i+2\\hat j-4\\hat k+t(2\\hat i+3\\hat j+6\\hat k)\\)",
+1
+],
+[
+"\\(\\dfrac{x-1}2=\\dfrac{y-2}3=\\dfrac{z+4}6\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S41-Q36",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q36",
+"text": "<b>Comparing decimals.</b> In a Class VI test, students had to pick the longest javelin throw among 47.7, 47.07, 43.09, 43.9 and 45.2 m (thrown by Ajay, Bijoy, Kartik, Dinesh, Devesh). 40% of students have the misconception that 47.07 > 47.7; the rest do not. 80% of students with the misconception answer Bijoy; 10% of those without it also answer Bijoy.<br>(i) A student without the misconception is chosen. Find the probability that they answer Bijoy. [1]<br>(ii) Find the probability that a randomly chosen student answers Bijoy. [1]<br>(iii)(a) A student answered Bijoy. Find the probability that they have the misconception. [2]<br>OR (iii)(b) A student answered Bijoy. Find the probability that they do not have the misconception. [2]",
+"model": "(i) Given: \\(\\dfrac1{10}\\). (ii) \\(P(A)=0.32+0.06=0.38=\\dfrac{19}{50}\\). (iii)(a) \\(P(E_1|A)=\\dfrac{0.32}{0.38}=\\dfrac{16}{19}\\). (iii)(b) \\(P(E_2|A)=\\dfrac{0.06}{0.38}=\\dfrac3{19}\\).",
+"scheme": [
+[
+"(i) \\(P(A|E_2)=\\dfrac1{10}\\)",
+1
+],
+[
+"(ii) \\(0.4(0.8)+0.6(0.1)=\\dfrac{19}{50}\\)",
+1
+],
+[
+"(iii)(a) \\(\\dfrac{0.32}{0.38}=\\dfrac{16}{19}\\) (or (b): \\(\\dfrac3{19}\\))",
+2
+]
+]
+},
+{
+"id": "MA11-Y2025-S41-Q37",
+"ch": 311,
+"leaf": "shortest-distance",
+"mch": 311,
+"topic": "shortest-distance",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q37",
+"text": "<b>Metro lines.</b> Line A runs along \\(l_1:\\dfrac{x-2}3=\\dfrac{y+1}{-2}=\\dfrac{z-3}4\\) and Line B along \\(l_2:\\dfrac{x-1}2=\\dfrac{y-3}1=\\dfrac{z+2}{-3}\\).<br>(i) Are the tracks parallel? [1]<br>(ii) Solar panels run parallel to \\(l_1\\) through \\((1,-2,-3)\\). Find the equation of that line. [1]<br>(iii)(a) A walkway perpendicular to both lines passes through \\((3,2,1)\\). Find its equation. [2]<br>OR (iii)(b) Find the shortest distance between Line A and Line B. [2]",
+"model": "(i) \\(\\langle3,-2,4\\rangle\\) and \\(\\langle2,1,-3\\rangle\\) are not proportional: not parallel. (ii) \\(\\dfrac{x-1}3=\\dfrac{y+2}{-2}=\\dfrac{z+3}4\\). (iii)(a) \\(\\vec b_1\\times\\vec b_2=2\\hat i+17\\hat j+7\\hat k\\), so \\(\\vec r=3\\hat i+2\\hat j+\\hat k+\\lambda(2\\hat i+17\\hat j+7\\hat k)\\). (iii)(b) \\(\\vec a_2-\\vec a_1=-\\hat i+4\\hat j-5\\hat k\\); dot with \\(\\langle2,17,7\\rangle\\) is 31; \\(|\\vec b_1\\times\\vec b_2|=\\sqrt{342}\\). Distance \\(\\dfrac{31}{\\sqrt{342}}\\).",
+"scheme": [
+[
+"(i) Direction ratios \\(\\langle3,-2,4\\rangle\\), \\(\\langle2,1,-3\\rangle\\) not proportional: not parallel",
+1
+],
+[
+"(ii) \\(\\dfrac{x-1}3=\\dfrac{y+2}{-2}=\\dfrac{z+3}4\\)",
+1
+],
+[
+"(iii)(a) \\(\\vec r=3\\hat i+2\\hat j+\\hat k+\\lambda(2\\hat i+17\\hat j+7\\hat k)\\) (or (b): \\(\\dfrac{31}{\\sqrt{342}}\\))",
+2
+]
+]
+},
+{
+"id": "MA09-Y2025-S41-Q38",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2025 · 65/4/1",
+"pq": "Q38",
+"text": "<b>Cooling processor.</b> After a gaming session a laptop processor cools by \\(\\dfrac{dT}{dt}=-k(T-25)\\), \\(T\\) in °C, \\(t\\) in minutes; at first \\(T=85\\).<br>(i) Find \\(T(t)\\), given \\(T(0)=85\\). [2]<br>(ii) How long does it take to reach 40°C, if \\(k=0.03\\)? (\\(\\log_e4=1.3863\\)) [2]",
+"model": "(i) Separating: \\(\\log|T-25|=-kt+C\\); at \\(t=0\\), \\(C=\\log60\\). So \\(T=25+60e^{-kt}\\). (ii) \\(40-25=60e^{-0.03t}\\) gives \\(e^{-0.03t}=\\dfrac14\\), \\(t=\\dfrac{\\log4}{0.03}=\\dfrac{1.3863}{0.03}\\approx46.21\\) minutes.",
+"scheme": [
+[
+"\\(\\displaystyle\\int\\frac{dT}{T-25}=-k\\int dt\\Rightarrow\\log|T-25|=-kt+C\\)",
+1.5
+],
+[
+"(i) \\(C=\\log60\\): \\(T=25+60e^{-kt}\\)",
+0.5
+],
+[
+"(ii) \\(15=60e^{-0.03t}\\Rightarrow e^{-0.03t}=\\dfrac14\\)",
+1.5
+],
+[
+"\\(t=\\dfrac{\\log4}{0.03}\\approx46.21\\) min",
+0.5
+]
+]
+}
+]

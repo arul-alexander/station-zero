@@ -1,0 +1,321 @@
+[
+ {
+  "same": "C03-Y2024-S21-Q02",
+  "pq": "Q2"
+ },
+ {
+  "same": "C06-Y2024-S21-Q04",
+  "pq": "Q4"
+ },
+ {
+  "same": "C07-Y2024-S21-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C12-Y2024-S21-Q09",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2024-S21-Q10",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2024-S21-Q11",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2024-S21-Q12",
+  "pq": "Q12"
+ },
+ {
+  "same": "C09-Y2024-S21-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C04-Y2024-S21-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C06-Y2024-S21-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2024-S21-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2024-S21-Q19",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2024-S21-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C10-Y2024-S21-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C14-Y2024-S21-Q21",
+  "pq": "Q21"
+ },
+ {
+  "same": "C08-Y2024-S21-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "C03-Y2024-S21-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "C04-Y2024-S21-Q25a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C04-Y2024-S21-Q25b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "C14-Y2024-S21-Q28",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2024-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C03-Y2024-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C10-Y2024-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2024-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2024-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2024-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2024-S22-Q01",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q1",
+  "model": "C = Kε_0A/d, so removing the dielectric divides C by K: C/4.",
+  "text": "A parallel plate capacitor filled with a medium of dielectric constant K = 4 has capacitance C. The medium is removed. The capacitance becomes",
+  "opts": [
+   "4C",
+   "C",
+   "C/4",
+   "2C"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2024-S22-Q03",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q3",
+  "model": "ε = A|dB/dt|. ε_1 ∝ 3B_0/T, ε_2 = 0 (B constant), ε_3 ∝ 2B_0/T. So ε_1 &gt; ε_3 &gt; ε_2.",
+  "text": "A conducting loop lies in a magnetic field normal to its plane. From t = 0 to T the field rises steadily from B_0 to 4B_0; from T to 2T it stays at 4B_0; from 2T to 3T it falls steadily to 2B_0. If ε_1, ε_2 and ε_3 are the induced emfs in these three intervals,",
+  "opts": [
+   "ε_1 &gt; ε_2 &gt; ε_3",
+   "ε_2 &gt; ε_3 &gt; ε_1",
+   "ε_3 &gt; ε_1 &gt; ε_2",
+   "ε_1 &gt; ε_3 &gt; ε_2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2024-S22-Q06",
+  "mch": 7,
+  "topic": "Resonance in a series LCR circuit",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q6",
+  "model": "Impedance is least at resonance: f_0 = 1/(2π√(LC)) = 1/(2π√(2 × 10^-3 × 0.2 × 10^-6)) = 1/(2π × 2 × 10^-5) = 10^5/(4π) Hz.",
+  "text": "A series LCR circuit (L = 2 mH, C = 0.2 μF, R = 30 Ω) is connected to a variable-frequency ac source. Its impedance is least at a frequency of",
+  "opts": [
+   "10^5/(4π) Hz",
+   "10^5/(2π) Hz",
+   "10^4/(4π) Hz",
+   "10^4/(2π) Hz"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C08-Y2024-S22-Q07",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q7",
+  "model": "Welding arcs give out large amounts of ultraviolet radiation, which the special glass absorbs.",
+  "text": "Welders wear goggles or face masks with special glass windows to protect their eyes from radiation produced by the welding arc. This radiation is",
+  "opts": [
+   "X-rays",
+   "ultraviolet rays",
+   "infrared waves",
+   "gamma rays"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2024-S22-Q08",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q8",
+  "model": "Photon energy = 1240/300 ≈ 4.14 eV. K_max = 4.14 − 2.00 = 2.14 eV.",
+  "text": "A photosensitive surface has work function 2.00 eV. The maximum kinetic energy of electrons ejected by 300 nm radiation is",
+  "opts": [
+   "0.54 eV",
+   "1.07 eV",
+   "1.61 eV",
+   "2.14 eV"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2024-S22-Q17",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q17",
+  "model": "(a) Closing the circuit sets up the electric field throughout the conductor almost at the speed of light. Free electrons everywhere in the circuit start drifting at once, so current appears everywhere almost instantly, although each electron moves slowly.\n(b) V = IR only defines resistance and holds for any conductor at any instant. Ohm's law is the statement that R stays constant, so I ∝ V, under fixed physical conditions such as temperature.",
+  "text": "(a) Electron drift speeds are only a few mm/s even for currents of a few amperes. How then does current start almost the instant a circuit is closed?<br>(b) Explain why 'V = IR is a statement of Ohm's law' is not true.",
+  "scheme": [
+   [
+    "(a) Field set up almost instantly",
+    1
+   ],
+   [
+    "(b) Ohm's law is I ∝ V with R constant",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S22-Q20",
+  "mch": 13,
+  "topic": "Mass-energy equivalence",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q20",
+  "model": "Δm = 2 × 12.000000 − (19.992439 + 4.002603) = 24.000000 − 23.995042 = 0.004958 u.\nQ = 0.004958 × 931 ≈ 4.62 MeV. Q is positive, so energy is released.",
+  "text": "Find the energy released or absorbed in the reaction ¹²C + ¹²C → ²⁰Ne + ⁴He. Masses: ¹²C = 12.000000 u, ²⁰Ne = 19.992439 u, ⁴He = 4.002603 u; 1 u = 931 MeV/c^2.",
+  "scheme": [
+   [
+    "Mass defect 0.004958 u",
+    1
+   ],
+   [
+    "About 4.62 MeV, released",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2024-S22-Q24",
+  "mch": 6,
+  "topic": "Motional emf",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q24",
+  "model": "(a) 0 to 20 cm: φ = 0. 20 to 40 cm: φ rises linearly as the loop enters. 40 to 80 cm: φ constant at its maximum (loop wholly inside). 80 to 100 cm: φ falls linearly to zero as the loop leaves.\n(b) φ_max = BA = 5 × 10^-3 × (0.20 × 0.10) = 1.0 × 10^-4 Wb.\n(c) Yes, while the loop enters and leaves the field. The changing flux induces a current, and the force on it opposes the motion (Lenz's law), so work must be done to keep the speed steady. While the loop is wholly inside, the flux does not change and no work is needed.",
+  "text": "A rectangular loop, 20 cm along x and 10 cm high, moves at 5 cm/s along x towards and then through a region of uniform field B = 5 mT normal to its plane. The field region runs from x = 20 cm to x = 80 cm. The leading edge of the loop starts at x = 0 and the loop moves until it is completely out of the field.<br>(a) Sketch the flux φ through the loop against the position x of its leading edge (0 ≤ x ≤ 100 cm).<br>(b) Find the maximum flux.<br>(c) Is external work needed to move the loop through the field? Explain.",
+  "scheme": [
+   [
+    "(a) Graph",
+    1
+   ],
+   [
+    "(b) 1.0 × 10^-4 Wb",
+    1
+   ],
+   [
+    "(c) Yes, while entering and leaving, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S22-Q26",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q26",
+  "model": "(a) Moving matter has wave properties: a particle of momentum p has an associated wavelength λ = h/p.\n(b)(i) λ = h/√(2mqV). λ_p/λ_α = √(m_αq_α/(m_pq_p)) = √(4 × 2) = 2√2.\n(ii) λ = h/√(2mK). λ_p/λ_α = √(m_α/m_p) = √4 = 2.",
+  "text": "(a) Briefly explain de Broglie's hypothesis of the wave nature of matter.<br>(b) Find the ratio of the de Broglie wavelengths of a proton and an alpha particle when (i) both are accelerated from rest through the same potential difference and (ii) both have the same kinetic energy.",
+  "scheme": [
+   [
+    "(a) λ = h/p",
+    1
+   ],
+   [
+    "(b)(i) 2√2 : 1",
+    1
+   ],
+   [
+    "(ii) 2 : 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S22-Q27",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/2",
+  "pq": "Q27",
+  "model": "(a) The curve falls to a minimum (about −100 MeV) at r_0 ≈ 0.8 fm, rises steeply for r &lt; r_0, and approaches zero beyond a few fm.\n(b) F = −dU/dr. (i) For r &gt; r_0, U rises with r (positive slope), so F is negative: attractive. (ii) For r &lt; r_0, U falls with r (negative slope), so F is positive: repulsive.",
+  "text": "(a) Sketch the potential energy of a pair of nucleons in a nucleus against their separation.<br>(b) Identify the regions where the nuclear force is (i) attractive and (ii) repulsive. Justify.",
+  "scheme": [
+   [
+    "(a) Graph",
+    1
+   ],
+   [
+    "(b)(i) Attractive beyond r_0",
+    1
+   ],
+   [
+    "(ii) Repulsive below r_0, with reason",
+    1
+   ]
+  ]
+ }
+]

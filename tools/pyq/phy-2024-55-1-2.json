@@ -1,0 +1,371 @@
+[
+ {
+  "same": "C01-Y2024-Q01",
+  "pq": "Q1"
+ },
+ {
+  "same": "C04-Y2024-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C04-Y2024-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2024-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2024-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2024-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2024-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "C09-Y2024-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C04-Y2024-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2024-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C06-Y2024-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C11-Y2024-Q20",
+  "pq": "Q18"
+ },
+ {
+  "same": "C09-Y2024-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C09-Y2024-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C09-Y2024-Q19",
+  "pq": "Q20"
+ },
+ {
+  "same": "C03-Y2024-Q23a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C12-Y2024-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "C08-Y2024-Q26",
+  "pq": "Q27"
+ },
+ {
+  "same": "C14-Y2024-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C09-Y2024-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2024-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2024-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2024-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2024-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2024-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C07-Y2024-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2024-S12-Q02",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q2",
+  "model": "Just outside a charged sphere E = σ/ε_0, which does not depend on the radius. The ratio is 1.",
+  "text": "A charged sphere of radius r has surface charge density σ, and the field at its surface is E. The radius is doubled with the same surface charge density. The ratio of the field at the surface of the old sphere to that of the new one is",
+  "opts": [
+   "1",
+   "1/2",
+   "1/4",
+   "4"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2024-S12-Q03",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q3",
+  "model": "The reversed cell cancels one cell's emf: 4E − 2E = 2E. Internal resistances still add: 4r.",
+  "text": "Four cells, each of emf E and internal resistance r, are to be joined in series, but one cell is connected the wrong way round. The equivalent emf and internal resistance are",
+  "opts": [
+   "4E and 2r",
+   "4E and 3r",
+   "3E and 4r",
+   "2E and 4r"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2024-S12-Q04",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q4",
+  "model": "Same length: B has two turns of half the radius. B = Nμ_0I/(2R): B_A = μ_0I/(2R), B_B = 2μ_0I/(2 · R/2) = 4B_A. Ratio 1/4.",
+  "text": "A wire bent into a single circular loop A carries current I. The same wire is then bent into a loop B of two turns carrying the same current. The ratio of the field at the centre of A to that at the centre of B is",
+  "opts": [
+   "1/16",
+   "16",
+   "4",
+   "1/4"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2024-S12-Q07",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q7",
+  "model": "ε = B dA/dt = B · 2πr dr/dt = 0.05 × 2π × 0.04 × 10^-3 = 4π × 10^-6 V = 4π μV.",
+  "text": "A conducting circular loop lies with its plane perpendicular to a uniform field B = 50 mT. Its radius shrinks at a steady 1 mm/s. When the radius is 4 cm, the induced emf is",
+  "opts": [
+   "π μV",
+   "2π μV",
+   "4π μV",
+   "8π μV"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2024-S12-Q08",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q8",
+  "model": "E and B oscillate in phase (both peak together) and are perpendicular to each other and to the direction of travel.",
+  "text": "In an electromagnetic wave, the electric and magnetic fields are",
+  "opts": [
+   "in phase and perpendicular to each other",
+   "in phase and not perpendicular to each other",
+   "not in phase but perpendicular to each other",
+   "neither in phase nor perpendicular to each other"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2024-S12-Q17",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q17",
+  "model": "Current I = (6 + 3)/(R + 0.8 + 0.2) = 9/(R + 1).\nTerminal voltage of the 6 V cell: 6 − 0.8I = 0, so I = 7.5 A.\n9/(R + 1) = 7.5 gives R + 1 = 1.2, R = 0.2 Ω.",
+  "text": "Cells of emf 6 V (internal resistance 0.8 Ω) and 3 V (internal resistance 0.2 Ω) are joined in series, aiding each other, across an external resistor R. Find R so that the potential difference across the 6 V cell is zero.",
+  "scheme": [
+   [
+    "I = 9/(R + 1)",
+    0.5
+   ],
+   [
+    "6 − 0.8I = 0",
+    0.5
+   ],
+   [
+    "R = 0.2 Ω",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2024-S12-Q21",
+  "mch": 14,
+  "topic": "Intrinsic semiconductors, electrons and holes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q21",
+  "model": "It increases with temperature. More thermal energy breaks more covalent bonds, so more electrons cross the small band gap to the conduction band, creating electron-hole pairs. The rise in carrier number far outweighs the small fall in mobility.\nGraph: conductivity rising steeply (roughly exponentially) with temperature; resistivity falling.",
+  "text": "How does the conductivity of an intrinsic semiconductor change with temperature? Explain, and sketch the variation.",
+  "scheme": [
+   [
+    "Increases, with reason",
+    1
+   ],
+   [
+    "Graph",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S12-Q22",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q22",
+  "model": "U = k[Q_1Q_2/d + Q_2Q_3/d + Q_1Q_3/(2d)] with Q_3 = Q_1:\nU = (kQ_1/d)[2Q_2 + Q_1/2] = 0.\nSo Q_1 = −4Q_2: negative, four times Q_2 in size.",
+  "text": "Three point charges Q_1, Q_2 and Q_3 sit in the x-y plane at (−d, 0), (0, 0) and (d, 0). Q_1 and Q_3 are identical and Q_2 is positive. Find the sign and size of Q_1 for which the potential energy of the system is zero.",
+  "scheme": [
+   [
+    "Expression for U",
+    1
+   ],
+   [
+    "Setting U = 0",
+    1
+   ],
+   [
+    "Q_1 = −4Q_2, negative",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S12-Q23b",
+  "mch": 3,
+  "topic": "The Wheatstone bridge",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q23 (OR)",
+  "model": "Four resistors P (AB), Q (BC), R (AD) and S (DC) form a loop ABCD. A cell is connected across A and C and a galvanometer across B and D.\nAt balance no current flows through the galvanometer, so B and D are at the same potential. Let I_1 flow through P and Q, I_2 through R and S.\nLoop ABDA: I_1P − I_2R = 0. Loop BCDB: I_1Q − I_2S = 0.\nDividing: P/Q = R/S.",
+  "text": "What is a Wheatstone bridge? Obtain the condition for the bridge to be balanced.",
+  "scheme": [
+   [
+    "Circuit diagram and description",
+    1
+   ],
+   [
+    "Kirchhoff loop equations with I_g = 0",
+    1
+   ],
+   [
+    "P/Q = R/S",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C05-Y2024-S12-Q24",
+  "mch": 5,
+  "topic": "Torque and potential energy of a magnetic dipole in a uniform field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q24",
+  "model": "mB = 2.5 × 0.32 = 0.8 J. W = mB(cos θ_1 − cos θ_2).\n(a)(i) 0° to 90°: W = 0.8(1 − 0) = 0.8 J. (ii) 0° to 180°: W = 0.8(1 + 1) = 1.6 J.\n(b) τ = mB sin θ. (i) 0.8 N m. (ii) sin 180° = 0: zero (unstable equilibrium).",
+  "text": "A bar magnet of magnetic moment 2.5 J/T lies along a uniform field of 0.32 T.<br>(a) Find the work needed to turn it so that its moment is (i) perpendicular to the field and (ii) opposite to the field.<br>(b) Find the torque on it in positions (i) and (ii).",
+  "scheme": [
+   [
+    "(a)(i) 0.8 J",
+    1
+   ],
+   [
+    "(a)(ii) 1.6 J",
+    1
+   ],
+   [
+    "(b) 0.8 N m and zero",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2024-S12-Q25",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q25",
+  "model": "(a) Mutual induction: a changing current in P changes the magnetic flux linked with Q, which induces an emf (and current) in Q.\n(b) Any two: the rate of change of current in P; the number of turns of P and Q; the mutual inductance (size, separation, core between the coils); the resistance of coil Q's circuit.\n(c)(i) R increased: the current in P falls, so by Lenz's law the current in Q flows in the same sense as in P, to oppose the fall in flux.\n(ii) R decreased: the current in P rises, so the current in Q flows in the opposite sense.\nNote: in the board's figure these are clockwise and anticlockwise respectively.",
+  "text": "Coil P is connected to a cell, a key K and a variable resistor R. Coil Q, placed close to it, is connected to a galvanometer. Switching the current in P on or off makes a current flow in Q.<br>(a) Name and explain the effect.<br>(b) Give two factors on which the current in Q depends.<br>(c) With a current flowing in P, what is the direction of the current in Q, relative to that in P, when R is (i) increased and (ii) decreased?",
+  "scheme": [
+   [
+    "(a) Mutual induction explained",
+    1
+   ],
+   [
+    "(b) Two factors",
+    1
+   ],
+   [
+    "(c)(i) Same sense",
+    0.5
+   ],
+   [
+    "(ii) Opposite sense",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S12-Q28",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/2",
+  "pq": "Q28",
+  "model": "(a) Any two: it is much stronger than the electrostatic force; it is short-ranged (negligible beyond a few femtometres); it is nearly independent of charge (n-n, p-p, n-p alike); it saturates.\n(b) Graph: potential energy falls to a minimum (about −100 MeV) near r_0 ≈ 0.8 fm, rises steeply below it, and tends to zero beyond a few fm.\nConclusions: for r &gt; r_0 the force is attractive; for r &lt; r_0 it is strongly repulsive, keeping nucleons apart; the force has a short range.",
+  "text": "(a) Write two characteristic properties of the nuclear force.<br>(b) Sketch the potential energy of a pair of nucleons against their separation and give two conclusions from the graph.",
+  "scheme": [
+   [
+    "(a) Two properties",
+    1
+   ],
+   [
+    "(b) Graph",
+    1
+   ],
+   [
+    "Two conclusions",
+    1
+   ]
+  ]
+ }
+]

@@ -1,0 +1,342 @@
+[
+ {
+  "same": "C02-Y2024-S31-Q02",
+  "pq": "Q2"
+ },
+ {
+  "same": "C04-Y2024-S31-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "C05-Y2024-S31-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C06-Y2024-S31-Q07",
+  "pq": "Q7"
+ },
+ {
+  "same": "C12-Y2024-S31-Q09",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2024-S31-Q11",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2024-S31-Q12",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2024-S31-Q13",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2024-S31-Q14",
+  "pq": "Q14"
+ },
+ {
+  "same": "C04-Y2024-S31-Q15",
+  "pq": "Q15"
+ },
+ {
+  "same": "C09-Y2024-S31-Q16",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2024-S31-Q17a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2024-S31-Q17b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S31-Q18",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2024-S31-Q21",
+  "pq": "Q21"
+ },
+ {
+  "same": "C08-Y2024-S31-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C13-Y2024-S31-Q27",
+  "pq": "Q27"
+ },
+ {
+  "same": "C14-Y2024-S31-Q28a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C14-Y2024-S31-Q28b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S31-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C10-Y2024-S31-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2024-S31-Q31a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C01-Y2024-S31-Q31b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S31-Q32a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C06-Y2024-S31-Q32b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S31-Q33a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2024-S31-Q33b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2024-S33-Q01",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q1",
+  "model": "V = 25 − (−25) = 50 V. Q = CV = 2 × 10^-6 × 50 = 10^-4 C = 0.1 mC.",
+  "text": "The plates P_1 and P_2 of a 2 μF capacitor are at potentials +25 V and −25 V. The charge on P_1 is",
+  "opts": [
+   "0.02 mC",
+   "0.1 mC",
+   "0.1 C",
+   "1 C"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C05-Y2024-S33-Q04",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q4",
+  "model": "Gadolinium is ferromagnetic; sodium and copper chloride are paramagnetic. Sodium chloride is diamagnetic.",
+  "text": "Which of these is diamagnetic?",
+  "opts": [
+   "gadolinium",
+   "sodium",
+   "copper chloride",
+   "sodium chloride"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2024-S33-Q06",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q6",
+  "model": "Average over a half cycle = 2V_0/π = 2 × 157/3.14 = 100 V.",
+  "text": "The average value of the alternating voltage v = (157 V) sin ωt over its first half cycle is",
+  "opts": [
+   "157 V",
+   "157/√2 V",
+   "78.5 V",
+   "100 V"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2024-S33-Q08",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q8",
+  "model": "E × B must point along the direction of travel: ŷ × ẑ = x̂, so B is along +z. In a travelling wave in free space E and B are in phase.",
+  "text": "A plane electromagnetic wave travels in air along +x. At one instant its electric field is along +y. At that instant its magnetic field is along",
+  "opts": [
+   "+z, in phase with E",
+   "−z, in phase with E",
+   "+z, out of phase with E",
+   "−z, out of phase with E"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2024-S33-Q10",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q10",
+  "model": "λ = h/√(2mK) ∝ 1/√K. Doubling K gives λ/√2.",
+  "text": "An electron of kinetic energy K has de Broglie wavelength λ. If its kinetic energy is doubled, the wavelength becomes",
+  "opts": [
+   "λ/√2",
+   "λ/2",
+   "√2 λ",
+   "2λ"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C10-Y2024-S33-Q19",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q19",
+  "model": "A sustained pattern is one in which the positions of the bright and dark fringes stay fixed in time.\nConditions: the two sources must be coherent (a constant phase difference, usually obtained from a single source); they should emit light of the same wavelength; amplitudes should be equal or nearly so for good contrast; the sources should be narrow and close together.",
+  "text": "What is a sustained (stable) interference pattern? State the conditions needed to obtain one.",
+  "scheme": [
+   [
+    "Meaning",
+    1
+   ],
+   [
+    "Conditions",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S33-Q20",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q20",
+  "model": "Photon energy = 1240/600 ≈ 2.07 eV, which is less than 2.3 eV: no emission.\nλ_0 = hc/φ_0 = 1240/2.3 ≈ 539 nm.",
+  "text": "Light of wavelength 600 nm falls on potassium (work function 2.3 eV). Will electrons be emitted? What is the longest wavelength that can cause photoemission? (Take hc = 1240 eV nm.)",
+  "scheme": [
+   [
+    "No emission, with reason",
+    1
+   ],
+   [
+    "λ_0 ≈ 539 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S33-Q22",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q22",
+  "model": "(a) E = V/l = 1.0 V/m.\n(b) j = I/A = 1.6/10^-7 = 1.6 × 10^7 A/m^2.\n(c) j = (ne^2τ/m)E, so τ = jm/(ne^2E) = (1.6 × 10^7 × 9.1 × 10^-31)/(9.0 × 10^28 × (1.6 × 10^-19)^2 × 1.0) ≈ 6.3 × 10^-15 s.",
+  "text": "A current of 1.6 A flows through a wire when 1.0 V is applied across it. The wire is 1.0 m long with cross-section 1.0 × 10^-7 m^2, and has 9.0 × 10^28 free electrons per m^3. Find (a) the electric field in the wire, (b) the current density and (c) the average relaxation time.",
+  "scheme": [
+   [
+    "(a) 1 V/m",
+    1
+   ],
+   [
+    "(b) 1.6 × 10^7 A/m^2",
+    1
+   ],
+   [
+    "(c) τ ≈ 6.3 × 10^-15 s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S33-Q23",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q23",
+  "model": "The electron of speed v takes T = 2πr/v per revolution, so it is a current I = e/T = ev/(2πr).\nμ = IA = (ev/2πr) × πr^2 = evr/2.\nL = mvr, so μ = (e/2m)L.\nThe electron is negative, so the current is opposite to its motion and μ_e points opposite to L: μ_e = −(e/2m)L.\nGyromagnetic ratio = μ_e/L = e/2m (about 8.8 × 10^10 C/kg), a constant.",
+  "text": "An electron (charge −e, mass m) revolves round the nucleus of a hydrogen atom in a circle of radius r. Derive the vector relation between its magnetic dipole moment μ_e and its orbital angular momentum L. What is the gyromagnetic ratio?",
+  "scheme": [
+   [
+    "I = ev/(2πr)",
+    1
+   ],
+   [
+    "μ_e = −(e/2m)L",
+    1.5
+   ],
+   [
+    "Gyromagnetic ratio e/2m",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2024-S33-Q24",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q24",
+  "model": "Induced emf ε = −N dφ/dt. With coil resistance R, current i = ε/R = −(N/R) dφ/dt.\nCharge dq = i dt = −(N/R) dφ.\nIntegrating from φ_1 to φ_2: q = −(N/R)(φ_2 − φ_1), so |q| = NΔφ/R.\nThis contains only the change in flux and the resistance; the time taken has cancelled. A slow or fast change gives the same charge (a fast change gives a larger current for a shorter time).",
+  "text": "Prove that the charge induced in a closed coil depends on the net change in magnetic flux and not on the time over which the change occurs.",
+  "scheme": [
+   [
+    "i = ε/R with Faraday's law",
+    1
+   ],
+   [
+    "dq = i dt",
+    1
+   ],
+   [
+    "q = NΔφ/R, independent of time",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S33-Q26",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/3",
+  "pq": "Q26",
+  "model": "Second postulate: the electron can revolve only in orbits in which its angular momentum is a whole multiple of h/2π: mv_nr_n = nh/2π.\nThe electric force provides the centripetal force: mv_n^2/r_n = e^2/(4πε_0r_n^2), so v_n^2 = e^2/(4πε_0mr_n) ... (i)\nFrom the postulate, v_n = nh/(2πmr_n) ... (ii)\nSquaring (ii) and equating with (i): n^2h^2/(4π^2m^2r_n^2) = e^2/(4πε_0mr_n), so r_n = n^2h^2ε_0/(πme^2).\nHence r_n ∝ n^2.",
+  "text": "State Bohr's second postulate. Prove that the radius of an orbit in the hydrogen atom is proportional to n^2, where n is the principal quantum number.",
+  "scheme": [
+   [
+    "Second postulate",
+    0.5
+   ],
+   [
+    "Force balance and quantisation",
+    1.5
+   ],
+   [
+    "r_n ∝ n^2",
+    1
+   ]
+  ]
+ }
+]

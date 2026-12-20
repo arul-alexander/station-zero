@@ -1,0 +1,328 @@
+[
+ {
+  "same": "C12-Y2024-S41-Q12",
+  "pq": "Q4"
+ },
+ {
+  "same": "C06-Y2024-S41-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "C06-Y2024-S41-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "C04-Y2024-S41-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "C11-Y2024-S41-Q03",
+  "pq": "Q10"
+ },
+ {
+  "same": "C05-Y2024-S41-Q06",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2024-S41-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "C03-Y2024-S41-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C10-Y2024-S41-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C03-Y2024-S41-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2024-S41-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2024-S41-Q21a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C09-Y2024-S41-Q21b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S41-Q19",
+  "pq": "Q19"
+ },
+ {
+  "same": "C14-Y2024-S41-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "C06-Y2024-S41-Q28a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C05-Y2024-S41-Q28b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C13-Y2024-S41-Q22",
+  "pq": "Q28"
+ },
+ {
+  "same": "C14-Y2024-S41-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C09-Y2024-S41-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2024-S42-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C01-Y2024-S42-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2024-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2024-S41-Q33a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C06-Y2024-S41-Q33b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C08-Y2024-S41-Q10",
+  "pq": "Q3"
+ },
+ {
+  "same": "C12-Y2024-S41-Q24",
+  "pq": "Q24"
+ },
+ {
+  "id": "C01-Y2024-S43-Q01",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q1",
+  "model": "W = pE(cos θ_1 − cos θ_2) = pE(cos 0° − cos 180°) = 2pE.",
+  "text": "An electric dipole of moment p lies in a uniform field E. The work needed to turn it from stable equilibrium to unstable equilibrium is",
+  "opts": [
+   "2pE",
+   "−2pE",
+   "pE",
+   "zero"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2024-S43-Q02",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q2",
+  "model": "E = λ/(2πε_0x), directed away from the wire. F = qE = qλ/(2πε_0x); like charges, so it is repulsive.",
+  "text": "An infinitely long straight wire with positive linear charge density λ lies along the y-axis. The force on a positive point charge q at P(x, 0) is",
+  "opts": [
+   "attractive, qλ/(2πε_0x)",
+   "repulsive, qλ/(2πε_0x)",
+   "attractive, qλ/(πε_0x)",
+   "repulsive, qλ/(πε_0x)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-S43-Q05",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q5",
+  "model": "From A (parallel currents, distance r/3): attraction towards A, μ_0II_1/(2π · r/3) = 3μ_0II_1/(2πr).\nFrom B (opposite currents, distance 2r/3): repulsion away from B, that is also towards A, μ_0II_1/(2π · 2r/3) = 3μ_0II_1/(4πr).\nTotal = 9μ_0II_1/(4πr), towards A.\nNote: none of the board's options (3μ_0II_1/(2πr) or 3μ_0II_1/(4πr), towards A or B) was correct, and CBSE gave the mark to all; the options here are corrected.",
+  "text": "Long parallel wires A and B, a distance r apart, carry current I in opposite directions. A third parallel wire C lies between them, r/3 from A, and carries current I_1 in the same direction as A. The net force per unit length on C is",
+  "opts": [
+   "9μ_0II_1/(4πr), towards A",
+   "9μ_0II_1/(4πr), towards B",
+   "3μ_0II_1/(2πr), towards A",
+   "3μ_0II_1/(4πr), towards B"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C07-Y2024-S43-Q09",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q9",
+  "model": "This is one sinusoid of amplitude √(i_1^2 + i_2^2). rms = amplitude/√2 = (1/√2)√(i_1^2 + i_2^2).",
+  "text": "The rms value of the current i = i_1 cos ωt + i_2 sin ωt is",
+  "opts": [
+   "(i_1 + i_2)/√2",
+   "(i_1 − i_2)/√2",
+   "(1/√2)√(i_1^2 + i_2^2)",
+   "(i_1^2 + i_2^2)/√2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2024-S43-Q18",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q18",
+  "model": "λ = h/√(2mqV). Both have charge e, and m_d = 2m_p.\nλ_p/λ_d = √(m_dV_d/(m_pV_p)) = √(2V_d/V_p) = 1/2.\n2V_d/V_p = 1/4, so V_p/V_d = 8.",
+  "text": "A proton and a deuteron are accelerated through potentials V_p and V_d. The ratio of their de Broglie wavelengths λ_p/λ_d is 1/2. Find V_p/V_d.",
+  "scheme": [
+   [
+    "λ = h/√(2mqV)",
+    1
+   ],
+   [
+    "V_p/V_d = 8",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S43-Q20",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q20",
+  "model": "R_2 = R_1[1 + α(T_2 − T_1)] with R_2 = 1.25R_1.\nT_2 − 27 = 0.25/(2.0 × 10^-4) = 1250 °C, so T_2 = 1277 °C.",
+  "text": "At what temperature does the resistance of a conductor become 25% more than its value at 27 °C? Its temperature coefficient of resistance is 2.0 × 10^-4 °C^-1.",
+  "scheme": [
+   [
+    "Formula with R_2 = 1.25R_1",
+    1
+   ],
+   [
+    "1277 °C",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S43-Q23",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q23",
+  "model": "Charges: q_A = 4πR^2σ, q_B = 4π(2R)^2σ = 16πR^2σ. Total 20πR^2σ.\nAfter joining, the potentials are equal: q_A'/(4πε_0R) = q_B'/(4πε_0 · 2R), so q_B' = 2q_A'.\n3q_A' = 20πR^2σ, q_A' = 20πR^2σ/3.\nV_A = q_A'/(4πε_0R) = 5σR/(3ε_0).",
+  "text": "Two conducting spherical shells A and B, of radii R and 2R, are far apart and carry the same surface charge density σ. They are joined by a wire. Find the final potential of shell A.",
+  "scheme": [
+   [
+    "Initial charges",
+    1
+   ],
+   [
+    "Equal potentials and charge conservation",
+    1
+   ],
+   [
+    "V_A = 5σR/(3ε_0)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S43-Q25",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q25",
+  "model": "(i) A-B-C = 20 Ω, in parallel with A-C 20 Ω: 10 Ω. Add C-D: 20 Ω, in parallel with A-D 20 Ω: 10 Ω. Add D-M: 20 Ω, in parallel with A-M 30 Ω: 20 × 30/50 = 12 Ω.\n(ii) Total resistance = 12 + 10 + 8 = 30 Ω. P = V^2/R = 36/30 = 1.2 W.",
+  "text": "A network between points A and M is made as follows: A-B 10 Ω, B-C 10 Ω, A-C 20 Ω, C-D 10 Ω, A-D 20 Ω, D-M 10 Ω and A-M 30 Ω. A 6 V battery with an 8 Ω resistor in series is connected to A, and to M through a further 10 Ω resistor. Find (i) the effective resistance between A and M and (ii) the power supplied by the battery (take the battery's internal resistance as zero).",
+  "scheme": [
+   [
+    "(i) Reducing the network",
+    1.5
+   ],
+   [
+    "R_AM = 12 Ω",
+    0.5
+   ],
+   [
+    "(ii) 30 Ω and 1.2 W",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S43-Q26",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q26",
+  "model": "At P the field of the wire is B = μ_0I/(2πr), directed along +z (î × ĵ = k̂).\nF = q(v × B) = qv_0B(ĵ × k̂) = qv_0B î.\n|F| = μ_0Iqv_0/(2πr), along +x, parallel to the current.",
+  "text": "An infinitely long straight wire lies along the x-axis and carries current I in the +x direction. A positive charge q at P(0, r) starts moving with velocity v = v_0 ĵ (away from the wire). Find the magnitude and direction of the force on it at that instant.",
+  "scheme": [
+   [
+    "B at P and its direction",
+    1
+   ],
+   [
+    "F = q(v × B)",
+    1
+   ],
+   [
+    "μ_0Iqv_0/(2πr) along +x",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2024-S43-Q27",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/3",
+  "pq": "Q27",
+  "model": "(i) The interaction depends on the wavelength (photon energy) compared with the size and energy levels of the system: radio waves drive currents in conductors, microwaves and infrared set molecules rotating and vibrating, visible and ultraviolet light excite electrons, and X-rays and gamma rays can ionise atoms and pass through matter.\n(ii) The oven's microwaves match the rotational frequency of water molecules. Water absorbs this energy and its molecules rotate faster, heating the food; food without water barely absorbs it.\n(iii) A welding arc emits strong ultraviolet radiation that damages the eyes. The special glass absorbs ultraviolet.",
+  "text": "Explain, giving reasons: (i) Electromagnetic waves differ greatly in how they interact with matter. (ii) Food to be heated in a microwave oven must contain water. (iii) Welders wear face masks with special glass during welding.",
+  "scheme": [
+   [
+    "(i)",
+    1
+   ],
+   [
+    "(ii)",
+    1
+   ],
+   [
+    "(iii)",
+    1
+   ]
+  ]
+ }
+]

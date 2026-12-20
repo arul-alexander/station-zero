@@ -1,0 +1,317 @@
+[
+ {
+  "same": "C03-Y2024-S21-Q02",
+  "pq": "Q2"
+ },
+ {
+  "same": "C06-Y2024-S21-Q04",
+  "pq": "Q4"
+ },
+ {
+  "same": "C07-Y2024-S21-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C14-Y2024-S21-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2024-S21-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2024-S21-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2024-S21-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C04-Y2024-S21-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C09-Y2024-S21-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C06-Y2024-S21-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2024-S21-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2024-S21-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2024-S21-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C10-Y2024-S21-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S21-Q19",
+  "pq": "Q21"
+ },
+ {
+  "same": "C04-Y2024-S21-Q25a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2024-S21-Q25b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C08-Y2024-S21-Q23",
+  "pq": "Q23"
+ },
+ {
+  "same": "C03-Y2024-S21-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2024-S21-Q28",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2024-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C03-Y2024-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C10-Y2024-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2024-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2024-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2024-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C01-Y2024-S23-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q1",
+  "model": "F = kq q'/r^2, so the slope is k q q'. Slopes: kq_1q_2 = tan 30° = 1/√3 and kq_2q_3 = −tan 60° = −√3.\nq_1/q_3 = (1/√3)/(−√3) = −1/3. Its size is 1/3 (q_1 and q_3 have opposite signs).",
+  "text": "Graphs of Coulomb force F against 1/r^2 are straight lines through the origin. For the pair (q_1, q_2) the line rises at 30° above the 1/r^2 axis; for the pair (q_2, q_3) it falls at 60° below the axis. The size of the ratio q_1/q_3 is",
+  "opts": [
+   "√3",
+   "1/√3",
+   "3",
+   "1/3"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2024-S23-Q03",
+  "mch": 6,
+  "topic": "AC generator",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q3",
+  "model": "ε_0 = NBAω: it depends on turns, field, area and angular speed. The coil's resistance affects the current, not the emf.",
+  "text": "The emf induced in a coil rotating in a magnetic field does not depend on the",
+  "opts": [
+   "area of the coil",
+   "resistance of the coil",
+   "number of turns",
+   "angular speed of the coil"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C07-Y2024-S23-Q06",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q6",
+  "model": "cos(ωt + π/3) = sin(ωt + π/3 + π/2) = sin(ωt + 5π/6). The voltage leads the current by 5π/6.",
+  "text": "In an ac circuit the current is I = 5 sin ωt (A) and the voltage is E = 200 cos(ωt + π/3) (V). The phase difference between voltage and current is",
+  "opts": [
+   "5π/6",
+   "5π/4",
+   "5π/2",
+   "3π/2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C08-Y2024-S23-Q07",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q7",
+  "model": "A travelling wave needs the field to vary with both position and time, as sin(kz − ωt). Only region III has this.",
+  "text": "In four regions the magnetic field is: I. B_y = B_0 sin kz; II. B_y = B_0 cos kz; III. B_y = B_0 sin(kz − ωt); IV. B_y = B_0 sin kz + B_0 cos kz. An electromagnetic wave exists in region",
+  "opts": [
+   "IV",
+   "I",
+   "III",
+   "II"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2024-S23-Q08",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q8",
+  "model": "p = E/c = (1.5 × 1.6 × 10^-19)/(3 × 10^8) = 8 × 10^-28 kg m/s.",
+  "text": "The momentum (SI units) of a photon of energy 1.5 eV is about",
+  "opts": [
+   "4 × 10^-27",
+   "8 × 10^-28",
+   "2 × 10^-30",
+   "6 × 10^-29"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2024-S23-Q17",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q17",
+  "model": "Each free electron accelerates at a = −eE/m. Averaged over the relaxation time τ, the drift velocity is v_d = −eEτ/m.\nIn time Δt the charge crossing area a is n e a |v_d| Δt, so I = neav_d and j = I/a = nev_d.\nj = ne(eEτ/m) = (ne^2τ/m)E, that is j = σE with σ = ne^2τ/m.",
+  "text": "An electric field E is maintained in a wire of length l and cross-section a. Derive the relation between the current density in the wire and E.",
+  "scheme": [
+   [
+    "v_d = eEτ/m",
+    1
+   ],
+   [
+    "j = (ne^2τ/m)E",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S23-Q20",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q20",
+  "model": "r_n ∝ n^2 and v_n ∝ 1/n, so T = 2πr/v ∝ n^3.\nT_2/T_1 = 2^3 = 8.",
+  "text": "In the Bohr model of hydrogen, find the ratio of the period of revolution of the electron in orbit n = 2 to that in orbit n = 1.",
+  "scheme": [
+   [
+    "T ∝ n^3",
+    1
+   ],
+   [
+    "Ratio 8 : 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-S23-Q24",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q24",
+  "model": "(a) V_p(rms) = 140/√2 = 100 V. V_s = V_p N_s/N_p = 100 × 1000/200 = 500 V (rms).\n(b) Peak V_s = 500√2 = 700 V: v_s = 700 sin(100πt) V.\n(c) Ideal: power out = power in. I_s = 5000/500 = 10 A (rms).",
+  "text": "An ac voltage v_i = 140 sin(100πt) V is applied to the 200-turn primary of an ideal transformer, which delivers 5 kW. The secondary has 1000 turns. Find (a) the output voltage, (b) the instantaneous voltage across the secondary and (c) the current in the secondary. (Take √2 = 1.4.)",
+  "scheme": [
+   [
+    "(a) 500 V",
+    1
+   ],
+   [
+    "(b) 700 sin(100πt) V",
+    1
+   ],
+   [
+    "(c) 10 A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S23-Q26",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q26",
+  "model": "(a) Any three: much stronger than the electrostatic and gravitational forces; short-ranged, attractive beyond about 0.8 fm and strongly repulsive closer than that; charge-independent (n-n, n-p and p-p alike); saturating (each nucleon interacts only with its nearest neighbours).\n(b) ⁸₄X has 4 neutrons and 4 protons (n/p = 1); ⁵₃Y has 2 neutrons and 3 protons (n/p = 2/3). Light nuclei are most stable with n/p close to 1, so ⁸₄X is expected to be more stable.",
+  "text": "(a) Briefly describe three characteristics of the forces between nucleons.<br>(b) On the basis of the neutron-to-proton ratio, which of the nuclei ⁸₄X and ⁵₃Y would you expect to be more stable, and why?",
+  "scheme": [
+   [
+    "(a) Three characteristics",
+    1.5
+   ],
+   [
+    "(b) X, with n/p reason",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S23-Q27",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/3",
+  "pq": "Q27",
+  "model": "Arrangement: a radioactive alpha source in a lead block with a slit gives a narrow beam that strikes a thin gold foil; a movable zinc sulphide screen with a microscope counts the scattered alpha particles at different angles, all in a vacuum.\nConclusions: most of the atom is empty space (most particles pass straight through); all the positive charge and nearly all the mass are concentrated in a tiny nucleus (a few are deflected through large angles); the nucleus is about 10^-15 to 10^-14 m across.\nDistance of closest approach: the distance from the nucleus at which a head-on alpha particle momentarily stops, all its kinetic energy having become electric potential energy.",
+  "text": "Draw a schematic arrangement of the Geiger-Marsden experiment. Briefly state the conclusions drawn about the structure of an atom. Define the distance of closest approach.",
+  "scheme": [
+   [
+    "Diagram",
+    1
+   ],
+   [
+    "Conclusions",
+    1
+   ],
+   [
+    "Definition",
+    1
+   ]
+  ]
+ }
+]

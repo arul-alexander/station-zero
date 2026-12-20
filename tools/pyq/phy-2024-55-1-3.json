@@ -1,0 +1,338 @@
+[
+ {
+  "same": "C01-Y2024-Q01",
+  "pq": "Q1"
+ },
+ {
+  "same": "C04-Y2024-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "C04-Y2024-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2024-Q12",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2024-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "C12-Y2024-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2024-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C04-Y2024-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C09-Y2024-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C06-Y2024-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2024-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2024-Q19",
+  "pq": "Q18"
+ },
+ {
+  "same": "C09-Y2024-Q18a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C09-Y2024-Q18b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C03-Y2024-Q23a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C03-Y2024-Q23b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C13-Y2024-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "C08-Y2024-Q26",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2024-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C14-Y2024-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2024-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C07-Y2024-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2024-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2024-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2024-Q33a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2024-Q33b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C11-Y2024-Q20",
+  "pq": "Q19"
+ },
+ {
+  "id": "C01-Y2024-S13-Q02",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q2",
+  "model": "Y attracts X along XY (down and to the left); Z repels X along ZX (up and to the left). The vertical parts cancel and the horizontal parts add, so X starts moving to the left. As it moves it comes nearer Y, whose attraction then pulls it down: the path curves towards Y.",
+  "text": "Three small charged spheres sit at the corners of an equilateral triangle: X (+q) at the top, Y (−q) at the bottom left and Z (+q) at the bottom right. Y and Z are held fixed and X is released. The path X follows",
+  "opts": [
+   "is a straight line to the left",
+   "starts to the left and curves down towards Y",
+   "is a straight line to the right",
+   "curves to the right and down towards Z"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2024-S13-Q03",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q3",
+  "model": "Electrons drift opposite to E, so E is along −x. Conventional current (and j) is opposite to the electron drift: also −x.",
+  "text": "In a uniform straight wire the conduction electrons drift along +x. The electric field E and current density j in the wire are",
+  "opts": [
+   "both along +x",
+   "both along −x",
+   "E along +x, j along −x",
+   "E along −x, j along +x"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-S13-Q04",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q4",
+  "model": "qV = mv^2/2 and r = mv/(qB) = √(2mV/q)/B, so m ∝ r^2. m_1/m_2 = (a/b)^2.",
+  "text": "Particles P and Q have the same charge q but masses m_1 and m_2. Both are accelerated through the same potential difference V and enter a field B perpendicular to their velocity, moving in circles of radii a and b. m_1/m_2 is",
+  "opts": [
+   "a/b",
+   "b/a",
+   "(a/b)^2",
+   "(b/a)^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2024-S13-Q07",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q7",
+  "model": "V_s = V_p N_s/N_p = 220 × 10 = 2200 V. A transformer does not change the frequency: 50 Hz.",
+  "text": "A transformer has 500 turns on the primary and 5000 on the secondary. The primary is connected to a 220 V, 50 Hz source. The output is",
+  "opts": [
+   "220 V, 50 Hz",
+   "1100 V, 50 Hz",
+   "2200 V, 5 Hz",
+   "2200 V, 50 Hz"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2024-S13-Q08",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q8",
+  "model": "J.C. Bose produced and observed waves in the 25 mm to 5 mm range in 1895. (Hertz worked at longer wavelengths.)",
+  "text": "The first scientist to produce and observe electromagnetic waves of wavelength 25 mm to 5 mm was",
+  "opts": [
+   "J.C. Maxwell",
+   "H.R. Hertz",
+   "J.C. Bose",
+   "G. Marconi"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2024-S13-Q17",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q17",
+  "model": "The volume stays the same, so A' = AL/L'. R = ρL/A = ρL^2/V, so R ∝ L^2.\nR'/R = (1.25)^2 = 1.5625. The resistance increases by 56.25%.",
+  "text": "A uniform wire of length L and cross-section A has resistance R. It is stretched uniformly so that its length increases by 25%. Find the percentage increase in its resistance.",
+  "scheme": [
+   [
+    "R ∝ L^2 at constant volume",
+    1
+   ],
+   [
+    "56.25% increase",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2024-S13-Q21",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q21",
+  "model": "Diffusion current: carriers move from where their concentration is high to where it is low (holes p to n, electrons n to p). Drift current: carriers move under an electric field (minority carriers swept across the junction).\nRole: at first diffusion dominates; it leaves behind charged ions, forming the depletion layer and a barrier field from n to p. This field drives a drift current the other way. The depletion layer grows until the drift current equals the diffusion current, and the junction is in equilibrium with no net current.",
+  "text": "Distinguish between diffusion current and drift current. Explain their roles in forming a p-n junction.",
+  "scheme": [
+   [
+    "Difference",
+    1
+   ],
+   [
+    "Roles in forming the junction",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S13-Q22",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q22",
+  "model": "C ∝ 1/d, so C' = 20/5 = 4 pF.\nW = change in stored energy = (Q^2/2)(1/C' − 1/C) = (16 × 10^-12/2)(1/(4 × 10^-12) − 1/(20 × 10^-12))\n= 8 × 10^-12 × (2.5 × 10^11 − 0.5 × 10^11) = 8 × 10^-12 × 2 × 10^11 = 1.6 J.",
+  "text": "An air-filled parallel plate capacitor with plate separation 1 mm has capacitance 20 pF and is charged with 4.0 μC. Find the work needed to pull the plates apart to 5 mm, with the charge kept constant.",
+  "scheme": [
+   [
+    "C' = 4 pF",
+    1
+   ],
+   [
+    "W = (Q^2/2)(1/C' − 1/C)",
+    1
+   ],
+   [
+    "1.6 J",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S13-Q24",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q24",
+  "model": "(a) Zero: the force on each element is cancelled by the opposite force on the diametrically opposite element.\n(b) m is along B (θ = 0), so τ = mB sin 0 = 0.\n(c) f = ev_dB and I = neAv_d, so f = IB/(nA) = 4 × 0.5/(10^28 × 0.2 × 10^-4) = 1 × 10^-23 N.",
+  "text": "A circular coil of area 0.2 cm^2 carries 4 A. It sits in a uniform 0.5 T field normal to its plane. Find (a) the net force on the coil, (b) the torque on it and (c) the average magnetic force on each free electron in it. The free electron density is 10^28 m^-3 (take the wire's cross-section to be 0.2 cm^2 for (c)).",
+  "scheme": [
+   [
+    "(a) Zero",
+    1
+   ],
+   [
+    "(b) Zero",
+    1
+   ],
+   [
+    "(c) 10^-23 N",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-S13-Q25",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q25",
+  "model": "(a)(i) R: a horizontal line (independent of frequency). (ii) X_C = 1/(2πfC): a curve falling towards zero (rectangular hyperbola). (iii) X_L = 2πfL: a straight line through the origin.\n(b) Yes. V_L and V_C are 180° out of phase, so the applied voltage is V = √(V_R^2 + (V_L − V_C)^2). V_L and V_C partly cancel, so each can be much larger than V. At resonance V = V_R while V_L = V_C can be many times V.",
+  "text": "(a) Sketch how (i) resistance, (ii) capacitive reactance and (iii) inductive reactance vary with the frequency of an ac source.<br>(b) Can the voltage across the inductor or the capacitor in a series LCR circuit be larger than the applied voltage? Justify.",
+  "scheme": [
+   [
+    "Three graphs",
+    1.5
+   ],
+   [
+    "Yes, with phase reason",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S13-Q27",
+  "mch": 12,
+  "topic": "Bohr's postulates",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/1/3",
+  "pq": "Q27",
+  "model": "Postulates: (1) electrons move in certain stable circular orbits without radiating; (2) only orbits with angular momentum L = nh/2π are allowed; (3) a photon of energy hν = E_i − E_f is emitted when the electron jumps from a higher to a lower orbit.\nE_n = −E_0/n^2 (E_0 = 13.6 eV). hν = E_0[1/(n − 1)^2 − 1/n^2] = E_0(2n − 1)/(n^2(n − 1)^2).\nFor large n: (2n − 1) ≈ 2n and (n − 1)^2 ≈ n^2, so ν ≈ 2E_0/(hn^3) = α/n^3 with α = 2E_0/h.",
+  "text": "State the three postulates of Bohr's theory of the hydrogen atom. A hydrogen atom drops from level n to level n − 1. Show that for large n the frequency emitted is ν ≈ α/n^3, where α is a constant. (This matches the classical orbital frequency, a success of Bohr's theory.)",
+  "scheme": [
+   [
+    "Three postulates",
+    1.5
+   ],
+   [
+    "Frequency expression",
+    0.5
+   ],
+   [
+    "ν ≈ α/n^3 for large n",
+    1
+   ]
+  ]
+ }
+]

@@ -1,0 +1,400 @@
+[
+ {
+  "same": "C06-Y2024-S41-Q08",
+  "pq": "Q4"
+ },
+ {
+  "same": "C11-Y2024-S41-Q03",
+  "pq": "Q6"
+ },
+ {
+  "same": "C08-Y2024-S41-Q10",
+  "pq": "Q7"
+ },
+ {
+  "same": "C12-Y2024-S41-Q04",
+  "pq": "Q8"
+ },
+ {
+  "same": "C04-Y2024-S41-Q07",
+  "pq": "Q10"
+ },
+ {
+  "same": "C12-Y2024-S41-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "C06-Y2024-S41-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "C10-Y2024-S41-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C03-Y2024-S41-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2024-S41-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C03-Y2024-S41-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2024-S41-Q21a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C09-Y2024-S41-Q21b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S41-Q19",
+  "pq": "Q19"
+ },
+ {
+  "same": "C14-Y2024-S41-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "C13-Y2024-S41-Q22",
+  "pq": "Q24"
+ },
+ {
+  "same": "C06-Y2024-S41-Q28a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C05-Y2024-S41-Q28b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C14-Y2024-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2024-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C06-Y2024-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2024-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C12-Y2024-S41-Q24",
+  "pq": "Q22"
+ },
+ {
+  "id": "C02-Y2024-S42-Q01",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q1",
+  "model": "The midpoint M is 3L from B and from C. AM is the height: √(25 − 9)L = 4L.\nV = (q/4πε_0)(1/3L + 1/3L + 1/4L) = (q/4πε_0)(11/12L) = 11q/(48πε_0L).",
+  "text": "Three point charges, each q, sit at the corners of a triangle ABC with AB = AC = 5L and BC = 6L. The potential at the midpoint of BC is",
+  "opts": [
+   "11q/(48πε_0L)",
+   "8q/(36πε_0L)",
+   "5q/(24πε_0L)",
+   "q/(16πε_0L)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2024-S42-Q02",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q2",
+  "model": "Slope = kq q'. The (q_1, q_2) slope is positive, so q_1 is positive; the (q_2, q_3) slope is negative, so q_3 is negative. The (q_2, q_3) line is steeper, so |q_3| &gt; |q_1|. With q_2 smallest: |q_3| &gt; |q_1| &gt; q_2.\nNote: the board wrote this as q_3 &gt; q_1 &gt; q_2; it holds for magnitudes, since q_3 is negative.",
+  "text": "Graphs of Coulomb force F against 1/r^2 are straight lines through the origin. For the pair (q_1, q_2) the line rises above the axis (repulsion); for (q_2, q_3) it falls below the axis (attraction) and is steeper. q_2 is positive and has the smallest magnitude. The magnitudes compare as",
+  "opts": [
+   "|q_1| &gt; q_2 &gt; |q_3|",
+   "|q_1| &gt; |q_3| &gt; q_2",
+   "|q_3| &gt; q_2 &gt; |q_1|",
+   "|q_3| &gt; |q_1| &gt; q_2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C05-Y2024-S42-Q03",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q3",
+  "model": "Diamagnetic materials are weakly magnetised opposite to the field: χ is small and negative (about −10^-5).",
+  "text": "The magnetic susceptibility of a diamagnetic material is",
+  "opts": [
+   "small and negative",
+   "small and positive",
+   "large and negative",
+   "large and positive"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2024-S42-Q05",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q5",
+  "model": "v_x is along B and is unaffected; v_y is perpendicular to B and gives circular motion in the y-z plane. Together: a helix along x.",
+  "text": "A particle of mass m and charge q moves with velocity v = v_x î + v_y ĵ in a magnetic field B = B_0 î. Its path is",
+  "opts": [
+   "a straight line",
+   "a circle",
+   "a helix",
+   "a parabola"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2024-S42-Q09",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q9",
+  "model": "V_rms = 282/1.41 = 200 V. X_C = 1/(ωC) = 1/(100 × 10^-6) = 10^4 Ω. I_rms = 200/10^4 = 0.02 A = 20 mA.",
+  "text": "An ac source V = 282 sin(100t) V (ω = 100 rad/s) is connected across a 1 μF capacitor. The rms current is (take √2 = 1.41)",
+  "opts": [
+   "10 mA",
+   "20 mA",
+   "40 mA",
+   "80 mA"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2024-S42-Q18",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q18",
+  "model": "Matter waves are the waves associated with moving material particles, with wavelength λ = h/p (de Broglie).\nFor the same K, λ = h/√(2mK) ∝ 1/√m. m_α &gt; m_p &gt; m_e, so λ_α &lt; λ_p &lt; λ_e.",
+  "text": "What are matter waves? A proton, an electron and an alpha particle have the same kinetic energy. Arrange their de Broglie wavelengths in increasing order.",
+  "scheme": [
+   [
+    "Meaning of matter waves",
+    1
+   ],
+   [
+    "λ_α &lt; λ_p &lt; λ_e",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S42-Q20",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q20",
+  "model": "(i) Slope of I-V = 1/R. R_A/R_B = tan 45°/tan 30° = √3.\n(ii) ρ = RA/l. ρ_A/ρ_B = (R_A/R_B)(A_A/A_B)(l_B/l_A) = √3 × 4 × 2 = 8√3.",
+  "text": "Wires A and B of different metals have lengths in the ratio 1 : 2 and radii in the ratio 2 : 1. Their I-V graphs are straight lines through the origin, A at 30° and B at 45° to the V-axis. Find the ratio of their (i) resistances R_A/R_B and (ii) resistivities ρ_A/ρ_B.",
+  "scheme": [
+   [
+    "(i) √3",
+    1
+   ],
+   [
+    "(ii) 8√3",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S42-Q23",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q23",
+  "model": "(i) The inner surface takes −Q (zero field in the metal), so the outer surface carries q + Q. σ = (q + Q)/(4πR^2).\n(ii) At R/2, potential = due to Q at distance R/2 plus that of the shell's charges (constant inside it): V = (1/4πε_0)[Q/(R/2) − Q/R + (q + Q)/R] = (1/4πε_0)(2Q + q)/R.",
+  "text": "A thin spherical conducting shell of radius R carries charge q. A point charge Q is placed at its centre. Find (i) the surface charge density on the outer surface of the shell and (ii) the potential at a distance R/2 from the centre.",
+  "scheme": [
+   [
+    "Inner −Q, outer q + Q",
+    1
+   ],
+   [
+    "σ = (q + Q)/(4πR^2)",
+    0.5
+   ],
+   [
+    "V = (2Q + q)/(4πε_0R)",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S42-Q25",
+  "mch": 4,
+  "topic": "Ampere's circuital law, straight wire and solenoid",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q25",
+  "model": "B = μ_0I/(2πd) = 2 × 10^-7 I/d.\nP_1: from the 5 A wire (d = 2 m): 5 × 10^-7 T along −z. From the 3 A wire (d = 2 m): 3 × 10^-7 T along +z. Net 2 × 10^-7 T along −z.\nP_2: from the 5 A wire (d = 1 m, on its −x side): 10 × 10^-7 T along +z. From the 3 A wire (d = 1 m): 6 × 10^-7 T along +z. Net 1.6 × 10^-6 T along +z.",
+  "text": "Two long insulated straight wires lie in the x-y plane: one along the y-axis carrying 5 A in the +y direction, the other along the x-axis carrying 3 A in the +x direction. Find the magnitude and direction of the net magnetic field at P_1(2 m, 2 m) and P_2(−1 m, 1 m).",
+  "scheme": [
+   [
+    "P_1: 2 × 10^-7 T",
+    1
+   ],
+   [
+    "along −z",
+    0.5
+   ],
+   [
+    "P_2: 1.6 × 10^-6 T",
+    1
+   ],
+   [
+    "along +z",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2024-S42-Q26",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q26",
+  "model": "Displacement current is the current due to a changing electric flux: i_d = ε_0 dφ_E/dt.\nDifference: conduction current is the flow of charges in a conductor; displacement current involves no moving charge and exists wherever the electric field changes, even in a vacuum.\nWhile the capacitor charges, conduction current i flows in the wires but no charge crosses the gap. The electric field between the plates grows: φ_E = q/ε_0, so ε_0 dφ_E/dt = dq/dt = i. The displacement current in the gap equals the conduction current in the wires, so the total current is the same everywhere and continuous.",
+  "text": "What is displacement current? How does it differ from conduction current? A capacitor is being charged by a source of emf: explain how the current is continuous in the circuit.",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "Difference",
+    1
+   ],
+   [
+    "Continuity explained",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S42-Q27",
+  "mch": 3,
+  "topic": "Kirchhoff's rules",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q27",
+  "model": "Take M at 0 V: then V_A = V_N = 5 V and V_D = 10 V.\nNode B: (5 − V_B)/5 + (V_C − V_B)/5 − V_B/10 = 0, so 10 − 5V_B + 2V_C = 0.\nNode C: (V_B − V_C)/5 + (10 − V_C)/20 = 0, so 4V_B − 5V_C + 10 = 0.\nSolving: V_B = 70/17 V, V_C = 90/17 V.\nI_AB = (5 − 70/17)/5 = 3/17 A ≈ 0.18 A, from A to B.\nI_BC = (90/17 − 70/17)/5 = 4/17 A ≈ 0.24 A, from C to B.",
+  "text": "In a network, A is joined to B through 5 Ω and B to C through 5 Ω. B is joined to M through R_1 = 10 Ω, and C to D through R_2 = 20 Ω. A is joined directly to N. A 5 V cell lies between N and M with its positive terminal towards N, and a 10 V cell lies between M and D with its positive terminal towards D. Find the currents in branches AB and BC.",
+  "scheme": [
+   [
+    "Kirchhoff equations",
+    1.5
+   ],
+   [
+    "AB: 3/17 A",
+    0.75
+   ],
+   [
+    "BC: 4/17 A",
+    0.75
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S42-Q32a",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q32",
+  "model": "(i) With charge density σ: field in air E_0 = σ/ε_0; in the slab E = σ/(Kε_0).\nV = E_0(d − t) + Et = (σ/ε_0)(d − t + t/K) = (q/Aε_0)(d − t + t/K).\nC = q/V = ε_0A/(d − t + t/K).\n(ii) Series: ½C_sV^2 = 0.040 J, C_s = 0.08/10^4 = 8 μF. Parallel: ½C_pV^2 = 0.25 J, C_p = 50 μF.\nC_1 + C_2 = 50 and C_1C_2/(C_1 + C_2) = 8, so C_1C_2 = 400. C_1 and C_2 are roots of x^2 − 50x + 400 = 0: 40 μF and 10 μF.",
+  "text": "(i) A dielectric slab of dielectric constant K and thickness t (&lt; d) is placed between the plates of a parallel plate capacitor of plate area A and separation d. Derive its capacitance.<br>(ii) Two capacitors are connected first in series and then in parallel across a 100 V dc source. The total energy stored is 40 mJ and 250 mJ in the two cases. Find the two capacitances.",
+  "scheme": [
+   [
+    "(i) Fields in air and slab",
+    1
+   ],
+   [
+    "V = (q/Aε_0)(d − t + t/K)",
+    1
+   ],
+   [
+    "C = ε_0A/(d − t + t/K)",
+    1
+   ],
+   [
+    "(ii) C_s = 8 μF, C_p = 50 μF",
+    1
+   ],
+   [
+    "40 μF and 10 μF",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2024-S42-Q32b",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/4/2",
+  "pq": "Q32 (OR)",
+  "model": "(i) Take a cylinder (pillbox) of cross-section A crossing the sheet, its ends parallel to the sheet. By symmetry E is perpendicular to the sheet, so only the two ends contribute: flux = 2EA. Charge enclosed = σA. Gauss: 2EA = σA/ε_0, so E = σ/(2ε_0), directed along the outward normal n̂.\n(ii)(1) E has only an x-component, so only the faces x = 0 and x = 0.1 m count (area 0.01 m^2).\nAt x = 0: E = 2 N/C, flux = −2 × 0.01 = −0.020. At x = 0.1: E = 2.05 N/C, flux = +0.0205.\nNet flux = 5 × 10^-4 N m^2/C.\n(2) q = ε_0φ = 8.85 × 10^-12 × 5 × 10^-4 ≈ 4.4 × 10^-15 C.",
+  "text": "(i) Using Gauss's law, show that the field due to a uniformly charged infinite plane sheet is E = (σ/2ε_0) n̂.<br>(ii) In a region the electric field is E = (5x^2 + 2) î N/C, with x in metres. A cube of side 10 cm has one corner at the origin and edges along the +x, +y and +z axes. Find (1) the electric flux through the cube and (2) the net charge inside it.",
+  "scheme": [
+   [
+    "(i) Gaussian surface and flux 2EA",
+    1.5
+   ],
+   [
+    "E = σ/2ε_0",
+    1.5
+   ],
+   [
+    "(ii)(1) 5 × 10^-4 N m^2/C",
+    1
+   ],
+   [
+    "(2) 4.4 × 10^-15 C",
+    1
+   ]
+  ]
+ }
+]

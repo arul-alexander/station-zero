@@ -1,0 +1,317 @@
+[
+ {
+  "same": "C02-Y2024-S31-Q02",
+  "pq": "Q2"
+ },
+ {
+  "same": "C04-Y2024-S31-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "C05-Y2024-S31-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "C06-Y2024-S31-Q07",
+  "pq": "Q7"
+ },
+ {
+  "same": "C12-Y2024-S31-Q09",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2024-S31-Q11",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2024-S31-Q12",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2024-S31-Q13",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2024-S31-Q14",
+  "pq": "Q14"
+ },
+ {
+  "same": "C04-Y2024-S31-Q15",
+  "pq": "Q15"
+ },
+ {
+  "same": "C09-Y2024-S31-Q16",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2024-S31-Q17a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2024-S31-Q17b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S31-Q18",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2024-S31-Q21",
+  "pq": "Q21"
+ },
+ {
+  "same": "C08-Y2024-S31-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C13-Y2024-S31-Q27",
+  "pq": "Q27"
+ },
+ {
+  "same": "C14-Y2024-S31-Q28a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C14-Y2024-S31-Q28b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S31-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C10-Y2024-S31-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2024-S31-Q31a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C01-Y2024-S31-Q31b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S31-Q32a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C06-Y2024-S31-Q32b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2024-S31-Q33a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2024-S31-Q33b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S21-Q25b",
+  "pq": "Q23"
+ },
+ {
+  "id": "C02-Y2024-S32-Q01",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q1",
+  "model": "The field inside the conductor is zero, so a Gaussian surface within the metal around the cavity encloses zero charge: the cavity wall carries −q. The total is +Q, so the outer surface carries Q + q.",
+  "text": "An isolated conductor with a cavity carries a net charge +Q. A point charge +q is placed inside the cavity. The charges on the cavity wall and on the outer surface are",
+  "opts": [
+   "0 and Q",
+   "−q and Q − q",
+   "−q and Q + q",
+   "0 and Q − q"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2024-S32-Q04",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q4",
+  "model": "Opposite currents repel. Force per unit length = μ_0I^2/(2πa).",
+  "text": "Two thin, long parallel wires a distance a apart carry current I in opposite directions. The wires",
+  "opts": [
+   "repel with μ_0I^2/(2πa^2) per unit length",
+   "attract with μ_0I^2/(2πa^2) per unit length",
+   "attract with μ_0I^2/(2πa) per unit length",
+   "repel with μ_0I^2/(2πa) per unit length"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2024-S32-Q06",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q6",
+  "model": "ε = M dI/dt = 0.02 × (4/0.2) = 0.4 V. I = 0.4/4 = 0.1 A, that is 0.1 C per second.",
+  "text": "Two coils C_1 and C_2 have mutual inductance 20 mH. The current in C_1 falls from 4 A to zero in 0.2 s. C_2 has resistance 4 Ω. The charge flowing through C_2 per second is",
+  "opts": [
+   "4.0 C",
+   "1.5 C",
+   "0.05 C",
+   "0.1 C"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2024-S32-Q08",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q8",
+  "model": "λ = c/f = 3 × 10^8/10^18 = 3 × 10^-10 m = 0.3 nm, in the X-ray range.",
+  "text": "Electromagnetic waves of frequency 1.0 × 10^18 Hz are",
+  "opts": [
+   "infrared rays",
+   "ultraviolet rays",
+   "X-rays",
+   "gamma rays"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2024-S32-Q10",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q10",
+  "model": "The ν-intercept is the threshold frequency ν_0, and φ = hν_0. M_3 has the highest threshold, so φ_3 &gt; φ_2 &gt; φ_1.",
+  "text": "Graphs of stopping potential V_0 against frequency ν for three metals M_1, M_2 and M_3 are parallel straight lines. They cut the ν-axis in the order M_1, then M_2, then M_3 (M_3 at the highest frequency). Their work functions φ_1, φ_2, φ_3 satisfy",
+  "opts": [
+   "φ_1 &gt; φ_2 &gt; φ_3",
+   "φ_2 &gt; φ_3 &gt; φ_1",
+   "φ_3 &gt; φ_2 &gt; φ_1",
+   "φ_2 &gt; φ_1 &gt; φ_3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2024-S32-Q19",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q19",
+  "model": "Any two: (1) Interference is the superposition of waves from two separate coherent sources; diffraction is the superposition of wavelets from different parts of the same wavefront. (2) Interference fringes are (nearly) equally wide; in diffraction the central maximum is twice as wide as the others. (3) Interference bright fringes have (nearly) equal intensity; diffraction maxima fall off rapidly in intensity. (4) Interference minima are almost perfectly dark; diffraction minima are not.",
+  "text": "Write two differences between interference and diffraction of light.",
+  "scheme": [
+   [
+    "Difference 1",
+    1
+   ],
+   [
+    "Difference 2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S32-Q20",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q20",
+  "model": "(i) Photon energy = 1240/500 = 2.48 eV. K_max = 2.48 − 2.14 = 0.34 eV.\n(ii) eV_0 = K_max, so V_0 = 0.34 V.",
+  "text": "Light of wavelength 500 nm falls on caesium (work function 2.14 eV) and ejects electrons. Find (i) the kinetic energy in eV of the fastest electrons and (ii) the stopping potential. (Take hc = 1240 eV nm.)",
+  "scheme": [
+   [
+    "(i) 0.34 eV",
+    1
+   ],
+   [
+    "(ii) 0.34 V",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S32-Q22",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q22",
+  "model": "(a) With no current, the terminal voltage equals the emf: E = 10.0 V.\n(b) V = E − Ir: 6 = 10 − 2r, so r = 2 Ω.\n(c) V = IR: R = 6/2 = 3 Ω (check: E = I(R + r) = 2 × 5 = 10 V).",
+  "text": "A battery of unknown emf E and internal resistance r has a voltmeter across its terminals and is connected through an ammeter and a key K to a resistor R. With K open the voltmeter reads 10.0 V and the ammeter 0 A. With K closed the voltmeter reads 6.0 V and the ammeter 2.0 A. Find (a) E, (b) r and (c) R.",
+  "scheme": [
+   [
+    "(a) 10 V",
+    0.5
+   ],
+   [
+    "(b) r = 2 Ω",
+    1.5
+   ],
+   [
+    "(c) R = 3 Ω",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2024-S32-Q24",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q24",
+  "model": "Reactance is the opposition to ac offered by an inductor (X_L = ωL) or a capacitor (X_C = 1/ωC); it causes a 90° phase difference and dissipates no energy. Impedance is the total opposition of a circuit, including resistance: Z = √(R^2 + (X_L − X_C)^2).\nIdeal inductor: v = v_m sin ωt, i = i_m sin(ωt − π/2) = −i_m cos ωt.\nInstantaneous power p = vi = −v_m i_m sin ωt cos ωt = −(v_m i_m/2) sin 2ωt. Its average over a cycle is zero. (Equivalently P = V_rms I_rms cos 90° = 0.)",
+  "text": "Distinguish between the reactance and the impedance of an ac circuit. Show that an ideal inductor in an ac circuit dissipates no power.",
+  "scheme": [
+   [
+    "Reactance vs impedance",
+    1
+   ],
+   [
+    "Phase of current in inductor",
+    1
+   ],
+   [
+    "Average power zero",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S32-Q26",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/3/2",
+  "pq": "Q26",
+  "model": "In Bohr's model the electron can only be in orbits of energy E_n = −13.6/n^2 eV. When it jumps from a higher level n_i to a lower level n_f it emits a photon of frequency ν = (E_i − E_f)/h. Each pair of levels gives one line, so the spectrum is a set of discrete lines: 1/λ = R(1/n_f^2 − 1/n_i^2).\nDiagram: levels at −13.6, −3.4, −1.51, −0.85 eV ... up to 0. Lyman series: jumps to n = 1 (ultraviolet). Balmer: to n = 2 (visible). Paschen: to n = 3, Brackett: to n = 4, Pfund: to n = 5 (infrared).",
+  "text": "Explain the origin of the spectral lines of hydrogen using Bohr's theory. Draw the energy level diagram of hydrogen showing its spectral series.",
+  "scheme": [
+   [
+    "Origin of lines",
+    1.5
+   ],
+   [
+    "Energy level diagram with series",
+    1.5
+   ]
+  ]
+ }
+]

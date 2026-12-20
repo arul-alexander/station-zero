@@ -1,0 +1,342 @@
+[
+ {
+  "same": "CH02-Y2025-S41-Q01",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH01-Y2025-S41-Q05",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q04",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH09-Y2025-S41-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH07-Y2025-S41-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH09-Y2025-S41-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH04-Y2025-S41-Q14",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q15",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH02-Y2025-S41-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q20",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q17b",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH04-Y2025-S41-Q24",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH09-Y2025-S41-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q22a",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q22b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "CH01-Y2025-S41-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH05-Y2025-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH05-Y2025-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2025-S43-Q02",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q2",
+  "model": "Cr3+ is 3d^3, a half-filled t2g level (t2g^3) in an octahedral field, which is especially stable. Ti3+ and Fe2+ are easily oxidised.",
+  "text": "Which of Ti3+, Cr3+, Fe2+ and Ni2+ is the most stable ion in aqueous solution? (Z: Ti 22, Cr 24, Fe 26, Ni 28)",
+  "opts": [
+   "Ti3+",
+   "Cr3+",
+   "Fe2+",
+   "Ni2+"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2025-S43-Q03",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q3",
+  "model": "A primary amide R-CO-NH2 with Br2 and NaOH gives the amine R-NH2 with one carbon fewer.",
+  "text": "Which compound undergoes the Hoffmann bromamide degradation?",
+  "opts": [
+   "R-NO2",
+   "R-NH2",
+   "R-CH2-NH2",
+   "R-CO-NH2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2025-S43-Q06",
+  "mch": 4,
+  "topic": "Lanthanoids and the lanthanoid contraction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q6",
+  "model": "Because of the lanthanoid contraction, Zr (160 pm) and Hf (159 pm) have almost the same radius. La is a member of the transition series (group 3), only promethium among the lanthanoids is radioactive, and the ionic radius decreases from La3+ to Lu3+.",
+  "text": "Which statement is correct?",
+  "opts": [
+   "La is not really an element of a transition series.",
+   "Zr and Hf have almost identical atomic radii.",
+   "Lanthanoids are radioactive.",
+   "Ionic radius increases from La3+ to Lu3+."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2025-S43-Q09",
+  "mch": 4,
+  "topic": "Catalysis, complexes, interstitial compounds and alloys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q9",
+  "model": "Their variable oxidation states let them form unstable intermediates and switch between states easily (they also provide a surface for adsorption).",
+  "text": "Which property of transition metals lets them act as catalysts?",
+  "opts": [
+   "High melting point",
+   "High ionisation enthalpy",
+   "Alloy formation",
+   "Variable oxidation states"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2025-S43-Q10",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q10",
+  "model": "Fe goes from +2 in FeO to +3 in Fe2O3: one electron per Fe, so 1 F per mole of FeO.",
+  "text": "How much charge is needed to oxidise 1 mol of FeO to Fe2O3?",
+  "opts": [
+   "1 F",
+   "2 F",
+   "3 F",
+   "4 F"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2025-S43-Q19",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q19",
+  "model": "The hydrogen-oxygen fuel cell. A fuel cell converts the energy of combustion of a fuel (here H2 with O2) directly into electrical energy: 2H2 + O2 → 2H2O. Advantages: high efficiency (about 70%), no pollution, and the water produced was used by the astronauts.",
+  "text": "Name and define the cell that supplied electric power in the Apollo space programme. Give one advantage.",
+  "scheme": [
+   [
+    "H2-O2 fuel cell",
+    0.5
+   ],
+   [
+    "Definition",
+    1
+   ],
+   [
+    "One advantage",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2025-S43-Q21b",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q21 (OR)",
+  "model": "[A] halves every hour whatever its starting value: a constant half-life (1 h) marks a first order reaction. Rate = k[A].",
+  "text": "Reactant A decomposes; [A] is 0.88 M at 0 h, 0.44 M at 1 h, 0.22 M at 2 h and 0.11 M at 3 h. Give the order and the rate law.",
+  "scheme": [
+   [
+    "First order",
+    1
+   ],
+   [
+    "Rate = k[A]",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S43-Q20",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q20",
+  "model": "No free Cl-: all four Cl are in the coordination sphere. K2[PdCl4], potassium tetrachloridopalladate(II).",
+  "text": "PdCl2·2KCl gives no AgCl precipitate with AgNO3 solution. Write the structural formula and IUPAC name of the complex.",
+  "scheme": [
+   [
+    "K2[PdCl4]",
+    1
+   ],
+   [
+    "Potassium tetrachloridopalladate(II)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2025-S43-Q26",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q26",
+  "model": "(a) No. Propoxide is a strong base, and with a tertiary halide elimination wins, giving 2-methylpropene. Use the primary halide with the tertiary alkoxide: CH3CH2CH2Cl + (CH3)3C-O-Na+ → (CH3)3C-O-CH2CH2CH3 + NaCl.<br>(b) 2-Methyl-2-propoxypropane.",
+  "text": "(a) Can sodium propoxide and tert-butyl chloride be used to make tert-butyl propyl ether? Explain, and suggest suitable starting materials. (b) Give the IUPAC name of this ether.",
+  "scheme": [
+   [
+    "(a) No, elimination predominates",
+    1
+   ],
+   [
+    "(a) Propyl chloride + sodium tert-butoxide",
+    1
+   ],
+   [
+    "(b) IUPAC name",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2025-S43-Q27",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q27",
+  "model": "Normal molar mass = 40 g mol-1. i = 40/28 = 1.43.<br>NaOH → Na+ + OH- gives n = 2 particles: α = (i − 1)/(n − 1) = 0.43.<br>Dissociation ≈ 43%.",
+  "text": "The molar mass of NaOH in an aqueous solution, found from osmotic pressure at 25 °C, is 28 g mol-1. Find the percentage dissociation of NaOH. (Na 23, O 16, H 1)",
+  "scheme": [
+   [
+    "i = 40/28 = 1.43",
+    1.5
+   ],
+   [
+    "α = (i − 1)/(n − 1)",
+    0.5
+   ],
+   [
+    "≈ 43%",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2025-S43-Q28",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/4/3",
+  "pq": "Q28",
+  "model": "Cell reaction: 2Al + 3Ni2+ → 2Al3+ + 3Ni, n = 6. E° = −0.25 − (−1.66) = 1.41 V.<br>E = E° − (0.059/6) log([Al3+]^2/[Ni2+]^3) = 1.41 − (0.059/6) log(1/0.002) = 1.41 − (0.059/6) log 500.<br>log 500 = 2.699, so E = 1.41 − 0.0265 = 1.38 V.",
+  "text": "Find the voltage at 25 °C of the cell made from the half-cells Al | Al3+ (0.002 M) and Ni | Ni2+ (0.002 M). E°(Ni2+/Ni) = −0.25 V, E°(Al3+/Al) = −1.66 V, log 5 = 0.6990.",
+  "scheme": [
+   [
+    "E° = 1.41 V, n = 6",
+    1
+   ],
+   [
+    "Nernst substitution",
+    1
+   ],
+   [
+    "E ≈ 1.38 V",
+    1
+   ]
+  ]
+ }
+]

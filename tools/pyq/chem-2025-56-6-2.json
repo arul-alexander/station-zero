@@ -1,0 +1,419 @@
+[
+ {
+  "same": "CH01-Y2025-S61-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q19a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q19b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH03-Y2025-S61-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH10-Y2025-S61-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH06-Y2025-S61-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH01-Y2025-S61-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q25a",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q25b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q24",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH03-Y2025-S61-Q23",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH10-Y2025-S61-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2025-S61-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-S61-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2025-S61-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH07-Y2025-S62-Q01",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q1",
+  "model": "Cumene hydroperoxide splits in dilute acid into phenol and acetone (propanone).",
+  "text": "Which by-product forms in the manufacture of phenol from cumene?",
+  "opts": [
+   "Acetaldehyde",
+   "Acetone",
+   "Anisole",
+   "o-Cresol"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2025-S62-Q02",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q2",
+  "model": "Wurtz-Fittig reaction: C6H5Cl + CH3Cl + 2Na (dry ether) → C6H5CH3 + 2NaCl. (CH3Cl/AlCl3 would methylate the ring and keep the Cl.)",
+  "text": "Which reagents convert chlorobenzene to toluene in one step?",
+  "opts": [
+   "NaNO2 + HCl",
+   "CH3Cl, anhydrous AlCl3",
+   "CH3Cl, Fe, dark",
+   "CH3Cl, Na, dry ether"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2025-S62-Q03",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q3",
+  "model": "Oxalate is bidentate: 3 × 2 = 6.",
+  "text": "The coordination number of Fe in [Fe(C2O4)3]3- is",
+  "opts": [
+   "6",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2025-S62-Q04",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q4",
+  "model": "An octahedral MA4B2 complex such as [Co(NH3)4Cl2]+ has cis and trans forms. MA6 and MA5B have only one arrangement.",
+  "text": "Which complex shows geometrical isomerism?",
+  "opts": [
+   "[Co(NH3)6]3+",
+   "[Co(NH3)5Cl]2+",
+   "[Co(NH3)4Cl2]+",
+   "[Co(NH3)5(ONO)]2+"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2025-S62-Q05",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q5",
+  "model": "Sc shows only +3 (it loses all three electrons, 3d^1 4s^2, to reach the noble gas core). Mn, Cr and Cu show several oxidation states.",
+  "text": "Which element does not show variable oxidation states?",
+  "opts": [
+   "Sc",
+   "Mn",
+   "Cr",
+   "Cu"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2025-S62-Q06",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q6",
+  "model": "Ethanol (a mild reducing agent) replaces -N2+ by H: C6H5N2Cl + CH3CH2OH → C6H6 + N2 + CH3CHO + HCl. Cu/HCl gives chlorobenzene, water gives phenol, CuCN gives benzonitrile.",
+  "text": "Which reagent converts benzenediazonium chloride to benzene?",
+  "opts": [
+   "Cu/HCl",
+   "H2O",
+   "CH3CH2OH",
+   "CuCN"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2025-S62-Q07",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q7",
+  "model": "Primary aliphatic amines give unstable diazonium salts that decompose: CH3NH2 + HNO2 → CH3OH + N2 + H2O. Nitrogen gas is evolved.",
+  "text": "Which gas is given off when methylamine reacts with nitrous acid?",
+  "opts": [
+   "NO",
+   "N2",
+   "NH3",
+   "NO2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2025-S62-Q08",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q8",
+  "model": "Chloroform's C-H forms a hydrogen bond with acetone's C=O. These new attractions are stronger than those in the pure liquids, so the vapour pressure is lower than Raoult's law predicts: negative deviation (and a maximum boiling azeotrope at one composition).",
+  "text": "A solution of acetone in chloroform",
+  "opts": [
+   "obeys Raoult's law",
+   "always forms an azeotrope",
+   "shows positive deviation from Raoult's law",
+   "shows negative deviation from Raoult's law"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2025-S62-Q10",
+  "mch": 2,
+  "topic": "Galvanic and electrolytic cells; cell notation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q10",
+  "model": "If an external voltage greater than the cell emf is applied in opposition, current flows the other way and the cell reaction is reversed: electrolysis.",
+  "text": "A galvanic cell behaves like an electrolytic cell when",
+  "opts": [
+   "Ecell = Eext",
+   "Eext &gt; Ecell",
+   "Ecell &gt; Eext",
+   "Ecell = 0"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2025-S62-Q11",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q11",
+  "model": "The reactant in large excess hardly changes in concentration, so it is folded into the constant: k' = k[excess reactant]. So k' depends on the concentration of the reactant present in large excess (and on temperature).",
+  "text": "The rate constant of a pseudo first order reaction",
+  "opts": [
+   "depends only on temperature",
+   "depends on the concentration of the reactant present in small amount",
+   "depends on the concentration of the reactant present in large excess",
+   "does not depend on any concentration"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2025-S62-Q12",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q12",
+  "model": "The C2 keto group reacts with the -OH on C5 to form a five-membered hemiketal ring.",
+  "text": "The furanose ring of fructose forms by reaction between",
+  "opts": [
+   "C1 and C5",
+   "C2 and C5",
+   "C1 and C4",
+   "C1 and C2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2025-S62-Q13",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A): with 5f, 6d and 7s levels so close, different numbers of electrons can be used in bonding.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Actinoids show a wide range of oxidation states.<br>Reason (R): Their 5f, 6d and 7s orbitals have comparable energies.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2025-S62-Q14",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q14",
+  "model": "Both are true, but (R) does not explain (A). Order is found by experiment, so it can take any value, including 0 or 1/2. (R) is a separate fact: the coefficients of the overall equation do not give the order.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The order of a reaction can be zero or fractional.<br>Reason (R): Order cannot be found from the balanced chemical equation.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2025-S62-Q15",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q15",
+  "model": "Both are true and (R) explains (A). A primary amine has two N-H hydrogens for hydrogen bonding, a secondary amine only one, so the primary amine is more associated and boils higher.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): (C2H5)2NH boils lower than n-C4H9NH2.<br>Reason (R): Hydrogen bonding is more extensive in n-C4H9NH2 than in (C2H5)2NH.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2025-S62-Q16",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q16",
+  "model": "(A) is false and (R) is true. The phenoxide ion is stabilised by resonance with the ring, so phenol is more acidic than alcohols.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenol is less acidic than an alcohol.<br>Reason (R): The phenoxide ion is more stable than an alkoxide ion.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2025-S62-Q17",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q17",
+  "model": "For a solution of volatile liquids, the partial vapour pressure of each component equals its mole fraction times its pure vapour pressure: p1 = x1·p1°.<br>In a glucose solution, non-volatile glucose molecules occupy part of the surface, so fewer water molecules can escape per unit time: the vapour pressure falls.",
+  "text": "State Raoult's law for a solution of volatile components. Why is the vapour pressure of an aqueous glucose solution lower than that of water?",
+  "scheme": [
+   [
+    "Raoult's law",
+    1
+   ],
+   [
+    "Non-volatile solute reduces escaping water molecules",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2025-S62-Q21",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q21",
+  "model": "(a) Only the alcoholic -OH is replaced (the phenolic C-O bond has partial double bond character): Cl-CH2-C6H4-OH, 4-(chloromethyl)phenol.<br>(b) Peroxide effect (anti-Markovnikov addition): C6H5-CH2-CH2-CH2-Br, 1-bromo-3-phenylpropane.",
+  "text": "Give the major monohalo products: (a) 4-(hydroxymethyl)phenol (HO-CH2-C6H4-OH, para) + SOCl2; (b) allylbenzene (C6H5-CH2-CH=CH2) + HBr in the presence of peroxide.",
+  "scheme": [
+   [
+    "(a) 4-(Chloromethyl)phenol",
+    1
+   ],
+   [
+    "(b) C6H5CH2CH2CH2Br",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2025-S62-Q22",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/6/2",
+  "pq": "Q22",
+  "model": "(a) Protect, nitrate, deprotect: C6H5NH2 + (CH3CO)2O → C6H5NHCOCH3; + HNO3/H2SO4 → p-O2N-C6H4-NHCOCH3; + H2O/H+ (or OH-) → p-O2N-C6H4-NH2.<br>(b) C6H5NH2 + NaNO2 + 2HCl (273-278 K) → C6H5N2+Cl-; + CuCl/HCl → C6H5Cl + N2.<br>(c) C6H5N2+Cl- + H2O (warm) → C6H5OH + N2 + HCl.",
+  "text": "How would you obtain from aniline (equations only): (a) p-nitroaniline; (b) chlorobenzene; (c) phenol?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ }
+]

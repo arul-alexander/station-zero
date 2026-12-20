@@ -1,0 +1,314 @@
+[
+ {
+  "same": "CH08-Y2025-S51-Q10",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q12",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q01",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH07-Y2025-S51-Q03",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q05",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q06",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q07",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH08-Y2025-S51-Q08",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH08-Y2025-S51-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q17a",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q17b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q18",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q22a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q22b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q23",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH10-Y2025-S51-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2025-S51-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH03-Y2025-S53-Q19",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q19",
+  "model": "(a) Order is found by experiment, molecularity is a theoretical count of colliding species; order can be zero or fractional, molecularity is a whole number; order applies to elementary and complex reactions, molecularity only to elementary steps.<br>(b) Rate = k[X][Y]; new rate = k(2[X])(3[Y]) = 6 times the original.",
+  "text": "(a) Give two differences between order and molecularity. (b) For X + Y → Z, first order in each of X and Y, how does the rate change if [X] is doubled and [Y] tripled?",
+  "scheme": [
+   [
+    "(a) Two differences",
+    1
+   ],
+   [
+    "(b) Six times",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2025-S53-Q20",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q20",
+  "model": "At 443 K the product is ethene (E1 path):<br>Step 1: C2H5-OH + H+ → C2H5-OH2+ (protonation, fast).<br>Step 2: C2H5-OH2+ → CH3-CH2+ + H2O (carbocation, slow).<br>Step 3: CH3-CH2+ → CH2=CH2 + H+ (loss of a proton).",
+  "text": "Write the mechanism of the dehydration of ethanol with conc. H2SO4 at 443 K.",
+  "scheme": [
+   [
+    "Protonation",
+    0.5
+   ],
+   [
+    "Carbocation formation",
+    0.5
+   ],
+   [
+    "Loss of H+ to ethene",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S53-Q21",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q21",
+  "model": "(a) In the carboxylate ion the negative charge is shared equally by two electronegative oxygen atoms (two equivalent resonance structures). In the phenoxide ion it is spread mainly onto less electronegative carbons, so phenoxide is less stable and phenol is the weaker acid.<br>(b) Iodoform test: acetophenone (C6H5COCH3) gives yellow CHI3 with I2/NaOH; benzaldehyde does not. (Or Tollens' test: benzaldehyde gives a silver mirror.)",
+  "text": "(a) Why are carboxylic acids more acidic than phenol? (b) Give a chemical test to distinguish benzaldehyde from acetophenone.",
+  "scheme": [
+   [
+    "(a) Equivalent resonance in carboxylate",
+    1
+   ],
+   [
+    "(b) Test",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S53-Q24",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q24",
+  "model": "(a) Ethylenediaminetetraacetate, EDTA^4-: (-OOCCH2)2N-CH2-CH2-N(CH2COO-)2, binding through two N and four O atoms.<br>(b) In [Ni(CN)4]2-, Ni is +2 (3d^8); the strong field CN- pairs the d electrons, freeing one 3d orbital: dsp2, square planar (diamagnetic). In [Ni(CO)4], Ni is 0 (3d^8 4s^2); CO pushes the 4s electrons into 3d, giving 3d^10, so the 4s and 4p orbitals hybridise: sp3, tetrahedral.",
+  "text": "(a) Name a hexadentate ligand and give its structure. (b) Why is [Ni(CN)4]2- square planar but [Ni(CO)4] tetrahedral? (Ni: Z = 28)",
+  "scheme": [
+   [
+    "(a) EDTA name and structure",
+    1
+   ],
+   [
+    "(b) [Ni(CN)4]2- dsp2",
+    1
+   ],
+   [
+    "(b) [Ni(CO)4] sp3",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2025-S53-Q25",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q25",
+  "model": "(a) Resonance gives the C-X bond partial double bond character; the sp2 carbon holds the bond tightly; the phenyl cation is unstable; and the electron-rich ring repels the nucleophile.<br>(b) The para isomer is symmetrical and fits better in the crystal lattice.<br>(c) Three alkyl groups crowd the carbon and block the backside attack that SN2 needs.",
+  "text": "Account for: (a) haloarenes are less reactive in nucleophilic substitution; (b) p-dichlorobenzene melts higher than the o- and m-isomers; (c) tertiary alkyl halides are the least reactive in SN2.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2025-S53-Q26",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q26",
+  "model": "(a)(i) Cumene + O2 → cumene hydroperoxide, C6H5C(CH3)2-O-OH; with dilute acid it gives C6H5OH + CH3COCH3.<br>(ii) C6H5OCH3 + conc. HNO3/conc. H2SO4 → 2-nitroanisole (minor) + 4-nitroanisole (major).<br>(b) (CH3)3C-I + CH3OH (SN1 at the tertiary carbon).",
+  "text": "(a) Write equations for: (i) the preparation of phenol from cumene; (ii) the nitration of anisole. (b) Complete: (CH3)3C-O-CH3 + HI →",
+  "scheme": [
+   [
+    "(a)(i)",
+    1
+   ],
+   [
+    "(a)(ii)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S53-Q27",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q27",
+  "model": "(a) CH3CH=N-NH-CONH2 (acetaldehyde semicarbazone).<br>(b) Aldol: CH3CH(OH)CH2CHO (3-hydroxybutanal).<br>(c) Hell-Volhard-Zelinsky reaction: ClCH2COOH (chloroethanoic acid).",
+  "text": "Write the products: (a) CH3CHO + NH2CONHNH2; (b) CH3CHO with dil. NaOH; (c) CH3COOH with Cl2/red P, then H2O.",
+  "scheme": [
+   [
+    "(a) Semicarbazone",
+    1
+   ],
+   [
+    "(b) Aldol",
+    1
+   ],
+   [
+    "(c) ClCH2COOH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S53-Q28",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/3",
+  "pq": "Q28",
+  "model": "(a) Vitamin K.<br>(b) Loss of biological activity of a native protein when it is exposed to a physical or chemical change (heat, pH): the secondary and tertiary structures break down while the primary structure stays. Example: egg white coagulates on boiling; milk curdles.",
+  "text": "(a) Name the vitamin needed for blood clotting. (b) What is denaturation of a protein? Give an example.",
+  "scheme": [
+   [
+    "(a) Vitamin K",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(b) Example",
+    1
+   ]
+  ]
+ }
+]

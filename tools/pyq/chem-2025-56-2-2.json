@@ -1,0 +1,345 @@
+[
+ {
+  "same": "CH10-Y2025-S21-Q16",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH09-Y2025-S21-Q15",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH04-Y2025-S21-Q14",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q12",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q10",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q09",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH06-Y2025-S21-Q07",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH05-Y2025-S21-Q06",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH04-Y2025-S21-Q04",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH03-Y2025-S21-Q03",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH03-Y2025-S21-Q02",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q01",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH06-Y2025-S21-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH03-Y2025-S21-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q27b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "CH06-Y2025-S21-Q26",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH09-Y2025-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH01-Y2025-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH05-Y2025-S21-Q05",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH01-Y2025-S12-Q22",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH03-Y2025-S22-Q04",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q4",
+  "model": "(A) is false and (R) is true. For first order, t1/2 = 0.693/k, which has no concentration term, so doubling the concentration leaves the half-life unchanged.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): In a first order reaction, doubling the reactant concentration doubles the half-life.<br>Reason (R): The half-life of a first order reaction does not depend on the initial concentration.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2025-S22-Q18",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q18",
+  "model": "Rate = k[A]^2.<br>(i) k(2[A])^2 = 4k[A]^2: the rate becomes 4 times.<br>(ii) k([A]/2)^2 = k[A]^2/4: the rate becomes one quarter.",
+  "text": "A reaction is second order in a reactant. How does the rate change if its concentration is (i) doubled; (ii) halved?",
+  "scheme": [
+   [
+    "(i) 4 times",
+    1
+   ],
+   [
+    "(ii) One quarter",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2025-S22-Q19",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q19",
+  "model": "A = Na2CrO4 (sodium chromate); B = Na2Cr2O7 (sodium dichromate); C = K2Cr2O7 (potassium dichromate); D = Na2SO4 (sulphite is oxidised to sulphate).",
+  "text": "FeCr2O4 fused with Na2CO3 in air gives a yellow solution of A. Acidifying A gives B. B reacts with KCl to give orange C. Acidified C oxidises Na2SO3 to D. Identify A, B, C and D.",
+  "scheme": [
+   [
+    "A, B",
+    1
+   ],
+   [
+    "C, D",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S22-Q20",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q20",
+  "model": "Co3+ is 3d^6. NH3 pairs the six electrons into three 3d orbitals, leaving two inner 3d orbitals free: d2sp3, inner orbital (low spin, diamagnetic).<br>Ni2+ is 3d^8. Its eight d electrons fill at least four 3d orbitals, so two inner 3d orbitals cannot be emptied, so the outer 4d orbitals are used: sp3d2, outer orbital (paramagnetic, 2 unpaired).",
+  "text": "Explain why [Co(NH3)6]3+ is an inner orbital complex whereas [Ni(NH3)6]2+ is an outer orbital complex. (Z: Co 27, Ni 28)",
+  "scheme": [
+   [
+    "[Co(NH3)6]3+: d6 paired, d2sp3",
+    1
+   ],
+   [
+    "[Ni(NH3)6]2+: d8, sp3d2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2025-S22-Q21b",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q21 (OR)",
+  "model": "2NH3 → N2 + 3H2. Rate = k = 2.5 × 10^-4 mol L-1 s-1 = −(1/2)d[NH3]/dt = d[N2]/dt = (1/3)d[H2]/dt.<br>d[N2]/dt = 2.5 × 10^-4 mol L-1 s-1; d[H2]/dt = 3 × 2.5 × 10^-4 = 7.5 × 10^-4 mol L-1 s-1.",
+  "text": "The decomposition of NH3 on a platinum surface is zero order, k = 2.5 × 10^-4 mol L-1 s-1. Find the rates of formation of N2 and H2.",
+  "scheme": [
+   [
+    "Rate = k for zero order",
+    0.5
+   ],
+   [
+    "d[N2]/dt = 2.5 × 10^-4",
+    0.5
+   ],
+   [
+    "d[H2]/dt = 7.5 × 10^-4",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2025-S22-Q23",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q23",
+  "model": "Kohlrausch's law: Λ°m(CH3COOH) = Λ°m(CH3COONa) + Λ°m(HCl) − Λ°m(NaCl) = 91 + 426 − 126 = 391 S cm2 mol-1.<br>α = Λm/Λ°m = 48.1/391 ≈ 0.123.",
+  "text": "Find Λ°m of acetic acid and its degree of dissociation if its molar conductivity is 48.1 S cm2 mol-1. Λ°m(HCl) = 426, Λ°m(NaCl) = 126, Λ°m(CH3COONa) = 91 S cm2 mol-1.",
+  "scheme": [
+   [
+    "Kohlrausch combination",
+    1
+   ],
+   [
+    "Λ°m = 391 S cm2 mol-1",
+    1
+   ],
+   [
+    "α ≈ 0.123",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2025-S22-Q24",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q24",
+  "model": "(a) Cr2+ → Cr3+ gives d^3 (stable half-filled t2g^3), so Cr2+ readily loses an electron. Mn3+ → Mn2+ gives d^5 (stable half-filled), so Mn3+ readily gains one.<br>(b) The 4d and 5d elements of a group have almost the same radii (e.g. Zr and Hf); the lanthanoids are hard to separate; basicity of the hydroxides falls from La(OH)3 to Lu(OH)3.<br>(c) Zinc: it has no unpaired d electrons (3d^10 4s^2), so its metallic bonding is weak.",
+  "text": "(a) Both are d4 ions, yet Cr2+ is strongly reducing and Mn3+ strongly oxidising. Why? (b) Give two consequences of the lanthanoid contraction. (c) Which 3d element has the lowest enthalpy of atomisation, and why?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b) Two consequences",
+    1
+   ],
+   [
+    "(c) Zinc, weak metallic bonding",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S22-Q25",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q25",
+  "model": "(a) Dichloridobis(ethane-1,2-diamine)iron(III) ion.<br>(b) Tetraammineaquabromidocobalt(III) sulphate.<br>(c) Tetracyanidonickelate(II) ion.",
+  "text": "Give the IUPAC names: (a) [Fe(en)2Cl2]+; (b) [Co(NH3)4(H2O)Br]SO4; (c) [Ni(CN)4]2-.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S22-Q26a",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q26",
+  "model": "(a) A carbonyl compound forms a hydrazone with NH2NH2, which on heating with KOH in ethylene glycol loses N2: R2C=O → R2C=NNH2 → R2CH2. E.g. CH3COCH3 → CH3CH2CH3.<br>(b) Toluene is oxidised by chromyl chloride (CrO2Cl2) in CS2 to a chromium complex, which hydrolyses to benzaldehyde: C6H5CH3 → C6H5CHO.<br>(c) An aldehyde with no α-hydrogen, heated with conc. NaOH, disproportionates: one molecule is oxidised and one reduced. 2HCHO + conc. NaOH → CH3OH + HCOONa.",
+  "text": "Explain, with equations: (a) Wolff-Kishner reduction; (b) Etard reaction; (c) Cannizzaro reaction.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S22-Q28",
+  "mch": 10,
+  "topic": "Amino acids",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/2",
+  "pq": "Q28",
+  "model": "(a) Glucose oxime: CH(=N-OH)-(CHOH)4-CH2OH.<br>(b) As zwitterions (H3N+-CHR-COO-) they have an acidic -NH3+ group and a basic -COO- group, so they react with both acids and bases.<br>(c) It is water soluble and is excreted in urine.",
+  "text": "(a) Give the product of D-glucose with H2N-OH. (b) Why are amino acids amphoteric? (c) Why can vitamin C not be stored in the body?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ }
+]

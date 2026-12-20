@@ -1,0 +1,310 @@
+[
+ {
+  "same": "CH04-Y2025-S51-Q12",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q01",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q11",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH07-Y2025-S51-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q04",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q06",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH08-Y2025-S51-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q02",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH08-Y2025-S51-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH06-Y2025-S51-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH08-Y2025-S51-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q17a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q17b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH03-Y2025-S51-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q22a",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH01-Y2025-S51-Q22b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "CH05-Y2025-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2025-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH09-Y2025-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2025-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2025-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH03-Y2025-S52-Q19",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q19",
+  "model": "(a) The rate constant k is the rate of the reaction when the concentration of each reactant is unity (1 mol L-1).<br>(b) Units of k are (mol L-1)^(1−n) s-1; L mol-1 s-1 means 1 − n = −1, so n = 2: second order.",
+  "text": "(a) Define the rate constant. (b) What is the order of a reaction whose rate constant is 4.5 × 10^-5 L mol-1 s-1?",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Second order",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2025-S52-Q20",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q20",
+  "model": "At 413 K the product is diethyl ether (SN2 on a protonated alcohol):<br>Step 1: C2H5-OH + H+ → C2H5-OH2+ (protonation).<br>Step 2: A second ethanol molecule attacks: C2H5-OH + C2H5-OH2+ → C2H5-O(H)+-C2H5 + H2O.<br>Step 3: Loss of a proton: C2H5-O(H)+-C2H5 → C2H5-O-C2H5 + H+.",
+  "text": "Write the mechanism of the dehydration of ethanol with conc. H2SO4 at 413 K.",
+  "scheme": [
+   [
+    "Protonation",
+    0.5
+   ],
+   [
+    "Nucleophilic attack by second ethanol, loss of water",
+    0.5
+   ],
+   [
+    "Deprotonation to diethyl ether",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S52-Q21",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q21",
+  "model": "(a) Iodoform test: warm with I2 and NaOH. Pentan-2-one (CH3CO- group) gives a yellow precipitate of CHI3; pentan-3-one does not.<br>(b) R-CO-R' + 4[H] (Zn-Hg, conc. HCl) → R-CH2-R' + H2O, e.g. CH3COCH3 → CH3CH2CH3.",
+  "text": "(a) Give a chemical test to distinguish pentan-3-one from pentan-2-one. (b) Write an equation for the Clemmensen reduction.",
+  "scheme": [
+   [
+    "(a) Iodoform test",
+    1
+   ],
+   [
+    "(b) Clemmensen equation",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S52-Q24",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q24",
+  "model": "(a) Ni2+ is 3d^8. Cl- is a weak field ligand, so the two unpaired 3d electrons stay unpaired; the 4s and three 4p orbitals hybridise: sp3, tetrahedral, paramagnetic (2 unpaired electrons).<br>(b) Three isomers: the trans form (Cl atoms opposite, optically inactive) and the cis form (Cl atoms adjacent), which exists as a pair of enantiomers (d and l).",
+  "text": "(a) Using valence bond theory, explain the geometry and magnetic nature of [NiCl4]2-. (Ni: Z = 28) (b) Draw the possible isomers of [Co(en)2Cl2]+.",
+  "scheme": [
+   [
+    "(a) 3d^8, sp3",
+    1
+   ],
+   [
+    "(a) Tetrahedral, paramagnetic",
+    1
+   ],
+   [
+    "(b) trans + cis pair of enantiomers",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2025-S52-Q25",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q25",
+  "model": "(a) 1-Chloropropane. It is a primary halide with an unhindered carbon, so it reacts by SN2, in which the nucleophile attacks from the back and inverts the configuration. (2-Chloro-2-methylpropane reacts by SN1.)<br>(b) B, but-2-ene. By Saytzeff's rule the major alkene is the more substituted one (more alkyl groups on the double-bond carbons), which is more stable.",
+  "text": "(a) Which of 1-chloropropane and 2-chloro-2-methylpropane reacts with aqueous alkali with inversion of configuration, and why? (b) CH3CH2CH(Br)CH3 + alc. KOH gives CH3CH2CH=CH2 (A) and CH3CH=CHCH3 (B). Which is the major product, and why?",
+  "scheme": [
+   [
+    "(a) 1-Chloropropane, SN2",
+    1
+   ],
+   [
+    "(b) B, but-2-ene",
+    1
+   ],
+   [
+    "(b) Saytzeff rule reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2025-S52-Q26",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q26",
+  "model": "(a) R-X + R'-O-Na+ → R-O-R' + NaX, e.g. CH3Br + C2H5ONa → CH3-O-C2H5 + NaBr.<br>(b) Steam distillation. o-Nitrophenol has intramolecular hydrogen bonding, so its molecules are not associated and it is steam volatile. p-Nitrophenol has intermolecular hydrogen bonding, its molecules associate and it is much less volatile, so it stays behind.",
+  "text": "(a) Write an equation for the Williamson synthesis. (b) How can o-nitrophenol and p-nitrophenol be separated? Explain the principle.",
+  "scheme": [
+   [
+    "(a) Equation",
+    1
+   ],
+   [
+    "(b) Steam distillation",
+    1
+   ],
+   [
+    "(b) Intra vs intermolecular H-bonding",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S52-Q27",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q27",
+  "model": "P forms ammonium acetate with NH3, so P = CH3COOH (ethanoic acid).<br>Heating ammonium acetate loses water: Q = CH3CONH2 (ethanamide).<br>CH3COOH + PCl5 → CH3COCl + POCl3 + HCl, so R = CH3COCl (ethanoyl chloride).",
+  "text": "Identify P, Q and R: P reacts with NH3 to give CH3COO-NH4+, which on heating gives Q. P reacts with PCl5 to give R.",
+  "scheme": [
+   [
+    "P = CH3COOH",
+    1
+   ],
+   [
+    "Q = CH3CONH2",
+    1
+   ],
+   [
+    "R = CH3COCl",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S52-Q28",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/5/2",
+  "pq": "Q28",
+  "model": "(a) Vitamin B12.<br>(b) Globular proteins are spherical (chains coiled up) and water soluble, e.g. insulin, albumin. Fibrous proteins are fibre-like (parallel chains held by H-bonds and disulphide bonds) and insoluble in water, e.g. keratin, myosin.",
+  "text": "(a) Name the vitamin whose deficiency causes pernicious anaemia. (b) Give two differences between globular and fibrous proteins.",
+  "scheme": [
+   [
+    "(a) Vitamin B12",
+    1
+   ],
+   [
+    "(b) Two differences",
+    2
+   ]
+  ]
+ }
+]

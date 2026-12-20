@@ -1,0 +1,280 @@
+[
+ {
+  "same": "CH07-Y2025-S41-Q12",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q10",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH04-Y2025-S41-Q09",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH09-Y2025-S41-Q08",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q07",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH01-Y2025-S41-Q05",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH04-Y2025-S41-Q06",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH02-Y2025-S41-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q17a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q17b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH05-Y2025-S41-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH02-Y2025-S41-Q19",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH09-Y2025-S41-Q26",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH02-Y2025-S41-Q23",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q22a",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2025-S41-Q22b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-S41-Q24",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH01-Y2025-S41-Q25",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2025-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH01-Y2025-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH03-Y2025-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2025-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH05-Y2025-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH05-Y2025-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH02-Y2025-S42-Q09",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q9",
+  "model": "E = E° − (0.059/2) log([Mg2+]/[Ag+]^2). As the cell runs, [Mg2+] rises and [Ag+] falls, so the log term grows and E decreases (it reaches zero at equilibrium).",
+  "text": "In the cell reaction 2Ag+(aq) + Mg(s) → 2Ag(s) + Mg2+(aq), E°cell = 2.96 V. As the reaction proceeds, the cell voltage",
+  "opts": [
+   "stays constant",
+   "decreases as [Mg2+] increases",
+   "increases as [Ag+] increases",
+   "increases as [Mg2+] increases"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2025-S42-Q10",
+  "mch": 4,
+  "topic": "Magnetic properties and colour",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q10",
+  "model": "Unpaired electrons: Ti3+ 3d^1 (1), Cr3+ 3d^3 (3), Mn2+ 3d^5 (5), Ni2+ 3d^8 (2). μ = √(n(n+2)) is largest for Mn2+ (5.92 BM).",
+  "text": "Which ion has the highest magnetic moment: Ti3+, Cr3+, Mn2+ or Ni2+? (Z: Ti 22, Cr 24, Mn 25, Ni 28)",
+  "opts": [
+   "Ti3+",
+   "Cr3+",
+   "Mn2+",
+   "Ni2+"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2025-S42-Q11",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q11",
+  "model": "The reaction needs a primary amide: CH3CONH2 + Br2 + 4NaOH → CH3NH2 + Na2CO3 + 2NaBr + 2H2O.",
+  "text": "Which compound undergoes the Hoffmann bromamide degradation?",
+  "opts": [
+   "CH3NO2",
+   "CH3NH2",
+   "CH3CONH2",
+   "CH3CH2NH2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2025-S42-Q12",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q12",
+  "model": "H2O → ½O2 + 2H+ + 2e-. Each mole of water gives 2 mol of electrons, so 2 F.",
+  "text": "How much charge is needed to oxidise 1 mol of H2O to O2?",
+  "opts": [
+   "1 F",
+   "2 F",
+   "3 F",
+   "4 F"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2025-S42-Q13",
+  "mch": 4,
+  "topic": "Magnetic properties and colour",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q13",
+  "model": "(A) is true and (R) is false. Cu+ is 3d^10: the 3d orbitals are completely filled, so there are no unpaired electrons and the salts are diamagnetic.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Copper(I) salts are diamagnetic.<br>Reason (R): In the Cu+ ion the 3d orbitals are partly filled.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2025-S42-Q14",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q14",
+  "model": "(A) is false and (R) is true. In acetanilide the N lone pair is also delocalised onto the C=O of the acetyl group, so it is less available for a proton: acetanilide is a weaker base than aniline.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Acetanilide is more basic than aniline.<br>Reason (R): Acetylation of aniline lowers the electron density on nitrogen.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2025-S42-Q22",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q22",
+  "model": "(a) No. Methoxide is a strong base as well as a nucleophile, and with a tertiary halide elimination wins: the product is mainly 2-methylpropene. Use the primary halide with the bulky alkoxide instead: CH3Br + (CH3)3C-O-Na+ → (CH3)3C-O-CH3 + NaBr.<br>(b) 2-Methoxy-2-methylpropane.",
+  "text": "(a) Can sodium methoxide and tert-butyl bromide be used to make tert-butyl methyl ether? Explain, and suggest suitable starting materials. (b) Give the IUPAC name of this ether.",
+  "scheme": [
+   [
+    "(a) No, elimination predominates",
+    1
+   ],
+   [
+    "(a) CH3Br + sodium tert-butoxide",
+    1
+   ],
+   [
+    "(b) 2-Methoxy-2-methylpropane",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2025-S42-Q28",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/4/2",
+  "pq": "Q28",
+  "model": "2,4-DNP: A is a carbonyl compound. No Tollens'/Fehling's: a ketone. Iodoform test: it has a CH3CO- group. So A = CH3COCH2CH3, butan-2-one.<br>B = CHI3, triiodomethane (iodoform).<br>Drastic oxidation of butan-2-one breaks the C-C bonds next to C=O, giving C = CH3COOH, ethanoic acid.",
+  "text": "Compound A, C4H8O, gives a positive 2,4-DNP test and a yellow precipitate B with sodium hypoiodite. A does not react with Tollens' or Fehling's reagent, and drastic oxidation with KMnO4 gives a carboxylic acid C. Identify A, B and C and name them (IUPAC).",
+  "scheme": [
+   [
+    "A: butan-2-one",
+    1
+   ],
+   [
+    "B: CHI3, triiodomethane",
+    1
+   ],
+   [
+    "C: ethanoic acid",
+    1
+   ]
+  ]
+ }
+]

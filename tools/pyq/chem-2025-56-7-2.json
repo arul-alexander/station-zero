@@ -1,0 +1,423 @@
+[
+ {
+  "same": "CH03-Y2025-S71-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q19a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q19b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH03-Y2025-S71-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH06-Y2025-S71-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH07-Y2025-S71-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2025-S71-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2025-S71-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q23a",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q23b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "CH01-Y2025-S71-Q22",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH09-Y2025-S71-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-S71-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2025-S71-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2025-S72-Q01",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q1",
+  "model": "The highest oxidation state usually equals the total of ns and (n−1)d electrons: 3d6 4s2 (Fe) 8 but Fe rarely exceeds +6; 3d5 4s1 (Cr) +6; 3d5 4s2 (Mn) +7; 3d3 4s2 (V) +5. Mn reaches +7 (in MnO4-), the highest.",
+  "text": "Which outer electronic configuration gives the highest oxidation state?",
+  "opts": [
+   "3d^6 4s^2",
+   "3d^5 4s^1",
+   "3d^5 4s^2",
+   "3d^3 4s^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2025-S72-Q02",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q2",
+  "model": "ΔTf depends on the number of solute particles per gram: i/M. Glucose 1/180, urea 1/60, KCl 2/74.5 = 0.0268, CaCl2 3/111 = 0.0270. CaCl2 gives the most particles, so it freezes lowest.",
+  "text": "Which 1% (by mass) aqueous solution has the lowest freezing point?",
+  "opts": [
+   "1% KCl",
+   "1% glucose",
+   "1% urea",
+   "1% CaCl2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2025-S72-Q03",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q3",
+  "model": "The A√C term vanishes as C → 0: Λm° is the limiting molar conductivity at infinite dilution.",
+  "text": "Kohlrausch's relation for strong electrolytes is Λm = Λm° − A√C. When does Λm equal Λm°?",
+  "opts": [
+   "As C → 1",
+   "As C → 0",
+   "As C → ∞",
+   "As C → A"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2025-S72-Q04",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q4",
+  "model": "k = rate/[A]^2 = (mol L-1 s-1)/(mol L-1)^2 = mol-1 L s-1.",
+  "text": "The unit of the rate constant of a second order reaction is",
+  "opts": [
+   "s-1",
+   "mol L-1 s-1",
+   "mol-1 L s-1",
+   "mol-2 L s-1"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2025-S72-Q06",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q6",
+  "model": "Only the chloride outside the square brackets is free (ionisable). There is one, so 1 mol AgCl.",
+  "text": "How many moles of AgCl precipitate when excess AgNO3 is added to 1 mol of [Co(NH3)4Cl2]Cl?",
+  "opts": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH06-Y2025-S72-Q07",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q7",
+  "model": "Swarts reaction: an alkyl chloride or bromide is heated with a metallic fluoride such as AgF, Hg2F2, CoF2 or SbF3.",
+  "text": "Alkyl fluorides are best made by the",
+  "opts": [
+   "Finkelstein reaction",
+   "Swarts reaction",
+   "Sandmeyer reaction",
+   "Wurtz reaction"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2025-S72-Q08",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q8",
+  "model": "The reaction goes through a carbocation (Lucas reagent), so reactivity follows carbocation stability: 1° &lt; 2° &lt; 3°.",
+  "text": "For R-OH + HCl (ZnCl2) → R-Cl + H2O, the order of reactivity of alcohols is",
+  "opts": [
+   "1° &lt; 2° &lt; 3°",
+   "2° &lt; 1° &lt; 3°",
+   "3° &gt; 1° &lt; 2°",
+   "1° &gt; 2° &gt; 3°"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2025-S72-Q09",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q9",
+  "model": "In water, phenol ionises partly to phenoxide, which is strongly activated; all ortho and para positions are brominated: a white precipitate of 2,4,6-tribromophenol.",
+  "text": "Phenol reacts with bromine water to give",
+  "opts": [
+   "2,4-dibromophenol",
+   "2-bromophenol",
+   "2,4,6-tribromophenol",
+   "4-bromophenol"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2025-S72-Q10",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q10",
+  "model": "The primary amine formed is itself a nucleophile and reacts further, so ammonolysis gives a mixture of primary, secondary and tertiary amines (and the quaternary salt).",
+  "text": "When an alkyl iodide reacts with ammonia (ammonolysis), the product is",
+  "opts": [
+   "a primary amine only",
+   "a secondary amine only",
+   "a tertiary amine only",
+   "a mixture of amines"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2025-S72-Q11",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q11",
+  "model": "A secondary amine gives an N,N-disubstituted sulphonamide with no acidic N-H, so it does not dissolve in alkali. (CH3)2NH is secondary; (CH3)3N does not react; the primary amines give alkali-soluble products.",
+  "text": "Amine X reacts with Hinsberg's reagent, and the product is insoluble in alkali. X is",
+  "opts": [
+   "(CH3)2NH",
+   "(CH3)3N",
+   "CH3CH2NH2",
+   "C6H5NH2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2025-S72-Q12",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q12",
+  "model": "Vitamin C (ascorbic acid) deficiency causes scurvy (bleeding gums).",
+  "text": "Scurvy is caused by deficiency of",
+  "opts": [
+   "Vitamin A",
+   "Vitamin B2",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2025-S72-Q13",
+  "mch": 7,
+  "topic": "Physical properties: boiling point and solubility",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A). Intramolecular H-bonding keeps o-nitrophenol molecules unassociated, so it distils with steam; p-nitrophenol is associated by intermolecular H-bonds and stays behind.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): A mixture of o-nitrophenol and p-nitrophenol can be separated by steam distillation.<br>Reason (R): o-Nitrophenol is steam volatile because of intramolecular hydrogen bonding.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2025-S72-Q14",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q14",
+  "model": "(A) is true and (R) is false. The higher pressure raises the boiling point of water (to about 120 °C), and food cooks faster at the higher temperature.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Cooking time is shorter in a pressure cooker.<br>Reason (R): The boiling point of water inside a pressure cooker is lowered.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2025-S72-Q15",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q15",
+  "model": "Both are true and (R) explains (A): electrons arrange themselves to reach the extra-stable empty, half-filled or full 5f subshell.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The electronic configurations of actinoids show irregularities.<br>Reason (R): The f0, f7 and f14 configurations have different (extra) stabilities.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2025-S72-Q16",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A). In maltose C1 of one glucose is linked to C4 of the other, so the second unit's C1 hemiacetal is free and can open to -CHO, which reduces Tollens' and Fehling's reagents.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Maltose is a reducing sugar.<br>Reason (R): One of its two glucose units can open in solution to expose a free aldehyde group.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2025-S72-Q20",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q20",
+  "model": "Amylose: unbranched chain of α-D-glucose units with C1-C4 links; water soluble; about 15-20% of starch. Amylopectin: branched, with C1-C4 links along chains and C1-C6 links at branch points; insoluble in water; about 80-85% of starch.",
+  "text": "Give two differences between amylose and amylopectin.",
+  "scheme": [
+   [
+    "Unbranched vs branched (C1-C6)",
+    1
+   ],
+   [
+    "Second difference (solubility / proportion)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S72-Q22",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q22",
+  "model": "(a) Essential amino acids cannot be made in the body and must come from the diet; non-essential ones are made in the body.<br>(b) A peptide linkage is the amide bond -CO-NH- between two amino acids (in proteins); a glycosidic linkage is the -O- link between two monosaccharide units (in carbohydrates).<br>(c) Fibrous: parallel chains held by H-bonds and disulphide bonds, fibre-like, insoluble (keratin). Globular: chains coiled into spheres, water soluble (insulin).",
+  "text": "Distinguish between: (a) essential and non-essential amino acids; (b) a peptide linkage and a glycosidic linkage; (c) fibrous and globular proteins.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2025-S72-Q17",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/7/2",
+  "pq": "Q17",
+  "model": "A solution shows negative deviation when its vapour pressure is lower than Raoult's law predicts, because the A-B attractions are stronger than A-A and B-B (ΔHmix &lt; 0, ΔVmix &lt; 0). Example: chloroform + acetone (or nitric acid + water). Large negative deviation gives a maximum boiling azeotrope (e.g. 68% HNO3 + water, boiling at 393.5 K).",
+  "text": "What is meant by negative deviation from Raoult's law? Give an example. What type of azeotrope does negative deviation produce?",
+  "scheme": [
+   [
+    "Definition with reason",
+    1
+   ],
+   [
+    "Example",
+    0.5
+   ],
+   [
+    "Maximum boiling azeotrope",
+    0.5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,436 @@
+[
+ {
+  "same": "CH03-Y2025-S71-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q19a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q19b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH06-Y2025-S71-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q23a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q23b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "CH01-Y2025-S71-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH06-Y2025-S71-Q25",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2025-S71-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH07-Y2025-S71-Q26",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH05-Y2025-S71-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH09-Y2025-S71-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2025-S71-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2025-S71-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-S71-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2025-S71-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2025-S73-Q01",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q1",
+  "model": "They rise to a maximum near the middle (most unpaired d electrons for metallic bonding, around d^5) and then fall as the d electrons pair up.",
+  "text": "Across a transition series, as atomic number increases, the melting points",
+  "opts": [
+   "first increase and then decrease",
+   "increase steadily",
+   "first decrease and then increase",
+   "stay the same"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2025-S73-Q02",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q2",
+  "model": "π depends on particles per gram of solute, i/M: glucose 1/180, urea 1/60, KCl 2/74.5 = 0.0268, CaCl2 3/111 = 0.0270. CaCl2 is highest.",
+  "text": "Which 1% (by mass) aqueous solution has the highest osmotic pressure?",
+  "opts": [
+   "1% KCl",
+   "1% glucose",
+   "1% urea",
+   "1% CaCl2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2025-S73-Q03",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q3",
+  "model": "Platinum electrodes (coated with platinum black) are used because platinum is inert and does not react with the solution.",
+  "text": "A conductivity cell usually has two electrodes made of",
+  "opts": [
+   "copper",
+   "platinum",
+   "zinc",
+   "iron"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2025-S73-Q04",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q4",
+  "model": "ln[R] = ln[R]0 − kt, a straight line of slope −k. (A log10 plot would have slope −k/2.303.)",
+  "text": "For a first order reaction, the slope of the plot of ln[R] against time is",
+  "opts": [
+   "+k",
+   "+k/2.303",
+   "−k",
+   "−k/2.303"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2025-S73-Q06",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q6",
+  "model": "All three chlorides are outside the coordination sphere and ionisable: 3 mol AgCl.",
+  "text": "How many moles of AgCl precipitate when excess AgNO3 is added to 1 mol of [Co(NH3)6]Cl3?",
+  "opts": [
+   "0",
+   "3",
+   "6",
+   "4"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2025-S73-Q07",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q7",
+  "model": "For the same alkyl group, reactivity follows leaving group ability (weakest C-X bond): R-I &gt; R-Br &gt; R-Cl &gt; R-F.",
+  "text": "Which haloalkane reacts fastest by SN2?",
+  "opts": [
+   "CH3CH2I",
+   "CH3CH2Br",
+   "CH3CH2Cl",
+   "CH3CH2F"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2025-S73-Q08",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q8",
+  "model": "Phenol neutralises aqueous NaOH, so it is acidic (phenoxide is resonance stabilised). Alcohols do not react with aqueous NaOH.",
+  "text": "The reaction C6H5OH + NaOH(aq) → C6H5O-Na+ + H2O shows that phenol is",
+  "opts": [
+   "basic",
+   "neutral",
+   "acidic",
+   "amphoteric"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2025-S73-Q09",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q9",
+  "model": "Concentrated nitric acid nitrates all ortho and para positions: 2,4,6-trinitrophenol (picric acid).",
+  "text": "Phenol reacts with concentrated HNO3 to give",
+  "opts": [
+   "salicylic acid",
+   "picric acid",
+   "benzoic acid",
+   "phthalic acid"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2025-S73-Q10",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q10",
+  "model": "It rearranges to p-aminobenzenesulphonic acid, sulphanilic acid (which exists as a zwitterion).",
+  "text": "Anilinium hydrogensulphate heated at 453-473 K gives mainly",
+  "opts": [
+   "2-aminobenzenesulphonic acid",
+   "benzenesulphonic acid",
+   "2-aminobenzoic acid",
+   "sulphanilic acid"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2025-S73-Q11",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q11",
+  "model": "Only primary amines give the carbylamine test. Triethylamine, (CH3CH2)3N, is tertiary.",
+  "text": "Which amine does not give the foul smell of an isocyanide when heated with chloroform and ethanolic KOH?",
+  "opts": [
+   "CH3CH2NH2",
+   "(CH3)2CH-CH2-NH2",
+   "(CH3CH2)3N",
+   "C6H5NH2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2025-S73-Q12",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q12",
+  "model": "Thiamine deficiency causes beri-beri. Cheilosis is from B2 deficiency and convulsions from B6 deficiency.",
+  "text": "Deficiency of vitamin B1 (thiamine) causes",
+  "opts": [
+   "convulsions",
+   "beri-beri",
+   "cheilosis (fissuring at the corners of the mouth)",
+   "muscular weakness"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2025-S73-Q13",
+  "mch": 7,
+  "topic": "Physical properties: boiling point and solubility",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q13",
+  "model": "(A) is false and (R) is true. The two isomers are separated by steam distillation, which works because only the o-isomer (intramolecular H-bonding) is steam volatile.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): A mixture of o-nitrophenol and p-nitrophenol can be separated by fractional distillation.<br>Reason (R): o-Nitrophenol is steam volatile because of intramolecular hydrogen bonding.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2025-S73-Q14",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q14",
+  "model": "Both are true and (R) explains (A): dissolving a gas is exothermic, so more O2 dissolves in cold water, giving aquatic life more oxygen.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aquatic species are more comfortable in cold water than in warm water.<br>Reason (R): The solubility of oxygen in water falls as temperature rises.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2025-S73-Q15",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q15",
+  "model": "Both are true, but (R) does not explain (A). Zn has a stable full 3d^10 4s^2 configuration, so its 4s electron is hard to remove; Cr (3d^5 4s^1) loses its single 4s electron easily. Zn's classification is a separate fact.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The first ionisation enthalpy of Cr is lower than that of Zn.<br>Reason (R): Zinc is not regarded as a transition element.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2025-S73-Q16",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A): water-soluble vitamins are readily lost in urine, so they must be supplied regularly in the diet (vitamin B12 is an exception).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Vitamin C cannot be stored in the body.<br>Reason (R): Vitamin C is water soluble and is excreted in urine.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2025-S73-Q17",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q17",
+  "model": "(a) Negative deviation. Heat is released (ΔHmix &lt; 0) because the A-B attractions are stronger than A-A and B-B, so fewer molecules escape and the vapour pressure is lower than predicted.<br>(b) An azeotrope boils at constant temperature with the same composition in liquid and vapour, so distillation cannot change its composition.",
+  "text": "(a) Liquids A and B warm up on mixing. Which deviation from Raoult's law does the solution show, and why? (b) Why can an azeotrope not be separated by fractional distillation?",
+  "scheme": [
+   [
+    "(a) Negative deviation with reason",
+    1
+   ],
+   [
+    "(b) Same composition in liquid and vapour",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2025-S73-Q18",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q18",
+  "model": "Molecularity is the number of species that collide in a single step, so it is defined only for an elementary (one-step) reaction; a complex reaction has several steps with different molecularities, and the overall value has no meaning. Order is found from the experimental rate law, which exists for any reaction; for a complex reaction it is fixed by the slowest step.",
+  "text": "Why does molecularity apply only to elementary reactions, while order applies to both elementary and complex reactions?",
+  "scheme": [
+   [
+    "Molecularity: single-step collision count",
+    1
+   ],
+   [
+    "Order: experimental, from rate law of any reaction",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S73-Q19",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q19",
+  "model": "DNA has 2-deoxyribose sugar; RNA has ribose. DNA has thymine; RNA has uracil instead. DNA is a double-stranded helix; RNA is single stranded. DNA carries heredity and replicates; RNA directs protein synthesis.",
+  "text": "Give two differences between DNA and RNA.",
+  "scheme": [
+   [
+    "First difference",
+    1
+   ],
+   [
+    "Second difference",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S73-Q26",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/7/3",
+  "pq": "Q26",
+  "model": "(a) CHO-(CHOH)4-CH2OH + HCN → CH(OH)(CN)-(CHOH)4-CH2OH (glucose cyanohydrin).<br>(b) CHO-(CHOH)4-CH2OH + [O] (Br2 water) → COOH-(CHOH)4-CH2OH (gluconic acid).<br>(c) CHO-(CHOH)4-CH2OH + 5(CH3CO)2O → CHO-(CH-OCOCH3)4-CH2-OCOCH3 (glucose pentaacetate) + 5CH3COOH.",
+  "text": "Write the reactions of D-glucose with (a) HCN; (b) bromine water; (c) acetic anhydride.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ }
+]

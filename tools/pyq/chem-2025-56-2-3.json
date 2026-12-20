@@ -1,0 +1,280 @@
+[
+ {
+  "same": "CH03-Y2025-S21-Q02",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q01",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH04-Y2025-S21-Q04",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH03-Y2025-S21-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH05-Y2025-S21-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH05-Y2025-S21-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH06-Y2025-S21-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q10",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH04-Y2025-S21-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH10-Y2025-S21-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH09-Y2025-S21-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH05-Y2025-S21-Q20",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH03-Y2025-S21-Q17a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q27b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "CH01-Y2025-S21-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH09-Y2025-S21-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2025-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH03-Y2025-S22-Q04",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH04-Y2025-S13-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH03-Y2025-S22-Q21b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH06-Y2025-S21-Q26",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH08-Y2025-S22-Q26a",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2025-S13-Q28",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH07-Y2025-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S21-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH03-Y2025-S23-Q18",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q18",
+  "model": "The rate law expresses the rate in terms of the molar concentrations of the reactants, each raised to a power found by experiment: rate = k[A]^x[B]^y. The rate constant k is the rate when every reactant concentration is unity.<br>(a) s-1: first order. (b) mol-1 L s-1: second order.",
+  "text": "What are the rate law and the rate constant of a reaction? Give the order of a reaction whose rate constant has units (a) s-1; (b) mol-1 L s-1.",
+  "scheme": [
+   [
+    "Rate law",
+    0.5
+   ],
+   [
+    "Rate constant",
+    0.5
+   ],
+   [
+    "(a) First order",
+    0.5
+   ],
+   [
+    "(b) Second order",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2025-S23-Q21",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q21",
+  "model": "(a) The electron-withdrawing -NO2 group at the para position pulls electron density from the ring and stabilises the negative intermediate, so the nucleophile attacks much more easily.<br>(b) KCN is ionic: the cyanide ion can attack through C or N, and attack through carbon gives the stronger C-C bond (nitrile). AgCN is mainly covalent, so only the nitrogen lone pair is free, giving the isocyanide.",
+  "text": "Give reasons: (a) p-chloronitrobenzene gives p-nitrophenol with aqueous NaOH at 443 K, while chlorobenzene needs 623 K and 300 atm. (b) Chloroethane gives propanenitrile with KCN but ethyl isocyanide with AgCN.",
+  "scheme": [
+   [
+    "(a) -NO2 withdraws electrons",
+    1
+   ],
+   [
+    "(b) Ionic KCN vs covalent AgCN",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2025-S23-Q22",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q22",
+  "model": "x(CO2) = p/KH = 3.34 × 10^5/1.67 × 10^8 = 2.0 × 10^-3.<br>540 g of water = 540/18 = 30 mol. For a dilute solution n(CO2) ≈ x × n(water) = 2.0 × 10^-3 × 30 = 6.0 × 10^-2 mol.",
+  "text": "Henry's law constant for CO2 in water is 1.67 × 10^8 Pa at 298 K. Find the moles of CO2 in 540 g of soda water packed under a CO2 pressure of 3.34 × 10^5 Pa.",
+  "scheme": [
+   [
+    "x = 2 × 10^-3",
+    1
+   ],
+   [
+    "n(water) = 30 mol",
+    1
+   ],
+   [
+    "n(CO2) = 0.06 mol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2025-S23-Q23",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q23",
+  "model": "(a) Fuel cells convert chemical energy directly into electricity at about 70% efficiency (thermal plants about 40%) and cause no pollution.<br>(b) Zinc has a more negative reduction potential than iron, so it is oxidised in preference and protects the iron (sacrificial protection).<br>(c) DC electrolyses the solution and changes its composition (and polarises the electrodes).",
+  "text": "Give reasons: (a) fuel cells are preferred to thermal plants for producing electricity; (b) iron in a galvanised pipe does not rust even where the zinc coating is broken; (c) DC is not used when measuring electrolytic conductance.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2025-S23-Q24",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q24",
+  "model": "(a) Mn2+ has the extra-stable half-filled d^5 configuration, so Mn is easily oxidised to Mn2+.<br>(b) The steady decrease in atomic and ionic radii from La to Lu, caused by the poor shielding of one 4f electron by another as the nuclear charge rises.<br>(c) Their (n−1)d subshell is full (d^10), so no d electrons take part in metallic bonding; the interatomic forces are weak.",
+  "text": "(a) E°(Mn2+/Mn) is −1.18 V. Why is it much more negative than for the neighbouring elements? (b) What is the lanthanoid contraction? (c) Why are Zn, Cd and Hg soft metals?",
+  "scheme": [
+   [
+    "(a) Stable d^5",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(c) Weak metallic bonding",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S23-Q25",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/2/3",
+  "pq": "Q25",
+  "model": "(a)(i) Co3+ is 3d^6; NH3 pairs all six electrons, leaving two 3d orbitals for d2sp3 hybridisation: octahedral, diamagnetic.<br>(ii) Ni2+ is 3d^8; Cl- is weak field, two electrons stay unpaired; sp3, tetrahedral, paramagnetic.<br>(b) Δo &gt; P gives low spin: t2g^5 eg^0.",
+  "text": "(a) Using valence bond theory, give the hybridisation and magnetic behaviour of (i) [Co(NH3)6]Cl3; (ii) K2[NiCl4]. (Z: Co 27, Ni 28) (b) Write the d electron configuration of a d5 ion when Δo &gt; P.",
+  "scheme": [
+   [
+    "(a)(i) d2sp3, diamagnetic",
+    1
+   ],
+   [
+    "(a)(ii) sp3, paramagnetic",
+    1
+   ],
+   [
+    "(b) t2g^5 eg^0",
+    1
+   ]
+  ]
+ }
+]

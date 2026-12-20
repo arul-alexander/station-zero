@@ -1,0 +1,326 @@
+[
+ {
+  "same": "CH02-Y2025-Q02",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH06-Y2025-Q07",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH05-Y2025-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH08-Y2025-Q09",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH04-Y2025-Q04",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH07-Y2025-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH01-Y2025-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH09-Y2025-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH10-Y2025-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH10-Y2025-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH07-Y2025-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH06-Y2025-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH05-Y2025-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH08-Y2025-Q19",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2025-Q17a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH01-Y2025-Q17b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH06-Y2025-Q26a",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2025-Q26b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH09-Y2025-Q27",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH03-Y2025-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH02-Y2025-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2025-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH04-Y2025-Q03",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH01-Y2025-Q01",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH06-Y2025-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH09-Y2025-S12-Q17",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH07-Y2025-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2025-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2025-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "id": "CH04-Y2025-S13-Q18",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q18",
+  "model": "(a) In neutral or faintly alkaline solution, permanganate is reduced to MnO2 and thiosulphate is oxidised to sulphate: 8MnO4- + 3S2O3^2- + H2O → 8MnO2 + 6SO4^2- + 2OH-.<br>(b) Cr2O7^2- + 3Sn2+ + 14H+ → 2Cr3+ + 3Sn4+ + 7H2O.",
+  "text": "Complete and balance: (a) 8MnO4- + 3S2O3^2- + H2O → (b) Cr2O7^2- + 3Sn2+ + 14H+ →",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S13-Q21",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q21",
+  "model": "(a) Sucrose → α-D-glucose + β-D-fructose.<br>(b) Lactose → β-D-galactose + β-D-glucose.",
+  "text": "What are the hydrolysis products of (a) sucrose; (b) lactose?",
+  "scheme": [
+   [
+    "(a) Glucose + fructose",
+    1
+   ],
+   [
+    "(b) Galactose + glucose",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2025-S13-Q22",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q22",
+  "model": "x(CO2) = p/KH = 2.53 × 10^5/1.67 × 10^8 = 1.52 × 10^-3.<br>500 mL of water ≈ 500 g = 500/18 = 27.8 mol. Since x is small, n(CO2) ≈ x × n(water) = 1.52 × 10^-3 × 27.8 ≈ 4.2 × 10^-2 mol.",
+  "text": "Henry's law constant for CO2 in water is 1.67 × 10^8 Pa at 298 K. Find the moles of CO2 in 500 mL of soda water packed under a CO2 pressure of 2.53 × 10^5 Pa at 298 K.",
+  "scheme": [
+   [
+    "x = p/KH = 1.52 × 10^-3",
+    1
+   ],
+   [
+    "n(water) = 27.8 mol",
+    1
+   ],
+   [
+    "n(CO2) ≈ 0.042 mol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2025-S13-Q23",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q23",
+  "model": "E°cell = −0.40 − (−0.74) = 0.34 V; n = 6.<br>ΔrG° = −nFE° = −6 × 96500 × 0.34 = −196 860 J mol-1 ≈ −196.9 kJ mol-1.<br>log Kc = −ΔrG°/(2.303RT) = 196860/(2.303 × 8.314 × 298) ≈ 34.5.",
+  "text": "Find ΔrG° and log Kc at 298 K for 2Cr(s) + 3Cd2+(aq) → 2Cr3+(aq) + 3Cd(s). E°(Cr3+/Cr) = −0.74 V, E°(Cd2+/Cd) = −0.40 V, R = 8.314 J K-1 mol-1, F = 96500 C mol-1.",
+  "scheme": [
+   [
+    "E° = 0.34 V, n = 6",
+    0.5
+   ],
+   [
+    "ΔrG° = −196.9 kJ mol-1",
+    1.5
+   ],
+   [
+    "log Kc ≈ 34.5",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2025-S13-Q24",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q24",
+  "model": "log(k2/k1) = Ea/(2.303R) × (T2 − T1)/(T1T2).<br>0.602 = Ea/(2.303 × 8.314) × 20/(293 × 313).<br>Ea = 0.602 × 19.147 × 293 × 313/20 ≈ 52 850 J mol-1 = 52.9 kJ mol-1.",
+  "text": "The rate of a reaction becomes four times when the temperature rises from 293 K to 313 K. Find the activation energy, assuming it does not change with temperature. (log 4 = 0.602, R = 8.314 J K-1 mol-1)",
+  "scheme": [
+   [
+    "Arrhenius two-temperature equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ea ≈ 52.9 kJ mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2025-S13-Q28",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q28",
+  "model": "(a) A protein in the form found in a living system, with its natural shape and biological activity.<br>(b) A nucleoside (base + pentose sugar) joined to a phosphate group at C5' of the sugar: base + sugar + phosphate.<br>(c) An amino acid the body cannot make, so it must come from the diet (e.g. valine, lysine).",
+  "text": "Define: (a) native protein; (b) nucleotide; (c) essential amino acid.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S13-Q32a",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q32",
+  "model": "(a) Fe2+ is 3d^6. H2O is a weak field ligand, so the electrons do not pair (4 unpaired); the outer 4s, 4p and 4d orbitals are used: sp3d2, octahedral, paramagnetic (high spin, outer orbital complex).<br>(b) Ni2+ is 3d^8. Cl- is a weak field ligand, so two electrons stay unpaired; 4s and 4p hybridise: sp3, tetrahedral, paramagnetic.",
+  "text": "Give the hybridisation, shape and magnetic behaviour of (a) [Fe(H2O)6]2+ and (b) [NiCl4]2-. (Z: Fe 26, Ni 28)",
+  "scheme": [
+   [
+    "(a) Configuration and weak field",
+    1
+   ],
+   [
+    "(a) sp3d2, octahedral, paramagnetic",
+    1.5
+   ],
+   [
+    "(b) Configuration and weak field",
+    1
+   ],
+   [
+    "(b) sp3, tetrahedral, paramagnetic",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2025-S13-Q32b",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2025 · 56/1/3",
+  "pq": "Q32 (OR)",
+  "model": "(a)(i) Aquacyanidobis(ethane-1,2-diamine)cobalt(III) ion. (ii) Tetrachloridoplatinate(II) ion. (iii) Tetraamminechloridonitrito-O-chromium(III) ion.<br>(b) The spectrochemical series lists ligands in order of increasing field strength (crystal field splitting they cause), found from the light absorbed by their complexes: I- &lt; Br- &lt; Cl- &lt; F- &lt; OH- &lt; H2O &lt; NH3 &lt; en &lt; CN- &lt; CO. A strong field ligand gives Δo &gt; P, so electrons pair (low spin); a weak field ligand gives Δo &lt; P, so they stay unpaired (high spin).",
+  "text": "(a) Give IUPAC names: (i) [Co(H2O)(CN)(en)2]2+; (ii) [PtCl4]2-; (iii) [Cr(NH3)4Cl(ONO)]+. (b) What is the spectrochemical series? How does a strong field ligand differ from a weak field ligand?",
+  "scheme": [
+   [
+    "(a)(i)",
+    1
+   ],
+   [
+    "(a)(ii)",
+    1
+   ],
+   [
+    "(a)(iii)",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(b) Strong vs weak field",
+    1
+   ]
+  ]
+ }
+]

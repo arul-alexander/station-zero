@@ -1,0 +1,440 @@
+[
+ {
+  "same": "CH01-Y2025-S61-Q08",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH10-Y2025-S61-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH03-Y2025-S61-Q18",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q19a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q19b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q24",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH03-Y2025-S61-Q23",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH06-Y2025-S61-Q26",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q25a",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH05-Y2025-S61-Q25b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "CH07-Y2025-S61-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2025-S61-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2025-S61-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2025-S61-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2025-S61-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2025-S61-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH07-Y2025-S63-Q01",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q1",
+  "model": "The acid first protonates the -OH group (R-OH + H+ → R-OH2+), turning it into a good leaving group (water). The carbocation forms next, then a proton is lost.",
+  "text": "When an alcohol is dehydrated to an alkene by heating with conc. H2SO4, the first step is",
+  "opts": [
+   "Formation of an ester",
+   "Formation of a carbocation",
+   "Protonation of the alcohol",
+   "Elimination of water"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH06-Y2025-S63-Q02",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q2",
+  "model": "Fittig reaction: 2C6H5Cl + 2Na (dry ether) → C6H5-C6H5 + 2NaCl.",
+  "text": "Which reagents convert chlorobenzene to diphenyl in one step?",
+  "opts": [
+   "Chlorobenzene, Na, dry ether",
+   "Benzene, anhydrous AlCl3",
+   "Chlorobenzene, Fe, dark",
+   "NaNO2 + HCl"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2025-S63-Q03",
+  "mch": 5,
+  "topic": "Structural isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q3",
+  "model": "Linkage isomerism needs an ambidentate ligand. In [Co(NH3)5(ONO)]2+ the nitrite binds through O; it can also bind through N (nitro), giving [Co(NH3)5(NO2)]2+.",
+  "text": "Which complex can show linkage isomerism?",
+  "opts": [
+   "[Co(NH3)5Cl]2+",
+   "[Co(NH3)4Cl2]Br2",
+   "[Co(H2O)6]3+",
+   "[Co(NH3)5(ONO)]2+"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2025-S63-Q04",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q4",
+  "model": "Melting points peak near the middle of the 3d series where more unpaired d electrons take part in metallic bonding. Cr (3d^5 4s^1, six unpaired electrons) melts highest of these; Zn (d^10) is lowest, and Mn is low because its d^5 electrons are held tightly.",
+  "text": "Which transition metal has the highest melting point?",
+  "opts": [
+   "Sc",
+   "Cr",
+   "Mn",
+   "Zn"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2025-S63-Q06",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q6",
+  "model": "Sandmeyer reaction: C6H5N2+Cl- + CuCN → C6H5CN + N2 + CuCl.",
+  "text": "Which reagent converts benzenediazonium chloride to benzonitrile?",
+  "opts": [
+   "Cu/HCl",
+   "CH3CN",
+   "CuCN",
+   "AgCN"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2025-S63-Q07",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q7",
+  "model": "For ethyl amines in water the order is 2° &gt; 3° &gt; 1° &gt; aniline: (C2H5)2NH is strongest. Aniline is weakest because its lone pair is delocalised into the ring.",
+  "text": "Which is the strongest base in aqueous solution?",
+  "opts": [
+   "(C2H5)2NH",
+   "(C2H5)3N",
+   "C2H5NH2",
+   "C6H5NH2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2025-S63-Q08",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q8",
+  "model": "Acetone and chloroform hydrogen bond to each other more strongly than in the pure liquids (negative deviation), so the molecules pack closer: ΔVmix &lt; 0 and the volume is less than 50 mL.",
+  "text": "30 mL of acetone is mixed with 20 mL of chloroform. The volume of the solution is",
+  "opts": [
+   "10 mL",
+   "less than 50 mL",
+   "greater than 50 mL",
+   "50 mL"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH02-Y2025-S63-Q09",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q9",
+  "model": "Direct current electrolyses the solution, changing its composition (and polarising the electrodes). AC is used instead.",
+  "text": "The resistance of an ionic solution is not measured with DC because",
+  "opts": [
+   "it changes the composition of the solution",
+   "it can cause sparks and shocks",
+   "it does not affect the composition of the solution",
+   "it converts an electrolytic cell into a galvanic cell"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2025-S63-Q10",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q10",
+  "model": "Primary valence = oxidation state = +3 (three Cl- outside). Secondary valence = coordination number = 3 en × 2 = 6.",
+  "text": "The primary and secondary valences of Co in [Co(en)3]Cl3 are",
+  "opts": [
+   "3, 3",
+   "0, 3",
+   "6, 3",
+   "3, 6"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2025-S63-Q11",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q11",
+  "model": "A is the pre-exponential or frequency factor, related to the frequency of collisions.",
+  "text": "In the Arrhenius equation k = A e^(−Ea/RT), A is the",
+  "opts": [
+   "number of effective collisions",
+   "frequency factor",
+   "fraction of collisions",
+   "threshold energy"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2025-S63-Q12",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q12",
+  "model": "They are anomers: they differ only in the configuration at C1, the hemiacetal carbon.",
+  "text": "α-D-glucose and β-D-glucose differ in",
+  "opts": [
+   "the size of the hemiacetal ring",
+   "the configuration at C2",
+   "the number of -OH groups",
+   "the configuration at C1"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2025-S63-Q13",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q13",
+  "model": "Both are true, but (R) does not explain (A). The larger contraction comes from the poorer shielding by 5f electrons. The wide range of oxidation states comes from the close energies of 5f, 6d and 7s.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The actinoid contraction from element to element is greater than the lanthanoid contraction.<br>Reason (R): Actinoids show a wide range of oxidation states.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2025-S63-Q14",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q14",
+  "model": "(A) is false: molecularity is a theoretical count of the species colliding in an elementary step; it is order that is found by experiment. (R) is true.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The molecularity of a reaction is found by experiment.<br>Reason (R): Molecularity applies only to elementary reactions, not to complex ones.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2025-S63-Q15",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q15",
+  "model": "(A) is true and (R) is false. The primary amine has two N-H hydrogens and the secondary amine only one, so hydrogen bonding is more extensive in n-butylamine, which therefore boils higher.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): (C2H5)2NH boils lower than n-C4H9NH2.<br>Reason (R): Hydrogen bonding is more extensive in (C2H5)2NH than in n-C4H9NH2.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2025-S63-Q16",
+  "mch": 7,
+  "topic": "Classification, nomenclature and structure",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A): repulsion between the two alkyl groups opens the angle to about 111.7°.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The C-O-C bond angle in ethers is slightly larger than the tetrahedral angle.<br>Reason (R): The two bulky alkyl groups repel each other.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2025-S63-Q17",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q17",
+  "model": "Osmotic pressure is the extra pressure that must be applied to a solution to just stop solvent flowing into it through a semipermeable membrane.<br>It is measured at room temperature (proteins are not damaged by heat), and even dilute solutions of macromolecules give a measurable osmotic pressure, while ΔTb or ΔTf would be far too small.",
+  "text": "Define osmotic pressure. Why is the osmotic pressure method preferred for finding the molar masses of macromolecules such as proteins and polymers?",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "Room temperature and measurable for dilute solutions",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2025-S63-Q19",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q19",
+  "model": "(a) Free radical bromination at the benzylic carbon: o-O2N-C6H4-CH(Br)-CH3, 1-(1-bromoethyl)-2-nitrobenzene.<br>(b) Friedel-Crafts acylation; Cl is ortho/para directing: 4-chloroacetophenone (major) and 2-chloroacetophenone (minor).",
+  "text": "Give the products: (a) 1-ethyl-2-nitrobenzene (o-nitroethylbenzene) heated with Br2; (b) chlorobenzene + CH3COCl with anhydrous AlCl3.",
+  "scheme": [
+   [
+    "(a) Benzylic bromide",
+    1
+   ],
+   [
+    "(b) o- and p-chloroacetophenone",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2025-S63-Q22",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q22",
+  "model": "(a) Heat: C6H5COONH4 → C6H5CONH2 + H2O; then Hoffmann bromamide degradation: C6H5CONH2 + Br2 + 4NaOH → C6H5NH2 + Na2CO3 + 2NaBr + 2H2O.<br>(b) Reduce: C6H5NO2 + Sn/HCl (or Fe/HCl) → C6H5NH2; diazotise: + NaNO2 + 2HCl at 273-278 K → C6H5N2+Cl-.<br>(c) Bromine water: C6H5NH2 + 3Br2 → 2,4,6-tribromoaniline (white ppt) + 3HBr.",
+  "text": "How would you obtain: (a) aniline from ammonium benzoate; (b) benzenediazonium chloride from nitrobenzene; (c) 2,4,6-tribromoaniline from aniline?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2025-S63-Q28",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2025 · 56/6/3",
+  "pq": "Q28",
+  "model": "ΔTf = 0.3 K, so molality m = 0.3/1.86 = 0.161 mol kg-1.<br>In 1 kg of water (55.5 mol), mole fraction of solute x2 ≈ 0.161 × 18/1000 = 2.9 × 10^-3.<br>Δp = x2 × p° = 2.9 × 10^-3 × 24.8 ≈ 0.072 mm Hg.",
+  "text": "Pure water has vapour pressure 24.8 mm Hg at 298 K. Find the lowering of vapour pressure of an aqueous solution that freezes at −0.3 °C. (Kf of water = 1.86 K kg mol-1)",
+  "scheme": [
+   [
+    "m = 0.16 mol kg-1",
+    1
+   ],
+   [
+    "x2 ≈ 2.9 × 10^-3",
+    1
+   ],
+   [
+    "Δp ≈ 0.072 mm Hg",
+    1
+   ]
+  ]
+ }
+]

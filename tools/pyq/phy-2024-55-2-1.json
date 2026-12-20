@@ -1,0 +1,960 @@
+[
+ {
+  "id": "C01-Y2024-S21-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q1",
+  "model": "a = qE/m and d = (1/2)at^2, so t = √(2dm/(qE)) ∝ √m. t_P/t_Q = √(m_P/m_Q).",
+  "text": "Particles P and Q have the same charge but masses m_P and m_Q. Starting from rest in a uniform electric field E, they cover equal distances in times t_P and t_Q. Ignoring gravity, t_P/t_Q is",
+  "opts": [
+   "m_P/m_Q",
+   "m_Q/m_P",
+   "√(m_P/m_Q)",
+   "√(m_Q/m_P)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2024-S21-Q02",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q2",
+  "model": "v_d = eEτ/m with E = V/l, so v_d ∝ V. Halving V halves v_d.",
+  "text": "Electrons drift at speed v_d in a conductor with potential difference V across it. If V is halved, the drift speed becomes",
+  "opts": [
+   "v_d/2",
+   "v_d",
+   "2v_d",
+   "4v_d"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2024-S21-Q03",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q3",
+  "model": "2πr = 4.4 m, so r = 0.7 m. m = IA = 1.0 × (22/7) × 0.49 = 1.54 A m^2.",
+  "text": "A wire 4.4 m long is bent into a circular loop and carries 1.0 A. The magnetic moment of the loop is",
+  "opts": [
+   "0.7 A m^2",
+   "1.54 A m^2",
+   "2.10 A m^2",
+   "3.5 A m^2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2024-S21-Q04",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q4",
+  "model": "B · n̂ = (1.0 × 0.6 + 0.5 × 0.8) mT = 1.0 mT. Area = π(0.1)^2 = 0.0314 m^2. φ = 10^-3 × 0.0314 = 31.4 μWb.",
+  "text": "A circular coil of radius 10 cm is in a magnetic field B = (1.0 î + 0.5 ĵ) mT, with the outward unit normal to the coil (0.6 î + 0.8 ĵ). The flux through the coil is",
+  "opts": [
+   "0.314 μWb",
+   "3.14 μWb",
+   "31.4 μWb",
+   "1.256 μWb"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2024-S21-Q05",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q5",
+  "model": "The same core flux links both coils, and an ideal transformer loses no power. Current and voltage change in inverse proportion.",
+  "text": "Which of current, voltage, power and magnetic flux is the same in the primary and secondary of an ideal transformer?",
+  "opts": [
+   "current only",
+   "voltage only",
+   "power only",
+   "magnetic flux and power"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2024-S21-Q06",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q6",
+  "model": "V_R and V_L are 90° apart: V^2 = V_R^2 + V_L^2 = 2V_R^2, so V_R = 100√2/√2 = 100 V.",
+  "text": "A resistor and an ideal inductor are in series with a 100√2 V (rms), 50 Hz ac source. A voltmeter reads the same across the resistor as across the inductor. That reading is",
+  "opts": [
+   "100√2 V",
+   "100 V",
+   "50√2 V",
+   "50 V"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C08-Y2024-S21-Q07",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q7",
+  "model": "Ultraviolet runs from about 400 nm down to about 1 nm, so 10 nm is ultraviolet.",
+  "text": "Electromagnetic waves of wavelength 10 nm are",
+  "opts": [
+   "infrared",
+   "ultraviolet",
+   "gamma rays",
+   "X-rays"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2024-S21-Q08",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q8",
+  "model": "λ_0 = hc/φ_0 = 1240 eV nm/3.315 eV ≈ 375 nm.",
+  "text": "A photosensitive surface has work function 3.315 eV. Its cut-off wavelength is",
+  "opts": [
+   "150 nm",
+   "200 nm",
+   "375 nm",
+   "500 nm"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2024-S21-Q09",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q9",
+  "model": "E_C − E_A = (E_C − E_B) + (E_B − E_A), and E = hc/λ, so 1/λ_3 = 1/λ_1 + 1/λ_2.",
+  "text": "Energy levels A, B and C of an atom have E_A < E_B < E_C. The wavelengths emitted in the transitions C → B, B → A and C → A are λ_1, λ_2 and λ_3. Then",
+  "opts": [
+   "λ_1^2 + λ_2^2 = λ_3^2",
+   "1/λ_1 + 1/λ_2 = 1/λ_3",
+   "λ_1 + λ_2 + λ_3 = 0",
+   "λ_1 + λ_2 = λ_3"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C12-Y2024-S21-Q10",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q10",
+  "model": "At closest approach all the kinetic energy is electric potential energy: K = k(2e)(Ze)/d, so d ∝ 1/K.",
+  "text": "In the Geiger-Marsden experiment, an alpha particle with kinetic energy K heads for a gold nucleus, stops momentarily at distance d and turns back. d is proportional to",
+  "opts": [
+   "1/√K",
+   "√K",
+   "1/K",
+   "K"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2024-S21-Q11",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q11",
+  "model": "Phosphorus is pentavalent and donates an electron. Al, B and In are trivalent and make p-type silicon.",
+  "text": "n-type silicon is made by doping pure silicon with",
+  "opts": [
+   "Al",
+   "B",
+   "P",
+   "In"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2024-S21-Q12",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q12",
+  "model": "The applied voltage adds to the built-in barrier, so the barrier rises and the depletion region widens.",
+  "text": "When a p-n junction diode is reverse biased",
+  "opts": [
+   "the barrier height falls and the depletion region widens",
+   "the barrier height rises and the depletion region widens",
+   "the barrier height falls and the depletion region shrinks",
+   "the barrier height rises and the depletion region shrinks"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2024-S21-Q13",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q13",
+  "model": "Both true, and R explains A: intensity sets the number of photons per second, each releasing at most one electron.",
+  "text": "Assertion (A): For a given frequency and accelerating potential, the photoelectric current rises with the intensity of the light.<br>Reason (R): Brighter light means more photoelectrons emitted per second, and so a larger photocurrent.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C06-Y2024-S21-Q14",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q14",
+  "model": "Both true. But the inductor having no resistive loss does not explain why Lenz's law follows from energy conservation (that comes from the work needed against the opposing induced current).",
+  "text": "Assertion (A): Lenz's law follows from the law of conservation of energy.<br>Reason (R): An ideal inductor has no power loss.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-S21-Q15",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q15",
+  "model": "Both true, and R explains A: r = p/(qB), and the electron and proton have the same momentum and charges of the same size.",
+  "text": "Assertion (A): An electron and a proton enter a magnetic field B with the same momentum p, perpendicular to B. Both move on circles of the same radius.<br>Reason (R): The radius of the path of a particle of charge q and mass m in field B is r = mv/(qB).",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C09-Y2024-S21-Q16",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q16",
+  "model": "A is true: the final image is inverted, so the magnification is negative. R is false for the same reason.",
+  "text": "Assertion (A): The magnifying power of a compound microscope is negative.<br>Reason (R): The final image is erect relative to the object.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2024-S21-Q17",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q17",
+  "model": "Resistivity is the resistance of a piece of the material of unit length and unit cross-sectional area (R = ρl/A).\nρ = m/(ne^2τ), so (a) ρ ∝ 1/n, (b) ρ ∝ 1/τ.",
+  "text": "Define the resistivity of a conductor. How does it depend on (a) the number density n of free electrons, (b) their relaxation time τ?",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "(a) ρ ∝ 1/n",
+    0.5
+   ],
+   [
+    "(b) ρ ∝ 1/τ",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2024-S21-Q18a",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q18",
+  "model": "x_1 = a cos ωt and x_2 = a cos(ωt + φ). x = x_1 + x_2 = 2a cos(φ/2) cos(ωt + φ/2), so the resultant amplitude is 2a cos(φ/2).\nI = K(amplitude)^2 = 4Ka^2 cos^2(φ/2) = 4I_0 cos^2(φ/2), where I_0 = Ka^2 is the intensity of each wave.",
+  "text": "Two waves, each of amplitude a and angular frequency ω, from two coherent sources meet at a point with phase difference φ. Derive the resultant intensity there.",
+  "scheme": [
+   [
+    "Writing the two waves",
+    0.5
+   ],
+   [
+    "Resultant amplitude 2a cos(φ/2)",
+    0.5
+   ],
+   [
+    "I ∝ amplitude^2",
+    0.5
+   ],
+   [
+    "I = 4I_0 cos^2(φ/2)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2024-S21-Q18b",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q18 (OR)",
+  "model": "(i) The fringes become less sharp and finally vanish. For sharp fringes the source size s and its distance S from the slits must satisfy s/S < λ/d; bringing the source closer raises s/S, so patterns from different parts of the source overlap and wash out.\n(ii) Fringe width β = λD/d falls, so the fringes crowd together and become harder to see (they vanish if d is too large).",
+  "text": "In Young's double-slit experiment, what happens to the pattern when (i) the source slit is moved closer to the plane of the two slits, (ii) the separation between the two slits is increased? Justify.",
+  "scheme": [
+   [
+    "(i) Fringes fade and vanish",
+    0.5
+   ],
+   [
+    "Reason: s/S < λ/d is violated",
+    0.5
+   ],
+   [
+    "(ii) Fringe width decreases",
+    0.5
+   ],
+   [
+    "β = λD/d",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-S21-Q19",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q19",
+  "model": "1/f_a = (1.52 − 1)(1/R_1 − 1/R_2) and 1/f_l = (1.52/1.65 − 1)(1/R_1 − 1/R_2).\nf_l/f_a = 0.52/(1.52/1.65 − 1) = 0.52/(−0.0788) = −6.6, so f_l = −6.6 × 15 = −99 cm.\nIt becomes a diverging lens (behaves like a concave lens).",
+  "text": "A convex lens of glass (n = 1.52) has focal length 15.0 cm in air. Find its focal length in a liquid of refractive index 1.65. What kind of lens does it become?",
+  "scheme": [
+   [
+    "Lens maker's formula in air and in liquid",
+    0.5
+   ],
+   [
+    "Ratio f_l/f_a = −6.6",
+    0.5
+   ],
+   [
+    "f_l = −99 cm",
+    0.5
+   ],
+   [
+    "Diverging",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S21-Q20",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q20",
+  "model": "Δm = 6 × 1.007825 + 6 × 1.008665 − 12.000000 = 0.09894 u.\nBE = 0.09894 × 931.5 ≈ 92.16 MeV.",
+  "text": "The carbon isotope ¹²C (Z = 6) has a mass of 12.000000 u. Find the binding energy of its nucleus. m_p = 1.007825 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c^2.",
+  "scheme": [
+   [
+    "BE = [Zm_p + (A − Z)m_n − M] × 931.5",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "Δm = 0.09894 u",
+    0.5
+   ],
+   [
+    "BE ≈ 92.16 MeV",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2024-S21-Q21",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q21",
+  "model": "(a) It decreases: an acceptor level forms just above the top of the valence band, so electrons need very little energy to move up to it.\n(b) It decreases: a donor level forms just below the bottom of the conduction band, so its electrons need very little energy to reach the conduction band.",
+  "text": "How does the effective energy gap of an intrinsic semiconductor change when it is doped with (a) a trivalent impurity, (b) a pentavalent impurity? Justify each.",
+  "scheme": [
+   [
+    "(a) Decreases",
+    0.5
+   ],
+   [
+    "Acceptor level just above valence band",
+    0.5
+   ],
+   [
+    "(b) Decreases",
+    0.5
+   ],
+   [
+    "Donor level just below conduction band",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S21-Q22",
+  "mch": 3,
+  "topic": "Kirchhoff's rules",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q22",
+  "model": "Take F = D = 0 V. Let the potentials be V_G and V_B. The left loop is a single series path G → A → B, so the current in GF equals that in AB: (V_G + 3 − V_B)/2 = −V_G/2, giving V_B = 2V_G + 3.\nCurrent from B into the right branch: (V_B − 6)/4 (the 2 Ω + cell + 2 Ω path to D). Current from the middle cell into B: (6 − V_B)/4.\nJunction B: (V_G + 3 − V_B)/2 + (6 − V_B)/4 − (V_B − 6)/4 = 0 gives V_G + 3 − V_B + 6 − V_B = 0.\nSolving: V_B = 5 V, V_G = 1 V.\nAG: 0.5 A, flowing from A to G (down through the 3 V cell). BF: (6 − 5)/4 = 0.25 A, from F up to B. CD: 0.25 A, from D up to C.",
+  "text": "A circuit has three branches between a top wire and a bottom wire. Left branch AG: an ideal 3 V cell (positive terminal towards A). Middle branch BF: a 4 Ω resistor and an ideal 6 V cell (positive terminal towards B). Right branch CD: an ideal 6 V cell (positive terminal towards C) and a 2 Ω resistor. Along the top wire, A to B is 2 Ω and B to C is 2 Ω. Along the bottom wire, G to F is 2 Ω and F to D is a plain wire. Find the size and direction of the current in AG, BF and CD.",
+  "scheme": [
+   [
+    "Junction rule and loop equations",
+    1
+   ],
+   [
+    "AG: 0.5 A, A to G",
+    0.5
+   ],
+   [
+    "BF: 0.25 A, F to B",
+    0.5
+   ],
+   [
+    "CD: 0.25 A, D to C",
+    0.5
+   ],
+   [
+    "Directions shown",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2024-S21-Q23",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q23",
+  "model": "(a) v = 1/√(με): on the permittivity ε and permeability μ of the medium.\n(b) By accelerated (for example oscillating) charges, which produce changing electric and magnetic fields that sustain each other.\n(c) E oscillates along the x-axis and B along the y-axis, in phase, both sinusoidal along z, with E, B and the direction of travel mutually perpendicular.",
+  "text": "(a) On what does the speed of an electromagnetic wave in a medium depend?<br>(b) How is an electromagnetic wave produced?<br>(c) Sketch the electric and magnetic fields of an electromagnetic wave travelling along the z-axis.",
+  "scheme": [
+   [
+    "(a) Permittivity",
+    0.5
+   ],
+   [
+    "Permeability",
+    0.5
+   ],
+   [
+    "(b) Accelerated charges",
+    1
+   ],
+   [
+    "(c) Sketch",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2024-S21-Q24",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q24",
+  "model": "Flux linkage with the coil = N(μ_0nI)(πr^2), with r = 1.6 cm (the coil's own area).\nε = Nμ_0nπr^2 (dI/dt) = 100 × 4π × 10^-7 × 25 000 × π × (1.6 × 10^-2)^2 × (1.5/0.025).\nWith π^2 = 10: ε = 100 × 4 × 10 × 10^-7 × 25 000 × 2.56 × 10^-4 × 60 = 0.1536 V.\nI = ε/R = 0.1536/5 ≈ 0.03 A.",
+  "text": "A 100-turn coil of radius 1.6 cm and resistance 5.0 Ω sits on the axis inside a long solenoid of 250 turns per cm and radius 1.8 cm. The solenoid current falls from 1.5 A to zero in 25 ms. Find the current induced in the coil. (Take π^2 = 10.)",
+  "scheme": [
+   [
+    "ε = Nμ_0nπr^2 dI/dt",
+    1
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "ε ≈ 0.154 V",
+    0.5
+   ],
+   [
+    "I = ε/R",
+    0.5
+   ],
+   [
+    "≈ 0.03 A",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S21-Q25a",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q25",
+  "model": "The force is repulsive (opposite currents repel).\nWire a's field at wire b, distance d away: B_a = μ_0I_a/(2πd). Force on length l of b: F = I_blB_a = μ_0I_aI_bl/(2πd), directed away from a. By symmetry b pushes a equally the other way.\nOne ampere is the steady current which, in each of two very long straight parallel wires of negligible cross-section 1 m apart in vacuum, produces a force of 2 × 10^-7 N per metre of length on each.",
+  "text": "Two long straight parallel wires carry steady currents in opposite directions. What kind of force acts between them? Derive its magnitude and use it to define the ampere.",
+  "scheme": [
+   [
+    "Repulsive",
+    0.5
+   ],
+   [
+    "B_a = μ_0I_a/2πd",
+    0.5
+   ],
+   [
+    "F/l = μ_0I_aI_b/2πd",
+    1
+   ],
+   [
+    "Definition of the ampere",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S21-Q25b",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q25 (OR)",
+  "model": "Loop ABCD with sides AB = CD = b and BC = DA = a, current I, its normal at angle θ to B, free to turn about an axis through the midpoints of BC and DA.\nThe forces on BC and DA are equal, opposite and along the same line: they cancel.\nThe forces on AB and CD are each F = IbB, equal and opposite but along different lines (a sin θ apart): a couple.\nτ = IbB × a sin θ = IAB sin θ = mB sin θ, i.e. τ = m × B, with m = IA.",
+  "text": "Derive the torque τ on a current-carrying rectangular loop in a uniform magnetic field B. Draw the diagram.",
+  "scheme": [
+   [
+    "Diagram",
+    1
+   ],
+   [
+    "Forces on two sides cancel; other two form a couple",
+    1
+   ],
+   [
+    "τ = IAB sin θ = m × B",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S21-Q26",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q26",
+  "model": "Quantisation: mvr = nh/(2π). Force balance: mv^2/r = e^2/(4πε_0r^2), so v^2 = e^2/(4πε_0mr).\nFrom the first, v = nh/(2πmr). Squaring and equating: n^2h^2/(4π^2m^2r^2) = e^2/(4πε_0mr), giving r_n = n^2h^2ε_0/(πme^2).\nFor n = 1: a_0 = (6.63 × 10^-34)^2 × 8.854 × 10^-12/[3.14 × 9.1 × 10^-31 × (1.6 × 10^-19)^2] ≈ 5.3 × 10^-11 m = 0.53 Å.",
+  "text": "Using Bohr's postulates, derive the radius of the nth orbit of the electron in a hydrogen atom, and find the value of the Bohr radius a_0.",
+  "scheme": [
+   [
+    "mvr = nh/2π",
+    0.5
+   ],
+   [
+    "mv^2/r = e^2/4πε_0r^2",
+    0.5
+   ],
+   [
+    "r_n = n^2h^2ε_0/(πme^2)",
+    1
+   ],
+   [
+    "a_0 = 0.53 Å",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S21-Q27",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q27",
+  "model": "(a) λ = h/√(2mK) = (h/√(2m)) × (1/√K), so the slope is h/√(2m).\n(b) Slope ∝ 1/√m. The m_2 line is steeper, so m_2 is lighter and m_1 is heavier.\n(c) No. For a photon p = E/c, not √(2mK) (a photon has no rest mass), so λ = hc/E is not of this form.",
+  "text": "A graph of de Broglie wavelength λ against 1/√K (K = kinetic energy) shows two straight lines for particles of masses m_1 and m_2; the m_2 line is steeper.<br>(a) What does the slope of each line represent?<br>(b) Which particle is heavier?<br>(c) Is the graph valid for a photon?<br>Justify each answer.",
+  "scheme": [
+   [
+    "(a) Slope = h/√(2m)",
+    1
+   ],
+   [
+    "(b) m_1 heavier, with reason",
+    1
+   ],
+   [
+    "(c) No, p = √(2mK) does not apply to photons",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2024-S21-Q28",
+  "mch": 14,
+  "topic": "Diode as a rectifier",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q28",
+  "model": "Circuit: a transformer with a centre-tapped secondary; its ends A and B feed diodes D_1 and D_2, whose outputs join at one end of the load R_L; the other end of R_L goes to the centre tap.\nWhen A is positive relative to the centre tap, B is negative: D_1 conducts, D_2 does not, and current flows through R_L. In the next half cycle B is positive: D_2 conducts and current flows through R_L in the same direction.\nInput: a sine wave. Output: a series of positive half-sine pulses, one for every half cycle (twice the input frequency).",
+  "text": "With a circuit diagram, explain how a p-n junction diode works as a full-wave rectifier. Draw its input and output waveforms.",
+  "scheme": [
+   [
+    "Circuit diagram",
+    1
+   ],
+   [
+    "Working in both half cycles",
+    1
+   ],
+   [
+    "Input and output waveforms",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S21-Q29",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q29",
+  "model": "(I) (B). Internal resistance rises as the electrolyte cools (ions move more slowly).\n(II) (B). ε_eq = (ε_1r_2 + ε_2r_1)/(r_1 + r_2) = (2 × 0.4 + 6 × 0.1)/0.5 = 2.8 V.\n(III) (A). The emf is the total potential difference between the electrodes: V_+ − (−V_−) = V_+ + V_− > 0.\n(IV) (D). Parallel: emf 2 V, internal resistance 0.1/5 = 0.02 Ω. I = 2/(9.98 + 0.02) = 0.2 A.\nOR (IV) (A). r = (6 − 4)/2 = 1.0 Ω.",
+  "text": "Case study: When a cell drives current through a resistance R, the electrolyte inside also resists the current; this is the internal resistance r. It depends on the electrolyte, the area of the electrodes in it and the temperature, and it wastes some of the cell's energy as heat. With no current drawn, the potential difference between the electrodes is the emf ε; with current drawn it is the terminal potential difference V.<br>(I) Which statement is incorrect? (A) While the cell is discharging, its terminal voltage is always less than its emf (B) The internal resistance of a cell decreases as the electrolyte cools (C) With current drawn, V = IR where R is the external resistance (D) A graph of V against I is a straight line of negative slope<br>(II) Cells of emf 2.0 V and 6.0 V with internal resistances 0.1 Ω and 0.4 Ω are joined in parallel. The equivalent emf is: (A) 2.0 V (B) 2.8 V (C) 6.0 V (D) 8.0 V<br>(III) In the electrolyte the positive electrode reaches a potential V_+ (> 0) and the negative electrode −V_− (V_− ≥ 0), relative to the electrolyte next to each. With no current drawn: (A) ε = V_+ + V_− > 0 (B) ε = V_+ − V_− > 0 (C) ε = V_+ + V_− < 0 (D) ε = V_+ + V_− = 0<br>(IV) Five identical cells, each 2 V and 0.1 Ω, are joined in parallel and connected to a 9.98 Ω resistor. The current in the resistor is: (A) 0.05 A (B) 0.1 A (C) 0.15 A (D) 0.2 A<br>OR<br>(IV) A cell reads 6 V on open circuit and 4 V while giving 2 A. Its internal resistance is: (A) 1.0 Ω (B) 1.5 Ω (C) 2.0 Ω (D) 2.5 Ω",
+  "scheme": [
+   [
+    "(I) B",
+    1
+   ],
+   [
+    "(II) B: 2.8 V",
+    1
+   ],
+   [
+    "(III) A",
+    1
+   ],
+   [
+    "(IV) D: 0.2 A; or for the OR part, A: 1.0 Ω",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-S21-Q30",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q30",
+  "model": "(I) (B). The angle of reflection always equals the angle of incidence, here the critical angle. (The board options for this part had no correct answer and CBSE gave the mark for any attempt; the options here are corrected.)\n(II) (D). The frequency stays the same, so λ_air = nλ_water = (4/3) × 600 = 800 nm.\n(III) (A). The angle of incidence is 90° − 30° = 60° and refraction is 90°, so n_BA = sin 60° = √3/2.\nOR (III) (B). sin C = n_B/n_A = v_A/v_B = 2/2.5 = 4/5.\n(IV) (A). At the second face the ray meets the critical angle C (sin C = 1/n); with a 90° prism angle the refraction angle at the first face is r = 90° − C. sin θ = n sin r = n cos C = n√(1 − 1/n^2) = √(n^2 − 1).",
+  "text": "Case study: Light passing from a denser to a rarer medium bends away from the normal, more so as the angle of incidence grows. At one particular angle of incidence in the denser medium, the refracted ray just grazes the boundary; this is the critical angle for the pair of media.<br>(I) A ray strikes the boundary exactly at the critical angle. The partly reflected ray makes with the normal an angle: (A) of 0° (B) equal to the critical angle (C) greater than 90° (D) equal to 90° minus the critical angle<br>(II) A ray of wavelength 600 nm in water (n = 4/3) meets the water-air boundary at less than the critical angle. The wavelength of the refracted ray is: (A) 400 nm (B) 450 nm (C) 600 nm (D) 800 nm<br>(III) In the denser medium A, a ray strikes the flat boundary with medium B making 30° with the boundary, and the refracted ray runs along the boundary. The refractive index of B relative to A is: (A) √3/2 (B) √5/2 (C) 4/√3 (D) 2/√3<br>OR<br>(III) Light travels at 2 × 10^8 m/s in medium A and 2.5 × 10^8 m/s in medium B. The critical angle for light going from A to B is: (A) sin^-1(1/2) (B) sin^-1(4/5) (C) sin^-1(3/5) (D) sin^-1(2/5)<br>(IV) A ray enters one face of a right-angled prism (refractive index n, 90° between the two faces used) at angle of incidence θ, travels inside parallel to the base, and leaves the other face just grazing it. θ is: (A) sin^-1 √(n^2 − 1) (B) sin^-1(n^2 − 1) (C) sin^-1[1/√(n^2 − 1)] (D) sin^-1[1/(n^2 − 1)]",
+  "scheme": [
+   [
+    "(I) B: equals the critical angle",
+    1
+   ],
+   [
+    "(II) D: 800 nm",
+    1
+   ],
+   [
+    "(III) A: √3/2; or for the OR part, B: sin^-1(4/5)",
+    1
+   ],
+   [
+    "(IV) A: sin^-1 √(n^2 − 1)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2024-S21-Q31a",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q31",
+  "model": "(i) Take charges ±q a distance 2a apart, p = 2qa, and the point at distance r, angle θ to the axis. Distances: r_1 ≈ r − a cos θ (to +q), r_2 ≈ r + a cos θ (to −q).\nV = (q/4πε_0)(1/r_1 − 1/r_2) = (q/4πε_0) × 2a cos θ/(r^2 − a^2 cos^2 θ). For r >> a: V = p cos θ/(4πε_0r^2) = p · r̂/(4πε_0r^2).\n(ii) U = (k/a)[q(2q) + (2q)(nq) + q(nq)] = 0, so 2 + 2n + n = 0 and n = −2/3.",
+  "text": "(i) Derive the electric potential of a short dipole of moment p at a point at distance r from its centre (r much larger than the dipole).<br>(ii) Charges q, 2q and nq sit at the corners of an equilateral triangle. The potential energy of the system is zero. Find n.",
+  "scheme": [
+   [
+    "(i) V = (q/4πε_0)(1/r_1 − 1/r_2)",
+    0.5
+   ],
+   [
+    "Distances r ∓ a cos θ",
+    1
+   ],
+   [
+    "V = p cos θ/(4πε_0r^2) for r >> a",
+    1.5
+   ],
+   [
+    "(ii) Sum of pair energies = 0",
+    1
+   ],
+   [
+    "n = −2/3",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2024-S21-Q31b",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q31 (OR)",
+  "model": "(i) The total flux through any closed surface equals the enclosed charge divided by ε_0: ∮E · dS = q/ε_0.\nTake a cylinder through the sheet, end faces of area A parallel to it. Only the end faces carry flux: 2EA = σA/ε_0, so E = σ/(2ε_0), normal to the sheet (away from it if σ > 0).\n(ii) E = λ/(2πε_0r) = 2kλ/r.\nWire 1 (positive, 0.1 m away) pushes the field away from it, downward: E_1 = 1.8 × 10^10 × 10 × 10^-6/0.1 = 1.8 × 10^6 N/C (−ĵ).\nWire 2 (negative, 0.2 m away) pulls the field towards it, also downward: E_2 = 1.8 × 10^10 × 20 × 10^-6/0.2 = 1.8 × 10^6 N/C (−ĵ).\nE = 3.6 × 10^6 N/C (−ĵ). F = −eE = 1.6 × 10^-19 × 3.6 × 10^6 ĵ = 5.76 × 10^-13 N, upward.",
+  "text": "(i) State Gauss's law. Use it to find the electric field near a uniformly charged infinite plane sheet.<br>(ii) Two long straight horizontal wires, 1 above 2, are 30 cm apart. Wire 1 has λ_1 = 10 μC/m and wire 2 has λ_2 = −20 μC/m. A point P lies between them, 10 cm below wire 1. Find the force on an electron at P (ĵ points up).",
+  "scheme": [
+   [
+    "(i) Gauss's law",
+    1
+   ],
+   [
+    "Gaussian cylinder",
+    0.5
+   ],
+   [
+    "E = σ/2ε_0",
+    0.5
+   ],
+   [
+    "(ii) E_1 = 1.8 × 10^6 N/C",
+    0.5
+   ],
+   [
+    "E_2 = 1.8 × 10^6 N/C",
+    0.5
+   ],
+   [
+    "E_net = 3.6 × 10^6 N/C (−ĵ)",
+    1
+   ],
+   [
+    "F = 5.76 × 10^-13 N (+ĵ)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S21-Q32a",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q32",
+  "model": "(i) Split v into v_∥ = v cos θ along B and v_⊥ = v sin θ perpendicular to B. The force qv × B depends only on v_⊥ and is perpendicular to it, so the particle circles in the plane perpendicular to B; v_∥ is untouched and carries it steadily along B. The combination is a helix with its axis along x.\nqv_⊥B = mv_⊥^2/r gives r = mv_⊥/(qB). T = 2πr/v_⊥ = 2πm/(qB), so ν = qB/(2πm).\n(ii) I = eν = 1.6 × 10^-19 × 8 × 10^14 = 1.28 × 10^-4 A. m = IπR^2 = 1.28 × 10^-4 × 3.14 × (2 × 10^-10)^2 ≈ 1.6 × 10^-23 A m^2.",
+  "text": "(i) A particle of mass m and charge q moves with velocity v in the xy-plane, at an angle θ to a uniform magnetic field B along the x-axis. Show that it follows a helical path, and find its frequency of revolution.<br>(ii) In a hydrogen atom the electron moves in an orbit of radius 2 Å, making 8 × 10^14 revolutions per second. Find the magnetic moment of the orbital motion.",
+  "scheme": [
+   [
+    "(i) Components of v",
+    0.5
+   ],
+   [
+    "Circular motion plus drift: helix",
+    1
+   ],
+   [
+    "r = mv⊥/qB",
+    0.5
+   ],
+   [
+    "ν = qB/2πm",
+    1
+   ],
+   [
+    "(ii) I = eν",
+    1
+   ],
+   [
+    "m ≈ 1.6 × 10^-23 A m^2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S21-Q32b",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q32 (OR)",
+  "model": "(i) Current sensitivity is the deflection per unit current: φ/I = NBA/k. It can be increased by more turns N, a larger coil area A, a stronger field B, or a weaker spring (smaller k).\nVoltage sensitivity φ/V = NBA/(kR). If N is raised, the coil's resistance R rises in the same proportion, so the voltage sensitivity may not increase.\n(ii) R = V/I_g − G = 100/0.020 − 15 = 5000 − 15 = 4985 Ω, connected in series with the galvanometer.",
+  "text": "(i) What is the current sensitivity of a galvanometer? How can it be increased? Explain why increasing the current sensitivity need not increase the voltage sensitivity.<br>(ii) A moving coil galvanometer of resistance 15 Ω gives full-scale deflection at 20 mA. How can it be made into a voltmeter of range 0-100 V?",
+  "scheme": [
+   [
+    "(i) Definition",
+    1
+   ],
+   [
+    "Ways to increase it",
+    1
+   ],
+   [
+    "Explanation for voltage sensitivity",
+    1
+   ],
+   [
+    "(ii) R = V/I_g − G",
+    0.5
+   ],
+   [
+    "4985 Ω",
+    1
+   ],
+   [
+    "In series",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2024-S21-Q33a",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q33",
+  "model": "(i) Any two: interference fringes are equally spaced, while diffraction bands are not (the central maximum is twice as wide); interference maxima have equal intensity, while diffraction maxima fade away from the centre; for two slits of separation a, a maximum lies at angle λ/a, where single-slit diffraction (slit width a) has its first minimum.\n(ii) Intensity varies as cos^2: equally spaced, equally bright peaks of 4I_0 with zeros midway.\n(iii) Path difference λ: φ = 2π, I = 4I_0 cos^2 π = 4I_0 = K.\nPath difference λ/6: φ = π/3, I = 4I_0 cos^2(π/6) = 4I_0 × 3/4 = 3K/4.",
+  "text": "(i) Give two differences between the interference pattern of Young's double-slit experiment and the diffraction pattern of a single slit.<br>(ii) Sketch the intensity distribution of a double-slit interference pattern.<br>(iii) In Young's experiment with light of wavelength λ, the intensity where the path difference is λ is K. Find the intensity where the path difference is λ/6.",
+  "scheme": [
+   [
+    "(i) Two differences",
+    2
+   ],
+   [
+    "(ii) Intensity graph",
+    1
+   ],
+   [
+    "(iii) K = 4I_0",
+    1
+   ],
+   [
+    "I = 3K/4",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2024-S21-Q33b",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2024 · 55/2/1",
+  "pq": "Q33 (OR)",
+  "model": "(i) The objective forms a real, inverted, magnified image A'B' of the object, just inside the focus of the eyepiece; the eyepiece acts as a magnifier and forms the final virtual image at distance D.\nObjective: m_o = v_o/u_o. Eyepiece (image at D): m_e = 1 + D/f_e. m = m_o × m_e = (v_o/u_o)(1 + D/f_e) (in size; negative since the image is inverted).\n(ii) The longer focal length is the objective: m = f_o/f_e = 100/5 = 20.",
+  "text": "(i) Draw a labelled ray diagram of a compound microscope forming its final image at the least distance of distinct vision, and derive its magnifying power.<br>(ii) A telescope has lenses of focal lengths 100 cm and 5 cm. Find its magnifying power with the final image at infinity.",
+  "scheme": [
+   [
+    "(i) Labelled ray diagram",
+    1
+   ],
+   [
+    "m_o = v_o/u_o",
+    0.5
+   ],
+   [
+    "m_e = 1 + D/f_e",
+    0.5
+   ],
+   [
+    "m = m_o × m_e",
+    1
+   ],
+   [
+    "(ii) f_o = 100 cm, f_e = 5 cm",
+    1
+   ],
+   [
+    "m = 20",
+    1
+   ]
+  ]
+ }
+]

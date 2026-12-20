@@ -1,0 +1,403 @@
+[
+{
+"id": "MA02-Y2025-S72-Q01",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q1",
+"text": "A graph rises steadily from \\(\\left(-1,-\\dfrac\\pi2\\right)\\) through the origin to \\(\\left(1,\\dfrac\\pi2\\right)\\) and exists only for \\(-1\\le x\\le1\\). It shows",
+"model": "Domain \\([-1,1]\\), range \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\), increasing and through the origin: the principal branch of \\(\\sin^{-1}x\\).",
+"opts": [
+"\\(y=\\tan^{-1}x\\)",
+"\\(y=\\cos^{-1}x\\)",
+"\\(y=\\sec^{-1}x\\)",
+"\\(y=\\sin^{-1}x\\)"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2025-S71-Q07",
+"pq": "Q2"
+},
+{
+"same": "MA04-Y2025-S71-Q06",
+"pq": "Q3"
+},
+{
+"same": "MA04-Y2025-S71-Q05",
+"pq": "Q4"
+},
+{
+"same": "MA03-Y2025-S71-Q04",
+"pq": "Q5"
+},
+{
+"same": "MA03-Y2025-S71-Q03",
+"pq": "Q6"
+},
+{
+"same": "MA02-Y2025-S71-Q02",
+"pq": "Q7"
+},
+{
+"same": "MA05-Y2025-S51-Q05",
+"pq": "Q8"
+},
+{
+"same": "MA06-Y2025-S71-Q11",
+"pq": "Q9"
+},
+{
+"id": "MA01-Y2025-S72-Q10",
+"ch": 301,
+"leaf": "relation-types",
+"mch": 301,
+"topic": "relation-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q10",
+"text": "On \\(\\mathbb R\\), \\(aRb\\) if and only if \\(|a-b|>0\\). Then \\(R\\) is",
+"model": "\\(|a-a|=0\\), so not reflexive. \\(|a-b|=|b-a|\\), so symmetric. \\(1R2\\) and \\(2R1\\) but not \\(1R1\\), so not transitive.",
+"opts": [
+"reflexive",
+"symmetric",
+"transitive",
+"symmetric and transitive"
+],
+"ans": 1
+},
+{
+"same": "MA05-Y2025-S71-Q09",
+"pq": "Q11"
+},
+{
+"same": "MA07-Y2025-S71-Q13",
+"pq": "Q12"
+},
+{
+"same": "MA07-Y2025-S71-Q12",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2025-S72-Q14",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int\\frac{a^x}{\\sqrt{1-a^{2x}}}\\,dx=\\)",
+"model": "Put \\(t=a^x\\), \\(dt=a^x\\log a\\,dx\\): \\(\\dfrac1{\\log a}\\displaystyle\\int\\frac{dt}{\\sqrt{1-t^2}}=\\frac{\\sin^{-1}(a^x)}{\\log a}+C\\).",
+"opts": [
+"\\(\\dfrac{\\sin^{-1}(a^x)}{\\log_ea}+C\\)",
+"\\(\\log_e(1-a^{2x})+C\\)",
+"\\(\\dfrac{\\cos^{-1}(a^x)}{\\log_ea}+C\\)",
+"\\(\\dfrac{\\sin^{-1}(a^x)}{a^x}+C\\)"
+],
+"ans": 0
+},
+{
+"same": "MA13-Y2025-S71-Q18",
+"pq": "Q15"
+},
+{
+"same": "MA10-Y2025-S71-Q15",
+"pq": "Q16"
+},
+{
+"id": "MA13-Y2025-S72-Q17",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q17",
+"text": "\\(P(A)=\\dfrac15\\), \\(P(B)=\\dfrac35\\) and \\(P(A|B)=\\dfrac25\\). Then \\(P(A^{\\prime}\\cap B^{\\prime})=\\)",
+"model": "\\(P(A\\cap B)=\\dfrac25\\cdot\\dfrac35=\\dfrac6{25}\\), \\(P(A\\cup B)=\\dfrac5{25}+\\dfrac{15}{25}-\\dfrac6{25}=\\dfrac{14}{25}\\), so \\(P(A^{\\prime}\\cap B^{\\prime})=\\dfrac{11}{25}\\).",
+"opts": [
+"\\(\\dfrac{11}{25}\\)",
+"\\(\\dfrac{19}{25}\\)",
+"\\(\\dfrac8{25}\\)",
+"\\(\\dfrac6{25}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA10-Y2025-S71-Q16",
+"pq": "Q18"
+},
+{
+"same": "MA05-Y2025-S71-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2025-S71-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA13-Y2025-S71-Q25a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA13-Y2025-S71-Q25b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"id": "MA04-Y2025-S72-Q22",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q22",
+"text": "Find the matrix \\(A\\) if \\(\\begin{bmatrix}3&-1\\\\0&1\\\\2&-3\\end{bmatrix}A=\\begin{bmatrix}2\\\\-5\\\\-17\\end{bmatrix}\\).",
+"model": "The first two equations force \\(x=-1\\), \\(y=-5\\), which fail the third. The system is inconsistent, so the matrix \\(A\\) does not exist (this is also the board answer).",
+"scheme": [
+[
+"\\(A\\) must be \\(2\\times1\\), say \\(\\begin{bmatrix}x\\\\y\\end{bmatrix}\\): \\(3x-y=2\\), \\(y=-5\\), \\(2x-3y=-17\\)",
+1
+],
+[
+"\\(y=-5\\Rightarrow x=-1\\), but then \\(2x-3y=13\\ne-17\\): no such \\(A\\) exists",
+1
+]
+]
+},
+{
+"same": "MA01-Y2025-S71-Q21",
+"pq": "Q23"
+},
+{
+"id": "MA12-Y2025-S72-Q24",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q24",
+"text": "For an LPP with objective \\(Z=14x-10y\\) and constraints \\(x+y\\le8\\), \\(3x-2y\\ge-6\\), \\(x,y\\ge0\\), shade the feasible region and mark its corner points.",
+"model": "\\(3x-2y=-6\\) meets the \\(y\\)-axis at \\((0,3)\\) and \\(x+y=8\\) at \\((2,6)\\). The bounded region has corners \\((0,0)\\), \\((8,0)\\), \\((2,6)\\), \\((0,3)\\).",
+"scheme": [
+[
+"Region below \\(x+y=8\\) and below \\(3x-2y=-6\\) in the first quadrant, shaded",
+1
+],
+[
+"Corner points \\((0,0)\\), \\((8,0)\\), \\((2,6)\\), \\((0,3)\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2025-S71-Q23a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2025-S71-Q23b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA04-Y2025-S71-Q27a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA03-Y2025-S71-Q27b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"same": "MA01-Y2025-S71-Q26a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA01-Y2025-S71-Q26b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA05-Y2025-S72-Q28",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q28",
+"text": "Show that the derivative of \\(\\tan^{-1}(\\sec x+\\tan x)\\), \\(-\\dfrac\\pi2<x<\\dfrac\\pi2\\), with respect to \\(x\\) is \\(\\dfrac12\\).",
+"model": "Simplify first: \\(\\tan^{-1}(\\sec x+\\tan x)=\\dfrac\\pi4+\\dfrac x2\\) on this interval, whose derivative is \\(\\dfrac12\\).",
+"scheme": [
+[
+"\\(\\sec x+\\tan x=\\dfrac{1+\\sin x}{\\cos x}=\\dfrac{\\left(\\cos\\frac x2+\\sin\\frac x2\\right)^2}{\\cos^2\\frac x2-\\sin^2\\frac x2}=\\dfrac{1+\\tan\\frac x2}{1-\\tan\\frac x2}\\)",
+1.5
+],
+[
+"\\(=\\tan\\left(\\dfrac\\pi4+\\dfrac x2\\right)\\), with \\(\\dfrac\\pi4+\\dfrac x2\\in\\left(0,\\dfrac\\pi2\\right)\\)",
+1
+],
+[
+"So \\(y=\\dfrac\\pi4+\\dfrac x2\\) and \\(\\dfrac{dy}{dx}=\\dfrac12\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S72-Q29",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q29",
+"text": "A rectangle has perimeter 12 cm. It is rotated about its shorter side to sweep out a cylinder. Find the dimensions that give the maximum volume.",
+"model": "The swept solid is a cylinder of radius \\(y\\) and height \\(x=6-y\\). The volume \\(\\pi y^2(6-y)\\) is greatest at \\(y=4\\), so the rectangle is 4 cm by 2 cm, rotated about the 2 cm side.",
+"scheme": [
+[
+"Sides \\(x\\) (axis) and \\(y\\): \\(x+y=6\\); \\(V=\\pi y^2x=\\pi y^2(6-y)\\)",
+1
+],
+[
+"\\(\\dfrac{dV}{dy}=\\pi(12y-3y^2)=0\\Rightarrow y=4\\); \\(\\dfrac{d^2V}{dy^2}=\\pi(12-6y)<0\\) at \\(y=4\\)",
+1.5
+],
+[
+"Dimensions \\(4\\) cm by \\(2\\) cm (the 2 cm side is the axis)",
+0.5
+]
+]
+},
+{
+"same": "MA10-Y2025-S71-Q31a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA11-Y2025-S71-Q31b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA12-Y2025-S71-Q30",
+"pq": "Q31"
+},
+{
+"id": "MA07-Y2025-S72-Q32a",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q32 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{x}{(x-1)(x^2+4)}\\,dx\\).",
+"model": "Partial fractions, then a log term and an inverse tangent from the quadratic part.",
+"scheme": [
+[
+"\\(\\dfrac x{(x-1)(x^2+4)}=\\dfrac A{x-1}+\\dfrac{Bx+C}{x^2+4}\\)",
+1
+],
+[
+"\\(A=\\dfrac15\\), \\(B=-\\dfrac15\\), \\(C=\\dfrac45\\)",
+2
+],
+[
+"\\(=\\dfrac15\\log|x-1|-\\dfrac1{10}\\log(x^2+4)+\\dfrac25\\tan^{-1}\\dfrac x2+C\\)",
+2
+]
+]
+},
+{
+"id": "MA07-Y2025-S72-Q32b",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q32 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_0^\\pi\\frac{x\\sin x}{1+\\cos^2x}\\,dx\\).",
+"model": "The \\(x\\to\\pi-x\\) property removes the factor \\(x\\); the rest is a standard \\(\\tan^{-1}\\) integral.",
+"scheme": [
+[
+"With \\(x\\to\\pi-x\\): \\(I=\\displaystyle\\int_0^\\pi\\frac{(\\pi-x)\\sin x}{1+\\cos^2x}\\,dx\\), so \\(2I=\\pi\\displaystyle\\int_0^\\pi\\frac{\\sin x}{1+\\cos^2x}\\,dx\\)",
+2
+],
+[
+"Put \\(t=\\cos x\\): \\(2I=\\pi\\displaystyle\\int_{-1}^1\\frac{dt}{1+t^2}=\\pi\\cdot\\frac\\pi2\\)",
+2
+],
+[
+"\\(I=\\dfrac{\\pi^2}4\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2025-S71-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2025-S71-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA09-Y2025-S72-Q34",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/7/2",
+"pq": "Q34",
+"text": "Solve \\((x^2+y^2)\\,dx+xy\\,dy=0\\), given \\(y(1)=1\\).",
+"model": "With \\(y=vx\\) the equation separates; integrating and returning to \\(x,y\\) gives \\(x^4+2x^2y^2=K\\), and the condition gives \\(K=3\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=-\\dfrac{x^2+y^2}{xy}\\): homogeneous; put \\(y=vx\\)",
+1
+],
+[
+"\\(x\\dfrac{dv}{dx}=-\\dfrac{1+2v^2}v\\Rightarrow\\dfrac{v\\,dv}{1+2v^2}=-\\dfrac{dx}x\\)",
+2
+],
+[
+"\\(\\dfrac14\\log(1+2v^2)=-\\log|x|+C\\Rightarrow x^4+2x^2y^2=K\\)",
+1
+],
+[
+"\\(y(1)=1\\Rightarrow K=3\\): \\(x^4+2x^2y^2=3\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2025-S71-Q33",
+"pq": "Q35"
+},
+{
+"same": "MA13-Y2025-S71-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA10-Y2025-S71-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA09-Y2025-S71-Q37",
+"pq": "Q38"
+}
+]

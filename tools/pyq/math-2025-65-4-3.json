@@ -1,0 +1,458 @@
+[
+{
+"id": "MA02-Y2025-S43-Q01",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q1",
+"text": "The domain of \\(\\sin^{-1}(2x^2-3)\\) is",
+"model": "\\(-1\\le2x^2-3\\le1\\Rightarrow1\\le x^2\\le2\\Rightarrow x\\in[-\\sqrt2,-1]\\cup[1,\\sqrt2]\\).",
+"opts": [
+"\\((-1,0)\\cup(1,\\sqrt2)\\)",
+"\\((-\\sqrt2,-1)\\cup(0,1)\\)",
+"\\([-\\sqrt2,-1]\\cup[1,\\sqrt2]\\)",
+"\\((-\\sqrt2,-1)\\cup(1,\\sqrt2)\\)"
+],
+"ans": 2
+},
+{
+"same": "MA03-Y2025-S41-Q10",
+"pq": "Q2"
+},
+{
+"same": "MA05-Y2025-S41-Q08",
+"pq": "Q3"
+},
+{
+"id": "MA05-Y2025-S43-Q04",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q4",
+"text": "If \\(y=\\log_{2x}\\left(\\sqrt{2x}\\right)\\), then \\(\\dfrac{dy}{dx}=\\)",
+"model": "\\(\\log_{2x}(2x)^{1/2}=\\dfrac12\\), a constant, so the derivative is 0.",
+"opts": [
+"0",
+"1",
+"\\(\\dfrac1x\\)",
+"\\(\\dfrac1{\\sqrt{2x}}\\)"
+],
+"ans": 0
+},
+{
+"same": "MA01-Y2025-S41-Q09",
+"pq": "Q5"
+},
+{
+"id": "MA11-Y2025-S43-Q06",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q6",
+"text": "The foot of the perpendicular from \\(A(-2,3,5)\\) to the \\(y\\)-axis is",
+"model": "Dropping a perpendicular to the \\(y\\)-axis keeps only the \\(y\\)-coordinate: \\((0,3,0)\\).",
+"opts": [
+"\\((0,0,5)\\)",
+"\\((0,3,0)\\)",
+"\\((-2,0,5)\\)",
+"\\((-2,0,0)\\)"
+],
+"ans": 1
+},
+{
+"id": "MA04-Y2025-S43-Q07",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q7",
+"text": "\\(A\\) and \\(B\\) are invertible \\(3\\times3\\) matrices with \\(\\det A=4\\) and \\(\\det\\left[(AB)^{-1}\\right]=\\dfrac1{20}\\). Then \\(\\det B=\\)",
+"model": "\\(\\det(AB)=20=4\\det B\\Rightarrow\\det B=5\\).",
+"opts": [
+"\\(\\dfrac1{20}\\)",
+"\\(\\dfrac15\\)",
+"20",
+"5"
+],
+"ans": 3
+},
+{
+"same": "MA01-Y2025-S41-Q03",
+"pq": "Q8"
+},
+{
+"same": "MA06-Y2025-S41-Q05",
+"pq": "Q9"
+},
+{
+"same": "MA03-Y2025-S41-Q02",
+"pq": "Q10"
+},
+{
+"same": "MA08-Y2025-S41-Q17",
+"pq": "Q11"
+},
+{
+"same": "MA07-Y2025-S41-Q15",
+"pq": "Q12"
+},
+{
+"same": "MA12-Y2025-S41-Q18",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2025-S43-Q14",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int e^{-3\\log x}\\,dx=f(x)+C\\). Then \\(f(x)=\\)",
+"model": "\\(e^{-3\\log x}=x^{-3}\\), and \\(\\displaystyle\\int x^{-3}\\,dx=-\\dfrac1{2x^2}+C\\).",
+"opts": [
+"\\(e^{-3\\log x}\\)",
+"\\(e^{\\log(1/x^3)}\\)",
+"\\(-\\dfrac1{2x^2}\\)",
+"\\(-\\dfrac1{4x^4}\\)"
+],
+"ans": 2
+},
+{
+"same": "MA05-Y2025-S41-Q12",
+"pq": "Q15"
+},
+{
+"id": "MA09-Y2025-S43-Q16",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q16",
+"text": "The solution of \\(\\dfrac{dy}{dx}=-\\dfrac xy\\) represents a family of",
+"model": "\\(y\\,dy=-x\\,dx\\Rightarrow x^2+y^2=C\\): circles centred at the origin.",
+"opts": [
+"parabolas",
+"circles",
+"ellipses",
+"hyperbolas"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2025-S41-Q11",
+"pq": "Q17"
+},
+{
+"same": "MA06-Y2025-S41-Q13",
+"pq": "Q18"
+},
+{
+"same": "MA13-Y2025-S41-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA12-Y2025-S41-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA03-Y2025-S43-Q21",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q21",
+"text": "\\(A=\\begin{bmatrix}2&-2\\\\-2&2\\end{bmatrix}\\) and \\(A^2=kA\\). Find \\(k\\).",
+"model": "Squaring gives every entry multiplied by 4, so \\(k=4\\).",
+"scheme": [
+[
+"\\(A^2=\\begin{bmatrix}8&-8\\\\-8&8\\end{bmatrix}\\)",
+1
+],
+[
+"\\(=4A\\), so \\(k=4\\)",
+1
+]
+]
+},
+{
+"same": "MA02-Y2025-S41-Q23a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2025-S41-Q23b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA08-Y2025-S41-Q24",
+"pq": "Q23"
+},
+{
+"same": "MA06-Y2025-S41-Q22a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA06-Y2025-S41-Q22b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA06-Y2025-S43-Q25",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q25",
+"text": "A cylindrical water container of radius 15 cm leaks at 5 cm³/s. How fast is the water level falling when the water is 2 m deep?",
+"model": "The radius is fixed, so \\(\\dfrac{dh}{dt}=\\dfrac{-5}{225\\pi}\\): the level falls at \\(\\dfrac1{45\\pi}\\) cm/s at every depth, including 2 m.",
+"scheme": [
+[
+"\\(V=\\pi r^2h=225\\pi h\\), \\(\\dfrac{dV}{dt}=-5\\)",
+1
+],
+[
+"\\(225\\pi\\dfrac{dh}{dt}=-5\\Rightarrow\\dfrac{dh}{dt}=-\\dfrac1{45\\pi}\\) cm/s (the depth does not matter)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S43-Q26",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q26",
+"text": "Find \\(\\displaystyle\\int\\frac{\\sqrt x}{1+\\sqrt{x^{3/2}}}\\,dx\\).",
+"model": "Two substitutions (\\(t=x^{3/2}\\), then \\(z=\\sqrt t=x^{3/4}\\)) reduce it to \\(\\dfrac43\\displaystyle\\int\\frac z{1+z}\\,dz\\).",
+"scheme": [
+[
+"Put \\(x^{3/2}=t\\), \\(\\dfrac32\\sqrt x\\,dx=dt\\): \\(I=\\dfrac23\\displaystyle\\int\\frac{dt}{1+\\sqrt t}\\)",
+1
+],
+[
+"Put \\(\\sqrt t=z\\): \\(I=\\dfrac43\\displaystyle\\int\\frac z{1+z}\\,dz=\\frac43\\int\\left(1-\\frac1{1+z}\\right)dz\\)",
+1
+],
+[
+"\\(=\\dfrac43\\left[x^{3/4}-\\log\\left(1+x^{3/4}\\right)\\right]+C\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2025-S41-Q30",
+"pq": "Q27"
+},
+{
+"same": "MA01-Y2025-S41-Q26a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA01-Y2025-S41-Q26b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"id": "MA13-Y2025-S43-Q29a",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q29 (a)",
+"text": "\\(X\\) takes the values 0, 1, 2, 3 with probabilities \\(p,\\dfrac p3,\\dfrac p6,\\dfrac p{12}\\). (i) Find \\(p\\). (ii) Find \\(P(X\\ge1)\\). (iii) Find \\(E(X)\\).",
+"model": "The probabilities add to 1, giving \\(p=\\dfrac{12}{19}\\); then \\(P(X\\ge1)=\\dfrac7{19}\\) and \\(E(X)=\\dfrac{11}{19}\\).",
+"scheme": [
+[
+"\\(p\\left(1+\\dfrac13+\\dfrac16+\\dfrac1{12}\\right)=\\dfrac{19p}{12}=1\\Rightarrow p=\\dfrac{12}{19}\\)",
+1
+],
+[
+"\\(P(X\\ge1)=1-p=\\dfrac7{19}\\)",
+1
+],
+[
+"\\(E(X)=\\dfrac p3+\\dfrac{2p}6+\\dfrac{3p}{12}=\\dfrac{11p}{12}=\\dfrac{11}{19}\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S43-Q29b",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q29 (b) (OR)",
+"text": "In a city survey, 50% of people prefer public transport, 35% prefer a bicycle and 20% use both. For a person chosen at random, find the probability that (i) they use only public transport, (ii) they use a bicycle, given that they use public transport, (iii) they use neither.",
+"model": "Use \\(P(T)=0.5\\), \\(P(B)=0.35\\), \\(P(T\\cap B)=0.2\\): only transport 0.3, \\(P(B|T)=0.4\\), neither 0.35.",
+"scheme": [
+[
+"(i) \\(P(T)-P(T\\cap B)=0.5-0.2=0.3\\)",
+1
+],
+[
+"(ii) \\(P(B|T)=\\dfrac{0.2}{0.5}=0.4\\)",
+1
+],
+[
+"(iii) \\(1-P(T\\cup B)=1-(0.5+0.35-0.2)=0.35\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2025-S41-Q27a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA05-Y2025-S41-Q27b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA12-Y2025-S43-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q31",
+"text": "The shaded feasible region of an LPP has corners \\(O(0,0)\\), \\(A(0,200)\\), \\(B(50,250)\\), \\(C(150,150)\\) and \\(D(200,0)\\). Line \\(AB\\) meets the \\(x\\)-axis at \\(-200\\), line \\(BC\\) at 300, and line \\(CD\\) at 200. Write all the constraints.",
+"model": "Each boundary comes from two of its points; the origin is in the region, which fixes each inequality sign: \\(y-x\\le200\\), \\(x+y\\le300\\), \\(3x+y\\le600\\), \\(x,y\\ge0\\).",
+"scheme": [
+[
+"Line \\(AB\\): \\(y-x\\le200\\)",
+1
+],
+[
+"Line \\(BC\\): \\(x+y\\le300\\); line \\(CD\\): \\(3x+y\\le600\\)",
+1.5
+],
+[
+"\\(x\\ge0\\), \\(y\\ge0\\)",
+0.5
+]
+]
+},
+{
+"same": "MA06-Y2025-S41-Q33",
+"pq": "Q32"
+},
+{
+"same": "MA10-Y2025-S41-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2025-S41-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S43-Q34a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q34 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_0^{3/2}|x\\cos\\pi x|\\,dx\\).",
+"model": "Split at the zero \\(x=\\tfrac12\\) of \\(\\cos\\pi x\\) and integrate by parts on each piece.",
+"scheme": [
+[
+"\\(x\\cos\\pi x\\ge0\\) on \\(\\left[0,\\tfrac12\\right]\\) and \\(\\le0\\) on \\(\\left[\\tfrac12,\\tfrac32\\right]\\)",
+1
+],
+[
+"\\(\\displaystyle\\int x\\cos\\pi x\\,dx=\\frac{x\\sin\\pi x}\\pi+\\frac{\\cos\\pi x}{\\pi^2}=F(x)\\)",
+2
+],
+[
+"\\(I=\\left[F\\left(\\tfrac12\\right)-F(0)\\right]-\\left[F\\left(\\tfrac32\\right)-F\\left(\\tfrac12\\right)\\right]=\\left(\\dfrac1{2\\pi}-\\dfrac1{\\pi^2}\\right)+\\dfrac2\\pi\\)",
+1
+],
+[
+"\\(=\\dfrac5{2\\pi}-\\dfrac1{\\pi^2}\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S43-Q34b",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/3",
+"pq": "Q34 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int\\frac{dx}{\\sin x+\\sin2x}\\).",
+"model": "Multiplying top and bottom by \\(\\sin x\\) turns it into a rational function of \\(t=\\cos x\\), which splits into three partial fractions.",
+"scheme": [
+[
+"\\(\\dfrac1{\\sin x(1+2\\cos x)}=\\dfrac{\\sin x}{(1-\\cos^2x)(1+2\\cos x)}\\); put \\(t=\\cos x\\): \\(-\\displaystyle\\int\\frac{dt}{(1-t)(1+t)(1+2t)}\\)",
+2
+],
+[
+"\\(\\dfrac1{(1-t)(1+t)(1+2t)}=\\dfrac{1/6}{1-t}-\\dfrac{1/2}{1+t}+\\dfrac{4/3}{1+2t}\\)",
+1.5
+],
+[
+"\\(=\\dfrac16\\log|1-\\cos x|+\\dfrac12\\log|1+\\cos x|-\\dfrac23\\log|1+2\\cos x|+C\\)",
+1.5
+]
+]
+},
+{
+"same": "MA04-Y2025-S41-Q32",
+"pq": "Q35"
+},
+{
+"same": "MA13-Y2025-S41-Q36",
+"pq": "Q36"
+},
+{
+"same": "MA11-Y2025-S41-Q37",
+"pq": "Q37"
+},
+{
+"same": "MA09-Y2025-S41-Q38",
+"pq": "Q38"
+}
+]

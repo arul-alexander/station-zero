@@ -1,0 +1,376 @@
+[
+{
+"same": "MA02-Y2025-S51-Q07",
+"pq": "Q1"
+},
+{
+"same": "MA04-Y2025-S51-Q06",
+"pq": "Q2"
+},
+{
+"id": "MA04-Y2025-S53-Q03",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q3",
+"text": "\\(A=kB\\), where \\(A\\) and \\(B\\) are square matrices of order \\(n\\) and \\(k\\) is a scalar. Then",
+"model": "Each of the \\(n\\) rows of \\(B\\) is multiplied by \\(k\\), so the determinant is multiplied by \\(k^n\\).",
+"opts": [
+"\\(|A|=k|B|\\)",
+"\\(|A|=k^n|B|\\)",
+"\\(|A|=k+|B|\\)",
+"\\(|A|=|B|^k\\)"
+],
+"ans": 1
+},
+{
+"same": "MA05-Y2025-S51-Q05",
+"pq": "Q4"
+},
+{
+"same": "MA04-Y2025-S51-Q04",
+"pq": "Q5"
+},
+{
+"same": "MA13-Y2025-S51-Q02",
+"pq": "Q6"
+},
+{
+"same": "MA03-Y2025-S51-Q01",
+"pq": "Q7"
+},
+{
+"id": "MA03-Y2025-S53-Q08",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q8",
+"text": "\\(A\\) and \\(B\\) are matrices of suitable orders. Which statement is <b>not</b> correct?",
+"model": "The transpose of a product reverses the order: \\((AB)'=B'A'\\).",
+"opts": [
+"\\((A')'=A\\)",
+"\\((kA)'=kA'\\) for a scalar \\(k\\)",
+"\\((A'+B')'=A+B\\)",
+"\\((AB)'=A'B'\\)"
+],
+"ans": 3
+},
+{
+"same": "MA08-Y2025-S51-Q13",
+"pq": "Q9"
+},
+{
+"same": "MA05-Y2025-S51-Q09",
+"pq": "Q10"
+},
+{
+"same": "MA07-Y2025-S41-Q14",
+"pq": "Q11"
+},
+{
+"id": "MA07-Y2025-S53-Q12",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q12",
+"text": "\\(\\displaystyle\\int_0^1\\frac{2x}{5x^2+1}\\,dx=\\)",
+"model": "\\(\\dfrac15\\left[\\log(5x^2+1)\\right]_0^1=\\dfrac15\\log6\\).",
+"opts": [
+"\\(\\dfrac15\\log6\\)",
+"\\(\\dfrac15\\log5\\)",
+"\\(\\dfrac12\\log6\\)",
+"\\(\\dfrac12\\log5\\)"
+],
+"ans": 0
+},
+{
+"same": "MA06-Y2025-S51-Q10",
+"pq": "Q13"
+},
+{
+"id": "MA09-Y2025-S53-Q14",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q14",
+"text": "The integrating factor of \\(\\dfrac{dx}{dy}=\\dfrac{-(1+\\sin x)}{x+y\\cos x}\\) is",
+"model": "Invert: \\(\\dfrac{dy}{dx}+\\dfrac{\\cos x}{1+\\sin x}y=-\\dfrac x{1+\\sin x}\\). IF \\(=e^{\\log(1+\\sin x)}=1+\\sin x\\).",
+"opts": [
+"\\(\\log\\cos x\\)",
+"\\(1+\\sin x\\)",
+"\\(e^{1+\\sin x}\\)",
+"\\(e^{\\log\\cos x}\\)"
+],
+"ans": 1
+},
+{
+"same": "MA12-Y2025-S51-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA09-Y2025-S51-Q15",
+"pq": "Q16"
+},
+{
+"same": "MA10-Y2025-S51-Q18",
+"pq": "Q17"
+},
+{
+"same": "MA10-Y2025-S51-Q17",
+"pq": "Q18"
+},
+{
+"same": "MA12-Y2025-S51-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA01-Y2025-S51-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2025-S53-Q21",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q21",
+"text": "Find the domain of \\(\\sin^{-1}(x^2-3)\\).",
+"model": "The argument of \\(\\sin^{-1}\\) must lie in \\([-1,1]\\), so \\(\\sqrt2\\le|x|\\le2\\).",
+"scheme": [
+[
+"\\(-1\\le x^2-3\\le1\\Rightarrow2\\le x^2\\le4\\)",
+1
+],
+[
+"\\(x\\in[-2,-\\sqrt2]\\cup[\\sqrt2,2]\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2025-S53-Q22",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q22",
+"text": "A hollow metal sphere keeps a constant volume. Its inner radius increases at 2 cm/s. Find the rate of increase of the outer radius when the inner and outer radii are 2 cm and 4 cm.",
+"model": "Differentiating the constant volume gives \\(R^2\\dfrac{dR}{dt}=r^2\\dfrac{dr}{dt}\\); with \\(r=2\\), \\(R=4\\) the outer radius grows at 0.5 cm/s.",
+"scheme": [
+[
+"\\(V=\\dfrac43\\pi(R^3-r^3)\\) constant \\(\\Rightarrow R^2\\dfrac{dR}{dt}=r^2\\dfrac{dr}{dt}\\)",
+1
+],
+[
+"\\(16\\dfrac{dR}{dt}=4\\cdot2\\Rightarrow\\dfrac{dR}{dt}=\\dfrac12\\) cm/s",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-S51-Q25",
+"pq": "Q23"
+},
+{
+"same": "MA05-Y2025-S51-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA05-Y2025-S51-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2025-S51-Q24a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA10-Y2025-S51-Q24b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"id": "MA06-Y2025-S53-Q26",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q26",
+"text": "Find the interval(s) in which \\(f(x)=\\sin3x-\\cos3x\\), \\(0<x<\\dfrac\\pi2\\), is strictly increasing.",
+"model": "Write \\(f^{\\prime}\\) as one sine: it is positive exactly while \\(3x+\\dfrac\\pi4<\\pi\\), i.e. on \\(\\left(0,\\dfrac\\pi4\\right)\\); \\(f\\) decreases on \\(\\left(\\dfrac\\pi4,\\dfrac\\pi2\\right)\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=3\\cos3x+3\\sin3x=3\\sqrt2\\sin\\left(3x+\\dfrac\\pi4\\right)\\)",
+1
+],
+[
+"For \\(0<x<\\dfrac\\pi2\\): \\(3x+\\dfrac\\pi4\\in\\left(\\dfrac\\pi4,\\dfrac{7\\pi}4\\right)\\); \\(f^{\\prime}>0\\iff3x+\\dfrac\\pi4<\\pi\\iff x<\\dfrac\\pi4\\)",
+1.5
+],
+[
+"Strictly increasing on \\(\\left(0,\\dfrac\\pi4\\right)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA10-Y2025-S51-Q30a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA10-Y2025-S51-Q30b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA09-Y2025-S53-Q28",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q28",
+"text": "Solve \\(x\\cos\\left(\\dfrac yx\\right)\\dfrac{dy}{dx}=y\\cos\\left(\\dfrac yx\\right)+x\\).",
+"model": "The equation is homogeneous. With \\(y=vx\\) the \\(v\\cos v\\) terms cancel, leaving \\(\\cos v\\,dv=\\dfrac{dx}x\\).",
+"scheme": [
+[
+"Put \\(y=vx\\): \\(x\\cos v\\left(v+x\\dfrac{dv}{dx}\\right)=vx\\cos v+x\\)",
+1
+],
+[
+"\\(\\cos v\\,dv=\\dfrac{dx}x\\)",
+1
+],
+[
+"\\(\\sin v=\\log|x|+C\\), i.e. \\(\\sin\\left(\\dfrac yx\\right)=\\log|x|+C\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2025-S51-Q31a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA13-Y2025-S51-Q31b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA07-Y2025-S51-Q27a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA07-Y2025-S51-Q27b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA12-Y2025-S51-Q29",
+"pq": "Q31"
+},
+{
+"id": "MA08-Y2025-S53-Q32",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q32",
+"text": "Sketch the region bounded by \\(y=1+|x+1|\\), \\(x=-2\\), \\(x=2\\) and \\(y=0\\), and find its area using integration.",
+"model": "Split at the corner \\(x=-1\\): the two pieces give \\(\\dfrac32\\) and \\(\\dfrac{15}2\\), total 9.",
+"scheme": [
+[
+"Sketch: \\(y=-x\\) for \\(x\\le-1\\), \\(y=x+2\\) for \\(x\\ge-1\\)",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_{-2}^{-1}(-x)\\,dx+\\int_{-1}^{2}(x+2)\\,dx\\)",
+2
+],
+[
+"\\(=\\dfrac32+\\dfrac{15}2=9\\) square units",
+2
+]
+]
+},
+{
+"id": "MA04-Y2025-S53-Q33",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/3",
+"pq": "Q33",
+"text": "Three runners have speeds adding up to 6 km/h. Twice the third runner’s speed plus the first runner’s speed is 7 km/h. Three times the first runner’s speed plus the other two speeds is 12 km/h. Using the matrix method, find each speed.",
+"model": "With \\(A=\\begin{bmatrix}1&1&1\\\\1&0&2\\\\3&1&1\\end{bmatrix}\\), \\(X=A^{-1}\\begin{bmatrix}6\\\\7\\\\12\\end{bmatrix}\\) gives speeds 3, 1 and 2 km/h.",
+"scheme": [
+[
+"\\(x+y+z=6\\), \\(x+2z=7\\), \\(3x+y+z=12\\)",
+1
+],
+[
+"\\(|A|\\ne0\\); \\(A^{-1}\\) found",
+2
+],
+[
+"\\(x=3\\), \\(y=1\\), \\(z=2\\) km/h",
+2
+]
+]
+},
+{
+"same": "MA05-Y2025-S51-Q34a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA05-Y2025-S51-Q34b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"same": "MA11-Y2025-S51-Q35a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA11-Y2025-S51-Q35b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA01-Y2025-S51-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2025-S51-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2025-S51-Q36",
+"pq": "Q38"
+}
+]

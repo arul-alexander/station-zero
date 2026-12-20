@@ -1,0 +1,408 @@
+[
+{
+"id": "MA10-Y2025-S23-Q01",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q1",
+"text": "\\(\\vec p\\) and \\(\\vec q\\) are unit vectors. Which value of \\(\\vec p\\cdot\\vec q\\) is <b>not</b> possible?",
+"model": "\\(\\vec p\\cdot\\vec q=\\cos\\theta\\in[-1,1]\\) for unit vectors, and \\(\\sqrt3>1\\).",
+"opts": [
+"\\(-\\dfrac12\\)",
+"\\(\\dfrac1{\\sqrt2}\\)",
+"\\(\\dfrac{\\sqrt3}2\\)",
+"\\(\\sqrt3\\)"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2025-S21-Q08",
+"pq": "Q2"
+},
+{
+"id": "MA07-Y2025-S23-Q03",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q3",
+"text": "If \\(\\displaystyle\\int_0^ax\\,dx\\le\\frac a2+6\\), then",
+"model": "\\(\\dfrac{a^2}2\\le\\dfrac a2+6\\Rightarrow a^2-a-12\\le0\\Rightarrow(a-4)(a+3)\\le0\\Rightarrow-3\\le a\\le4\\).",
+"opts": [
+"\\(-4\\le a\\le3\\)",
+"\\(a\\ge4\\) or \\(a\\le-3\\)",
+"\\(-3\\le a\\le4\\)",
+"\\(-3\\le a\\le0\\)"
+],
+"ans": 2
+},
+{
+"id": "MA03-Y2025-S23-Q04",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q4",
+"text": "\\(A\\) and \\(B\\) are square matrices of the same order. Then \\(AB^T-BA^T\\) is",
+"model": "\\((AB^T-BA^T)^T=BA^T-AB^T=-(AB^T-BA^T)\\).",
+"opts": [
+"a symmetric matrix",
+"a skew-symmetric matrix",
+"the null matrix",
+"the unit matrix"
+],
+"ans": 1
+},
+{
+"id": "MA02-Y2025-S23-Q05",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q5",
+"text": "\\(\\cos\\left(\\dfrac\\pi6+\\cot^{-1}(-\\sqrt3)\\right)=\\)",
+"model": "\\(\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}6\\), so the value is \\(\\cos\\pi=-1\\).",
+"opts": [
+"−1",
+"\\(-\\dfrac{\\sqrt3}2\\)",
+"0",
+"1"
+],
+"ans": 0
+},
+{
+"same": "MA09-Y2025-S21-Q18",
+"pq": "Q6"
+},
+{
+"same": "MA06-Y2025-S21-Q02",
+"pq": "Q7"
+},
+{
+"same": "MA11-Y2025-S21-Q13",
+"pq": "Q8"
+},
+{
+"same": "MA08-Y2025-S21-Q15",
+"pq": "Q9"
+},
+{
+"same": "MA13-Y2025-S21-Q07",
+"pq": "Q10"
+},
+{
+"id": "MA13-Y2025-S23-Q11",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q11",
+"text": "\\(X\\) takes the values \\(-4,-3,-2,-1,0\\) with probabilities \\(0.1,0.2,0.3,0.2,0.2\\). Then \\(E(X)=\\)",
+"model": "\\(E(X)=-0.4-0.6-0.6-0.2+0=-1.8\\).",
+"opts": [
+"−1.8",
+"−1",
+"1",
+"1.8"
+],
+"ans": 0
+},
+{
+"id": "MA10-Y2025-S23-Q12",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q12",
+"text": "The projection of \\(\\vec a=\\alpha\\hat i+\\hat j+4\\hat k\\) on \\(\\vec b=2\\hat i+6\\hat j+3\\hat k\\) is 4 units. Then \\(\\alpha=\\)",
+"model": "\\(\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}=\\dfrac{2\\alpha+6+12}7=4\\Rightarrow2\\alpha=10\\Rightarrow\\alpha=5\\).",
+"opts": [
+"−13",
+"−5",
+"13",
+"5"
+],
+"ans": 3
+},
+{
+"same": "MA11-Y2025-S21-Q09",
+"pq": "Q13"
+},
+{
+"same": "MA11-Y2025-S21-Q06",
+"pq": "Q14"
+},
+{
+"same": "MA12-Y2025-S21-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA05-Y2025-S21-Q14",
+"pq": "Q16"
+},
+{
+"same": "MA03-Y2025-S21-Q10",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2025-S21-Q17",
+"pq": "Q18"
+},
+{
+"same": "MA12-Y2025-S21-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA03-Y2025-S21-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA06-Y2025-S21-Q23",
+"pq": "Q21"
+},
+{
+"id": "MA07-Y2025-S23-Q22",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q22",
+"text": "Find \\(\\displaystyle\\int2x^3e^{x^2}\\,dx\\).",
+"model": "After \\(t=x^2\\) the integral is \\(\\displaystyle\\int te^t\\,dt\\); by parts this is \\((t-1)e^t\\), giving \\((x^2-1)e^{x^2}+C\\).",
+"scheme": [
+[
+"Put \\(t=x^2\\), \\(dt=2x\\,dx\\): \\(\\displaystyle\\int te^t\\,dt\\)",
+1
+],
+[
+"\\(=(t-1)e^t+C=(x^2-1)e^{x^2}+C\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2025-S21-Q25a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2025-S21-Q25b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"id": "MA10-Y2025-S23-Q24",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q24",
+"text": "\\(|\\vec a|=2\\), \\(|\\vec b|=3\\) and \\(\\vec a\\cdot\\vec b=4\\). Evaluate \\(|\\vec a+2\\vec b|\\).",
+"model": "Expand the square of the magnitude using the dot product: \\(56\\), so the answer is \\(\\sqrt{56}=2\\sqrt{14}\\).",
+"scheme": [
+[
+"\\(|\\vec a+2\\vec b|^2=|\\vec a|^2+4\\vec a\\cdot\\vec b+4|\\vec b|^2=4+16+36\\)",
+1
+],
+[
+"\\(=56\\), so \\(|\\vec a+2\\vec b|=2\\sqrt{14}\\)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-S21-Q21a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA10-Y2025-S21-Q21b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA05-Y2025-S21-Q29a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA05-Y2025-S21-Q29b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA01-Y2025-S23-Q27",
+"ch": 301,
+"leaf": "relation-types",
+"mch": 301,
+"topic": "relation-types",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q27",
+"text": "On \\(\\mathbb R\\), \\(R=\\{(x,y):x-y+\\sqrt3\\text{ is irrational}\\}\\). Check \\(R\\) for reflexivity, symmetry and transitivity.",
+"model": "\\(R\\) is reflexive only. Counterexamples: \\(\\sqrt3-0+\\sqrt3=2\\sqrt3\\) is irrational while \\(0-\\sqrt3+\\sqrt3=0\\) is not; \\(0-\\sqrt2+\\sqrt3\\) and \\(\\sqrt2-\\sqrt3+\\sqrt3=\\sqrt2\\) are irrational, but \\(0-\\sqrt3+\\sqrt3=0\\).",
+"scheme": [
+[
+"Reflexive: \\(x-x+\\sqrt3=\\sqrt3\\) is irrational, so \\((x,x)\\in R\\)",
+1
+],
+[
+"Not symmetric: \\((\\sqrt3,0)\\in R\\) (\\(2\\sqrt3\\)) but \\((0,\\sqrt3)\\notin R\\) (\\(0\\))",
+1
+],
+[
+"Not transitive: \\((0,\\sqrt2)\\in R\\), \\((\\sqrt2,\\sqrt3)\\in R\\), but \\((0,\\sqrt3)\\notin R\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2025-S23-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q28",
+"text": "Solve graphically: minimise \\(Z=2x+y\\) subject to \\(3x+y\\ge9\\), \\(x+y\\ge7\\), \\(x+2y\\ge8\\), \\(x,y\\ge0\\).",
+"model": "The smallest corner value is 8 at \\((1,6)\\). Because the region is unbounded, check \\(2x+y<8\\): it misses the region, so 8 is the minimum.",
+"scheme": [
+[
+"Unbounded feasible region drawn; corner points \\((0,9)\\), \\((1,6)\\), \\((6,1)\\), \\((8,0)\\)",
+1.5
+],
+[
+"\\(Z\\): 9, 8, 13, 16",
+0.5
+],
+[
+"Half-plane \\(2x+y<8\\) has no common point with the region, so minimum \\(Z=8\\) at \\((1,6)\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2025-S21-Q30a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA13-Y2025-S21-Q30b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA09-Y2025-S21-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA09-Y2025-S21-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S23-Q31",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q31",
+"text": "If \\(\\displaystyle\\int_a^bx^3\\,dx=0\\) and \\(\\displaystyle\\int_a^bx^2\\,dx=\\frac23\\), find \\(a\\) and \\(b\\).",
+"model": "The first condition gives \\(b=-a\\), and the second then gives \\(a=-1\\), \\(b=1\\).",
+"scheme": [
+[
+"\\(\\dfrac{b^4-a^4}4=0\\Rightarrow b^2=a^2\\Rightarrow b=-a\\) (\\(b=a\\) would make the second integral 0)",
+1
+],
+[
+"\\(\\dfrac{b^3-a^3}3=\\dfrac23\\Rightarrow b^3-a^3=2\\)",
+1
+],
+[
+"With \\(b=-a\\): \\(-2a^3=2\\Rightarrow a=-1\\), \\(b=1\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2025-S21-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2025-S21-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S23-Q33",
+"ch": 307,
+"leaf": "special",
+"mch": 307,
+"topic": "special",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/2/3",
+"pq": "Q33",
+"text": "Find \\(\\displaystyle\\int\\left(\\sqrt{\\tan x}+\\sqrt{\\cot x}\\right)dx\\).",
+"model": "Since \\(2\\sin x\\cos x=1-(\\sin x-\\cos x)^2\\), the substitution \\(t=\\sin x-\\cos x\\) gives \\(\\sqrt2\\sin^{-1}(\\sin x-\\cos x)+C\\) (equivalently \\(\\sqrt2\\tan^{-1}\\dfrac{\\tan x-1}{\\sqrt{2\\tan x}}+C\\)).",
+"scheme": [
+[
+"\\(\\sqrt{\\tan x}+\\sqrt{\\cot x}=\\dfrac{\\sin x+\\cos x}{\\sqrt{\\sin x\\cos x}}=\\sqrt2\\,\\dfrac{\\sin x+\\cos x}{\\sqrt{1-(\\sin x-\\cos x)^2}}\\)",
+2
+],
+[
+"Put \\(t=\\sin x-\\cos x\\), \\(dt=(\\cos x+\\sin x)\\,dx\\): \\(\\sqrt2\\displaystyle\\int\\frac{dt}{\\sqrt{1-t^2}}\\)",
+2
+],
+[
+"\\(=\\sqrt2\\sin^{-1}(\\sin x-\\cos x)+C\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2025-S21-Q32",
+"pq": "Q34"
+},
+{
+"same": "MA04-Y2025-S21-Q35a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2025-S21-Q35b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA01-Y2025-S21-Q36",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2025-S21-Q37",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2025-S21-Q38",
+"pq": "Q38"
+}
+]

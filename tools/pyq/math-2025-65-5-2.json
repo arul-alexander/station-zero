@@ -1,0 +1,392 @@
+[
+{
+"same": "MA05-Y2025-S51-Q05",
+"pq": "Q1"
+},
+{
+"same": "MA02-Y2025-S51-Q07",
+"pq": "Q2"
+},
+{
+"id": "MA03-Y2025-S52-Q03",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q3",
+"text": "\\(A\\) and \\(B\\) are square matrices of the same order. Then \\((A+B)(A-B)=\\)",
+"model": "Expand keeping the order of each product: \\(A\\cdot A-A\\cdot B+B\\cdot A-B\\cdot B\\). Matrix products need not commute, so \\(-AB+BA\\) does not cancel.",
+"opts": [
+"\\(A^2-AB+BA-B^2\\)",
+"\\(A^2+AB-BA-B^2\\)",
+"\\(A^2-AB-BA-B^2\\)",
+"\\(A^2-B^2+AB+BA\\)"
+],
+"ans": 0
+},
+{
+"same": "MA04-Y2025-S51-Q06",
+"pq": "Q4"
+},
+{
+"same": "MA03-Y2025-S51-Q01",
+"pq": "Q5"
+},
+{
+"same": "MA04-Y2025-S51-Q04",
+"pq": "Q6"
+},
+{
+"same": "MA13-Y2025-S51-Q02",
+"pq": "Q7"
+},
+{
+"id": "MA03-Y2025-S52-Q08",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q8",
+"text": "A matrix \\(A\\) is both symmetric and skew-symmetric. Then \\(A\\) is a",
+"model": "\\(A^{T}=A\\) and \\(A^{T}=-A\\) give \\(A=-A\\), so \\(A=O\\).",
+"opts": [
+"diagonal matrix",
+"zero matrix",
+"non-singular matrix",
+"scalar matrix"
+],
+"ans": 1
+},
+{
+"same": "MA06-Y2025-S51-Q10",
+"pq": "Q9"
+},
+{
+"same": "MA08-Y2025-S51-Q13",
+"pq": "Q10"
+},
+{
+"id": "MA07-Y2025-S52-Q11",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q11",
+"text": "\\(\\displaystyle\\int\\frac{\\cos2x}{\\sin^2x\\cos^2x}\\,dx=\\)",
+"model": "\\(\\dfrac{\\cos^2x-\\sin^2x}{\\sin^2x\\cos^2x}=\\operatorname{cosec}^2x-\\sec^2x\\), which integrates to \\(-\\cot x-\\tan x+C\\).",
+"opts": [
+"\\(\\cot x+\\tan x+C\\)",
+"\\(-(\\cot x+\\tan x)+C\\)",
+"\\(-\\cot x+\\tan x+C\\)",
+"\\(\\cot x-\\tan x+C\\)"
+],
+"ans": 1
+},
+{
+"id": "MA07-Y2025-S52-Q12",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q12",
+"text": "If \\(\\displaystyle\\int_0^a\\frac{dx}{1+4x^2}=\\frac\\pi8\\), then \\(a=\\)",
+"model": "\\(\\dfrac12\\tan^{-1}(2a)=\\dfrac\\pi8\\Rightarrow\\tan^{-1}2a=\\dfrac\\pi4\\Rightarrow a=\\dfrac12\\).",
+"opts": [
+"\\(\\dfrac14\\)",
+"\\(\\dfrac12\\)",
+"\\(\\dfrac18\\)",
+"4"
+],
+"ans": 1
+},
+{
+"same": "MA05-Y2025-S51-Q09",
+"pq": "Q13"
+},
+{
+"id": "MA09-Y2025-S52-Q14",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q14",
+"text": "The integrating factor of \\(\\dfrac{dx}{dy}=\\dfrac{x\\log x}{\\frac2x\\log x-y}\\) is",
+"model": "Invert: \\(\\dfrac{dy}{dx}+\\dfrac y{x\\log x}=\\dfrac2{x^2}\\). IF \\(=e^{\\int\\frac{dx}{x\\log x}}=e^{\\log(\\log x)}=\\log x\\).",
+"opts": [
+"\\(\\dfrac1{8x}\\)",
+"\\(e\\)",
+"\\(e^{\\log x}\\)",
+"\\(\\log x\\)"
+],
+"ans": 3
+},
+{
+"same": "MA10-Y2025-S51-Q17",
+"pq": "Q15"
+},
+{
+"same": "MA10-Y2025-S51-Q18",
+"pq": "Q16"
+},
+{
+"same": "MA12-Y2025-S51-Q16",
+"pq": "Q17"
+},
+{
+"same": "MA09-Y2025-S51-Q15",
+"pq": "Q18"
+},
+{
+"same": "MA12-Y2025-S51-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA01-Y2025-S51-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2025-S52-Q21",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q21",
+"text": "Find the domain of \\(\\sec^{-1}(2x+1)\\).",
+"model": "The domain of \\(\\sec^{-1}\\) is \\(\\mathbb R-(-1,1)\\), so \\(2x+1\\notin(-1,1)\\), i.e. \\(x\\in(-\\infty,-1]\\cup[0,\\infty)\\).",
+"scheme": [
+[
+"\\(\\sec^{-1}t\\) needs \\(|t|\\ge1\\): \\(2x+1\\le-1\\) or \\(2x+1\\ge1\\)",
+1
+],
+[
+"\\(x\\le-1\\) or \\(x\\ge0\\): domain \\((-\\infty,-1]\\cup[0,\\infty)\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2025-S52-Q22",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q22",
+"text": "The radius of a cylinder decreases at 2 cm/s while its height increases at 3 cm/s. Find the rate of change of its volume when the radius is 4 cm and the height 6 cm.",
+"model": "Product rule on \\(\\pi r^2h\\) with \\(\\dfrac{dr}{dt}=-2\\), \\(\\dfrac{dh}{dt}=3\\) gives \\(-96\\pi+48\\pi=-48\\pi\\) cm³/s.",
+"scheme": [
+[
+"\\(V=\\pi r^2h\\Rightarrow\\dfrac{dV}{dt}=\\pi\\left(2rh\\dfrac{dr}{dt}+r^2\\dfrac{dh}{dt}\\right)\\)",
+1
+],
+[
+"\\(=\\pi\\left(2\\cdot4\\cdot6\\cdot(-2)+16\\cdot3\\right)=-48\\pi\\) cm³/s (volume decreasing at \\(48\\pi\\) cm³/s)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-S51-Q24a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA10-Y2025-S51-Q24b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA10-Y2025-S51-Q25",
+"pq": "Q24"
+},
+{
+"same": "MA05-Y2025-S51-Q23a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2025-S51-Q23b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"id": "MA06-Y2025-S52-Q26",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q26",
+"text": "Show that \\(f(x)=\\tan^{-1}(\\sin x+\\cos x)\\) is increasing on \\(\\left[0,\\dfrac\\pi4\\right]\\).",
+"model": "The derivative has the sign of \\(\\cos x-\\sin x\\), which is positive on \\(\\left[0,\\dfrac\\pi4\\right)\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=\\dfrac{\\cos x-\\sin x}{1+(\\sin x+\\cos x)^2}\\)",
+1.5
+],
+[
+"On \\(\\left[0,\\dfrac\\pi4\\right]\\), \\(\\cos x\\ge\\sin x\\) and the denominator is positive, so \\(f^{\\prime}(x)\\ge0\\) (zero only at \\(x=\\dfrac\\pi4\\))",
+1
+],
+[
+"Hence \\(f\\) is increasing on \\(\\left[0,\\dfrac\\pi4\\right]\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2025-S51-Q31a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA13-Y2025-S51-Q31b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA09-Y2025-S52-Q28",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q28",
+"text": "Find the particular solution of \\(\\dfrac{dy}{dx}-\\dfrac yx+\\operatorname{cosec}\\left(\\dfrac yx\\right)=0\\), given \\(y=0\\) when \\(x=1\\).",
+"model": "The equation is homogeneous; with \\(y=vx\\) it separates to \\(\\sin v\\,dv=-\\dfrac{dx}x\\). The condition gives \\(C=1\\).",
+"scheme": [
+[
+"Put \\(y=vx\\): \\(v+x\\dfrac{dv}{dx}-v+\\operatorname{cosec}v=0\\Rightarrow\\sin v\\,dv=-\\dfrac{dx}x\\)",
+1
+],
+[
+"\\(-\\cos v=-\\log|x|+C\\), i.e. \\(\\cos\\dfrac yx=\\log|x|+C\\)",
+1
+],
+[
+"\\(x=1,y=0\\): \\(C=1\\); \\(\\cos\\left(\\dfrac yx\\right)=\\log|x|+1\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2025-S51-Q27a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2025-S51-Q27b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA12-Y2025-S51-Q29",
+"pq": "Q30"
+},
+{
+"same": "MA10-Y2025-S51-Q30a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA10-Y2025-S51-Q30b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA08-Y2025-S52-Q32",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q32",
+"text": "Sketch \\(y=\\sqrt x\\). Using integration, find the area bounded by \\(y=\\sqrt x\\), \\(x=4\\) and the \\(x\\)-axis in the first quadrant.",
+"model": "The region lies under the half-parabola from \\(x=0\\) to \\(x=4\\): \\(\\dfrac23\\cdot8=\\dfrac{16}3\\).",
+"scheme": [
+[
+"Sketch of \\(y=\\sqrt x\\) and the line \\(x=4\\)",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_0^4\\sqrt x\\,dx\\)",
+2
+],
+[
+"\\(=\\left[\\dfrac23x^{3/2}\\right]_0^4=\\dfrac{16}3\\) square units",
+2
+]
+]
+},
+{
+"id": "MA04-Y2025-S52-Q33",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/5/2",
+"pq": "Q33",
+"text": "₹10,000 is split among three investments paying 10%, 12% and 15% a year. The total annual income is ₹1,310, and the income from the first two together is ₹190 less than the income from the third. Use the matrix method to find each investment.",
+"model": "Subtracting the last two equations gives \\(0.3z=1500\\), so \\(z=5000\\); then \\(x+y=5000\\) and \\(0.1x+0.12y=560\\) give \\(x=₹2000\\), \\(y=₹3000\\). The matrix method gives the same values.",
+"scheme": [
+[
+"\\(x+y+z=10000\\), \\(0.1x+0.12y+0.15z=1310\\), \\(0.1x+0.12y-0.15z=-190\\)",
+1
+],
+[
+"Matrix form \\(AX=B\\); \\(|A|\\ne0\\) and \\(A^{-1}\\) found",
+2
+],
+[
+"\\(x=2000\\), \\(y=3000\\), \\(z=5000\\)",
+2
+]
+]
+},
+{
+"same": "MA11-Y2025-S51-Q35a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA11-Y2025-S51-Q35b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"same": "MA05-Y2025-S51-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA05-Y2025-S51-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2025-S51-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2025-S51-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA01-Y2025-S51-Q37",
+"pq": "Q38"
+}
+]

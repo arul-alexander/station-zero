@@ -1,0 +1,396 @@
+[
+{
+"id": "MA02-Y2025-S73-Q01",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q1",
+"text": "A graph has two branches: one starts at \\((1,0)\\) and rises towards the line \\(y=\\dfrac\\pi2\\); the other comes up from just above \\(y=\\dfrac\\pi2\\) on the far left and ends at \\((-1,\\pi)\\). Nothing is drawn for \\(-1<x<1\\). It shows",
+"model": "Domain \\(\\mathbb R-(-1,1)\\), range \\([0,\\pi]-\\left\\{\\dfrac\\pi2\\right\\}\\) with \\(y=\\dfrac\\pi2\\) as asymptote: the principal branch of \\(\\sec^{-1}x\\).",
+"opts": [
+"\\(y=\\sec^{-1}x\\)",
+"\\(y=\\cot^{-1}x\\)",
+"\\(y=\\tan^{-1}x\\)",
+"\\(y=\\operatorname{cosec}^{-1}x\\)"
+],
+"ans": 0
+},
+{
+"same": "MA04-Y2025-S71-Q06",
+"pq": "Q2"
+},
+{
+"same": "MA04-Y2025-S71-Q05",
+"pq": "Q3"
+},
+{
+"same": "MA03-Y2025-S71-Q03",
+"pq": "Q4"
+},
+{
+"same": "MA02-Y2025-S71-Q02",
+"pq": "Q5"
+},
+{
+"same": "MA03-Y2025-S71-Q04",
+"pq": "Q6"
+},
+{
+"same": "MA05-Y2025-S71-Q09",
+"pq": "Q7"
+},
+{
+"id": "MA05-Y2025-S73-Q08",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q8",
+"text": "\\(f(x)=3ax-b\\) for \\(x>1\\), \\(f(1)=11\\) and \\(f(x)=-5ax-2b\\) for \\(x<1\\). If \\(f\\) is continuous at \\(x=1\\), then \\(a\\) and \\(b\\) are",
+"model": "Both one-sided limits must equal 11: \\(3a-b=11\\) and \\(-5a-2b=11\\). Solving gives \\(a=1\\), \\(b=-8\\).",
+"opts": [
+"\\(a=3,\\ b=5\\)",
+"\\(a=8,\\ b=-1\\)",
+"\\(a=1,\\ b=-8\\)",
+"\\(a=-3,\\ b=5\\)"
+],
+"ans": 2
+},
+{
+"same": "MA03-Y2025-S71-Q07",
+"pq": "Q9"
+},
+{
+"id": "MA06-Y2025-S73-Q10",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q10",
+"text": "The edge of a cube grows at 5 cm/s. How fast is its surface area growing when the edge is 2 cm?",
+"model": "\\(S=6a^2\\), so \\(\\dfrac{dS}{dt}=12a\\dfrac{da}{dt}=12\\cdot2\\cdot5=120\\) cm\\(^2\\)/s.",
+"opts": [
+"\\(24\\) cm\\(^2\\)/s",
+"\\(120\\) cm\\(^2\\)/s",
+"\\(12\\) cm\\(^2\\)/s",
+"\\(5\\) cm\\(^2\\)/s"
+],
+"ans": 1
+},
+{
+"same": "MA07-Y2025-S71-Q12",
+"pq": "Q11"
+},
+{
+"same": "MA06-Y2025-S71-Q11",
+"pq": "Q12"
+},
+{
+"same": "MA10-Y2025-S71-Q15",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2025-S73-Q14",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int\\frac{e^{-x}}{16+9e^{-2x}}\\,dx\\) equals",
+"model": "Put \\(t=3e^{-x}\\), \\(dt=-3e^{-x}dx\\): \\(-\\dfrac13\\displaystyle\\int\\frac{dt}{16+t^2}=-\\dfrac1{12}\\tan^{-1}\\dfrac t4+C\\).",
+"opts": [
+"\\(\\dfrac{16}9\\tan^{-1}(e^{-x})+C\\)",
+"\\(-\\dfrac1{12}\\tan^{-1}\\left(\\dfrac{3e^{-x}}4\\right)+C\\)",
+"\\(\\tan^{-1}\\left(\\dfrac{e^{-x}}4\\right)+C\\)",
+"\\(-\\dfrac13\\tan^{-1}\\left(\\dfrac{e^{-x}}4\\right)+C\\)"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2025-S71-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA13-Y2025-S71-Q18",
+"pq": "Q16"
+},
+{
+"id": "MA13-Y2025-S73-Q17",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q17",
+"text": "If \\(P(B)=\\dfrac15\\), \\(P(A|B)=\\dfrac23\\) and \\(P(A\\cup B)=\\dfrac35\\), then \\(P(A)\\) is",
+"model": "\\(P(A\\cap B)=\\dfrac23\\cdot\\dfrac15=\\dfrac2{15}\\). Then \\(P(A)=P(A\\cup B)-P(B)+P(A\\cap B)=\\dfrac35-\\dfrac15+\\dfrac2{15}=\\dfrac8{15}\\).",
+"opts": [
+"\\(\\dfrac{10}{15}\\)",
+"\\(\\dfrac2{15}\\)",
+"\\(\\dfrac15\\)",
+"\\(\\dfrac8{15}\\)"
+],
+"ans": 3
+},
+{
+"same": "MA07-Y2025-S71-Q13",
+"pq": "Q18"
+},
+{
+"same": "MA05-Y2025-S71-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2025-S71-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA05-Y2025-S71-Q23a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA05-Y2025-S71-Q23b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"id": "MA03-Y2025-S73-Q22",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q22",
+"text": "If \\(A=\\begin{bmatrix}1&0\\\\-1&5\\end{bmatrix}\\), find \\(K\\) such that \\(A^2=6A+KI_2\\).",
+"model": "Compute \\(A^2-6A\\); it is a multiple of \\(I\\), namely \\(-5I\\), so \\(K=-5\\).",
+"scheme": [
+[
+"\\(A^2=\\begin{bmatrix}1&0\\\\-6&25\\end{bmatrix}\\), \\(6A=\\begin{bmatrix}6&0\\\\-6&30\\end{bmatrix}\\)",
+1
+],
+[
+"\\(A^2-6A=\\begin{bmatrix}-5&0\\\\0&-5\\end{bmatrix}=-5I\\), so \\(K=-5\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2025-S71-Q25a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA13-Y2025-S71-Q25b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"id": "MA12-Y2025-S73-Q24",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q24",
+"text": "The feasible region of an LPP is the triangle bounded by the \\(y\\)-axis, the line \\(x+y=5\\) and the line \\(x+3y=9\\) (it lies above \\(x+3y=9\\) and below \\(x+y=5\\)). Find the minimum of \\(Z=5x+3y\\).",
+"model": "Find the three corners, evaluate \\(Z\\) at each, and take the smallest: \\(Z_{\\min}=9\\) at \\((0,3)\\).",
+"scheme": [
+[
+"Corners \\(B(0,5)\\), \\(C(0,3)\\) and \\(A(3,2)\\) (where \\(x+y=5\\) meets \\(x+3y=9\\))",
+1
+],
+[
+"\\(Z(B)=15\\), \\(Z(C)=9\\), \\(Z(A)=21\\): minimum \\(9\\) at \\((0,3)\\)",
+1
+]
+]
+},
+{
+"same": "MA01-Y2025-S71-Q21",
+"pq": "Q25"
+},
+{
+"same": "MA12-Y2025-S71-Q30",
+"pq": "Q26"
+},
+{
+"same": "MA10-Y2025-S71-Q31a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA11-Y2025-S71-Q31b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA05-Y2025-S73-Q28",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q28",
+"text": "Differentiate \\(\\log\\left(x^x+\\operatorname{cosec}^2x\\right)\\) with respect to \\(x\\).",
+"model": "Chain rule on the outer log, with logarithmic differentiation for \\(x^x\\).",
+"scheme": [
+[
+"If \\(u=x^x\\), \\(\\log u=x\\log x\\Rightarrow\\dfrac{du}{dx}=x^x(1+\\log x)\\)",
+1.5
+],
+[
+"\\(\\dfrac d{dx}\\operatorname{cosec}^2x=-2\\operatorname{cosec}^2x\\cot x\\)",
+0.5
+],
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac{x^x(1+\\log x)-2\\operatorname{cosec}^2x\\cot x}{x^x+\\operatorname{cosec}^2x}\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2025-S73-Q29",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q29",
+"text": "Show that among all rectangles with a fixed perimeter, the square has the greatest area.",
+"model": "Write the area in one variable, differentiate, and note both sides come out equal to \\(P/4\\).",
+"scheme": [
+[
+"Perimeter \\(2(x+y)=P\\Rightarrow y=\\dfrac P2-x\\); \\(A=x\\left(\\dfrac P2-x\\right)\\)",
+1
+],
+[
+"\\(\\dfrac{dA}{dx}=\\dfrac P2-2x=0\\Rightarrow x=\\dfrac P4\\); \\(\\dfrac{d^2A}{dx^2}=-2<0\\): maximum",
+1.5
+],
+[
+"Then \\(y=\\dfrac P4=x\\): the rectangle is a square",
+0.5
+]
+]
+},
+{
+"same": "MA01-Y2025-S71-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA01-Y2025-S71-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA04-Y2025-S71-Q27a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA03-Y2025-S71-Q27b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S73-Q32a",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q32 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{3x+1}{(x-2)^2(x+2)}\\,dx\\).",
+"model": "Repeated linear factor: use \\(A/(x-2)+B/(x-2)^2+C/(x+2)\\), find the constants, then integrate term by term.",
+"scheme": [
+[
+"\\(\\dfrac{3x+1}{(x-2)^2(x+2)}=\\dfrac A{x-2}+\\dfrac B{(x-2)^2}+\\dfrac C{x+2}\\)",
+1
+],
+[
+"\\(A=\\dfrac5{16}\\), \\(B=\\dfrac74\\), \\(C=-\\dfrac5{16}\\)",
+2
+],
+[
+"\\(=\\dfrac5{16}\\log\\left|\\dfrac{x-2}{x+2}\\right|-\\dfrac7{4(x-2)}+C\\)",
+2
+]
+]
+},
+{
+"same": "MA07-Y2025-S61-Q32b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"same": "MA11-Y2025-S71-Q35a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2025-S71-Q35b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA09-Y2025-S73-Q34",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/7/3",
+"pq": "Q34",
+"text": "Solve \\((x-\\sin y)\\,dy+\\tan y\\,dx=0\\), given \\(y(0)=0\\).",
+"model": "Treat \\(x\\) as the dependent variable: the equation is linear in \\(x\\) with integrating factor \\(\\sin y\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dy}+x\\cot y=\\cos y\\): linear in \\(x\\)",
+1
+],
+[
+"I.F. \\(=e^{\\int\\cot y\\,dy}=\\sin y\\)",
+1
+],
+[
+"\\(x\\sin y=\\displaystyle\\int\\sin y\\cos y\\,dy=\\dfrac{\\sin^2y}2+C\\)",
+2
+],
+[
+"\\(y(0)=0\\Rightarrow C=0\\): \\(x\\sin y=\\dfrac12\\sin^2y\\), i.e. \\(2x=\\sin y\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2025-S71-Q33",
+"pq": "Q35"
+},
+{
+"same": "MA09-Y2025-S71-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2025-S71-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA10-Y2025-S71-Q36",
+"pq": "Q38"
+}
+]

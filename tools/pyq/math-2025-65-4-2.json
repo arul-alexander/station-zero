@@ -1,0 +1,462 @@
+[
+{
+"id": "MA02-Y2025-S42-Q01",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q1",
+"text": "The principal value branch of \\(\\cos^{-1}x\\) is",
+"model": "The principal branch of \\(\\cos^{-1}\\) takes values in \\([0,\\pi]\\).",
+"opts": [
+"\\(\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]\\)",
+"\\([\\pi,2\\pi]\\)",
+"\\([0,\\pi]\\)",
+"\\([2\\pi,3\\pi]\\)"
+],
+"ans": 2
+},
+{
+"same": "MA06-Y2025-S41-Q05",
+"pq": "Q2"
+},
+{
+"same": "MA03-Y2025-S41-Q02",
+"pq": "Q3"
+},
+{
+"id": "MA05-Y2025-S42-Q04",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q4",
+"text": "\\(f(x)=\\dfrac{1-\\sin^3x}{3\\cos^2x}\\) for \\(x\\ne\\dfrac\\pi2\\) and \\(f\\left(\\dfrac\\pi2\\right)=k\\). If \\(f\\) is continuous at \\(x=\\dfrac\\pi2\\), then \\(k=\\)",
+"model": "With \\(t=\\sin x\\): \\(\\dfrac{1-t^3}{3(1-t^2)}=\\dfrac{1+t+t^2}{3(1+t)}\\to\\dfrac36=\\dfrac12\\) as \\(t\\to1\\).",
+"opts": [
+"\\(\\dfrac32\\)",
+"\\(\\dfrac16\\)",
+"\\(\\dfrac12\\)",
+"1"
+],
+"ans": 2
+},
+{
+"same": "MA01-Y2025-S41-Q03",
+"pq": "Q5"
+},
+{
+"id": "MA11-Y2025-S42-Q06",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q6",
+"text": "The direction cosines of a line are \\(\\lambda,\\lambda,\\lambda\\). Then \\(\\lambda=\\)",
+"model": "\\(\\lambda^2+\\lambda^2+\\lambda^2=1\\Rightarrow\\lambda=\\pm\\dfrac1{\\sqrt3}\\).",
+"opts": [
+"\\(-\\dfrac1{\\sqrt3}\\)",
+"1",
+"\\(\\dfrac1{\\sqrt3}\\)",
+"\\(\\pm\\dfrac1{\\sqrt3}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA04-Y2025-S42-Q07",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q7",
+"text": "\\(\\begin{vmatrix}-1&2&4\\\\1&x&1\\\\0&3&3x\\end{vmatrix}=-57\\). The product of the possible values of \\(x\\) is",
+"model": "Expanding: \\(-(3x^2-3)-2(3x)+4(3)=-3x^2-6x+15=-57\\Rightarrow x^2+2x-24=0\\), whose roots multiply to \\(-24\\).",
+"opts": [
+"−24",
+"−16",
+"16",
+"24"
+],
+"ans": 0
+},
+{
+"same": "MA03-Y2025-S41-Q10",
+"pq": "Q8"
+},
+{
+"same": "MA05-Y2025-S41-Q08",
+"pq": "Q9"
+},
+{
+"same": "MA01-Y2025-S41-Q09",
+"pq": "Q10"
+},
+{
+"same": "MA06-Y2025-S41-Q13",
+"pq": "Q11"
+},
+{
+"same": "MA10-Y2025-S41-Q11",
+"pq": "Q12"
+},
+{
+"same": "MA05-Y2025-S41-Q12",
+"pq": "Q13"
+},
+{
+"id": "MA07-Y2025-S42-Q14",
+"ch": 307,
+"leaf": "special",
+"mch": 307,
+"topic": "special",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q14",
+"text": "\\(\\displaystyle\\int e^x(\\cos x-\\sin x)\\,dx=\\)",
+"model": "This is \\(\\displaystyle\\int e^x\\left(f+f^{\\prime}\\right)dx=e^xf+C\\) with \\(f=\\cos x\\).",
+"opts": [
+"\\(e^x\\sin x+C\\)",
+"\\(-e^x\\sin x+C\\)",
+"\\(-e^x\\cos x+C\\)",
+"\\(e^x\\cos x+C\\)"
+],
+"ans": 3
+},
+{
+"same": "MA08-Y2025-S41-Q17",
+"pq": "Q15"
+},
+{
+"id": "MA09-Y2025-S42-Q16",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q16",
+"text": "The integrating factor of \\(\\dfrac{dy}{dx}+y\\tan x-\\sec x=0\\) is",
+"model": "IF \\(=e^{\\int\\tan x\\,dx}=e^{\\log\\sec x}=\\sec x\\).",
+"opts": [
+"\\(-\\cos x\\)",
+"\\(\\sec x\\)",
+"\\(\\log\\sec x\\)",
+"\\(e^{\\sec x}\\)"
+],
+"ans": 1
+},
+{
+"same": "MA12-Y2025-S41-Q18",
+"pq": "Q17"
+},
+{
+"same": "MA07-Y2025-S41-Q15",
+"pq": "Q18"
+},
+{
+"same": "MA13-Y2025-S41-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA12-Y2025-S41-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA04-Y2025-S42-Q21",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q21",
+"text": "Using determinants, find the value(s) of \\(k\\) for which \\(5x-ky=2\\), \\(7x-5y=3\\) has a unique solution.",
+"model": "The coefficient determinant is \\(7k-25\\); the system has a unique solution for every real \\(k\\ne\\dfrac{25}7\\).",
+"scheme": [
+[
+"Unique solution \\(\\iff\\begin{vmatrix}5&-k\\\\7&-5\\end{vmatrix}\\ne0\\)",
+1
+],
+[
+"\\(-25+7k\\ne0\\Rightarrow k\\ne\\dfrac{25}7\\)",
+1
+]
+]
+},
+{
+"same": "MA02-Y2025-S41-Q23a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA02-Y2025-S41-Q23b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"same": "MA08-Y2025-S41-Q24",
+"pq": "Q23"
+},
+{
+"same": "MA06-Y2025-S41-Q22a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA06-Y2025-S41-Q22b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA06-Y2025-S42-Q25",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q25",
+"text": "Find the local maxima and local minima of \\(f(x)=\\dfrac83x^3-12x^2+18x+5\\).",
+"model": "\\(f^{\\prime}(x)=2(2x-3)^2\\ge0\\) on both sides of \\(\\dfrac32\\), so \\(f\\) is increasing throughout and has no local extremum.",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=8x^2-24x+18=2(2x-3)^2\\); critical point \\(x=\\dfrac32\\)",
+1
+],
+[
+"\\(f^{\\prime}\\) does not change sign at \\(x=\\dfrac32\\), so there is no local maximum or minimum (it is a point of inflection)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2025-S41-Q29a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA13-Y2025-S41-Q29b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"same": "MA01-Y2025-S41-Q26a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA01-Y2025-S41-Q26b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S42-Q28",
+"ch": 307,
+"leaf": "special",
+"mch": 307,
+"topic": "special",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q28",
+"text": "Find \\(\\displaystyle\\int\\frac{\\cos x}{1+\\cos x+\\sin x}\\,dx\\).",
+"model": "Half-angle forms reduce the integrand to \\(\\dfrac12\\left(1-\\tan\\dfrac x2\\right)\\), which integrates to \\(\\dfrac x2+\\log\\left|\\cos\\dfrac x2\\right|+C\\).",
+"scheme": [
+[
+"\\(1+\\cos x+\\sin x=2\\cos\\dfrac x2\\left(\\cos\\dfrac x2+\\sin\\dfrac x2\\right)\\), \\(\\cos x=\\left(\\cos\\dfrac x2-\\sin\\dfrac x2\\right)\\left(\\cos\\dfrac x2+\\sin\\dfrac x2\\right)\\)",
+1
+],
+[
+"Integrand \\(=\\dfrac{\\cos\\frac x2-\\sin\\frac x2}{2\\cos\\frac x2}=\\dfrac12-\\dfrac12\\tan\\dfrac x2\\)",
+1
+],
+[
+"\\(=\\dfrac x2+\\log\\left|\\cos\\dfrac x2\\right|+C\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S42-Q29a",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q29 (a)",
+"text": "A coin is tossed. If it shows a head it is tossed again; if it shows a tail a die is thrown. Find the probability that the die shows a number greater than 3, given that there is at least one tail.",
+"model": "Weight each outcome by its probability, not by counting: \\(P(A|B)=\\dfrac{1/4}{3/4}=\\dfrac13\\).",
+"scheme": [
+[
+"Outcomes: \\(HH,HT\\) (each \\(\\tfrac14\\)) and \\(T1,\\dots,T6\\) (each \\(\\tfrac1{12}\\))",
+1
+],
+[
+"\\(B\\) (at least one tail): \\(P(B)=\\dfrac14+\\dfrac12=\\dfrac34\\); \\(A\\cap B=\\{T4,T5,T6\\}\\): \\(\\dfrac14\\)",
+1
+],
+[
+"\\(P(A|B)=\\dfrac{1/4}{3/4}=\\dfrac13\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2025-S42-Q29b",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q29 (b) (OR)",
+"text": "\\(X\\) takes the values \\(1,2,3,2\\lambda,3\\lambda,4\\lambda\\) with probabilities \\(\\dfrac{11}{30},\\dfrac1{15},\\dfrac1{10},\\dfrac3{10},\\dfrac1{15},\\dfrac1{10}\\). (i) Find \\(\\lambda\\) if \\(E(X)=3.2\\). [2] (ii) Find \\(P(X>1)\\). [1]",
+"model": "The probabilities add to 1. From \\(24+36\\lambda=96\\), \\(\\lambda=2\\), so every value except 1 exceeds 1: \\(P(X>1)=\\dfrac{19}{30}\\).",
+"scheme": [
+[
+"\\(E(X)=\\dfrac{11+4+9}{30}+\\lambda\\cdot\\dfrac{18+6+12}{30}=\\dfrac{24+36\\lambda}{30}=3.2\\)",
+1
+],
+[
+"\\(\\lambda=2\\)",
+1
+],
+[
+"\\(P(X>1)=1-\\dfrac{11}{30}=\\dfrac{19}{30}\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2025-S41-Q30",
+"pq": "Q30"
+},
+{
+"id": "MA12-Y2025-S42-Q31",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q31",
+"text": "Solve graphically: minimise \\(Z=3x+5y\\) subject to \\(x+2y\\ge10\\), \\(x+y\\ge6\\), \\(3x+y\\ge8\\), \\(x,y\\ge0\\).",
+"model": "The least corner value is 26 at \\((2,4)\\); since the region is unbounded, the half-plane \\(3x+5y<26\\) is checked and found to miss it.",
+"scheme": [
+[
+"Unbounded feasible region drawn; corner points \\((0,8)\\), \\((1,5)\\), \\((2,4)\\), \\((10,0)\\)",
+1.5
+],
+[
+"\\(Z\\): 40, 28, 26, 30",
+0.5
+],
+[
+"\\(3x+5y<26\\) has no common point with the region, so minimum \\(Z=26\\) at \\((2,4)\\)",
+1
+]
+]
+},
+{
+"same": "MA06-Y2025-S41-Q33",
+"pq": "Q32"
+},
+{
+"same": "MA04-Y2025-S41-Q32",
+"pq": "Q33"
+},
+{
+"id": "MA07-Y2025-S42-Q34a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q34 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_0^{\\pi/4}\\frac{\\sin x\\cos x}{\\cos^4x+\\sin^4x}\\,dx\\).",
+"model": "After dividing by \\(\\cos^4x\\) the substitution \\(t=\\tan^2x\\) gives \\(\\dfrac12\\tan^{-1}t\\) from 0 to 1, that is \\(\\dfrac\\pi8\\).",
+"scheme": [
+[
+"Divide by \\(\\cos^4x\\): \\(\\displaystyle\\int_0^{\\pi/4}\\frac{\\tan x\\sec^2x}{1+\\tan^4x}\\,dx\\)",
+1
+],
+[
+"Put \\(t=\\tan^2x\\), \\(dt=2\\tan x\\sec^2x\\,dx\\); limits 0 to 1",
+1.5
+],
+[
+"\\(\\dfrac12\\displaystyle\\int_0^1\\frac{dt}{1+t^2}=\\frac12\\left[\\tan^{-1}t\\right]_0^1\\)",
+1.5
+],
+[
+"\\(=\\dfrac\\pi8\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S42-Q34b",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/4/2",
+"pq": "Q34 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int\\frac{\\sqrt{x^2+1}\\left[\\log(x^2+1)-2\\log x\\right]}{x^4}\\,dx\\).",
+"model": "The bracket is \\(\\log\\left(1+\\dfrac1{x^2}\\right)\\), which suggests \\(t=1+\\dfrac1{x^2}\\). (The board paper printed \\(x^2\\) in the denominator, which makes the integral impossible in elementary terms; CBSE gave full marks for attempting it. This is the intended \\(x^4\\) version.)",
+"scheme": [
+[
+"Integrand \\(=\\dfrac1{x^3}\\sqrt{1+\\dfrac1{x^2}}\\,\\log\\left(1+\\dfrac1{x^2}\\right)\\)",
+1
+],
+[
+"Put \\(t=1+\\dfrac1{x^2}\\), \\(dt=-\\dfrac2{x^3}dx\\): \\(-\\dfrac12\\displaystyle\\int\\sqrt t\\log t\\,dt\\)",
+1.5
+],
+[
+"By parts: \\(-\\dfrac12\\left[\\dfrac23t^{3/2}\\log t-\\dfrac49t^{3/2}\\right]\\)",
+1.5
+],
+[
+"\\(=-\\dfrac13\\left(1+\\dfrac1{x^2}\\right)^{3/2}\\left[\\log\\left(1+\\dfrac1{x^2}\\right)-\\dfrac23\\right]+C\\)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-S41-Q35a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA11-Y2025-S41-Q35b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2025-S41-Q36",
+"pq": "Q36"
+},
+{
+"same": "MA11-Y2025-S41-Q37",
+"pq": "Q37"
+},
+{
+"same": "MA09-Y2025-S41-Q38",
+"pq": "Q38"
+}
+]

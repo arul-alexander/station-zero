@@ -1,0 +1,404 @@
+[
+{
+"id": "MA10-Y2025-S22-Q01",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q1",
+"text": "For which \\(x\\) is the angle between \\(\\vec a=2x^2\\hat i+4x\\hat j+\\hat k\\) and \\(\\vec b=7\\hat i-2\\hat j+x\\hat k\\) obtuse?",
+"model": "\\(\\vec a\\cdot\\vec b=14x^2-8x+x=7x(2x-1)<0\\) exactly when \\(0<x<\\dfrac12\\). (The board paper printed option C as \\(\\left[0,\\tfrac12\\right)\\); at \\(x=0\\) the angle is a right angle, so the open interval is the correct answer, as the marking scheme shows.)",
+"opts": [
+"\\(0\\) or \\(\\dfrac12\\)",
+"\\(x>\\dfrac12\\)",
+"\\(\\left(0,\\dfrac12\\right)\\)",
+"\\(\\left[0,\\dfrac12\\right]\\)"
+],
+"ans": 2
+},
+{
+"same": "MA11-Y2025-S21-Q06",
+"pq": "Q2"
+},
+{
+"id": "MA07-Y2025-S22-Q03",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q3",
+"text": "\\(\\displaystyle\\int\\frac{dx}{\\sin^2x\\cos^2x}=\\)",
+"model": "\\(\\dfrac1{\\sin^2x\\cos^2x}=\\dfrac{\\sin^2x+\\cos^2x}{\\sin^2x\\cos^2x}=\\sec^2x+\\operatorname{cosec}^2x\\), which integrates to \\(\\tan x-\\cot x+C\\).",
+"opts": [
+"\\(\\tan x+\\cot x+C\\)",
+"\\((\\tan x+\\cot x)^2+C\\)",
+"\\(\\tan x-\\cot x+C\\)",
+"\\((\\tan x-\\cot x)^2+C\\)"
+],
+"ans": 2
+},
+{
+"id": "MA04-Y2025-S22-Q04",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q4",
+"text": "\\(P\\) is a skew-symmetric matrix of order 3 and \\(\\det P=\\alpha\\). Then \\((2025)^\\alpha=\\)",
+"model": "A skew-symmetric matrix of odd order has determinant 0, so \\(\\alpha=0\\) and \\(2025^0=1\\).",
+"opts": [
+"0",
+"1",
+"2025",
+"\\((2025)^3\\)"
+],
+"ans": 1
+},
+{
+"id": "MA02-Y2025-S22-Q05",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q5",
+"text": "The principal value of \\(\\sin^{-1}\\left(\\cos\\dfrac{43\\pi}5\\right)\\) is",
+"model": "\\(\\cos\\dfrac{43\\pi}5=\\cos\\dfrac{3\\pi}5=\\sin\\left(\\dfrac\\pi2-\\dfrac{3\\pi}5\\right)=\\sin\\left(-\\dfrac\\pi{10}\\right)\\), and \\(-\\dfrac\\pi{10}\\) lies in \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\).",
+"opts": [
+"\\(-\\dfrac{7\\pi}5\\)",
+"\\(-\\dfrac\\pi{10}\\)",
+"\\(\\dfrac\\pi{10}\\)",
+"\\(\\dfrac{3\\pi}5\\)"
+],
+"ans": 1
+},
+{
+"same": "MA05-Y2025-S21-Q14",
+"pq": "Q6"
+},
+{
+"same": "MA08-Y2025-S21-Q15",
+"pq": "Q7"
+},
+{
+"same": "MA03-Y2025-S21-Q10",
+"pq": "Q8"
+},
+{
+"same": "MA09-Y2025-S21-Q18",
+"pq": "Q9"
+},
+{
+"same": "MA06-Y2025-S21-Q02",
+"pq": "Q10"
+},
+{
+"id": "MA13-Y2025-S22-Q11",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q11",
+"text": "A random variable takes values 0, 1, 2, 3 with probabilities \\(p\\), \\(p\\), 0.3 and \\(2p\\). Then \\(p=\\)",
+"model": "\\(p+p+0.3+2p=1\\Rightarrow4p=0.7\\Rightarrow p=\\dfrac7{40}\\).",
+"opts": [
+"\\(\\dfrac7{40}\\)",
+"\\(\\dfrac1{10}\\)",
+"\\(\\dfrac9{35}\\)",
+"\\(\\dfrac14\\)"
+],
+"ans": 0
+},
+{
+"id": "MA10-Y2025-S22-Q12",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q12",
+"text": "\\(\\overrightarrow{PQ}\\times\\overrightarrow{PR}=4\\hat i+8\\hat j-8\\hat k\\). The area of \\(\\triangle PQR\\) is",
+"model": "Area \\(=\\dfrac12\\left|\\overrightarrow{PQ}\\times\\overrightarrow{PR}\\right|=\\dfrac12\\sqrt{16+64+64}=\\dfrac12\\cdot12=6\\).",
+"opts": [
+"2 sq units",
+"4 sq units",
+"6 sq units",
+"12 sq units"
+],
+"ans": 2
+},
+{
+"same": "MA13-Y2025-S21-Q07",
+"pq": "Q13"
+},
+{
+"same": "MA03-Y2025-S21-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2025-S21-Q09",
+"pq": "Q15"
+},
+{
+"same": "MA03-Y2025-S21-Q17",
+"pq": "Q16"
+},
+{
+"same": "MA11-Y2025-S21-Q13",
+"pq": "Q17"
+},
+{
+"same": "MA12-Y2025-S21-Q16",
+"pq": "Q18"
+},
+{
+"same": "MA03-Y2025-S21-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA12-Y2025-S21-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA06-Y2025-S21-Q23",
+"pq": "Q21"
+},
+{
+"id": "MA07-Y2025-S22-Q22",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q22",
+"text": "Evaluate \\(\\displaystyle\\int_0^\\pi\\frac{\\sin2px}{\\sin x}\\,dx\\), \\(p\\in\\mathbb N\\).",
+"model": "Replacing \\(x\\) by \\(\\pi-x\\) flips the sign of the integrand (because \\(2p\\) is even), so \\(I=-I\\) and \\(I=0\\).",
+"scheme": [
+[
+"With \\(x\\to\\pi-x\\): \\(\\sin2p(\\pi-x)=-\\sin2px\\) and \\(\\sin(\\pi-x)=\\sin x\\), so \\(I=-I\\)",
+1.5
+],
+[
+"\\(I=0\\)",
+0.5
+]
+]
+},
+{
+"same": "MA05-Y2025-S21-Q25a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2025-S21-Q25b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"id": "MA10-Y2025-S22-Q24",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q24",
+"text": "\\(\\vec p=2\\hat i-3\\hat j-\\hat k\\), \\(\\vec q=-3\\hat i+4\\hat j+\\hat k\\) and \\(\\vec r=\\hat i+\\hat j+2\\hat k\\). Write \\(\\vec r=\\lambda\\vec p+\\mu\\vec q\\) and find \\(\\lambda\\) and \\(\\mu\\).",
+"model": "From \\(\\mu=\\lambda+2\\) and \\(2\\lambda-3\\mu=1\\): \\(\\lambda=-7\\), \\(\\mu=-5\\). Check: \\(-3(-7)+4(-5)=1\\). So \\(\\vec r=-7\\vec p-5\\vec q\\).",
+"scheme": [
+[
+"\\(2\\lambda-3\\mu=1\\), \\(-3\\lambda+4\\mu=1\\), \\(-\\lambda+\\mu=2\\)",
+1
+],
+[
+"\\(\\lambda=-7\\), \\(\\mu=-5\\) (all three equations hold)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-S21-Q21a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA10-Y2025-S21-Q21b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA05-Y2025-S21-Q29a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA05-Y2025-S21-Q29b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA01-Y2025-S22-Q27",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q27",
+"text": "Prove that \\(f:\\mathbb N\\to\\mathbb N\\), \\(f(x)=ax+b\\) (\\(a,b\\in\\mathbb N\\)), is one-one but not onto.",
+"model": "Equal outputs force equal inputs, so \\(f\\) is one-one. The smallest output is \\(f(1)=a+b\\ge2\\), so \\(1\\in\\mathbb N\\) is never reached and \\(f\\) is not onto.",
+"scheme": [
+[
+"One-one: \\(ax_1+b=ax_2+b\\Rightarrow x_1=x_2\\) (as \\(a\\ne0\\))",
+1.5
+],
+[
+"Not onto: \\(f(x)\\ge a+b>1\\) for every \\(x\\in\\mathbb N\\), so \\(1\\) (indeed every \\(y<a+b\\)) has no pre-image",
+1.5
+]
+]
+},
+{
+"id": "MA12-Y2025-S22-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q28",
+"text": "The shaded feasible region of an LPP has corner points \\(O(0,0)\\), \\(A(0,30)\\), \\(B(15,25)\\), \\(C(30,10)\\) and \\(D(35,0)\\). Line \\(AB\\) meets the \\(x\\)-axis at 90, line \\(BC\\) passes through \\((0,40)\\) and \\((40,0)\\), and line \\(CD\\) passes through \\(E(0,70)\\). The region lies below all three lines. Write all the constraints.",
+"model": "Each boundary line is found from two of its points; the origin lies in the region, so each inequality is \"\\(\\le\\)\": \\(2x+y\\le70\\), \\(x+y\\le40\\), \\(x+3y\\le90\\), \\(x,y\\ge0\\).",
+"scheme": [
+[
+"Line through \\(E(0,70)\\), \\(C\\), \\(D\\): \\(2x+y\\le70\\)",
+1
+],
+[
+"Line through \\(B\\), \\(C\\): \\(x+y\\le40\\); line through \\(A\\), \\(B\\): \\(x+3y\\le90\\)",
+1.5
+],
+[
+"\\(x\\ge0\\), \\(y\\ge0\\)",
+0.5
+]
+]
+},
+{
+"same": "MA09-Y2025-S21-Q26a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA09-Y2025-S21-Q26b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA13-Y2025-S21-Q30a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA13-Y2025-S21-Q30b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S22-Q31",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q31",
+"text": "\\(f\\) and \\(g\\) are continuous on \\([0,a]\\), with \\(f(a-x)=f(x)\\) and \\(g(x)+g(a-x)=a\\). Show that \\(\\displaystyle\\int_0^af(x)g(x)\\,dx=\\frac a2\\int_0^af(x)\\,dx\\).",
+"model": "Use \\(\\displaystyle\\int_0^a\\phi(x)\\,dx=\\int_0^a\\phi(a-x)\\,dx\\), then substitute the two given relations and solve for \\(I\\).",
+"scheme": [
+[
+"\\(I=\\displaystyle\\int_0^af(a-x)g(a-x)\\,dx\\)",
+1
+],
+[
+"\\(=\\displaystyle\\int_0^af(x)\\left(a-g(x)\\right)dx=a\\int_0^af(x)\\,dx-I\\)",
+1.5
+],
+[
+"\\(2I=a\\displaystyle\\int_0^af(x)\\,dx\\)",
+0.5
+]
+]
+},
+{
+"same": "MA11-Y2025-S21-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2025-S21-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S22-Q33",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/2/2",
+"pq": "Q33",
+"text": "Find \\(\\displaystyle\\int\\frac{5x}{(x+1)(x^2+9)}\\,dx\\).",
+"model": "Split into partial fractions; the quadratic part gives a log term and an inverse tangent term.",
+"scheme": [
+[
+"\\(\\dfrac{5x}{(x+1)(x^2+9)}=\\dfrac A{x+1}+\\dfrac{Bx+C}{x^2+9}\\)",
+1
+],
+[
+"\\(A=-\\dfrac12\\), \\(B=\\dfrac12\\), \\(C=\\dfrac92\\)",
+2
+],
+[
+"\\(=-\\dfrac12\\log|x+1|+\\dfrac14\\log(x^2+9)+\\dfrac32\\tan^{-1}\\dfrac x3+C\\)",
+2
+]
+]
+},
+{
+"same": "MA04-Y2025-S21-Q35a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA04-Y2025-S21-Q35b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"same": "MA08-Y2025-S21-Q32",
+"pq": "Q35"
+},
+{
+"same": "MA13-Y2025-S21-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2025-S21-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA01-Y2025-S21-Q36",
+"pq": "Q38"
+}
+]

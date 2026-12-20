@@ -1,0 +1,392 @@
+[
+{
+"same": "MA05-Y2025-S61-Q07",
+"pq": "Q1"
+},
+{
+"id": "MA03-Y2025-S63-Q02",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q2",
+"text": "\\(A=\\begin{bmatrix}0&0&-5\\\\0&3&0\\\\4.3&0&0\\end{bmatrix}\\). Then \\(A\\) is a",
+"model": "It has a non-zero diagonal entry (so not skew-symmetric) and non-zero off-diagonal entries (so not diagonal or scalar). It is only a \\(3\\times3\\) square matrix.",
+"opts": [
+"skew-symmetric matrix",
+"scalar matrix",
+"diagonal matrix",
+"square matrix"
+],
+"ans": 3
+},
+{
+"id": "MA02-Y2025-S63-Q03",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q3",
+"text": "A graph shows a branch starting at \\((1,0)\\) and rising towards the asymptote \\(y=\\dfrac\\pi2\\), and a branch for \\(x\\le-1\\) between \\(y=\\dfrac\\pi2\\) and \\(y=\\dfrac{3\\pi}2\\) (with further branches beyond). It depicts",
+"model": "The curve exists only for \\(|x|\\ge1\\), takes the value 0 at \\(x=1\\) and never reaches \\(\\dfrac\\pi2\\): these are the branches of \\(\\sec^{-1}x\\).",
+"opts": [
+"\\(y=\\sec^{-1}x\\)",
+"\\(y=\\sec x\\)",
+"\\(y=\\operatorname{cosec}^{-1}x\\)",
+"\\(y=\\operatorname{cosec}x\\)"
+],
+"ans": 0
+},
+{
+"same": "MA02-Y2025-S61-Q05",
+"pq": "Q4"
+},
+{
+"same": "MA03-Y2025-S61-Q01",
+"pq": "Q5"
+},
+{
+"same": "MA03-Y2025-S61-Q04",
+"pq": "Q6"
+},
+{
+"same": "MA05-Y2025-S61-Q08",
+"pq": "Q7"
+},
+{
+"same": "MA05-Y2025-S61-Q06",
+"pq": "Q8"
+},
+{
+"id": "MA06-Y2025-S63-Q09",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q9",
+"text": "\\(f(x)=x^x\\) (\\(x>0\\)) has a critical point at",
+"model": "\\(f^{\\prime}(x)=x^x(1+\\log x)=0\\Rightarrow\\log x=-1\\Rightarrow x=\\dfrac1e\\).",
+"opts": [
+"\\(x=e\\)",
+"\\(x=e^{-1}\\)",
+"\\(x=0\\)",
+"\\(x=1\\)"
+],
+"ans": 1
+},
+{
+"same": "MA09-Y2025-S61-Q13",
+"pq": "Q10"
+},
+{
+"same": "MA12-Y2025-S61-Q14",
+"pq": "Q11"
+},
+{
+"id": "MA09-Y2025-S63-Q12",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q12",
+"text": "The order and degree of \\(\\left[\\dfrac{d^2y}{dx^2}-1\\right]^2=\\dfrac{dy}{dx}\\) are",
+"model": "The highest derivative is the second (order 2), and the equation is a polynomial in it with highest power 2 (degree 2).",
+"opts": [
+"2, 2",
+"2, not defined",
+"1, 2",
+"1, not defined"
+],
+"ans": 0
+},
+{
+"same": "MA07-Y2025-S61-Q10",
+"pq": "Q13"
+},
+{
+"same": "MA12-Y2025-S61-Q15",
+"pq": "Q14"
+},
+{
+"same": "MA08-Y2025-S61-Q17",
+"pq": "Q15"
+},
+{
+"same": "MA07-Y2025-S61-Q11",
+"pq": "Q16"
+},
+{
+"same": "MA10-Y2025-S61-Q16",
+"pq": "Q17"
+},
+{
+"id": "MA13-Y2025-S63-Q18",
+"ch": 313,
+"leaf": "independent",
+"mch": 313,
+"topic": "independent",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q18",
+"text": "A meeting is held only if members \\(A\\), \\(B\\) and \\(C\\) all attend. The probabilities that \\(A\\), \\(B\\), \\(C\\) do not turn up are 0.10, 0.20 and 0.05 (independently). The probability that the meeting is cancelled is",
+"model": "\\(P(\\text{all attend})=0.9\\times0.8\\times0.95=0.684\\), so \\(P(\\text{cancelled})=1-0.684=0.316\\).",
+"opts": [
+"0.35",
+"0.316",
+"0.001",
+"0.65"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2025-S61-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA01-Y2025-S61-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA10-Y2025-S61-Q24a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA10-Y2025-S61-Q24b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA02-Y2025-S61-Q21",
+"pq": "Q22"
+},
+{
+"id": "MA06-Y2025-S63-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q23",
+"text": "Find the intervals on which \\(f(x)=x+\\dfrac1x\\), \\(x\\ne0\\), is increasing.",
+"model": "The sign of \\(f^{\\prime}\\) is the sign of \\(x^2-1\\), positive for \\(|x|>1\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=1-\\dfrac1{x^2}=\\dfrac{(x-1)(x+1)}{x^2}\\)",
+1
+],
+[
+"\\(f^{\\prime}>0\\iff|x|>1\\): increasing on \\((-\\infty,-1)\\cup(1,\\infty)\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2025-S61-Q22a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA05-Y2025-S61-Q22b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA11-Y2025-S63-Q25",
+"ch": 311,
+"leaf": "angle",
+"mch": 311,
+"topic": "angle",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q25",
+"text": "Find the angle between the lines \\(\\dfrac{x-5}2=\\dfrac{y+3}1=\\dfrac{z-1}{-3}\\) and \\(\\dfrac x3=\\dfrac{y-1}2=\\dfrac{z+5}{-1}\\).",
+"model": "Use the direction ratios \\((2,1,-3)\\) and \\((3,2,-1)\\): both have length \\(\\sqrt{14}\\) and their dot product is 11.",
+"scheme": [
+[
+"\\(\\cos\\theta=\\dfrac{|2\\cdot3+1\\cdot2+(-3)(-1)|}{\\sqrt{14}\\sqrt{14}}=\\dfrac{11}{14}\\)",
+1.5
+],
+[
+"\\(\\theta=\\cos^{-1}\\dfrac{11}{14}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA03-Y2025-S63-Q26",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q26",
+"text": "Find \\(x\\) if \\(\\begin{bmatrix}1&x&1\\end{bmatrix}\\begin{bmatrix}1&3&2\\\\2&5&1\\\\15&3&2\\end{bmatrix}\\begin{bmatrix}1\\\\2\\\\x\\end{bmatrix}=O\\).",
+"model": "Multiply left to right to get a \\(1\\times1\\) matrix \\([x^2+16x+28]\\), and set it to 0.",
+"scheme": [
+[
+"First product: \\(\\begin{bmatrix}16+2x&6+5x&4+x\\end{bmatrix}\\)",
+1
+],
+[
+"Then \\(16+2x+2(6+5x)+x(4+x)=x^2+16x+28\\)",
+1
+],
+[
+"\\(x^2+16x+28=0\\Rightarrow x=-2\\) or \\(x=-14\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2025-S61-Q30a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA11-Y2025-S61-Q30b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"same": "MA12-Y2025-S61-Q29",
+"pq": "Q28"
+},
+{
+"same": "MA01-Y2025-S61-Q28a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA01-Y2025-S61-Q28b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA05-Y2025-S61-Q27a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA05-Y2025-S61-Q27b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA13-Y2025-S63-Q31",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q31",
+"text": "Bag I has 4 white and 5 black balls; Bag II has 6 white and 7 black balls. A ball is drawn at random from Bag I and moved to Bag II, and then a ball is drawn from Bag II. Find the probability that it is white.",
+"model": "Total probability over the colour of the moved ball: \\(\\dfrac29+\\dfrac{15}{63}=\\dfrac{29}{63}\\).",
+"scheme": [
+[
+"Moved ball white (\\(\\tfrac49\\)): Bag II has 7 W, 7 B, so \\(P(W)=\\tfrac7{14}\\)",
+1
+],
+[
+"Moved ball black (\\(\\tfrac59\\)): Bag II has 6 W, 8 B, so \\(P(W)=\\tfrac6{14}\\)",
+1
+],
+[
+"\\(P(W)=\\dfrac49\\cdot\\dfrac12+\\dfrac59\\cdot\\dfrac37=\\dfrac{29}{63}\\)",
+1
+]
+]
+},
+{
+"same": "MA09-Y2025-S61-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA09-Y2025-S61-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2025-S63-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q33",
+"text": "Using integration, find the area of the part of the ellipse \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) between the lines \\(x=-\\dfrac a2\\) and \\(x=\\dfrac a2\\).",
+"model": "Four symmetric pieces; the standard integral at \\(x=\\dfrac a2\\) gives \\(\\dfrac{\\sqrt3a^2}8+\\dfrac{\\pi a^2}{12}\\).",
+"scheme": [
+[
+"Area \\(=4\\cdot\\dfrac ba\\displaystyle\\int_0^{a/2}\\sqrt{a^2-x^2}\\,dx\\) (symmetry)",
+1.5
+],
+[
+"\\(=\\dfrac{4b}a\\left[\\dfrac x2\\sqrt{a^2-x^2}+\\dfrac{a^2}2\\sin^{-1}\\dfrac xa\\right]_0^{a/2}\\)",
+1.5
+],
+[
+"\\(=\\dfrac{4b}a\\left(\\dfrac{\\sqrt3a^2}8+\\dfrac{\\pi a^2}{12}\\right)=ab\\left(\\dfrac\\pi3+\\dfrac{\\sqrt3}2\\right)\\)",
+2
+]
+]
+},
+{
+"same": "MA07-Y2025-S61-Q32a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA07-Y2025-S61-Q32b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA11-Y2025-S63-Q35",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/6/3",
+"pq": "Q35",
+"text": "Show that the line through \\(A(0,-1,-1)\\) and \\(B(4,5,1)\\) intersects the line through \\(C(3,9,4)\\) and \\(D(-4,4,4)\\).",
+"model": "Two of the coordinate equations fix \\(t\\) and \\(s\\); the third is then satisfied, so the lines intersect at \\((10,14,4)\\).",
+"scheme": [
+[
+"\\(AB:\\ (4t,\\,-1+6t,\\,-1+2t)\\); \\(CD:\\ (3-7s,\\,9-5s,\\,4)\\)",
+2
+],
+[
+"\\(z\\): \\(-1+2t=4\\Rightarrow t=\\dfrac52\\); \\(x\\): \\(10=3-7s\\Rightarrow s=-1\\)",
+1.5
+],
+[
+"\\(y\\): \\(-1+15=14=9+5\\) holds, so the lines meet at \\((10,14,4)\\)",
+1.5
+]
+]
+},
+{
+"same": "MA06-Y2025-S61-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2025-S61-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA04-Y2025-S61-Q36",
+"pq": "Q38"
+}
+]

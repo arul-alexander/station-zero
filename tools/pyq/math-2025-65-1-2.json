@@ -1,0 +1,462 @@
+[
+{
+"same": "MA13-Y2025-Q07",
+"pq": "Q1"
+},
+{
+"id": "MA10-Y2025-S12-Q02",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q2",
+"text": "\\(\\vec\\alpha=\\hat i-4\\hat j+9\\hat k\\) and \\(\\vec\\beta=2\\hat i-8\\hat j+\\lambda\\hat k\\) are parallel. Then \\(\\lambda=\\)",
+"model": "Parallel vectors have proportional components: \\(\\dfrac21=\\dfrac{-8}{-4}=\\dfrac\\lambda9\\), so \\(\\lambda=18\\).",
+"opts": [
+"−18",
+"18",
+"\\(-\\dfrac{34}9\\)",
+"\\(\\dfrac{34}9\\)"
+],
+"ans": 1
+},
+{
+"id": "MA07-Y2025-S12-Q03",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q3",
+"text": "\\(\\displaystyle\\int\\frac{1-2\\sin x}{\\cos^2x}\\,dx=\\)",
+"model": "Split: \\(\\displaystyle\\int(\\sec^2x-2\\sec x\\tan x)\\,dx=\\tan x-2\\sec x+C\\).",
+"opts": [
+"\\(\\tan x-2\\sec x+C\\)",
+"\\(-\\tan x+2\\sec x+C\\)",
+"\\(-\\tan x-2\\sec x+C\\)",
+"\\(\\tan x+2\\sec x+C\\)"
+],
+"ans": 0
+},
+{
+"same": "MA10-Y2025-Q11",
+"pq": "Q4"
+},
+{
+"same": "MA02-Y2025-Q18",
+"pq": "Q5"
+},
+{
+"id": "MA04-Y2025-S12-Q06",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q6",
+"text": "\\(A\\) is a square matrix of order 3 with \\(\\det A=9\\). Then \\(\\det(9A^{-1})=\\)",
+"model": "\\(\\det(9A^{-1})=9^3\\det(A^{-1})=9^3\\cdot\\dfrac19=9^2\\).",
+"opts": [
+"9",
+"\\(9^2\\)",
+"\\(9^3\\)",
+"\\(9^4\\)"
+],
+"ans": 1
+},
+{
+"same": "MA05-Y2025-Q05",
+"pq": "Q7"
+},
+{
+"same": "MA09-Y2025-Q04",
+"pq": "Q8"
+},
+{
+"id": "MA03-Y2025-S12-Q09",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q9",
+"text": "\\(A\\) is an \\(m\\times n\\) matrix, and \\(B\\) is a matrix for which both \\(A^TB\\) and \\(BA^T\\) are defined. The order of \\(B\\) is",
+"model": "\\(A^T\\) is \\(n\\times m\\). \\(A^TB\\) needs \\(B\\) to have \\(m\\) rows; \\(BA^T\\) needs \\(B\\) to have \\(n\\) columns. So \\(B\\) is \\(m\\times n\\).",
+"opts": [
+"\\(m\\times m\\)",
+"\\(n\\times n\\)",
+"\\(m\\times n\\)",
+"\\(n\\times m\\)"
+],
+"ans": 2
+},
+{
+"same": "MA12-Y2025-Q16",
+"pq": "Q10"
+},
+{
+"same": "MA04-Y2025-Q01",
+"pq": "Q11"
+},
+{
+"id": "MA09-Y2025-S12-Q12",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q12",
+"text": "The integrating factor of \\(\\dfrac{dy}{dx}+y=\\dfrac{1+y}x\\) is",
+"model": "Rewrite as \\(\\dfrac{dy}{dx}+\\left(1-\\dfrac1x\\right)y=\\dfrac1x\\). IF \\(=e^{\\int(1-1/x)\\,dx}=e^{x-\\log x}=\\dfrac{e^x}x\\).",
+"opts": [
+"\\(xe^x\\)",
+"\\(\\dfrac{e^x}x\\)",
+"\\(\\dfrac x{e^x}\\)",
+"\\(xe^{1/x}\\)"
+],
+"ans": 1
+},
+{
+"id": "MA03-Y2025-S12-Q13",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q13",
+"text": "\\(A=[a_{ij}]\\) is a square matrix of order 3 with \\(a_{ij}=j-2i\\). Which is true?",
+"model": "\\(a_{12}=0\\), \\(a_{13}=1\\), \\(a_{31}=-5\\) (sum \\(-4\\)), \\(a_{23}=-1\\) and \\(a_{32}=-4\\). Only \\(a_{23}>a_{32}\\) holds.",
+"opts": [
+"\\(a_{12}>0\\)",
+"every \\(a_{ij}<0\\)",
+"\\(a_{13}+a_{31}=-6\\)",
+"\\(a_{23}>a_{32}\\)"
+],
+"ans": 3
+},
+{
+"same": "MA06-Y2025-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA07-Y2025-Q10",
+"pq": "Q15"
+},
+{
+"same": "MA04-Y2025-Q15",
+"pq": "Q16"
+},
+{
+"same": "MA12-Y2025-Q14",
+"pq": "Q17"
+},
+{
+"same": "MA08-Y2025-Q17",
+"pq": "Q18"
+},
+{
+"same": "MA01-Y2025-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA05-Y2025-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA10-Y2025-Q25a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA10-Y2025-Q25b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"id": "MA06-Y2025-S12-Q22",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q22",
+"text": "Find the values of \\(a\\) for which \\(f(x)=x^2-2ax+b\\) is increasing for \\(x>0\\).",
+"model": "\\(f^{\\prime}(x)=2(x-a)\\). This is positive for every \\(x>0\\) exactly when \\(a\\le0\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=2x-2a\\)",
+1
+],
+[
+"\\(f^{\\prime}(x)>0\\) for every \\(x>0\\) needs \\(x>a\\) for all \\(x>0\\), so \\(a\\le0\\), i.e. \\(a\\in(-\\infty,0]\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2025-Q21a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2025-Q21b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"id": "MA02-Y2025-S12-Q24",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q24",
+"text": "Evaluate \\(\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}5\\right)\\).",
+"model": "The principal branch of \\(\\sin^{-1}\\) is \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\). Since \\(\\sin\\dfrac{3\\pi}5=\\sin\\dfrac{2\\pi}5\\), the value is \\(\\dfrac{2\\pi}5\\).",
+"scheme": [
+[
+"\\(\\dfrac{3\\pi}5\\notin\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\); write \\(\\sin\\dfrac{3\\pi}5=\\sin\\left(\\pi-\\dfrac{3\\pi}5\\right)=\\sin\\dfrac{2\\pi}5\\)",
+1
+],
+[
+"\\(\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}5\\right)=\\dfrac{2\\pi}5\\)",
+1
+]
+]
+},
+{
+"same": "MA10-Y2025-Q23",
+"pq": "Q25"
+},
+{
+"same": "MA11-Y2025-Q29a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA10-Y2025-Q29b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA12-Y2025-S12-Q27",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q27",
+"text": "Solve graphically: maximise \\(Z=20x+30y\\) subject to \\(x+y\\le80\\), \\(2x+3y\\ge100\\), \\(x\\ge14\\), \\(y\\ge14\\).",
+"model": "The region is bounded. Evaluating \\(Z\\) at the four corners gives the largest value 2260 at \\(x=14\\), \\(y=66\\).",
+"scheme": [
+[
+"Feasible region drawn; corner points \\((14,24)\\), \\((29,14)\\), \\((66,14)\\), \\((14,66)\\)",
+1.5
+],
+[
+"\\(Z\\): 1000, 1000, 1740, 2260",
+1
+],
+[
+"Maximum \\(Z=2260\\) at \\((14,66)\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2025-S12-Q28",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q28",
+"text": "The area of a growing rectangle increases at 48 cm²/s, and its length always equals the square of its breadth. How fast is the length increasing when the breadth is 4.5 cm?",
+"model": "With \\(A=l^{3/2}\\) and \\(\\sqrt l=b=4.5\\): \\(48=\\dfrac32\\times4.5\\times\\dfrac{dl}{dt}\\), so the length grows at \\(\\dfrac{64}9\\approx7.11\\) cm/s.",
+"scheme": [
+[
+"Breadth \\(b\\), length \\(l=b^2\\), area \\(A=b^3\\); equivalently \\(A=l^{3/2}\\)",
+1
+],
+[
+"\\(\\dfrac{dA}{dt}=\\dfrac32l^{1/2}\\dfrac{dl}{dt}=\\dfrac32b\\dfrac{dl}{dt}\\)",
+1
+],
+[
+"\\(48=\\dfrac32(4.5)\\dfrac{dl}{dt}\\Rightarrow\\dfrac{dl}{dt}=\\dfrac{64}9\\) cm/s",
+1
+]
+]
+},
+{
+"same": "MA13-Y2025-Q30a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA13-Y2025-Q30b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA07-Y2025-S12-Q30a",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q30 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{\\cos2x}{(\\sin x+\\cos x)^2}\\,dx\\).",
+"model": "After cancelling one factor of \\(\\sin x+\\cos x\\), the numerator is the derivative of the denominator, so the answer is \\(\\log|\\sin x+\\cos x|+C\\).",
+"scheme": [
+[
+"\\(\\cos2x=(\\cos x-\\sin x)(\\cos x+\\sin x)\\)",
+1
+],
+[
+"Integrand \\(=\\dfrac{\\cos x-\\sin x}{\\sin x+\\cos x}\\); put \\(t=\\sin x+\\cos x\\)",
+1
+],
+[
+"\\(=\\log|\\sin x+\\cos x|+C\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2025-S12-Q30b",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q30 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_0^{\\pi/2}\\frac{5\\sin x+3\\cos x}{\\sin x+\\cos x}\\,dx\\).",
+"model": "Split the numerator into a multiple of the denominator plus its derivative (up to sign). The log term is 0 at both limits, so \\(I=2\\pi\\). (Or use \\(x\\to\\dfrac\\pi2-x\\) and add: \\(2I=8\\cdot\\dfrac\\pi2\\).)",
+"scheme": [
+[
+"\\(5\\sin x+3\\cos x=4(\\sin x+\\cos x)+(\\sin x-\\cos x)\\)",
+1
+],
+[
+"\\(I=\\displaystyle\\int_0^{\\pi/2}4\\,dx+\\int_0^{\\pi/2}\\frac{\\sin x-\\cos x}{\\sin x+\\cos x}\\,dx=2\\pi-\\left[\\log|\\sin x+\\cos x|\\right]_0^{\\pi/2}\\)",
+1
+],
+[
+"\\(=2\\pi-(\\log1-\\log1)=2\\pi\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2025-Q31",
+"pq": "Q31"
+},
+{
+"id": "MA05-Y2025-S12-Q32a",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q32 (a)",
+"text": "Differentiate \\(\\tan^{-1}\\dfrac{\\sqrt{1-x^2}}x\\) with respect to \\(\\cos^{-1}\\left(2x\\sqrt{1-x^2}\\right)\\), \\(x\\in\\left(\\dfrac1{\\sqrt2},1\\right)\\).",
+"model": "With \\(x=\\cos\\theta\\): \\(u=\\theta\\) and \\(v=\\dfrac\\pi2-2\\theta\\) (valid because \\(\\dfrac\\pi2-2\\theta\\in\\left(0,\\dfrac\\pi2\\right)\\)). So \\(\\dfrac{du}{dv}=-\\dfrac12\\).",
+"scheme": [
+[
+"Put \\(x=\\cos\\theta\\), \\(\\theta\\in\\left(0,\\dfrac\\pi4\\right)\\)",
+1
+],
+[
+"\\(u=\\tan^{-1}(\\tan\\theta)=\\theta\\)",
+1
+],
+[
+"\\(v=\\cos^{-1}(\\sin2\\theta)=\\cos^{-1}\\left(\\cos\\left(\\dfrac\\pi2-2\\theta\\right)\\right)=\\dfrac\\pi2-2\\theta\\)",
+1.5
+],
+[
+"\\(\\dfrac{du}{dv}=\\dfrac{d\\theta}{-2\\,d\\theta}=-\\dfrac12\\)",
+1.5
+]
+]
+},
+{
+"id": "MA05-Y2025-S12-Q32b",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2025 · 65/1/2",
+"pq": "Q32 (b) (OR)",
+"text": "Find \\(\\dfrac{dy}{dx}\\) if \\(y=x^{\\tan x}+\\dfrac{\\sqrt{x^2+1}}2\\).",
+"model": "Differentiate the power term by taking logs, and the root term by the chain rule, then add.",
+"scheme": [
+[
+"Let \\(u=x^{\\tan x}\\): \\(\\log u=\\tan x\\log x\\)",
+1
+],
+[
+"\\(\\dfrac1u\\dfrac{du}{dx}=\\sec^2x\\log x+\\dfrac{\\tan x}x\\)",
+2
+],
+[
+"\\(\\dfrac{d}{dx}\\dfrac{\\sqrt{x^2+1}}2=\\dfrac x{2\\sqrt{x^2+1}}\\)",
+1
+],
+[
+"\\(\\dfrac{dy}{dx}=x^{\\tan x}\\left(\\sec^2x\\log x+\\dfrac{\\tan x}x\\right)+\\dfrac x{2\\sqrt{x^2+1}}\\)",
+1
+]
+]
+},
+{
+"same": "MA06-Y2025-Q33",
+"pq": "Q33"
+},
+{
+"same": "MA04-Y2025-Q35",
+"pq": "Q34"
+},
+{
+"same": "MA11-Y2025-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA11-Y2025-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2025-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2025-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA01-Y2025-Q37",
+"pq": "Q38"
+}
+]

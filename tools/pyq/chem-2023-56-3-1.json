@@ -1,0 +1,916 @@
+[
+ {
+  "id": "CH06-Y2023-S31-Q01",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q1",
+  "model": "Enantiomers rotate plane polarised light by equal amounts in opposite directions, so their specific rotations differ in sign. Density, melting and boiling points and reactivity (towards achiral reagents) are the same.",
+  "text": "Which statement about enantiomers is not true?",
+  "opts": [
+   "They have the same density.",
+   "They have the same melting and boiling points.",
+   "They have the same specific rotation.",
+   "They have the same chemical reactivity."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2023-S31-Q02",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q2",
+  "model": "Salicylic acid + acetic anhydride → acetylsalicylic acid (aspirin) + CH3COOH.",
+  "text": "Aspirin is made by acetylating",
+  "opts": [
+   "salicylaldehyde",
+   "salicylic acid",
+   "acetylsalicylic acid",
+   "phenol"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2023-S31-Q03",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q3",
+  "model": "More alkyl groups mean more crowding and less positive charge on the carbonyl carbon: I &gt; II &gt; III.",
+  "text": "The reactivity of HCHO (I), CH3CHO (II) and CH3COCH3 (III) towards nucleophilic addition decreases in the order",
+  "opts": [
+   "III &gt; II &gt; I",
+   "I &gt; II &gt; III",
+   "II &gt; III &gt; I",
+   "I &gt; III &gt; II"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2023-S31-Q04",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q4",
+  "model": "Benzylamine: its -NH2 is on a CH2 group, so the lone pair is not delocalised into the ring. p-Toluidine, aniline and p-nitroaniline are weaker arylamines.",
+  "text": "Which is the strongest base?",
+  "opts": [
+   "p-Toluidine",
+   "p-Nitroaniline",
+   "Aniline",
+   "Benzylamine"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2023-S31-Q05",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q5",
+  "model": "Starch is a polymer of α-D-glucose. Lactose gives glucose + galactose, sucrose gives glucose + fructose, and fructose is a monosaccharide.",
+  "text": "Which carbohydrate gives only glucose on hydrolysis?",
+  "opts": [
+   "Starch",
+   "Fructose",
+   "Lactose",
+   "Sucrose"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S31-Q06",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q6",
+  "model": "Vitamins B and C are water soluble; A, D, E and K are fat soluble.",
+  "text": "Which vitamin is water soluble?",
+  "opts": [
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin E",
+   "Vitamin C"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2023-S31-Q07",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q7",
+  "model": "For zero order, rate = k, so k has the unit mol L-1 s-1, the same as the rate.",
+  "text": "The rate of reaction has the same unit as the rate constant for a",
+  "opts": [
+   "first order reaction",
+   "second order reaction",
+   "zero order reaction",
+   "never the same"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2023-S31-Q08",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q8",
+  "model": "As C → 0 the A√C term vanishes, so Λm reaches its limiting value Λ°m.",
+  "text": "For a strong electrolyte Kohlrausch gave Λm = Λ°m − A√C. When does Λm = Λ°m?",
+  "opts": [
+   "As C → √A",
+   "As C → 0",
+   "As C → ∞",
+   "As C → 1"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2023-S31-Q09",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q9",
+  "model": "A large negative deviation lowers the vapour pressure, so the mixture boils higher: a maximum boiling azeotrope (e.g. HNO3 + water).",
+  "text": "An azeotrope of two liquids boils higher than either liquid when it",
+  "opts": [
+   "shows large negative deviation from Raoult's law",
+   "shows no deviation from Raoult's law",
+   "shows large positive deviation from Raoult's law",
+   "obeys Raoult's law"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2023-S31-Q10",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q10",
+  "model": "Osmotic pressure: it is large even for dilute solutions, is measured at room temperature (proteins are not heated), and uses molarity.",
+  "text": "Which colligative property is used to find the molar mass of proteins?",
+  "opts": [
+   "Osmotic pressure",
+   "Elevation of boiling point",
+   "Depression of freezing point",
+   "Relative lowering of vapour pressure"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2023-S31-Q11",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q11",
+  "model": "3d^5 4s^2 (Mn) can use all seven electrons: +7. 3d^3 4s^2 gives +5, 3d^5 4s^1 gives +6, 3d^6 4s^2 rarely above +6.",
+  "text": "Which outer configuration gives the highest oxidation state?",
+  "opts": [
+   "3d^3 4s^2",
+   "3d^5 4s^1",
+   "3d^5 4s^2",
+   "3d^6 4s^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S31-Q12",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q12",
+  "model": "[Ni(NH3)6]Cl2 → [Ni(NH3)6]2+ + 2Cl-: 3 ions.",
+  "text": "How many ions does [Ni(NH3)6]Cl2 give in solution?",
+  "opts": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2023-S31-Q13",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q13",
+  "model": "NH4+ has no lone pair (the N lone pair is used to bond the fourth H). CO, NH3 and H2O all have lone pairs to donate.",
+  "text": "Which species is not expected to act as a ligand?",
+  "opts": [
+   "CO",
+   "NH4+",
+   "NH3",
+   "H2O"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2023-S31-Q14",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q14",
+  "model": "[Fe(C2O4)3]3-: three didentate oxalate ligands form chelate rings, and the chelate effect gives extra stability.",
+  "text": "Which complex is the most stable?",
+  "opts": [
+   "[Fe(C2O4)3]3-",
+   "[Fe(CN)6]3-",
+   "[Fe(CO)5]",
+   "[Fe(H2O)6]3+"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2023-S31-Q15",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q15",
+  "model": "(A) is false: order is experimental and can be zero or fractional; molecularity is a whole number for an elementary step. (R) is true.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The order and molecularity of a reaction are always the same.<br>Reason (R): Complex reactions go through a sequence of elementary steps, and the slowest step decides the rate.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2023-S31-Q16",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q16",
+  "model": "Both true, and (R) explains (A).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Electrolysis of aqueous NaCl gives Cl2 at the anode instead of O2.<br>Reason (R): Formation of O2 at the anode needs an overpotential.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH06-Y2023-S31-Q17",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q17",
+  "model": "(A) is true. (R) is false: C-I is the weaker bond, which is why iodoethane reacts faster.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Iodoethane undergoes nucleophilic substitution more easily than chloroethane.<br>Reason (R): The C-Cl bond energy is less than the C-I bond energy.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2023-S31-Q18",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q18",
+  "model": "Both true, and (R) explains (A).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Zinc is not regarded as a transition element.<br>Reason (R): Zinc has completely filled 3d orbitals both in the ground state and in its oxidised state.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2023-S31-Q19",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q19",
+  "model": "(a) HCHO gives a primary alcohol: (CH3)2CH-CH2OH, 2-methylpropan-1-ol.\n(b) 2,4,6-Trinitrophenol (picric acid).",
+  "text": "Give the structures and IUPAC names of the products: (a) methanal + (CH3)2CHMgBr, then hydrolysis; (b) phenol + conc. HNO3.",
+  "scheme": [
+   [
+    "(a) Structure",
+    0.5
+   ],
+   [
+    "2-Methylpropan-1-ol",
+    0.5
+   ],
+   [
+    "(b) Structure",
+    0.5
+   ],
+   [
+    "2,4,6-Trinitrophenol",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2023-S31-Q20",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q20",
+  "model": "(a) Δ[NO2]/Δt = 5 × 10^-3/10 = 5 × 10^-4 mol L-1 s-1.\n(b) Rate of reaction = −(1/2)Δ[N2O5]/Δt = (1/4)Δ[NO2]/Δt = 1.25 × 10^-4 mol L-1 s-1, so −Δ[N2O5]/Δt = 2 × 1.25 × 10^-4 = 2.5 × 10^-4 mol L-1 s-1.\nNote: the board's scheme gave 1.25 × 10^-4 as the rate of formation of NO2 (that is the rate of reaction) and 6.25 × 10^-5 for N2O5; the values above follow the stoichiometry.",
+  "text": "For 2N2O5(g) → 4NO2(g) + O2(g) in a closed vessel, [NO2] rises by 5 × 10^-3 mol L-1 in 10 s. Find (a) the rate of formation of NO2; (b) the rate of consumption of N2O5.",
+  "scheme": [
+   [
+    "Rate expression with coefficients",
+    0.5
+   ],
+   [
+    "(a) 5 × 10^-4 mol L-1 s-1",
+    0.5
+   ],
+   [
+    "(b) Relation to NO2",
+    0.5
+   ],
+   [
+    "2.5 × 10^-4 mol L-1 s-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2023-S31-Q21a",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q21",
+  "model": "A galvanic cell that converts the energy of combustion of a fuel (H2, CH4, CH3OH) directly into electrical energy.\nAdvantages: high efficiency; pollution free (continuous supply also counts).",
+  "text": "Define a fuel cell and give two advantages.",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "Two advantages",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2023-S31-Q21b",
+  "mch": 2,
+  "topic": "Electrode potentials, SHE and cell emf",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q21 (OR)",
+  "model": "X. Its reduction potential is much lower than iron's, so X is oxidised in preference to iron (sacrificial protection); iron stays reduced. Y, with a higher E° than iron, would make iron corrode faster where the coating is broken.",
+  "text": "E°(X2+/X) = −2.36 V, E°(Y2+/Y) = −0.14 V, E°(Fe2+/Fe) = −0.44 V. Which metal is better for coating iron to stop corrosion, and why?",
+  "scheme": [
+   [
+    "X",
+    1
+   ],
+   [
+    "X oxidised in preference to Fe",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S31-Q22a",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q22",
+  "model": "(i) As glycogen, in the liver (also muscles and brain).\n(ii) Starch is a polymer of α-D-glucose; cellulose is a polymer of β-D-glucose.",
+  "text": "(i) How are carbohydrates stored in the animal body? Name one organ where they are found. (ii) What is the basic structural difference between starch and cellulose?",
+  "scheme": [
+   [
+    "(i) Glycogen",
+    0.5
+   ],
+   [
+    "Liver / muscle / brain",
+    0.5
+   ],
+   [
+    "(ii) α vs β glucose",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S31-Q22b",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q22 (OR)",
+  "model": "(i) Peptide linkage: the -CO-NH- bond joining two amino acids. Glycosidic linkage: the -O- bond joining two monosaccharides.\n(ii) Nucleoside = base + sugar. Nucleotide = base + sugar + phosphate.",
+  "text": "Distinguish: (i) peptide linkage and glycosidic linkage; (ii) nucleoside and nucleotide.",
+  "scheme": [
+   [
+    "(i) Peptide vs glycosidic",
+    1
+   ],
+   [
+    "(ii) Nucleoside vs nucleotide",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S31-Q23",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q23",
+  "model": "(a) In -COOH the lone pair of the -OH oxygen is delocalised onto the C=O (resonance), lowering the positive charge on the carbon.\n(b) Propanone has two alkyl groups: more steric hindrance and more electron donation, so its carbonyl carbon is less electrophilic.",
+  "text": "Give reasons: (a) the carboxyl carbon is less electrophilic than the carbonyl carbon of aldehydes and ketones; (b) propanal adds HCN more readily than propanone.",
+  "scheme": [
+   [
+    "(a) Resonance with −OH",
+    1
+   ],
+   [
+    "(b) Steric and electronic reasons",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2023-S31-Q24",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q24",
+  "model": "(a) R-NH2 + CHCl3 + 3KOH (alc), heat → R-NC + 3KCl + 3H2O.\n(b) Phthalimide + KOH (alc) → potassium phthalimide; + R-X → N-alkylphthalimide; NaOH(aq) → R-NH2 + sodium phthalate.",
+  "text": "Write the equations for (a) the carbylamine reaction; (b) Gabriel phthalimide synthesis.",
+  "scheme": [
+   [
+    "(a) Carbylamine",
+    1
+   ],
+   [
+    "(b) Gabriel",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2023-S31-Q25",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q25",
+  "model": "(a) Gases, including oxygen, dissolve more in cold water.\n(b) Salt lowers the freezing point of water (depression of freezing point), so the snow melts.",
+  "text": "Give reasons: (a) aquatic animals are more comfortable in cold water than in warm water; (b) sprinkling salt helps clear snow-covered roads.",
+  "scheme": [
+   [
+    "(a) More O2 dissolves in cold water",
+    1
+   ],
+   [
+    "(b) Freezing point depression",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S31-Q26",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q26",
+  "model": "(a) Step 1: CH3CH2-OH + H+ → CH3CH2-OH2+ (protonation, fast).\nStep 2: CH3CH2-OH2+ → CH3CH2+ + H2O (carbocation, slow).\nStep 3: CH3CH2+ → CH2=CH2 + H+ (loss of a proton).\n(b) Cumene (isopropylbenzene) + O2 → cumene hydroperoxide, C6H5C(CH3)2OOH; H+/H2O → C6H5OH + CH3COCH3.",
+  "text": "(a) Write the mechanism of CH3CH2OH → (H+, 443 K) → CH2=CH2 + H2O. (b) Write the equations for making phenol from cumene.",
+  "scheme": [
+   [
+    "Protonation",
+    0.5
+   ],
+   [
+    "Carbocation",
+    1
+   ],
+   [
+    "Deprotonation",
+    0.5
+   ],
+   [
+    "(b) Cumene route",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2023-S31-Q27a",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q27",
+  "model": "(i) A = C6H5CONH2 (benzamide); B = C6H5NH2 (aniline); C = C6H5N2+Cl- (benzenediazonium chloride).\n(ii) A = CH3CH2CN; B = CH3CH2CH2NH2; C = CH3CH2CH2OH.",
+  "text": "Give A, B and C: (i) C6H5COOH → NH3, heat → A → Br2 + NaOH → B → NaNO2 + HCl, 0 °C → C; (ii) CH3CH2Br → KCN → A → LiAlH4 → B → HNO2, 0 °C → C.",
+  "scheme": [
+   [
+    "(i) A, B, C",
+    1.5
+   ],
+   [
+    "(ii) A, B, C",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2023-S31-Q27b",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q27 (OR)",
+  "model": "(i) Protect -NH2: aniline + (CH3CO)2O → acetanilide; Br2 in CH3COOH → p-bromoacetanilide; hydrolysis (H+ or OH-) → p-bromoaniline.\n(ii) CH3COOH + NH3, heat → CH3CONH2; Br2 + KOH (Hofmann) → CH3NH2.\n(iii) CH3CH2CH2CN + LiAlH4 (or H2/Ni) → CH3CH2CH2CH2NH2.",
+  "text": "Convert: (i) aniline to p-bromoaniline; (ii) ethanoic acid to methanamine; (iii) butanenitrile to 1-aminobutane.",
+  "scheme": [
+   [
+    "(i)",
+    1
+   ],
+   [
+    "(ii)",
+    1
+   ],
+   [
+    "(iii)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2023-S31-Q28",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q28",
+  "model": "ΔTf = i Kf × (w2/M2) × (1000/w1).\n0.45 = i × 5.12 × (0.3/60) × (1000/30), so i = 0.527.\nFor dimerisation, i = 1 − α/2, so α = 2(1 − i) = 2 × 0.473 = 0.946: 94.6% associated.",
+  "text": "0.3 g of acetic acid (M = 60 g mol-1) in 30 g of benzene lowers the freezing point by 0.45 °C. Find the percentage association if it forms a dimer. (Kf for benzene = 5.12 K kg mol-1)",
+  "scheme": [
+   [
+    "Formula",
+    0.5
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "i = 0.527",
+    0.5
+   ],
+   [
+    "α = (1 − i)/(1 − 1/n)",
+    0.5
+   ],
+   [
+    "94.6%",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2023-S31-Q29",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q29",
+  "model": "log(k2/k1) = (Ea/2.303R)(T2 − T1)/(T1T2), with T1 = 300 K, T2 = 310 K.\n0.3010 = Ea × 10/(19.147 × 300 × 310).\nEa = 0.3010 × 19.147 × 93 000/10 = 53 598 J mol-1 ≈ 53.6 kJ mol-1.",
+  "text": "The rate of a reaction doubles when the temperature rises from 27 °C to 37 °C. Find Ea. (R = 8.314 J K-1 mol-1, log 2 = 0.3010)",
+  "scheme": [
+   [
+    "Arrhenius equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ea ≈ 53.6 kJ mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S31-Q30",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q30",
+  "model": "(a) n-Hexane, CH3(CH2)4CH3 (shows six carbons in a straight chain).\n(b) Saccharic acid, HOOC(CHOH)4COOH.\n(c) Gluconic acid, HOCH2(CHOH)4COOH.\n(d) Glucose cyanohydrin, HOCH2(CHOH)4CH(OH)CN.",
+  "text": "Give the product when D-glucose reacts with any three: (a) HI; (b) conc. HNO3; (c) Br2 water; (d) HCN.",
+  "scheme": [
+   [
+    "First product",
+    1
+   ],
+   [
+    "Second product",
+    1
+   ],
+   [
+    "Third product",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2023-S31-Q31",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q31",
+  "model": "(i) C6H5Br + Mg → C6H5MgBr (phenylmagnesium bromide, a Grignard reagent).\n(ii) (1) CH2=CH-CH2Cl (resonance-stabilised allyl carbocation). (2) (CH3)3C-Cl (tertiary carbocation).\n(iii) (1) Finkelstein: CH3CH2CH2CH2Cl + NaI (acetone) → CH3CH2CH2CH2I + NaCl. (2) CH3CH2CH=CH2 + HBr, peroxide → CH3CH2CH2CH2Br; NaI (acetone) → CH3CH2CH2CH2I.\nOR (iii) (1) Elimination: CH3-CH=CH2 (propene). (2) Friedel-Crafts acylation: 4-chloroacetophenone (main) and 2-chloroacetophenone.",
+  "text": "Read the passage, then answer.<br>The polar C-X bond makes alkyl halides undergo nucleophilic substitution, elimination and reaction with metals to form organometallic compounds. Alkyl halides are made by free radical halogenation of alkanes, addition of HX to alkenes, and replacing -OH of alcohols using phosphorus halides, SOCl2 or HX; aryl halides by electrophilic substitution of arenes. Nucleophilic substitutions are SN1 or SN2 by their kinetics, and chirality helps explain the two mechanisms.<br>(i) What happens when bromobenzene is treated with Mg in dry ether? [1]<br>(ii) Which reacts faster by SN1 with OH-: (1) CH2=CH-CH2Cl or CH3CH2CH2Cl; (2) (CH3)3C-Cl or CH3Cl? [1]<br>(iii) Write equations to make 1-iodobutane from (1) 1-chlorobutane; (2) but-1-ene. [2]<br>OR (iii) Give the main products: (1) CH3-CHBr-CH3 + KOH (ethanol, heat); (2) chlorobenzene + CH3COCl, anhydrous AlCl3. [2]",
+  "scheme": [
+   [
+    "(i) C6H5MgBr",
+    1
+   ],
+   [
+    "(ii) Allyl chloride; (CH3)3CCl",
+    1
+   ],
+   [
+    "(iii)(1) Finkelstein (OR: propene)",
+    1
+   ],
+   [
+    "(iii)(2) HBr/peroxide then NaI (OR: chloroacetophenones)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2023-S31-Q32",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q32",
+  "model": "(i) [Ni(H2O)6]Cl2; secondary valency 6.\n(ii) [Co(NH3)5Cl]SO4: pentaamminechloridocobalt(III) sulphate.\n(iii) (1) Tetrahedral (sp3), diamagnetic. (2) Octahedral (d2sp3), paramagnetic with one unpaired electron.\nOR (iii) (1) Δt is small (4/9 Δo), never enough to force pairing. (2) Co3+ is d6: NH3 pairs the electrons into three 3d orbitals, freeing two for d2sp3. Ni2+ is d8: even after pairing, only one 3d orbital could be emptied, so outer 4d orbitals are used (sp3d2).",
+  "text": "Read the passage, then answer.<br>Coordination compounds matter in minerals, plants and animals, analytical chemistry, metallurgy, biology and medicine. Werner proposed primary and secondary valencies and predicted shapes from isomerism. Valence bond theory explains formation, magnetism and shape but not optical properties. Crystal field theory treats ligands as point charges that split the d orbital energies.<br>(i) NiCl2·6H2O with AgNO3 precipitates 2 mol AgCl per mole. Give the structural formula and the secondary valency of Ni. [1]<br>(ii) Give the IUPAC name of the ionisation isomer of [Co(NH3)5(SO4)]Cl. [1]<br>(iii) Using VBT, give the geometry and magnetic nature of (1) [Ni(CO)4] and (2) [Fe(CN)6]3-. (Ni 28, Fe 26) [2]<br>OR (iii) Give reasons: (1) low spin tetrahedral complexes are not formed; (2) [Co(NH3)6]3+ is an inner orbital complex but [Ni(NH3)6]2+ is outer orbital. (Co 27, Ni 28) [2]",
+  "scheme": [
+   [
+    "(i) [Ni(H2O)6]Cl2, 6",
+    1
+   ],
+   [
+    "(ii) IUPAC name",
+    1
+   ],
+   [
+    "(iii)(1) Tetrahedral, diamagnetic (OR: small Δt)",
+    1
+   ],
+   [
+    "(iii)(2) Octahedral, paramagnetic (OR: d6 vs d8)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S31-Q33a",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q33",
+  "model": "(i)(1) Small, highly charged ions with vacant d orbitals of suitable energy to accept lone pairs.\n(2) Mn2+ is the extra stable half-filled d^5, so Mn is easily oxidised to it and Mn3+ is easily reduced to it.\n(3) Cu+ disproportionates: 2Cu+(aq) → Cu2+(aq) + Cu(s), because the high hydration enthalpy of Cu2+ more than pays for the second ionisation.\n(ii) 2MnO2 + 4KOH + O2 → 2K2MnO4 + 2H2O; 3MnO4^2- + 4H+ → 2MnO4- + MnO2 + 2H2O.",
+  "text": "(i) Account for: (1) transition metals form complexes; (2) E°(Mn2+/Mn) is highly negative while E°(Mn3+/Mn2+) is highly positive; (3) Cu+ is unstable in water. (ii) Write the equations for making KMnO4 from pyrolusite (MnO2).",
+  "scheme": [
+   [
+    "(1) Small size, high charge, vacant d",
+    1
+   ],
+   [
+    "(2) Stable d5 of Mn2+",
+    1
+   ],
+   [
+    "(3) Disproportionation",
+    1
+   ],
+   [
+    "MnO2 → K2MnO4",
+    1
+   ],
+   [
+    "K2MnO4 → KMnO4",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S31-Q33b",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q33 (OR)",
+  "model": "(i)(1) Scandium (+3 only). (2) Chromium: Cr2+ → Cr3+ (stable t2g^3).\n(ii)(1) Cr2O7^2- + 14H+ + 6Fe2+ → 2Cr3+ + 6Fe3+ + 7H2O.\n(2) 2KMnO4 → K2MnO4 + MnO2 + O2.\n(iii) An alloy of about 95% lanthanoid metals with about 5% iron (and traces of S, C, Ca, Al); used in lighter flints and bullets.",
+  "text": "(i) Identify the 3d metal that (1) shows only one oxidation state; (2) is a strong reducing agent in the +2 state in water. (ii) Complete and balance: (1) Cr2O7^2- + 14H+ + 6Fe2+ →; (2) KMnO4, heat →. (iii) What is misch metal? Give one use.",
+  "scheme": [
+   [
+    "(i)(1) Sc",
+    1
+   ],
+   [
+    "(i)(2) Cr",
+    1
+   ],
+   [
+    "(ii)(1) Balanced",
+    1
+   ],
+   [
+    "(ii)(2) Balanced",
+    1
+   ],
+   [
+    "(iii) Composition and use",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S31-Q34a",
+  "mch": 8,
+  "topic": "Carbonyl group: structure and nomenclature",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q34",
+  "model": "(i)(1) A methyl ketone: CH3CH2CH2COCH3 (pentan-2-one) (3-methylbutan-2-one also works).\n(2) An aldehyde with no α-H: (CH3)3C-CHO, 2,2-dimethylpropanal.\n(3) An aldehyde with a chiral carbon: CH3CH2CH(CH3)CHO, 2-methylbutanal.\n(ii)(1) &gt;C=O + NH2NH2 → &gt;C=NNH2; KOH, ethylene glycol, heat → &gt;CH2 + N2.\n(2) RCH2COOH + X2, red P; H2O → RCH(X)COOH.",
+  "text": "(i) Compound X, C5H10O, can have different structures. Draw X if it (1) gives a positive iodoform test; (2) shows the Cannizzaro reaction; (3) reduces Tollens' reagent and has a chiral carbon. (ii) Write the reactions for (1) Wolff-Kishner reduction; (2) the Hell-Volhard-Zelinsky reaction.",
+  "scheme": [
+   [
+    "(1) Pentan-2-one",
+    1
+   ],
+   [
+    "(2) 2,2-Dimethylpropanal",
+    1
+   ],
+   [
+    "(3) 2-Methylbutanal",
+    1
+   ],
+   [
+    "(ii)(1) Wolff-Kishner",
+    1
+   ],
+   [
+    "(ii)(2) HVZ",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S31-Q34b",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q34 (OR)",
+  "model": "(i)(1) C6H5COCH3 + NaOI (I2/NaOH) → C6H5COONa + CHI3; H+ → C6H5COOH.\n(2) C6H5CH2CH3 + KMnO4/KOH, heat → C6H5COOK; H+ → C6H5COOH.\n(3) C6H5Br + Mg (dry ether) → C6H5MgBr; + CO2 (dry ice), then H3O+ → C6H5COOH.\n(ii)(1) F-CH2-COOH &lt; NC-CH2-COOH &lt; O2N-CH2-COOH (the board also accepted NC &lt; F &lt; O2N).\n(2) Butanone &lt; propanone &lt; propanal &lt; ethanal.",
+  "text": "(i) Convert to benzoic acid: (1) acetophenone; (2) ethylbenzene; (3) bromobenzene. (ii) Arrange in increasing order: (1) acid strength: O2N-CH2-COOH, F-CH2-COOH, NC-CH2-COOH; (2) reactivity in nucleophilic addition: ethanal, propanal, butanone, propanone.",
+  "scheme": [
+   [
+    "(i)(1)",
+    1
+   ],
+   [
+    "(i)(2)",
+    1
+   ],
+   [
+    "(i)(3)",
+    1
+   ],
+   [
+    "(ii)(1) Acid order",
+    1
+   ],
+   [
+    "(ii)(2) Reactivity order",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2023-S31-Q35",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/3/1",
+  "pq": "Q35",
+  "model": "(a) Zn + 2H+ → Zn2+ + H2, n = 2, E°cell = 0.76 V.\nEcell = 0.76 − (0.059/2) log([Zn2+]/[H+]^2) = 0.76 − 0.0295 log(0.1/10^-4) = 0.76 − 0.0295 × 3 = 0.6715 V.\n(b) The limiting molar conductivity of an electrolyte is the sum of the individual contributions of its cation and anion.\nOn dilution the number of ions per unit volume falls, so conductivity falls.",
+  "text": "(a) Find the emf at 25 °C of Zn(s) | Zn2+ (0.1 M) || H+ (0.01 M) | H2 (1 bar), Pt. E°(Zn2+/Zn) = −0.76 V, E°(H+/H2) = 0.00 V, log 10 = 1. (b) State Kohlrausch's law of independent migration of ions. Why does conductivity fall on dilution?",
+  "scheme": [
+   [
+    "Nernst equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ecell ≈ 0.67 V",
+    1
+   ],
+   [
+    "Kohlrausch's law",
+    1
+   ],
+   [
+    "Fewer ions per unit volume",
+    1
+   ]
+  ]
+ }
+]

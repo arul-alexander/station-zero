@@ -1,0 +1,1077 @@
+[
+{
+"id": "MA03-Y2023-S31-Q01",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q1",
+"text": "\\(A=\\begin{bmatrix}1&4&x\\\\z&2&y\\\\-3&-1&3\\end{bmatrix}\\) is symmetric. Find \\(x+y+z\\).",
+"model": "Symmetric means \\(a_{ij}=a_{ji}\\): \\(x=-3\\), \\(y=-1\\), \\(z=4\\). Sum 0.",
+"opts": [
+"10",
+"6",
+"8",
+"0"
+],
+"ans": 3
+},
+{
+"id": "MA04-Y2023-S31-Q02",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q2",
+"text": "\\(A\\cdot(\\operatorname{adj}A)=\\begin{bmatrix}3&0&0\\\\0&3&0\\\\0&0&3\\end{bmatrix}\\). Find \\(|A|+|\\operatorname{adj}A|\\).",
+"model": "\\(A(\\operatorname{adj}A)=|A|I\\), so \\(|A|=3\\) and \\(|\\operatorname{adj}A|=|A|^2=9\\). Sum 12.",
+"opts": [
+"12",
+"9",
+"3",
+"27"
+],
+"ans": 0
+},
+{
+"id": "MA03-Y2023-S31-Q03",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q3",
+"text": "\\(A\\) and \\(B\\) are skew-symmetric matrices of the same order. \\(AB\\) is symmetric if",
+"model": "\\((AB)'=B'A'=(-B)(-A)=BA\\). So \\(AB\\) is symmetric exactly when \\(AB=BA\\).",
+"opts": [
+"\\(AB=O\\)",
+"\\(AB=-BA\\)",
+"\\(AB=BA\\)",
+"\\(BA=O\\)"
+],
+"ans": 2
+},
+{
+"id": "MA03-Y2023-S31-Q04",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q4",
+"text": "For what \\(x\\in\\left[0,\\dfrac\\pi2\\right]\\) is \\(A+A'=\\sqrt3I\\), where \\(A=\\begin{bmatrix}\\cos x&\\sin x\\\\-\\sin x&\\cos x\\end{bmatrix}\\)?",
+"model": "\\(A+A'=\\begin{bmatrix}2\\cos x&0\\\\0&2\\cos x\\end{bmatrix}=\\sqrt3I\\), so \\(\\cos x=\\dfrac{\\sqrt3}2\\), \\(x=\\dfrac\\pi6\\).",
+"opts": [
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac\\pi6\\)",
+"0",
+"\\(\\dfrac\\pi2\\)"
+],
+"ans": 1
+},
+{
+"id": "MA04-Y2023-S31-Q05",
+"ch": 304,
+"leaf": "area",
+"mch": 304,
+"topic": "area",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q5",
+"text": "\\(A\\) is the area of the triangle with vertices \\((x_1,y_1)\\), \\((x_2,y_2)\\), \\((x_3,y_3)\\). Which is correct?",
+"model": "Area \\(=\\dfrac12|\\Delta|\\), so \\(\\Delta=\\pm2A\\).",
+"opts": [
+"\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=\\pm A\\)",
+"\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=\\pm2A\\)",
+"\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=\\pm\\dfrac A2\\)",
+"\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}^2=A^2\\)"
+],
+"ans": 1
+},
+{
+"id": "MA07-Y2023-S31-Q06",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q6",
+"text": "\\(\\displaystyle\\int2^{x+2}dx=\\)",
+"model": "\\(\\displaystyle\\int a^u\\,du=\\frac{a^u}{\\log a}\\).",
+"opts": [
+"\\(2^{x+2}+C\\)",
+"\\(2^{x+2}\\log2+C\\)",
+"\\(\\dfrac{2^{x+2}}{\\log2}+C\\)",
+"\\(2\\cdot\\dfrac{2^x}{\\log2}+C\\)"
+],
+"ans": 2
+},
+{
+"id": "MA07-Y2023-S31-Q07",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q7",
+"text": "\\(\\displaystyle\\int\\frac{2\\cos2x-1}{1+2\\sin x}\\,dx=\\)",
+"model": "\\(2\\cos2x-1=1-4\\sin^2x=(1-2\\sin x)(1+2\\sin x)\\), so the integrand is \\(1-2\\sin x\\), which integrates to \\(x+2\\cos x+C\\).",
+"opts": [
+"\\(x-2\\cos x+C\\)",
+"\\(x+2\\cos x+C\\)",
+"\\(-x-2\\cos x+C\\)",
+"\\(-x+2\\cos x+C\\)"
+],
+"ans": 1
+},
+{
+"id": "MA09-Y2023-S31-Q08",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q8",
+"text": "The solution of \\(\\dfrac{dx}x+\\dfrac{dy}y=0\\) is",
+"model": "\\(\\log x+\\log y=\\log C\\), so \\(xy=C\\).",
+"opts": [
+"\\(\\dfrac1x+\\dfrac1y=C\\)",
+"\\(\\log x-\\log y=C\\)",
+"\\(xy=C\\)",
+"\\(x+y=C\\)"
+],
+"ans": 2
+},
+{
+"id": "MA09-Y2023-S31-Q09",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q9",
+"text": "The product of the order and degree of \\(\\dfrac{d^2y}{dx^2}\\sin y+\\left(\\dfrac{dy}{dx}\\right)^3\\cos y=\\sqrt y\\) is",
+"model": "Order 2 (from \\(y''\\)) and degree 1 (the power of \\(y''\\)). Product 2. The \\(\\sin y\\), \\(\\cos y\\) involve \\(y\\) only, not its derivatives.",
+"opts": [
+"3",
+"2",
+"6",
+"not defined"
+],
+"ans": 1
+},
+{
+"id": "MA11-Y2023-S31-Q10",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q10",
+"text": "A vector makes \\(\\dfrac\\pi4\\) with both the positive \\(x\\)- and \\(y\\)-axes. The angle it makes with the positive \\(z\\)-axis is",
+"model": "\\(\\cos^2\\gamma=1-\\frac12-\\frac12=0\\).",
+"opts": [
+"\\(\\dfrac\\pi4\\)",
+"\\(\\dfrac{3\\pi}4\\)",
+"\\(\\dfrac\\pi2\\)",
+"0"
+],
+"ans": 2
+},
+{
+"id": "MA10-Y2023-S31-Q11",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q11",
+"text": "\\(\\vec a\\), \\(\\vec b\\) are non-zero and the projection of \\(\\vec a\\) on \\(\\vec b\\) is 0. The angle between them is",
+"model": "\\(\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}=0\\Rightarrow\\vec a\\perp\\vec b\\).",
+"opts": [
+"\\(\\dfrac\\pi2\\)",
+"\\(\\pi\\)",
+"\\(\\dfrac\\pi4\\)",
+"0"
+],
+"ans": 0
+},
+{
+"id": "MA10-Y2023-S31-Q12",
+"ch": 310,
+"leaf": "basics",
+"mch": 310,
+"topic": "basics",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q12",
+"text": "In \\(\\triangle ABC\\), \\(\\overrightarrow{AB}=\\hat i+\\hat j+2\\hat k\\) and \\(\\overrightarrow{AC}=3\\hat i-\\hat j+4\\hat k\\). \\(D\\) is the midpoint of \\(BC\\). Then \\(\\overrightarrow{AD}=\\)",
+"model": "\\(\\overrightarrow{AD}=\\dfrac12(\\overrightarrow{AB}+\\overrightarrow{AC})=\\dfrac12(4\\hat i+6\\hat k)\\).",
+"opts": [
+"\\(4\\hat i+6\\hat k\\)",
+"\\(2\\hat i-2\\hat j+2\\hat k\\)",
+"\\(\\hat i-\\hat j+\\hat k\\)",
+"\\(2\\hat i+3\\hat k\\)"
+],
+"ans": 3
+},
+{
+"id": "MA11-Y2023-S31-Q13",
+"ch": 311,
+"leaf": "angle",
+"mch": 311,
+"topic": "angle",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q13",
+"text": "For what \\(\\lambda\\) is the angle between \\(\\vec r=\\hat i+\\hat j+\\hat k+p(2\\hat i+\\hat j+2\\hat k)\\) and \\(\\vec r=(1+q)\\hat i+(1+q\\lambda)\\hat j+(1+q)\\hat k\\) equal to \\(\\dfrac\\pi2\\)?",
+"model": "Directions \\(\\langle2,1,2\\rangle\\) and \\(\\langle1,\\lambda,1\\rangle\\): \\(2+\\lambda+2=0\\), \\(\\lambda=-4\\).",
+"opts": [
+"−4",
+"4",
+"2",
+"−2"
+],
+"ans": 0
+},
+{
+"id": "MA13-Y2023-S31-Q14",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q14",
+"text": "\\(P(A\\cap B)=\\dfrac18\\) and \\(P(A')=\\dfrac34\\). Then \\(P(B|A)=\\)",
+"model": "\\(P(A)=\\frac14\\), so \\(P(B|A)=\\dfrac{1/8}{1/4}=\\dfrac12\\).",
+"opts": [
+"\\(\\dfrac12\\)",
+"\\(\\dfrac13\\)",
+"\\(\\dfrac16\\)",
+"\\(\\dfrac23\\)"
+],
+"ans": 0
+},
+{
+"id": "MA05-Y2023-S31-Q15",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q15",
+"text": "The value of \\(k\\) for which \\(f(x)=\\begin{cases}x^2,&x\\ge0\\\\kx,&x<0\\end{cases}\\) is differentiable at \\(x=0\\) is",
+"model": "Right derivative at 0 is \\(0\\) (from \\(x^2\\)); left derivative is \\(k\\). So \\(k=0\\).",
+"opts": [
+"1",
+"2",
+"any real number",
+"0"
+],
+"ans": 3
+},
+{
+"id": "MA05-Y2023-S31-Q16",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q16",
+"text": "If \\(y=\\dfrac{\\cos x-\\sin x}{\\cos x+\\sin x}\\), then \\(\\dfrac{dy}{dx}=\\)",
+"model": "Divide by \\(\\cos x\\): \\(y=\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac\\pi4-x\\right)\\), so \\(y'=-\\sec^2\\left(\\dfrac\\pi4-x\\right)\\).",
+"opts": [
+"\\(-\\sec^2\\left(\\dfrac\\pi4-x\\right)\\)",
+"\\(\\sec^2\\left(\\dfrac\\pi4-x\\right)\\)",
+"\\(\\log\\left|\\sec\\left(\\dfrac\\pi4-x\\right)\\right|\\)",
+"\\(-\\log\\left|\\sec\\left(\\dfrac\\pi4-x\\right)\\right|\\)"
+],
+"ans": 0
+},
+{
+"id": "MA12-Y2023-S31-Q17",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q17",
+"text": "The number of feasible solutions of: maximise \\(z=15x+30y\\) subject to \\(3x+y\\le12\\), \\(x+2y\\le10\\), \\(x,y\\ge0\\), is",
+"model": "The feasible region is a non-empty polygon, which contains infinitely many points; every one is a feasible solution.",
+"opts": [
+"1",
+"2",
+"3",
+"infinite"
+],
+"ans": 3
+},
+{
+"id": "MA12-Y2023-S31-Q18",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q18",
+"text": "A feasible region lies in the first quadrant, on the side of the lines \\(x+2y=4\\) and \\(x+y=3\\) away from the origin (unbounded). Which are the constraints?",
+"model": "Away from the origin means the origin fails both inequalities: \\(0\\ge4\\) and \\(0\\ge3\\) are false, so both constraints are \"\\(\\ge\\)\".",
+"opts": [
+"\\(x+2y\\ge4,\\ x+y\\le3,\\ x,y\\ge0\\)",
+"\\(x+2y\\le4,\\ x+y\\le3,\\ x,y\\ge0\\)",
+"\\(x+2y\\ge4,\\ x+y\\ge3,\\ x,y\\ge0\\)",
+"\\(x+2y\\ge4,\\ x+y\\ge3,\\ x\\le0,\\ y\\le0\\)"
+],
+"ans": 2
+},
+{
+"id": "MA02-Y2023-S31-Q19",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q19",
+"text": "Assertion (A): The range of \\(\\sin^{-1}x+2\\cos^{-1}x\\) is \\([0,\\pi]\\).<br>Reason (R): The principal value branch of \\(\\sin^{-1}x\\) has range \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\).",
+"model": "\\(\\sin^{-1}x+2\\cos^{-1}x=\\dfrac\\pi2+\\cos^{-1}x\\), whose range is \\(\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]\\). (A) false; (R) true.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3
+},
+{
+"id": "MA11-Y2023-S31-Q20",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q20",
+"text": "Assertion (A): The line through \\((4,7,8)\\) and \\((2,3,4)\\) is parallel to the line through \\((-1,-2,1)\\) and \\((1,2,5)\\).<br>Reason (R): Lines \\(\\vec r=\\vec a_1+\\lambda\\vec b_1\\) and \\(\\vec r=\\vec a_2+\\mu\\vec b_2\\) are parallel if \\(\\vec b_1\\cdot\\vec b_2=0\\).",
+"model": "Both directions are multiples of \\(\\langle1,2,2\\rangle\\), so (A) is true. \\(\\vec b_1\\cdot\\vec b_2=0\\) means perpendicular, not parallel: (R) false.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2
+},
+{
+"id": "MA10-Y2023-S31-Q21",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q21",
+"text": "If \\(\\vec r=3\\hat i-2\\hat j+6\\hat k\\), find \\((\\vec r\\times\\hat j)\\cdot(\\vec r\\times\\hat k)-12\\).",
+"model": "\\(\\vec r\\times\\hat j=3\\hat k-6\\hat i\\) and \\(\\vec r\\times\\hat k=-3\\hat j-2\\hat i\\). Their dot product is \\((-6)(-2)=12\\). Answer \\(0\\).",
+"scheme": [
+[
+"\\(\\vec r\\times\\hat j=3\\hat k-6\\hat i\\), \\(\\vec r\\times\\hat k=-3\\hat j-2\\hat i\\)",
+1.5
+],
+[
+"\\(12-12=0\\)",
+0.5
+]
+]
+},
+{
+"id": "MA11-Y2023-S31-Q22",
+"ch": 311,
+"leaf": "angle",
+"mch": 311,
+"topic": "angle",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q22",
+"text": "The angle between the lines \\(\\dfrac{x-5}\\alpha=\\dfrac{y+2}{-5}=\\dfrac{z+\\frac{24}5}\\beta\\) and \\(\\dfrac x1=\\dfrac y0=\\dfrac z1\\) is \\(\\dfrac\\pi4\\). Find the relation between \\(\\alpha\\) and \\(\\beta\\).",
+"model": "\\(\\cos\\dfrac\\pi4=\\dfrac{|\\alpha+\\beta|}{\\sqrt{\\alpha^2+25+\\beta^2}\\sqrt2}\\). So \\((\\alpha+\\beta)^2=\\alpha^2+\\beta^2+25\\), i.e. \\(\\alpha\\beta=\\dfrac{25}2\\).",
+"scheme": [
+[
+"\\(\\dfrac1{\\sqrt2}=\\dfrac{|\\alpha+\\beta|}{\\sqrt2\\sqrt{\\alpha^2+\\beta^2+25}}\\)",
+1
+],
+[
+"Squaring: \\(2\\alpha\\beta=25\\)",
+0.5
+],
+[
+"\\(\\alpha\\beta=\\dfrac{25}2\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2023-S31-Q23",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q23",
+"text": "\\(f(x)=a(\\tan x-\\cot x)\\), \\(a>0\\). Is \\(f\\) increasing or decreasing in its domain?",
+"model": "\\(f'(x)=a(\\sec^2x+\\csc^2x)>0\\) wherever \\(f\\) is defined, so \\(f\\) is increasing (on each interval of its domain).",
+"scheme": [
+[
+"\\(f'(x)=a(\\sec^2x+\\csc^2x)\\)",
+1
+],
+[
+"\\(>0\\): increasing",
+1
+]
+]
+},
+{
+"id": "MA02-Y2023-S31-Q24a",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q24 (a)",
+"text": "Evaluate \\(3\\sin^{-1}\\dfrac1{\\sqrt2}+2\\cos^{-1}\\dfrac{\\sqrt3}2+\\cos^{-1}(0)\\).",
+"model": "\\(3\\cdot\\dfrac\\pi4+2\\cdot\\dfrac\\pi6+\\dfrac\\pi2=\\dfrac{9\\pi+4\\pi+6\\pi}{12}=\\dfrac{19\\pi}{12}\\).",
+"scheme": [
+[
+"\\(\\dfrac{3\\pi}4+\\dfrac{2\\pi}6+\\dfrac\\pi2\\)",
+1.5
+],
+[
+"\\(\\dfrac{19\\pi}{12}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA02-Y2023-S31-Q24b",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q24 (b) (OR)",
+"text": "Draw the graph of \\(f(x)=\\sin^{-1}x\\), \\(x\\in\\left[-\\dfrac1{\\sqrt2},\\dfrac1{\\sqrt2}\\right]\\), and write its range.",
+"model": "The increasing arc of \\(\\sin^{-1}x\\) from \\(\\left(-\\frac1{\\sqrt2},-\\frac\\pi4\\right)\\) through the origin to \\(\\left(\\frac1{\\sqrt2},\\frac\\pi4\\right)\\). Range \\(\\left[-\\dfrac\\pi4,\\dfrac\\pi4\\right]\\).",
+"scheme": [
+[
+"Correct graph through \\(\\left(\\pm\\frac1{\\sqrt2},\\pm\\frac\\pi4\\right)\\)",
+1
+],
+[
+"Range \\(\\left[-\\dfrac\\pi4,\\dfrac\\pi4\\right]\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2023-S31-Q25a",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q25 (a)",
+"text": "If \\(y=x^{1/x}\\), find \\(\\dfrac{dy}{dx}\\) at \\(x=1\\).",
+"model": "\\(\\log y=\\dfrac{\\log x}x\\), so \\(y'=x^{1/x}\\cdot\\dfrac{1-\\log x}{x^2}\\). At \\(x=1\\): \\(1\\cdot1=1\\).",
+"scheme": [
+[
+"\\(\\log y=\\dfrac{\\log x}x\\)",
+0.5
+],
+[
+"\\(\\dfrac{y'}y=\\dfrac{1-\\log x}{x^2}\\)",
+1
+],
+[
+"At \\(x=1\\): \\(1\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2023-S31-Q25b",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q25 (b) (OR)",
+"text": "If \\(x=a\\sin2t\\), \\(y=a(\\cos2t+\\log\\tan t)\\), find \\(\\dfrac{dy}{dx}\\).",
+"model": "\\(\\dfrac{\\sec^2t}{\\tan t}=\\dfrac1{\\sin t\\cos t}=\\dfrac2{\\sin2t}\\), so \\(\\dfrac{dy}{dt}=2a\\left(\\dfrac1{\\sin2t}-\\sin2t\\right)=\\dfrac{2a\\cos^22t}{\\sin2t}\\). Dividing by \\(2a\\cos2t\\): \\(\\dfrac{dy}{dx}=\\cot2t\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dt}=2a\\cos2t\\)",
+0.5
+],
+[
+"\\(\\dfrac{dy}{dt}=a\\left(-2\\sin2t+\\dfrac{\\sec^2t}{\\tan t}\\right)=\\dfrac{2a\\cos^22t}{\\sin2t}\\)",
+1
+],
+[
+"\\(\\cot2t\\)",
+0.5
+]
+]
+},
+{
+"id": "MA09-Y2023-S31-Q26a",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q26 (a)",
+"text": "Find the general solution of \\(\\dfrac{d}{dx}(xy^2)=2y(1+x^2)\\).",
+"model": "Expanding and dividing by \\(2xy\\): \\(\\dfrac{dy}{dx}+\\dfrac y{2x}=\\dfrac1x+x\\). IF \\(=e^{\\frac12\\log x}=\\sqrt x\\). \\(y\\sqrt x=\\displaystyle\\int(x^{-1/2}+x^{3/2})dx=2\\sqrt x+\\frac25x^{5/2}+C\\), i.e. \\(y=2+\\dfrac25x^2+\\dfrac C{\\sqrt x}\\).",
+"scheme": [
+[
+"\\(y^2+2xyy'=2y(1+x^2)\\Rightarrow y'+\\dfrac y{2x}=\\dfrac1x+x\\)",
+0.5
+],
+[
+"IF \\(=\\sqrt x\\)",
+1
+],
+[
+"\\(y\\sqrt x=\\displaystyle\\int\\left(\\frac1{\\sqrt x}+x^{3/2}\\right)dx\\)",
+0.5
+],
+[
+"\\(y\\sqrt x=2\\sqrt x+\\dfrac25x^{5/2}+C\\)",
+1
+]
+]
+},
+{
+"id": "MA09-Y2023-S31-Q26b",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q26 (b) (OR)",
+"text": "Solve \\(xe^{y/x}-y+x\\dfrac{dy}{dx}=0\\).",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac yx-e^{y/x}\\). With \\(y=vx\\): \\(x\\dfrac{dv}{dx}=-e^v\\), so \\(-e^{-v}dv=\\dfrac{dx}x\\). Integrating: \\(e^{-v}=\\log|x|+C\\), i.e. \\(e^{-y/x}=\\log|x|+C\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac yx-e^{y/x}\\); \\(y=vx\\)",
+1
+],
+[
+"\\(-e^{-v}dv=\\dfrac{dx}x\\)",
+0.5
+],
+[
+"\\(e^{-y/x}=\\log|x|+C\\)",
+1.5
+]
+]
+},
+{
+"id": "MA07-Y2023-S31-Q27",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q27",
+"text": "Evaluate \\(\\displaystyle\\int_1^3\\frac{\\sqrt{4-x}}{\\sqrt x+\\sqrt{4-x}}\\,dx\\).",
+"model": "Under \\(x\\to1+3-x=4-x\\), the integrand becomes \\(\\dfrac{\\sqrt x}{\\sqrt{4-x}+\\sqrt x}\\). Adding the two forms, \\(2I=\\displaystyle\\int_1^31\\,dx=2\\), so \\(I=1\\).",
+"scheme": [
+[
+"Replace \\(x\\) by \\(4-x\\)",
+1
+],
+[
+"Add: \\(2I=\\displaystyle\\int_1^3dx\\)",
+1
+],
+[
+"\\(I=1\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S31-Q28",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q28",
+"text": "Evaluate \\(\\displaystyle\\int_1^e\\frac{dx}{\\sqrt{4x^2-(x\\log x)^2}}\\).",
+"model": "Take \\(x\\) out of the root: \\(\\displaystyle\\int_1^e\\frac{dx}{x\\sqrt{4-(\\log x)^2}}\\). With \\(t=\\log x\\): \\(\\displaystyle\\int_0^1\\frac{dt}{\\sqrt{4-t^2}}=\\sin^{-1}\\frac12=\\frac\\pi6\\).",
+"scheme": [
+[
+"\\(=\\displaystyle\\int_1^e\\frac{dx}{x\\sqrt{4-(\\log x)^2}}\\); \\(t=\\log x\\)",
+1.5
+],
+[
+"\\(\\displaystyle\\int_0^1\\frac{dt}{\\sqrt{4-t^2}}=\\left[\\sin^{-1}\\frac t2\\right]_0^1\\)",
+0.5
+],
+[
+"\\(\\dfrac\\pi6\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S31-Q29a",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q29 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{\\cos x}{\\sin3x}\\,dx\\).",
+"model": "With \\(t=\\sin x\\): \\(\\displaystyle\\int\\frac{dt}{3t-4t^3}=\\int\\frac{t^{-3}dt}{3t^{-2}-4}\\). Put \\(z=3t^{-2}-4\\), \\(dz=-6t^{-3}dt\\): \\(-\\dfrac16\\log|z|+C=-\\dfrac16\\log\\left|3\\csc^2x-4\\right|+C\\).",
+"scheme": [
+[
+"\\(\\sin3x=3\\sin x-4\\sin^3x\\); \\(t=\\sin x\\)",
+1
+],
+[
+"\\(\\displaystyle\\int\\frac{dt}{t^3\\left(\\frac3{t^2}-4\\right)}\\); \\(z=\\dfrac3{t^2}-4\\)",
+1
+],
+[
+"\\(-\\dfrac16\\log\\left|3\\csc^2x-4\\right|+C\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2023-S31-Q29b",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q29 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int x^2\\log(x^2+1)\\,dx\\).",
+"model": "\\(\\displaystyle\\int x^2\\log(x^2+1)dx=\\frac{x^3}3\\log(x^2+1)-\\frac23\\int\\frac{x^4}{x^2+1}dx\\), and \\(\\dfrac{x^4}{x^2+1}=x^2-1+\\dfrac1{x^2+1}\\). Answer: \\(\\dfrac{x^3}3\\log(x^2+1)-\\dfrac23\\left(\\dfrac{x^3}3-x+\\tan^{-1}x\\right)+C\\).",
+"scheme": [
+[
+"By parts: \\(\\dfrac{x^3}3\\log(x^2+1)-\\displaystyle\\int\\frac{2x^4}{3(x^2+1)}dx\\)",
+1.5
+],
+[
+"\\(\\dfrac{x^4}{x^2+1}=x^2-1+\\dfrac1{x^2+1}\\)",
+0.5
+],
+[
+"\\(\\dfrac{x^3}3\\log(x^2+1)-\\dfrac23\\left[\\dfrac{x^3}3-x+\\tan^{-1}x\\right]+C\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2023-S31-Q30",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q30",
+"text": "Find graphically the minimum of \\(z=500x+400y\\) subject to \\(x+y\\le200\\), \\(x\\ge20\\), \\(y\\ge4x\\), \\(y\\ge0\\).",
+"model": "Corners: \\((20,80)\\) (\\(x=20\\) meets \\(y=4x\\)): 42000; \\((40,160)\\) (\\(y=4x\\) meets \\(x+y=200\\)): 84000; \\((20,180)\\): 82000. Minimum 42000 at \\(x=20\\), \\(y=80\\).",
+"scheme": [
+[
+"Correct graph",
+2
+],
+[
+"Corners \\((20,180),(40,160),(20,80)\\) with \\(z\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2023-S31-Q31a",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q31 (a)",
+"text": "A pair of dice is thrown. \\(X\\) is the absolute difference of the numbers. Find the probability distribution of \\(X\\).",
+"model": "Counting the 36 outcomes: \\(P(X=0,1,2,3,4,5)=\\dfrac6{36},\\dfrac{10}{36},\\dfrac8{36},\\dfrac6{36},\\dfrac4{36},\\dfrac2{36}\\).",
+"scheme": [
+[
+"\\(X=0,\\dots,5\\)",
+1
+],
+[
+"\\(\\dfrac6{36},\\dfrac{10}{36},\\dfrac8{36},\\dfrac6{36},\\dfrac4{36},\\dfrac2{36}\\)",
+2
+]
+]
+},
+{
+"id": "MA13-Y2023-S31-Q31b",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q31 (b) (OR)",
+"text": "Of two coins, one is biased with \\(P(\\text{head}):P(\\text{tail})=1:3\\) and the other is fair. A coin is chosen at random and tossed: it shows a head. Find the probability that it is the biased coin.",
+"model": "\\(P(\\text{biased}|H)=\\dfrac{\\frac12\\cdot\\frac14}{\\frac12\\cdot\\frac14+\\frac12\\cdot\\frac12}=\\dfrac{1/4}{3/4}=\\dfrac13\\).",
+"scheme": [
+[
+"\\(P(E_1)=P(E_2)=\\dfrac12\\)",
+0.5
+],
+[
+"\\(P(H|E_1)=\\dfrac14,\\ P(H|E_2)=\\dfrac12\\)",
+1
+],
+[
+"Bayes",
+1
+],
+[
+"\\(\\dfrac13\\)",
+0.5
+]
+]
+},
+{
+"id": "MA01-Y2023-S31-Q32",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q32",
+"text": "Show that \\(f:\\mathbb R\\to\\mathbb R\\), \\(f(x)=\\dfrac{5x-3}4\\) is both one-one and onto.",
+"model": "One-one: \\(\\frac{5x_1-3}4=\\frac{5x_2-3}4\\Rightarrow x_1=x_2\\). Onto: for any real \\(y\\), \\(x=\\dfrac{4y+3}5\\) is real and \\(f(x)=y\\).",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow x_1=x_2\\): one-one",
+2.5
+],
+[
+"For any \\(y\\), \\(x=\\dfrac{4y+3}5\\in\\mathbb R\\) with \\(f(x)=y\\): onto",
+2.5
+]
+]
+},
+{
+"id": "MA08-Y2023-S31-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q33",
+"text": "The area of the region bounded by \\(y=mx\\) (\\(m>0\\)), the curve \\(x^2+y^2=4\\) and the \\(x\\)-axis in the first quadrant is \\(\\dfrac\\pi2\\). Using integration, find \\(m\\).",
+"model": "They meet at \\(x_0=\\dfrac2{\\sqrt{1+m^2}}\\). The region is a circular sector of angle \\(\\theta\\) with \\(\\tan\\theta=m\\), so its area is \\(\\frac12\\cdot4\\theta=2\\theta\\). The integrals \\(\\displaystyle\\int_0^{x_0}mx\\,dx+\\int_{x_0}^2\\sqrt{4-x^2}\\,dx\\) simplify to \\(\\pi-2\\sin^{-1}\\frac{x_0}2=\\frac\\pi2\\), so \\(\\sin^{-1}\\dfrac1{\\sqrt{1+m^2}}=\\dfrac\\pi4\\), giving \\(m=1\\).",
+"scheme": [
+[
+"Figure",
+1
+],
+[
+"Intersection \\(x=\\dfrac2{\\sqrt{1+m^2}}\\)",
+1
+],
+[
+"\\(\\displaystyle\\int_0^{2/\\sqrt{1+m^2}}mx\\,dx+\\int_{2/\\sqrt{1+m^2}}^2\\sqrt{4-x^2}\\,dx=\\frac\\pi2\\)",
+1.5
+],
+[
+"\\(\\sin^{-1}\\dfrac1{\\sqrt{1+m^2}}=\\dfrac\\pi4\\)",
+1
+],
+[
+"\\(m=1\\)",
+0.5
+]
+]
+},
+{
+"id": "MA03-Y2023-S31-Q34a",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q34 (a)",
+"text": "If \\(A=\\begin{bmatrix}1&0&2\\\\0&2&1\\\\2&0&3\\end{bmatrix}\\), show that \\(A^3-6A^2+7A+2I=O\\).",
+"model": "\\(A^2=\\begin{bmatrix}5&0&8\\\\2&4&5\\\\8&0&13\\end{bmatrix}\\), \\(A^3=\\begin{bmatrix}21&0&34\\\\12&8&23\\\\34&0&55\\end{bmatrix}\\). Then \\(A^3-6A^2+7A+2I\\): e.g. entry (1,1) \\(21-30+7+2=0\\), entry (1,3) \\(34-48+14=0\\), entry (2,2) \\(8-24+14+2=0\\); every entry is 0.",
+"scheme": [
+[
+"\\(A^2=\\begin{bmatrix}5&0&8\\\\2&4&5\\\\8&0&13\\end{bmatrix}\\)",
+1.5
+],
+[
+"\\(A^3=\\begin{bmatrix}21&0&34\\\\12&8&23\\\\34&0&55\\end{bmatrix}\\)",
+1.5
+],
+[
+"Substitute and simplify to \\(O\\)",
+2
+]
+]
+},
+{
+"id": "MA04-Y2023-S31-Q34b",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q34 (b) (OR)",
+"text": "If \\(A=\\begin{bmatrix}3&2\\\\5&-7\\end{bmatrix}\\), find \\(A^{-1}\\) and use it to solve \\(3x+5y=11\\), \\(2x-7y=-3\\).",
+"model": "\\(|A|=-21-10=-31\\), \\(A^{-1}=-\\dfrac1{31}\\begin{bmatrix}-7&-2\\\\-5&3\\end{bmatrix}\\). The system has coefficient matrix \\(A'=\\begin{bmatrix}3&5\\\\2&-7\\end{bmatrix}\\), so \\(X=(A')^{-1}B=(A^{-1})'B=-\\dfrac1{31}\\begin{bmatrix}-7&-5\\\\-2&3\\end{bmatrix}\\begin{bmatrix}11\\\\-3\\end{bmatrix}=-\\dfrac1{31}\\begin{bmatrix}-62\\\\-31\\end{bmatrix}\\): \\(x=2\\), \\(y=1\\).",
+"scheme": [
+[
+"\\(|A|=-31\\)",
+1
+],
+[
+"\\(A^{-1}=-\\dfrac1{31}\\begin{bmatrix}-7&-2\\\\-5&3\\end{bmatrix}\\)",
+1.5
+],
+[
+"System is \\(A'X=B\\); \\(X=(A^{-1})'B\\)",
+1
+],
+[
+"\\(x=2,\\ y=1\\)",
+1.5
+]
+]
+},
+{
+"id": "MA11-Y2023-S31-Q35a",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q35 (a)",
+"text": "Find \\(b\\) so that the lines \\(\\dfrac{x-1}2=\\dfrac{y-b}3=\\dfrac{z-3}4\\) and \\(\\dfrac{x-4}5=\\dfrac{y-1}2=z\\) intersect, and find their point of intersection.",
+"model": "Coplanarity: \\((\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)=\\langle3,1-b,-3\\rangle\\cdot\\langle-5,18,-11\\rangle=-15+18-18b+33=36-18b=0\\), so \\(b=2\\). A point of line 1 is \\((2\\lambda+1,3\\lambda+2,4\\lambda+3)\\); putting it in line 2: \\(\\dfrac{2\\lambda-3}5=\\dfrac{3\\lambda+1}2=4\\lambda+3\\) gives \\(\\lambda=-1\\). Point \\((-1,-1,-1)\\).",
+"scheme": [
+[
+"\\(\\begin{vmatrix}3&1-b&-3\\\\2&3&4\\\\5&2&1\\end{vmatrix}=0\\)",
+1.5
+],
+[
+"\\(b=2\\)",
+1
+],
+[
+"General point \\((2\\lambda+1,3\\lambda+2,4\\lambda+3)\\) on line 2",
+1
+],
+[
+"\\(\\lambda=-1\\); point \\((-1,-1,-1)\\)",
+1.5
+]
+]
+},
+{
+"id": "MA11-Y2023-S31-Q35b",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q35 (b) (OR)",
+"text": "Find the equations of all sides of the parallelogram \\(ABCD\\) with vertices \\(A(4,7,8)\\), \\(B(2,3,4)\\), \\(C(-1,-2,1)\\), \\(D(1,2,5)\\). Also find the foot of the perpendicular from \\(A\\) to \\(CD\\).",
+"model": "\\(AB\\) and \\(CD\\) have direction \\(\\langle1,2,2\\rangle\\); \\(BC\\) and \\(DA\\) have \\(\\langle3,5,3\\rangle\\). Sides: \\(AB:\\ \\frac{x-4}2=\\frac{y-7}4=\\frac{z-8}4\\), \\(BC:\\ \\frac{x-2}3=\\frac{y-3}5=\\frac{z-4}3\\), \\(CD:\\ \\frac{x+1}1=\\frac{y+2}2=\\frac{z-1}2\\), \\(DA:\\ \\frac{x-4}3=\\frac{y-7}5=\\frac{z-8}3\\). Foot \\(P=(\\lambda-1,2\\lambda-2,2\\lambda+1)\\): \\(\\overrightarrow{AP}=\\langle\\lambda-5,2\\lambda-9,2\\lambda-7\\rangle\\), dot with \\(\\langle1,2,2\\rangle\\): \\(9\\lambda-37=0\\). \\(P\\left(\\dfrac{28}9,\\dfrac{56}9,\\dfrac{83}9\\right)\\).",
+"scheme": [
+[
+"\\(AB:\\ \\dfrac{x-4}2=\\dfrac{y-7}4=\\dfrac{z-8}4\\); \\(CD:\\ \\dfrac{x+1}1=\\dfrac{y+2}2=\\dfrac{z-1}2\\)",
+1
+],
+[
+"\\(BC:\\ \\dfrac{x-2}3=\\dfrac{y-3}5=\\dfrac{z-4}3\\); \\(DA:\\ \\dfrac{x-4}3=\\dfrac{y-7}5=\\dfrac{z-8}3\\)",
+1
+],
+[
+"\\(P(\\lambda-1,2\\lambda-2,2\\lambda+1)\\), \\(\\overrightarrow{AP}\\cdot\\langle1,2,2\\rangle=0\\)",
+1.5
+],
+[
+"\\(\\lambda=\\dfrac{37}9\\); \\(P\\left(\\dfrac{28}9,\\dfrac{56}9,\\dfrac{83}9\\right)\\)",
+1.5
+]
+]
+},
+{
+"id": "MA13-Y2023-S31-Q36",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q36",
+"text": "<b>Octagonal prism.</b> An octagonal prism with faces numbered 1 to 8 is rolled; \\(X\\) is the number on the bottom face, with \\(P(X)\\) for \\(X=1,\\dots,8\\) equal to \\(p,2p,2p,p,2p,p^2,2p^2,7p^2+p\\).<br>(i) Find \\(p\\). [1]<br>(ii) Find \\(P(X>6)\\). [1]<br>(iii)(a) Find \\(P(X=3m)\\), \\(m\\) a natural number. [2]<br>OR (iii)(b) Find the mean \\(E(X)\\). [2]",
+"model": "(i) Sum \\(=9p+10p^2=1\\Rightarrow(10p-1)(p+1)=0\\), \\(p=\\dfrac1{10}\\). (ii) \\(P(7)+P(8)=9p^2+p=\\dfrac{19}{100}\\). (iii)(a) \\(X=3\\) or \\(6\\): \\(2p+p^2=\\dfrac{21}{100}\\). (iii)(b) \\(E(X)=33p+76p^2=3.3+0.76=4.06=\\dfrac{203}{50}\\).",
+"scheme": [
+[
+"(i) \\(10p^2+9p=1\\Rightarrow p=\\dfrac1{10}\\)",
+1
+],
+[
+"(ii) \\(9p^2+p=\\dfrac{19}{100}\\)",
+1
+],
+[
+"(iii)(a) \\(P(3)+P(6)=\\dfrac{21}{100}\\) (or (b): \\(33p+76p^2=\\dfrac{203}{50}\\))",
+2
+]
+]
+},
+{
+"id": "MA06-Y2023-S31-Q37",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q37",
+"text": "<b>Rain-water tank.</b> A tank with a square base of side \\(x\\) m and depth \\(h\\) m must hold 250 m³. Land costs ₹5,000 per m², and digging the whole tank costs ₹\\(40{,}000h^2\\).<br>(i) Find the total cost \\(C\\) in terms of \\(x\\). [1]<br>(ii) Find \\(\\dfrac{dC}{dx}\\). [1]<br>(iii)(a) Find \\(x\\) for least cost. [2]<br>OR (iii)(b) Is \\(C(x)\\) increasing for \\(x>0\\)? [2]",
+"model": "(i) \\(h=\\dfrac{250}{x^2}\\), so \\(C=40000\\cdot\\dfrac{62500}{x^4}+5000x^2\\). (ii) \\(\\dfrac{dC}{dx}=-\\dfrac{10^{10}}{x^5}+10000x\\). (iii)(a) Zero when \\(x^6=10^6\\), \\(x=10\\); \\(C''>0\\) there, so least cost at \\(x=10\\) m. (iii)(b) \\(C'<0\\) on \\((0,10)\\) and \\(>0\\) on \\((10,\\infty)\\), so \\(C\\) is neither increasing nor decreasing for \\(x>0\\).",
+"scheme": [
+[
+"(i) \\(C=\\dfrac{40000(250)^2}{x^4}+5000x^2\\)",
+1
+],
+[
+"(ii) \\(-\\dfrac{160000(250)^2}{x^5}+10000x\\)",
+1
+],
+[
+"(iii)(a) \\(x=10\\), \\(C''>0\\) (or (b): decreasing on \\((0,10)\\), increasing on \\((10,\\infty)\\): neither)",
+2
+]
+]
+},
+{
+"id": "MA06-Y2023-S31-Q38",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2023 · 65/3/1",
+"pq": "Q38",
+"text": "<b>Volleyball serve.</b> The ball follows \\(h(t)=-\\dfrac72t^2+\\dfrac{13}2t+1\\), with \\(h\\) the height at time \\(t\\ge0\\) seconds.<br>(i) Is \\(h(t)\\) continuous? Justify. [2]<br>(ii) Find the time at which the height is greatest. [2]",
+"model": "(i) Yes: \\(h\\) is a polynomial, and polynomials are continuous everywhere. (ii) \\(h'(t)=-7t+\\dfrac{13}2=0\\) at \\(t=\\dfrac{13}{14}\\) s, and \\(h''=-7<0\\), so this is the maximum.",
+"scheme": [
+[
+"(i) A polynomial, hence continuous",
+2
+],
+[
+"(ii) \\(h'=-7t+\\dfrac{13}2=0\\Rightarrow t=\\dfrac{13}{14}\\)",
+1
+],
+[
+"\\(h''=-7<0\\): maximum",
+1
+]
+]
+}
+]

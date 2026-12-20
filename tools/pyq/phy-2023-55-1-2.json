@@ -1,0 +1,368 @@
+[
+ {
+  "same": "C08-Y2023-Q08",
+  "pq": "Q2"
+ },
+ {
+  "same": "C12-Y2023-Q11",
+  "pq": "Q5"
+ },
+ {
+  "same": "C14-Y2023-Q13",
+  "pq": "Q7"
+ },
+ {
+  "same": "C05-Y2023-Q05",
+  "pq": "Q8"
+ },
+ {
+  "same": "C06-Y2023-Q06",
+  "pq": "Q9"
+ },
+ {
+  "same": "C14-Y2023-Q14",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2023-Q15",
+  "pq": "Q11"
+ },
+ {
+  "same": "C03-Y2023-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "C01-Y2023-Q01",
+  "pq": "Q15"
+ },
+ {
+  "same": "C10-Y2023-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "C11-Y2023-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C05-Y2023-Q16",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2023-Q25",
+  "pq": "Q19"
+ },
+ {
+  "same": "C14-Y2023-Q24a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C14-Y2023-Q24b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C04-Y2023-Q19",
+  "pq": "Q21"
+ },
+ {
+  "same": "C10-Y2023-Q21a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C09-Y2023-Q21b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C12-Y2023-Q30a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C13-Y2023-Q30b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C07-Y2023-Q27a",
+  "pq": "Q29"
+ },
+ {
+  "same": "C07-Y2023-Q27b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "C04-Y2023-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C04-Y2023-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2023-Q33b",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2023-Q33a",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C01-Y2023-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2023-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C03-Y2023-Q34",
+  "pq": "Q34"
+ },
+ {
+  "same": "C09-Y2023-Q35",
+  "pq": "Q35"
+ },
+ {
+  "id": "C06-Y2023-S12-Q01",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q1",
+  "model": "As the coils approach, the flux each one receives from the other increases. By Lenz's law each coil's induced current opposes this increase, so it flows against its existing current: the current decreases in both.",
+  "text": "Two identical coaxial circular coils A and B, in parallel vertical planes, carry currents in the same direction. The distance between them is reduced at a steady rate. The currents",
+  "opts": [
+   "increase in A and decrease in B",
+   "decrease in both A and B",
+   "increase in both A and B",
+   "stay the same in both"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2023-S12-Q03",
+  "mch": 9,
+  "topic": "Thin lens formula and magnification",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q3",
+  "model": "For a real image, the object-image distance is least when the object and image are both 2f from the lens: 4f.",
+  "text": "The minimum distance between an object and its real image formed by a convex lens of focal length f is",
+  "opts": [
+   "f",
+   "2f",
+   "3f",
+   "4f"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2023-S12-Q04",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q4",
+  "model": "eV_0 = hν − φ_0 = 7 − 3.75 = 3.25 eV, so V_0 = 3.25 V.\nNote: the board's options were all in eV (a unit of energy, not of potential), so CBSE gave the mark to everyone; the options here are in volts.",
+  "text": "A photon of energy 7 eV falls on a metal of work function 3.75 eV. The stopping potential is",
+  "opts": [
+   "1.75 V",
+   "2.45 V",
+   "3.25 V",
+   "3.75 V"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C13-Y2023-S12-Q06",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q6",
+  "model": "Atomic number Z = the number of protons in the nucleus (equal to the number of electrons in a neutral atom).",
+  "text": "The atomic number of an atom is the",
+  "opts": [
+   "number of neutrons in the nucleus",
+   "total number of protons and electrons",
+   "number of protons in the nucleus",
+   "total number of protons and neutrons"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S12-Q13",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q13",
+  "model": "Same material and density: mass ∝ Al, so A ∝ m/l. R = ρl/A ∝ l^2/m.\nR_1/R_2 = (5^2/1)/(3^2/3) = 25/3.\nNote: none of the board's options (1:3, 2:5, 2:3, 3:5) was correct and CBSE gave the mark to everyone; the options here are corrected.",
+  "text": "Two cylindrical copper wires have masses in the ratio 1 : 3 and lengths in the ratio 5 : 3. The ratio of their resistances is",
+  "opts": [
+   "1 : 3",
+   "25 : 3",
+   "2 : 3",
+   "3 : 25"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2023-S12-Q14",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q14",
+  "model": "For a metal, resistivity rises roughly linearly with T, so conductivity σ = 1/ρ falls with T, steeply at first and then more gently: a falling curve that flattens out.",
+  "text": "Which graph best shows how the conductivity σ of a metallic conductor varies with temperature T?",
+  "opts": [
+   "a straight line rising with T",
+   "a straight line falling to zero",
+   "a falling curve that flattens out (like 1/T)",
+   "a curve that falls slowly at first and then more and more steeply"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2023-S12-Q22",
+  "mch": 8,
+  "topic": "Speed of EM waves and the relations c = fλ, E0 = c B0",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q22",
+  "model": "(a) Both fields are perpendicular to x and to each other, with E × B along +x: for example E along y and B along z.\n(b) u_E = ½ε_0E^2 and u_B = B^2/(2μ_0). With E = cB and c^2 = 1/(μ_0ε_0): u_E/u_B = ε_0μ_0E^2/B^2 = ε_0μ_0c^2 = 1. The two energy densities are equal.",
+  "text": "A plane electromagnetic wave travels in vacuum along the x-axis.<br>(a) Give possible directions of its electric and magnetic fields.<br>(b) E_0 and B_0 are the amplitudes of its electric and magnetic fields. Find the ratio of the electric and magnetic energy densities.",
+  "scheme": [
+   [
+    "(a) E along y, B along z",
+    1
+   ],
+   [
+    "(b) Ratio 1 : 1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S12-Q24",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q24",
+  "model": "f = 1/4 m = 25 cm. 1/f = (n − 1)(1/R_1 − 1/R_2) = 0.5 × (2/R) = 1/R.\nSo R = f = 25 cm.",
+  "text": "A double-convex lens of power 4 D is made of glass of refractive index 1.5, with both faces of the same radius of curvature. Find that radius.",
+  "scheme": [
+   [
+    "Lens maker's formula",
+    1
+   ],
+   [
+    "R = 25 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S12-Q25",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q25",
+  "model": "Second Lyman line: n = 3 to n = 1. 1/λ = R(1/1^2 − 1/3^2) = 8R/9.\nλ = 9/(8 × 1.1 × 10^7) ≈ 1.02 × 10^-7 m = 102 nm.",
+  "text": "Find the wavelength of the second line of the Lyman series of hydrogen. (R = 1.1 × 10^7 m^-1)",
+  "scheme": [
+   [
+    "n = 3 → 1 with formula",
+    1
+   ],
+   [
+    "λ ≈ 102 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S12-Q27",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q27",
+  "model": "φ_0 = hc/λ_0 = (6.63 × 10^-34 × 3 × 10^8)/(3315 × 10^-10) = 6.0 × 10^-19 J = 3.75 eV.\nPhoton energy needed = 3.75 + 1.25 = 5.0 eV = 8.0 × 10^-19 J.\nλ = hc/E = 1.989 × 10^-25/8.0 × 10^-19 ≈ 2.49 × 10^-7 m ≈ 2486 Å.",
+  "text": "The threshold wavelength of a metal is 3315 Å. What wavelength of light must fall on it so that the fastest photoelectrons have kinetic energy 1.25 eV?",
+  "scheme": [
+   [
+    "φ_0 = 3.75 eV",
+    1
+   ],
+   [
+    "E = 5.0 eV",
+    1
+   ],
+   [
+    "λ ≈ 2486 Å",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S12-Q28",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q28",
+  "model": "(a) V_s = V_p N_s/N_p = 240 × 25/650 ≈ 9.2 V.\n(b) Ideal: V_pI_p = V_sI_s, so I_s = I_p N_p/N_s = 1.5 × 650/25 = 39 A.\n(c) P = V_pI_p = 240 × 1.5 = 360 W.",
+  "text": "An ideal step-down transformer has 650 turns on the primary and 25 on the secondary. The primary is connected to 240 V mains and draws 1.5 A. Find (a) the secondary voltage, (b) the secondary current and (c) the average power delivered to the output.",
+  "scheme": [
+   [
+    "(a) ≈ 9.2 V",
+    1
+   ],
+   [
+    "(b) 39 A",
+    1
+   ],
+   [
+    "(c) 360 W",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S12-Q30",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/2",
+  "pq": "Q30",
+  "model": "(a) U = ½CV^2 = ½ × 100 × 10^-6 × 144 = 7.2 × 10^-3 J.\n(b) The charge Q = 1.2 × 10^-3 C is shared over 200 μF: V = 6 V. U = ½ × 200 × 10^-6 × 36 = 3.6 × 10^-3 J. Half the energy is lost as heat and radiation while the charge flows.",
+  "text": "A 100 μF capacitor is charged by a 12 V battery.<br>(a) How much energy does it store?<br>(b) It is disconnected and connected in parallel with an uncharged 100 μF capacitor. What energy does the system now store?",
+  "scheme": [
+   [
+    "(a) 7.2 mJ",
+    1
+   ],
+   [
+    "(b) Common voltage 6 V",
+    1
+   ],
+   [
+    "3.6 mJ",
+    1
+   ]
+  ]
+ }
+]

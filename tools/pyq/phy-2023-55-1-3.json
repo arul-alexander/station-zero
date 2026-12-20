@@ -1,0 +1,368 @@
+[
+ {
+  "same": "C14-Y2023-Q15",
+  "pq": "Q1"
+ },
+ {
+  "same": "C03-Y2023-Q04",
+  "pq": "Q2"
+ },
+ {
+  "same": "C14-Y2023-Q13",
+  "pq": "Q3"
+ },
+ {
+  "same": "C12-Y2023-Q11",
+  "pq": "Q4"
+ },
+ {
+  "same": "C08-Y2023-Q08",
+  "pq": "Q5"
+ },
+ {
+  "same": "C06-Y2023-Q06",
+  "pq": "Q7"
+ },
+ {
+  "same": "C01-Y2023-Q01",
+  "pq": "Q9"
+ },
+ {
+  "same": "C14-Y2023-Q14",
+  "pq": "Q11"
+ },
+ {
+  "same": "C05-Y2023-Q05",
+  "pq": "Q12"
+ },
+ {
+  "same": "C11-Y2023-Q18",
+  "pq": "Q16"
+ },
+ {
+  "same": "C05-Y2023-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2023-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2023-Q25",
+  "pq": "Q20"
+ },
+ {
+  "same": "C04-Y2023-Q19",
+  "pq": "Q21"
+ },
+ {
+  "same": "C10-Y2023-Q21a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C09-Y2023-Q21b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C14-Y2023-Q24a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2023-Q24b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "C12-Y2023-Q30a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C13-Y2023-Q30b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C07-Y2023-Q27a",
+  "pq": "Q29"
+ },
+ {
+  "same": "C07-Y2023-Q27b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "C09-Y2023-Q33b",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2023-Q33a",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2023-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2023-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2023-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2023-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C03-Y2023-Q34",
+  "pq": "Q34"
+ },
+ {
+  "same": "C09-Y2023-Q35",
+  "pq": "Q35"
+ },
+ {
+  "id": "C11-Y2023-S13-Q06",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q6",
+  "model": "K_max = eV_0 = 4.5 eV. φ_0 = hν − K_max = 7.5 − 4.5 = 3.0 eV.",
+  "text": "Photons of energy 7.5 eV fall on a metal. The emitted electrons are stopped by an electrode at −4.5 V relative to the metal. The work function is",
+  "opts": [
+   "3.0 eV",
+   "4.5 eV",
+   "7.5 eV",
+   "12.0 eV"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C13-Y2023-S13-Q08",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q8",
+  "model": "R = R_0A^(1/3), so volume ∝ A and mass ∝ A: density is the same for all nuclei. 1 : 1.",
+  "text": "Two nuclei have mass numbers in the ratio 8 : 1. The ratio of their nuclear densities is",
+  "opts": [
+   "8 : 1",
+   "4 : 1",
+   "2 : 1",
+   "1 : 1"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2023-S13-Q10",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q10",
+  "model": "I = ne/t = 3.3 × 10^19 × 1.6 × 10^-19 ≈ 5.3 A.",
+  "text": "3.3 × 10^19 electrons flow through a conductor each second. The current is",
+  "opts": [
+   "2.0 A",
+   "3.4 A",
+   "4.8 A",
+   "5.3 A"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C09-Y2023-S13-Q13",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q13",
+  "model": "sin C = n_2/n_1. The ratio is smallest for the densest medium (diamond, n ≈ 2.42) against the rarest (air, n = 1): diamond to air.",
+  "text": "Which pair of media has the smallest critical angle?",
+  "opts": [
+   "glass to air",
+   "glass to water",
+   "diamond to water",
+   "diamond to air"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2023-S13-Q14",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q14",
+  "model": "The falling magnet induces eddy currents in the cylinder, which oppose its motion (Lenz's law), so the acceleration is less than g.",
+  "text": "A bar magnet is dropped along the vertical axis of a hollow metal cylinder. Its acceleration is",
+  "opts": [
+   "zero",
+   "equal to g",
+   "less than g",
+   "greater than g"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S13-Q15",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q15",
+  "model": "R = ρl/(πr^2) ∝ 1/r^2: a curve falling steeply and then flattening out.",
+  "text": "Which graph shows how the resistance R of a cylindrical metal wire varies with its radius r, at fixed length and temperature?",
+  "opts": [
+   "a straight line rising with r",
+   "a straight line falling with r",
+   "a falling curve that flattens out (R ∝ 1/r^2)",
+   "a curve falling more and more steeply"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2023-S13-Q19",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q19",
+  "model": "f = 6/25 m = 24 cm. 1/f = (n − 1)(1/R_1 − 1/R_2) = (n − 1)(1/20 + 1/30) = (n − 1)/12.\n1/24 = (n − 1)/12, so n − 1 = 0.5 and n = 1.5.",
+  "text": "The faces of a double-convex lens have radii of curvature 20 cm and 30 cm. Its power is 25/6 D. Find the refractive index of the glass.",
+  "scheme": [
+   [
+    "Lens maker's formula with signs",
+    1
+   ],
+   [
+    "n = 1.5",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S13-Q22",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q22",
+  "model": "ΔE = −1.51 − (−3.4) = 1.89 eV = 1.89 × 1.6 × 10^-19 J.\nλ = hc/ΔE = (6.63 × 10^-34 × 3 × 10^8)/(3.02 × 10^-19) ≈ 6.57 × 10^-7 m ≈ 657 nm (the red Balmer H-alpha line).",
+  "text": "The ground-state energy of hydrogen is −13.6 eV. An electron drops from the −1.51 eV level to the −3.4 eV level. Find the wavelength emitted.",
+  "scheme": [
+   [
+    "ΔE = 1.89 eV",
+    1
+   ],
+   [
+    "λ ≈ 657 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2023-S13-Q24",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q24",
+  "model": "(a) Infrared. Use (any one): remote controls, physical therapy (heating), night-vision and Earth-observation cameras.\n(b) X-rays. Use (any one): medical diagnosis (seeing bones), treating some cancers, studying crystal structure.",
+  "text": "Identify the part of the electromagnetic spectrum that (a) lies just beyond the low-frequency end of the visible region and (b) is produced when high-energy electrons strike a metal target. Give one use of each.",
+  "scheme": [
+   [
+    "(a) Infrared with a use",
+    1
+   ],
+   [
+    "(b) X-rays with a use",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S13-Q26",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q26",
+  "model": "(i) X_C = 1/(2πfC) = 1/(2π × 50 × 15 × 10^-6) ≈ 212 Ω.\n(ii) i_m = v_m/X_C = 310/212 ≈ 1.46 A.\nThe current leads the voltage by π/2: i = 1.46 sin(100πt + π/2) A = 1.46 cos(100πt) A.",
+  "text": "An ac voltage v = v_m sin ωt (v_m = 310 V, f = 50 Hz) is applied to a pure 15 μF capacitor. Find (i) the capacitor's reactance and (ii) the current amplitude. Write the current as a function of time.",
+  "scheme": [
+   [
+    "(i) X_C ≈ 212 Ω",
+    1
+   ],
+   [
+    "(ii) i_m ≈ 1.46 A",
+    1
+   ],
+   [
+    "i = 1.46 sin(100πt + π/2)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S13-Q28",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q28",
+  "model": "Distances: r_12 = 3 cm, r_23 = 4 cm, r_13 = 5 cm.\nU_12 = 9 × 10^9 × (−15 × 10^-6)(10 × 10^-6)/0.03 = −45 J.\nU_23 = 9 × 10^9 × (10 × 10^-6)(16 × 10^-6)/0.04 = 36 J.\nU_13 = 9 × 10^9 × (−15 × 10^-6)(16 × 10^-6)/0.05 = −43.2 J.\nU = −45 + 36 − 43.2 = −52.2 J.",
+  "text": "Point charges Q_1 = −15 μC, Q_2 = +10 μC and Q_3 = +16 μC sit at (0, 0), (0, 3 cm) and (4 cm, 3 cm). Find the electrostatic potential energy of the system.",
+  "scheme": [
+   [
+    "Three pair energies",
+    1.5
+   ],
+   [
+    "Distances",
+    0.5
+   ],
+   [
+    "U = −52.2 J",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S13-Q30",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/1/3",
+  "pq": "Q30",
+  "model": "λ = h/p = h/√(2mK), so λ ∝ 1/√K.\nλ' = λ/√4 = 1.2/2 = 0.6 nm.",
+  "text": "A particle has de Broglie wavelength 1.2 nm. Its kinetic energy is made four times larger. Find the new wavelength.",
+  "scheme": [
+   [
+    "λ = h/√(2mK)",
+    1
+   ],
+   [
+    "λ ∝ 1/√K",
+    1
+   ],
+   [
+    "0.6 nm",
+    1
+   ]
+  ]
+ }
+]

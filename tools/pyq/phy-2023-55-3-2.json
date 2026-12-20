@@ -1,0 +1,369 @@
+[
+ {
+  "same": "C07-Y2023-S31-Q15",
+  "pq": "Q1"
+ },
+ {
+  "same": "C12-Y2023-S31-Q12",
+  "pq": "Q2"
+ },
+ {
+  "same": "C11-Y2023-S31-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "C07-Y2023-S31-Q06",
+  "pq": "Q9"
+ },
+ {
+  "same": "C10-Y2023-S31-Q08",
+  "pq": "Q11"
+ },
+ {
+  "same": "C10-Y2023-S31-Q09",
+  "pq": "Q14"
+ },
+ {
+  "same": "C04-Y2023-S31-Q04",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2023-S31-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "C13-Y2023-S31-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2023-S31-Q16",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2023-S31-Q25",
+  "pq": "Q20"
+ },
+ {
+  "same": "C13-Y2023-S31-Q23a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C12-Y2023-S31-Q23b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C08-Y2023-S31-Q20",
+  "pq": "Q22"
+ },
+ {
+  "same": "C10-Y2023-S31-Q21b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S31-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "C07-Y2023-S31-Q28a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C07-Y2023-S31-Q28b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C13-Y2023-S31-Q30a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C12-Y2023-S31-Q30b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S31-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C04-Y2023-S31-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S31-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2023-S31-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C01-Y2023-S31-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C02-Y2023-S31-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C10-Y2023-S31-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "C04-Y2023-S31-Q34",
+  "pq": "Q35"
+ },
+ {
+  "same": "C14-Y2023-S31-Q13",
+  "pq": "Q3"
+ },
+ {
+  "same": "C10-Y2023-S31-Q21a",
+  "pq": "Q24"
+ },
+ {
+  "id": "C01-Y2023-S32-Q04",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q4",
+  "model": "E = λ/(2πε_0r) = 2kλ/r, so λ = Er/(2k) = (1.8 × 10^5 × 0.01)/(1.8 × 10^10) = 1.0 × 10^-7 C/m.",
+  "text": "An infinitely long uniformly charged wire produces a field of 1.8 × 10^5 N/C at 1.0 cm from it. Its linear charge density is",
+  "opts": [
+   "1.12 × 10^-14 C/m",
+   "3.08 × 10^-15 C/m",
+   "1.0 × 10^-9 C/m",
+   "1.0 × 10^-7 C/m"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2023-S32-Q05",
+  "mch": 14,
+  "topic": "Intrinsic semiconductors, electrons and holes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q5",
+  "model": "At 0 K all electrons are in the valence band and there are no free carriers, so it is a perfect insulator: resistivity is infinite.",
+  "text": "At 0 K the resistivity of an intrinsic semiconductor is",
+  "opts": [
+   "the same as at 0 °C",
+   "the same as at 300 K",
+   "zero",
+   "infinite"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2023-S32-Q07",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q7",
+  "model": "Higher intensity at the same frequency means more photons per second, so more electrons are emitted each second.",
+  "text": "In a photoelectric experiment the intensity of the light is increased at the same frequency ν. The number of photoelectrons emitted",
+  "opts": [
+   "increases",
+   "decreases",
+   "stays the same",
+   "depends on the frequency"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2023-S32-Q08",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q8",
+  "model": "μ = v_d/E: (m/s)/(V/m) = m^2 V^-1 s^-1.",
+  "text": "The SI unit of the mobility of charge carriers is",
+  "opts": [
+   "s^-1",
+   "m^2 V^-1 s^-1",
+   "m s^-1 V^-1",
+   "m"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2023-S32-Q10",
+  "mch": 4,
+  "topic": "Moving coil galvanometer",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q10",
+  "model": "τ = NIAB: directly proportional to I.",
+  "text": "In a moving coil galvanometer the deflecting torque on the coil is related to the current I as",
+  "opts": [
+   "τ ∝ I^3",
+   "τ ∝ I^2",
+   "τ ∝ I",
+   "τ ∝ √I"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2023-S32-Q12",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q12",
+  "model": "Heinrich Hertz (1887) produced and detected waves of wavelength about 6 m.",
+  "text": "Electromagnetic waves of wavelength a few metres were first produced and detected in the laboratory by",
+  "opts": [
+   "J.C. Maxwell",
+   "J.C. Bose",
+   "H.R. Hertz",
+   "G. Marconi"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S32-Q13",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q13",
+  "model": "I = E/(2r + r) = E/(3r). V = IR = (E/3r)(2r) = 2E/3.",
+  "text": "A cell of emf E and internal resistance r is connected across an external resistance R = 2r. The potential difference across the cell's terminals is",
+  "opts": [
+   "E/4",
+   "E/2",
+   "2E/3",
+   "E/3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2023-S32-Q19",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q19",
+  "model": "(i) Forward bias: it narrows. The applied voltage opposes the barrier potential, pushing majority carriers towards the junction, so the barrier and the depletion layer shrink.\n(ii) Reverse bias: it widens. The applied voltage adds to the barrier potential, pulling majority carriers away from the junction, so more uncovered ions are left and the layer grows.",
+  "text": "How does the width of the depletion layer of a p-n junction change when it is (i) forward biased and (ii) reverse biased? Justify.",
+  "scheme": [
+   [
+    "(i) Decreases, with reason",
+    1
+   ],
+   [
+    "(ii) Increases, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S32-Q23",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q23",
+  "model": "τ = IAB sin θ, so for the same I, B and θ the torque is proportional to the area.\nLength L. Square: side L/4, area L^2/16. Circle: radius L/(2π), area πL^2/(4π^2) = L^2/(4π).\nSince 4π ≈ 12.6 &lt; 16, the circle has the larger area, so the larger torque (ratio τ_circle/τ_square = 4/π).",
+  "text": "Two wires of equal length are bent into a square loop and a circular loop. Both are hung in the same uniform magnetic field and carry the same current. Prove that the circular loop experiences the larger torque.",
+  "scheme": [
+   [
+    "τ ∝ A",
+    0.5
+   ],
+   [
+    "Areas L^2/16 and L^2/4π",
+    1
+   ],
+   [
+    "Circle larger",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S32-Q26",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q26",
+  "model": "(a) λ = h/√(2mqV) ∝ 1/√V: a curve falling steeply at first and then flattening, approaching the V-axis.\n(b) E = eV = 400 eV = 400 × 1.6 × 10^-19 = 6.4 × 10^-17 J.\nλ = h/√(2meV) = 1.227/√400 nm ≈ 0.061 nm (6.1 × 10^-11 m).",
+  "text": "(a) A particle of mass m and charge q is accelerated through a potential difference V. Sketch its de Broglie wavelength against V.<br>(b) Find the energy gained by an electron accelerated through 400 V, and its de Broglie wavelength.",
+  "scheme": [
+   [
+    "(a) Graph λ ∝ 1/√V",
+    1
+   ],
+   [
+    "(b) 400 eV = 6.4 × 10^-17 J",
+    1
+   ],
+   [
+    "λ ≈ 0.061 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S32-Q29",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q29",
+  "model": "Area A = 0.25 × 0.20 = 0.05 m^2, normal along k̂, so φ = BA.\nε = A dB/dt = 0.05 × (10t + 2). At t = 5 s: 0.05 × 52 = 2.6 V.\nI = ε/R = 2.6/4 = 0.65 A.",
+  "text": "A rectangular loop of sides 25 cm and 20 cm lies in the x-y plane in a field B = (5t^2 + 2t + 10) k̂ (B in tesla, t in seconds). The loop's resistance is 4 Ω. Find the induced emf and current at t = 5 s.",
+  "scheme": [
+   [
+    "dB/dt = 10t + 2",
+    1
+   ],
+   [
+    "ε = 2.6 V",
+    1
+   ],
+   [
+    "I = 0.65 A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S32-Q30",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/2",
+  "pq": "Q30",
+  "model": "(a) P = V^2/R: a falling curve (rectangular hyperbola) against R.\n(b) P = I^2R: a parabola through the origin, rising more and more steeply with I.\n(c) P = V^2/R: also a parabola through the origin against V.",
+  "text": "A potential difference V is applied across a load resistor R; both V and R can be varied, and the current is I. Sketch the power used by the resistor against (a) R at constant V, (b) I at constant R and (c) V at constant R.",
+  "scheme": [
+   [
+    "(a) Hyperbola",
+    1
+   ],
+   [
+    "(b) Parabola in I",
+    1
+   ],
+   [
+    "(c) Parabola in V",
+    1
+   ]
+  ]
+ }
+]

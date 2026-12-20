@@ -1,0 +1,357 @@
+[
+ {
+  "same": "C10-Y2023-S41-Q06",
+  "pq": "Q1"
+ },
+ {
+  "same": "C13-Y2023-S41-Q08",
+  "pq": "Q3"
+ },
+ {
+  "same": "C11-Y2023-S41-Q07",
+  "pq": "Q5"
+ },
+ {
+  "same": "C07-Y2023-S41-Q04",
+  "pq": "Q7"
+ },
+ {
+  "same": "C10-Y2023-S41-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2023-S41-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "C06-Y2023-S41-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "C07-Y2023-S41-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2023-S41-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C12-Y2023-S41-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C13-Y2023-S41-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2023-S41-Q18",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2023-S41-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "C11-Y2023-S41-Q23",
+  "pq": "Q19"
+ },
+ {
+  "same": "C02-Y2023-S41-Q25a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C02-Y2023-S41-Q25b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C08-Y2023-S41-Q22a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C10-Y2023-S41-Q29a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C10-Y2023-S41-Q29b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C07-Y2023-S41-Q28a",
+  "pq": "Q29"
+ },
+ {
+  "same": "C07-Y2023-S41-Q28b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "C14-Y2023-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C14-Y2023-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C03-Y2023-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C03-Y2023-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C09-Y2023-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C02-Y2023-S41-Q34",
+  "pq": "Q34"
+ },
+ {
+  "same": "C09-Y2023-S41-Q35",
+  "pq": "Q35"
+ },
+ {
+  "same": "C04-Y2023-S41-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "C08-Y2023-S41-Q22b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "id": "C11-Y2023-S43-Q02",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q2",
+  "model": "K = hν − W_0. K' = 2hν − W_0 = 2(hν − W_0) + W_0 = 2K + W_0: more than 2K.",
+  "text": "Light of frequency ν falls on a metal of work function W_0 and the electrons have kinetic energy K. If the frequency is doubled, the kinetic energy becomes",
+  "opts": [
+   "2K",
+   "more than 2K",
+   "between K and 2K",
+   "less than K"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C01-Y2023-S43-Q04",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q4",
+  "model": "The electric attraction provides the centripetal force: q^2/(4πε_0r^2) = mv^2/r, so r = q^2/(4πε_0mv^2).",
+  "text": "A particle of mass m and charge q moves at uniform speed v in a circle of radius r round a fixed charge −q at the centre. r is",
+  "opts": [
+   "q/(4πε_0mv)",
+   "q^2/(4πε_0mv^2)",
+   "mq/(4πε_0v)",
+   "mq^2/(4πε_0v^2)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C05-Y2023-S43-Q06",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q6",
+  "model": "0 &lt; μ_r &lt; 1 means diamagnetic: water. Aluminium and sodium are paramagnetic; alnico is ferromagnetic.",
+  "text": "Which has a relative magnetic permeability between 0 and 1?",
+  "opts": [
+   "aluminium",
+   "alnico",
+   "water",
+   "sodium"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2023-S43-Q08",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q8",
+  "model": "Infrared waves are readily absorbed by molecules (especially water), raising their thermal motion, so they are called heat waves.",
+  "text": "Which electromagnetic waves are also called 'heat waves'?",
+  "opts": [
+   "radio waves",
+   "microwaves",
+   "X-rays",
+   "infrared waves"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C13-Y2023-S43-Q20",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q20",
+  "model": "The Sun's energy comes from fusion of hydrogen into helium (the proton-proton cycle):\n¹H + ¹H → ²H + e⁺ + ν + 0.42 MeV\ne⁺ + e⁻ → γ + γ + 1.02 MeV\n²H + ¹H → ³He + γ + 5.49 MeV\n³He + ³He → ⁴He + ¹H + ¹H + 12.86 MeV\nOverall, four protons become one helium-4 nucleus, releasing about 26.7 MeV. The very high temperature in the core lets the nuclei overcome their repulsion.",
+  "text": "Briefly describe the multi-step process that generates energy in the Sun.",
+  "scheme": [
+   [
+    "Fusion of hydrogen into helium",
+    0.5
+   ],
+   [
+    "The four steps",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2023-S43-Q21",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q21",
+  "model": "Take a coaxial cylinder of radius r and length l. By symmetry E is radial and equal in size over the curved surface; the flat ends give no flux.\nFlux = E × 2πrl = charge enclosed/ε_0 = λl/ε_0.\nE = λ/(2πε_0r), directed radially outward for positive λ.",
+  "text": "Use Gauss's law to find the electric field due to a thin, infinitely long, straight, uniformly charged wire.",
+  "scheme": [
+   [
+    "Gaussian cylinder and flux",
+    1
+   ],
+   [
+    "E = λ/(2πε_0r)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S43-Q22",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q22",
+  "model": "(a) V = ER/(R + r): zero at R = 0, rising and approaching E as R becomes large (a curve levelling off at E).\n(b) V = E − Ir: a straight line with intercept E on the V-axis and negative slope −r, reaching zero at I = E/r.",
+  "text": "A cell of emf E and internal resistance r is connected to a variable resistance R. Sketch how (a) the terminal voltage V varies with R and (b) V varies with the current I.",
+  "scheme": [
+   [
+    "(a) Rising curve approaching E",
+    1
+   ],
+   [
+    "(b) Straight line V = E − Ir",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S43-Q23",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q23",
+  "model": "F = q(v × B).\n(a) B along ±x (parallel or antiparallel to v): v × B = 0, so no force and the path is straight.\n(b) B perpendicular to v (anywhere in the y-z plane, for example along z): the force is always perpendicular to v and constant in size, so the particle moves in a circle.",
+  "text": "A particle of charge q and mass m moves with velocity v_0 î. In what direction should a magnetic field be set up so that it moves (a) straight on, undeviated, and (b) in a circle? Justify.",
+  "scheme": [
+   [
+    "(a) B parallel to v",
+    1
+   ],
+   [
+    "(b) B perpendicular to v",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S43-Q26",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q26",
+  "model": "The curve has a minimum (about −100 MeV) at r_0 ≈ 0.8 fm, rises steeply for r &lt; r_0, and approaches zero beyond a few fm.\nF = −dU/dr.\n(i) For r &gt; r_0, U increases with r, so F is negative: attractive.\n(ii) For r &lt; r_0, U decreases with r, so F is positive: repulsive.",
+  "text": "Sketch the potential energy of two nucleons against their separation. Identify where the force between them is (i) attractive and (ii) repulsive, and justify.",
+  "scheme": [
+   [
+    "Graph",
+    1
+   ],
+   [
+    "(i) Attractive beyond r_0, with reason",
+    1
+   ],
+   [
+    "(ii) Repulsive below r_0, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S43-Q27",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q27",
+  "model": "Straight parts along a line through O give no field there.\nLoop: B_1 = μ_0I/(2r) = 4π × 10^-7 × 1/(2 × 0.04) ≈ 1.57 × 10^-5 T, into the page (clockwise).\nSemicircle: B_2 = μ_0I/(4R) = 4π × 10^-7 × 2/(4 × 0.12) ≈ 0.52 × 10^-5 T, out of the page (anticlockwise).\nNet: (1.57 − 0.52) × 10^-5 ≈ 1.05 × 10^-5 T (π/3 × 10^-5 T), into the page.",
+  "text": "Point O is the centre of a circular loop of radius 4 cm carrying 1 A clockwise (as seen). A long straight wire, lying along a line through O, is bent into a semicircle of radius 12 cm centred on O, and carries 2 A, anticlockwise round the semicircle. Find the magnitude and direction of the net field at O.",
+  "scheme": [
+   [
+    "B_1 = μ_0I/2r",
+    1
+   ],
+   [
+    "B_2 = μ_0I/4R",
+    1
+   ],
+   [
+    "Net ≈ 1.05 × 10^-5 T into the page",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S43-Q30",
+  "mch": 6,
+  "topic": "Motional emf",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/3",
+  "pq": "Q30",
+  "model": "(a) With x the distance of MN from QP, φ = Blx and ε = dφ/dt = Blv. I = Blv/r.\nThe flux into the page grows, so the induced current makes a field out of the page inside the loop: anticlockwise, flowing N → M → Q → P.\n(b) The force on MN is F = IlB = B^2l^2v/r, opposing the motion. P = Fv = B^2l^2v^2/r.",
+  "text": "A rectangular conductor MNPQ lies in a uniform magnetic field B directed into its plane. Arm MN, of length l and resistance r, slides at speed v away from QP; arms MQ, QP and PN have negligible resistance. Find (a) the induced current and its direction and (b) the power needed to move the arm.",
+  "scheme": [
+   [
+    "ε = Blv, I = Blv/r",
+    1.5
+   ],
+   [
+    "Direction anticlockwise",
+    0.5
+   ],
+   [
+    "P = B^2l^2v^2/r",
+    1
+   ]
+  ]
+ }
+]

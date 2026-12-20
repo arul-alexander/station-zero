@@ -1,0 +1,375 @@
+[
+ {
+  "same": "C04-Y2023-S51-Q02",
+  "pq": "Q2"
+ },
+ {
+  "same": "C06-Y2023-S51-Q04",
+  "pq": "Q4"
+ },
+ {
+  "same": "C10-Y2023-S51-Q06",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2023-S51-Q07",
+  "pq": "Q7"
+ },
+ {
+  "same": "C13-Y2023-S51-Q08",
+  "pq": "Q8"
+ },
+ {
+  "same": "C14-Y2023-S51-Q09",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2023-S51-Q10",
+  "pq": "Q10"
+ },
+ {
+  "same": "C02-Y2023-S51-Q12",
+  "pq": "Q12"
+ },
+ {
+  "same": "C10-Y2023-S51-Q14",
+  "pq": "Q14"
+ },
+ {
+  "same": "C03-Y2023-S51-Q17",
+  "pq": "Q17"
+ },
+ {
+  "same": "C13-Y2023-S51-Q19",
+  "pq": "Q19"
+ },
+ {
+  "same": "C11-Y2023-S51-Q20a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C11-Y2023-S51-Q20b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S51-Q23b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C06-Y2023-S51-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C10-Y2023-S51-Q26a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C10-Y2023-S51-Q26b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S51-Q29a",
+  "pq": "Q29"
+ },
+ {
+  "same": "C14-Y2023-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C14-Y2023-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2023-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C03-Y2023-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2023-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C02-Y2023-S51-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "C09-Y2023-S51-Q34",
+  "pq": "Q35"
+ },
+ {
+  "same": "C05-Y2023-S51-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "C12-Y2023-S51-Q15",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2023-S51-Q18",
+  "pq": "Q18"
+ },
+ {
+  "same": "C04-Y2023-S51-Q23a",
+  "pq": "Q23"
+ },
+ {
+  "id": "C01-Y2023-S52-Q01",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q1",
+  "model": "Total flux Q/ε_0 is shared equally by six faces: Q/(6ε_0).",
+  "text": "A charge Q is placed at the centre of a cube. The electric flux through one face is",
+  "opts": [
+   "Q/ε_0",
+   "Q/(6ε_0)",
+   "Q/(8ε_0)",
+   "Q/(3ε_0)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C08-Y2023-S52-Q05",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q5",
+  "model": "Wavelength falls from radio waves through microwaves and visible light to X-rays.",
+  "text": "Which ordering of wavelengths λ is correct?",
+  "opts": [
+   "λ_X-rays &lt; λ_micro &lt; λ_radio &lt; λ_visible",
+   "λ_visible &gt; λ_X-rays &gt; λ_radio &gt; λ_micro",
+   "λ_radio &gt; λ_micro &gt; λ_visible &gt; λ_X-rays",
+   "λ_visible &lt; λ_micro &lt; λ_radio &lt; λ_X-rays"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2023-S52-Q11",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q11",
+  "model": "eV_0 = hc/λ − φ_0, so V_0 = (hc/e)(1/λ) − φ_0/e. Slope = hc/e.",
+  "text": "A graph of stopping potential V_0 against 1/λ (λ = wavelength of the light) for a surface is a straight line. Its slope is",
+  "opts": [
+   "φ_0",
+   "h/e",
+   "hc/e",
+   "h^2c/e^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2023-S52-Q13",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q13",
+  "model": "In a pure inductor the current lags the voltage by π/2.",
+  "text": "An ideal inductor is connected across an ac source. The current",
+  "opts": [
+   "leads the voltage by π",
+   "lags the voltage by π",
+   "leads the voltage by π/2",
+   "lags the voltage by π/2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2023-S52-Q16",
+  "mch": 14,
+  "topic": "Energy bands in solids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q16",
+  "model": "Both are true, and R explains A: tightly bound valence electrons need a lot of energy (over 3 eV) to be freed, which is the large band gap.",
+  "text": "Assertion (A): In insulators the forbidden energy gap is very large.<br>Reason (R): The valence electrons of an insulator's atoms are very tightly bound to their nuclei.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C08-Y2023-S52-Q21",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q21",
+  "model": "Ultraviolet radiation, wavelength about 400 nm down to 1 nm (4 × 10^-7 m to 10^-9 m).\nSources (any two): the Sun, special mercury-vapour (UV) lamps, very hot bodies, welding arcs.",
+  "text": "Identify the electromagnetic radiation used to kill germs in water purifiers and give its wavelength range. Name two sources of it.",
+  "scheme": [
+   [
+    "Ultraviolet with range",
+    1
+   ],
+   [
+    "Two sources",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2023-S52-Q22",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q22",
+  "model": "τ = pE sin θ: a sine curve, zero at θ = 0°, maximum pE at 90°, zero again at 180°.\n(i) Zero at θ = 0° (stable) and θ = 180° (unstable).\n(ii) Largest, pE, at θ = 90° (dipole perpendicular to E).",
+  "text": "An electric dipole of moment p is in a uniform field E. Sketch how the torque τ on it varies with its orientation θ to the field. At what orientations is the torque (i) zero and (ii) largest?",
+  "scheme": [
+   [
+    "Graph of τ = pE sin θ",
+    1
+   ],
+   [
+    "Zero at 0° and 180°, maximum at 90°",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S52-Q24",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q24",
+  "model": "The total length becomes 2L with the same V, so the field E = V/2L is halved.\nv_d = eEτ/m: halved.\nj = nev_d: also halved (the area is unchanged).",
+  "text": "A potential difference V is applied across a conductor of length L and cross-section A. How do the drift velocity and current density change if an identical conductor is connected in series with it (same V across the pair)? Justify.",
+  "scheme": [
+   [
+    "E halves",
+    1
+   ],
+   [
+    "v_d and j both halve",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S52-Q27",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q27",
+  "model": "dc: R = 100/1 = 100 Ω.\n(i) Z = 100/0.5 = 200 Ω.\n(ii) X_L = √(Z^2 − R^2) = √(40000 − 10000) ≈ 173 Ω. L = X_L/ω = 173/100 ≈ 1.73 H.\n(iii) tan φ = X_L/R = √3, so φ = 60° (π/3); the current lags.",
+  "text": "A coil draws 1 A from a 100 V dc battery. On a 100 V ac source of angular frequency 100 rad/s it draws 0.5 A. Find (i) the impedance, (ii) the self-inductance and (iii) the phase difference between voltage and current.",
+  "scheme": [
+   [
+    "(i) Z = 200 Ω",
+    1
+   ],
+   [
+    "(ii) L ≈ 1.73 H",
+    1
+   ],
+   [
+    "(iii) 60°",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S52-Q28",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q28",
+  "model": "The same changing flux φ per turn links both coils (no flux leakage). Secondary: ε_s = −N_s dφ/dt. Primary (negligible resistance): V_p = −N_p dφ/dt.\nDividing: V_s/V_p = N_s/N_p, so V_s = (N_s/N_p)V_p.\nLosses (any two): flux leakage; resistance of the windings (I^2R heating); eddy currents in the core; hysteresis in the core.",
+  "text": "The primary of an ideal transformer has N_p turns and is supplied with an alternating voltage V_p. Derive the voltage V_s induced in the secondary of N_s turns. Give two main sources of power loss in real transformers.",
+  "scheme": [
+   [
+    "Equal flux per turn and Faraday's law",
+    1
+   ],
+   [
+    "V_s = (N_s/N_p)V_p",
+    1
+   ],
+   [
+    "Two losses",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S52-Q30a",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q30",
+  "model": "(i) An electron revolving round the nucleus is accelerating, so by classical theory it should radiate continuously, spiral into the nucleus and make the atom unstable; it would also give a continuous spectrum, not the observed line spectrum.\n(ii) Balmer: 1/λ = R(1/4 − 1/n^2). Second line n = 4: 1/λ_2 = 3R/16. First line n = 3: 1/λ_1 = 5R/36.\nλ_1/λ_2 = (3/16)/(5/36) = 27/20. λ_1 = 4861 × 1.35 ≈ 6562 Å.",
+  "text": "(i) Write the limitations of Rutherford's model of the atom.<br>(ii) The second line of the Balmer series of hydrogen has wavelength 4861 Å. Find the wavelength of the first line.",
+  "scheme": [
+   [
+    "(i) Two limitations",
+    1
+   ],
+   [
+    "(ii) Ratio 27/20",
+    1
+   ],
+   [
+    "λ_1 ≈ 6562 Å",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S52-Q30b",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/5/2",
+  "pq": "Q30 (OR)",
+  "model": "(i) Each electron absorbs one photon. Higher intensity means more photons, not more energetic ones, so more electrons are emitted but K_max = hν − φ_0 depends only on the frequency.\n(ii) Photon energy = −3.4 − (−13.6) = 10.2 eV. φ_0 = hν − eV_0 = 10.2 − 5 = 5.2 eV.",
+  "text": "(i) Explain why increasing the intensity of the light does not change the maximum kinetic energy of photoelectrons.<br>(ii) The photon emitted when a hydrogen atom drops from its first excited level to the ground state falls on a photocathode, and the stopping potential is 5 V. Find the work function of the cathode.",
+  "scheme": [
+   [
+    "(i) One photon per electron",
+    1
+   ],
+   [
+    "(ii) 10.2 eV photon",
+    1
+   ],
+   [
+    "φ_0 = 5.2 eV",
+    1
+   ]
+  ]
+ }
+]

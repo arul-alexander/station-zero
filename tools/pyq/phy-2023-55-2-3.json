@@ -1,0 +1,383 @@
+[
+ {
+  "same": "C04-Y2023-S21-Q06",
+  "pq": "Q1"
+ },
+ {
+  "same": "C14-Y2023-S21-Q15",
+  "pq": "Q5"
+ },
+ {
+  "same": "C14-Y2023-S22-Q10",
+  "pq": "Q8"
+ },
+ {
+  "same": "C13-Y2023-S21-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "C03-Y2023-S21-Q04",
+  "pq": "Q13"
+ },
+ {
+  "same": "C09-Y2023-S21-Q08",
+  "pq": "Q14"
+ },
+ {
+  "same": "C01-Y2023-S21-Q05",
+  "pq": "Q15"
+ },
+ {
+  "same": "C10-Y2023-S21-Q18",
+  "pq": "Q16"
+ },
+ {
+  "same": "C05-Y2023-S21-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "C02-Y2023-S21-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2023-S21-Q22",
+  "pq": "Q19"
+ },
+ {
+  "same": "C12-Y2023-S21-Q23a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C13-Y2023-S21-Q23b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C14-Y2023-S21-Q24",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2023-S21-Q19",
+  "pq": "Q24"
+ },
+ {
+  "same": "C08-Y2023-S21-Q20a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C08-Y2023-S21-Q20b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "C13-Y2023-S21-Q30a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C13-Y2023-S21-Q30b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C02-Y2023-S21-Q26a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C02-Y2023-S21-Q26b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C06-Y2023-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C06-Y2023-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C10-Y2023-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2023-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C01-Y2023-S21-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C02-Y2023-S21-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C06-Y2023-S21-Q34",
+  "pq": "Q34"
+ },
+ {
+  "same": "C11-Y2023-S21-Q35",
+  "pq": "Q35"
+ },
+ {
+  "id": "C11-Y2023-S23-Q02",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q2",
+  "model": "E = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(663 × 10^-9) = 3.0 × 10^-19 J.",
+  "text": "The energy of a photon of wavelength 663 nm is",
+  "opts": [
+   "6.64 × 10^-20 J",
+   "5.18 × 10^-19 J",
+   "3.0 × 10^-19 J",
+   "2.0 × 10^-20 J"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2023-S23-Q03",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q3",
+  "model": "Only an accelerated charge radiates electromagnetic waves.",
+  "text": "An electromagnetic wave is produced by a charge that is",
+  "opts": [
+   "moving with constant velocity",
+   "moving at constant speed parallel to a magnetic field",
+   "accelerating",
+   "at rest"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2023-S23-Q04",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q4",
+  "model": "It conducts in one direction only: a p-n junction diode (forward bias conducts, reverse bias does not).",
+  "text": "A semiconductor device is in series with a battery, an ammeter and a resistor, and a current flows. When the battery is reversed the current becomes almost zero. The device is",
+  "opts": [
+   "an intrinsic semiconductor",
+   "a p-type semiconductor",
+   "an n-type semiconductor",
+   "a p-n junction diode"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C13-Y2023-S23-Q06",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q6",
+  "model": "R ∝ A^(1/3). R_Y/R_X = (125/27)^(1/3) = 5/3, so R_Y = 5R/3.",
+  "text": "The radius of a ²⁷₁₃X nucleus is R. The radius of a ¹²⁵₅₃Y nucleus is",
+  "opts": [
+   "5R/3",
+   "(13/53)^(1/3) R",
+   "(5R/3)^(1/3)",
+   "(13R/53)^(1/3)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2023-S23-Q07",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q7",
+  "model": "τ_max = pE, so E = 6 × 10^-4/2 × 10^-8 = 3.0 × 10^4 V/m.",
+  "text": "A dipole of moment 2 × 10^-8 C m in a uniform field experiences a maximum torque of 6 × 10^-4 N m. The field strength is",
+  "opts": [
+   "2.2 × 10^3 V/m",
+   "1.2 × 10^4 V/m",
+   "3.0 × 10^4 V/m",
+   "4.2 × 10^3 V/m"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C02-Y2023-S23-Q09",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q9",
+  "model": "Attraction provides the centripetal force: mv^2/a = q_0Q/(4πε_0a^2), so mv^2 = q_0Q/(4πε_0a). K = ½mv^2 = q_0Q/(8πε_0a).",
+  "text": "A positive point charge q_0 moves in a circle of radius a round a fixed charge −Q at the centre. The kinetic energy of q_0 is",
+  "opts": [
+   "q_0Q/(4πε_0a)",
+   "q_0Q/(8πε_0a)",
+   "q_0Q/(4πε_0a^2)",
+   "q_0Q/(8πε_0a^2)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2023-S23-Q11",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q11",
+  "model": "q = ∫I dt = ∫_0^3 6t dt = 3t^2 from 0 to 3 = 27 mC.",
+  "text": "The current in a device varies as I = 6t (I in mA, t in s). The charge that passes through it from t = 0 to t = 3 s is",
+  "opts": [
+   "10 mC",
+   "18 mC",
+   "27 mC",
+   "54 mC"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2023-S23-Q12",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q12",
+  "model": "v = 12.0/(60 × 10^-9) = 2.0 × 10^8 m/s. n = c/v = 3 × 10^8/2 × 10^8 = 1.50.",
+  "text": "Light travels 12.0 m through a transparent sheet in 60 ns. The refractive index of the sheet is",
+  "opts": [
+   "1.33",
+   "1.50",
+   "1.65",
+   "1.75"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C14-Y2023-S23-Q21",
+  "mch": 14,
+  "topic": "Diode as a rectifier",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q21",
+  "model": "Circuit: a centre-tapped transformer secondary, with diode D_1 from one end and D_2 from the other end, both joined to one end of the load resistor R_L; the other end of R_L goes to the centre tap.\nIn one half cycle end A is positive relative to the centre tap: D_1 is forward biased and conducts, D_2 is reverse biased, and current flows through R_L in one direction.\nIn the next half cycle end B is positive: D_2 conducts and D_1 does not, and current again flows through R_L in the same direction.\nSo both halves of the input give output current in the same direction (a pulsating dc).",
+  "text": "With a circuit diagram, explain how a full-wave rectifier gives a rectified output for both halves of the input ac voltage.",
+  "scheme": [
+   [
+    "Circuit diagram",
+    1
+   ],
+   [
+    "Working in both half cycles",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S23-Q23",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q23",
+  "model": "Let K = (1/R_1 − 1/R_2). In air: 1/0.20 = (1.5 − 1)K, so K = 10 m^-1.\nIn the liquid: −1/1.00 = (1.5/n_l − 1)K = 10(1.5/n_l − 1).\n1.5/n_l − 1 = −0.1, so n_l = 1.5/0.9 ≈ 1.67.",
+  "text": "A thin lens has power +5 D in air. Immersed in a liquid, it acts as a concave lens of focal length 100 cm. Find the refractive index of the liquid. (Refractive index of glass = 1.5)",
+  "scheme": [
+   [
+    "Lens maker's formula in air",
+    1
+   ],
+   [
+    "n_l ≈ 1.67",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S23-Q26",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q26",
+  "model": "With angles of incidence i and emergence e, and refraction angles r_1 and r_2 inside: r_1 + r_2 = A and deviation δ = i + e − A.\nAt minimum deviation the ray passes symmetrically: i = e and r_1 = r_2 = r. So r = A/2 and δ_m = 2i − A, giving i = (A + δ_m)/2.\nn = sin i/sin r = sin[(A + δ_m)/2]/sin(A/2).",
+  "text": "A ray of light is refracted by a glass prism. Derive the refractive index of the glass in terms of the prism angle A and the angle of minimum deviation δ_m.",
+  "scheme": [
+   [
+    "Ray diagram with r_1 + r_2 = A, δ = i + e − A",
+    1
+   ],
+   [
+    "Minimum deviation: i = e, r = A/2",
+    1
+   ],
+   [
+    "n = sin[(A + δ_m)/2]/sin(A/2)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S23-Q29",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q29",
+  "model": "j = σE = (ne^2τ/m)(V/l).\n(a) j ∝ V at fixed l, so j doubles.\n(b) The volume stays the same, so halving the area doubles the length to 2l. With the same V, E = V/2l is halved, so j is halved (the material, and so σ, is unchanged).",
+  "text": "A potential difference V is applied across a conductor of length l and cross-section A. Explain how the current density j changes if (a) V is doubled and (b) the conductor is slowly stretched until its cross-section is A/2, and the same V is applied.",
+  "scheme": [
+   [
+    "j = (ne^2τ/m)(V/l)",
+    1
+   ],
+   [
+    "(a) Doubles",
+    0.5
+   ],
+   [
+    "(b) Length doubles",
+    0.5
+   ],
+   [
+    "j halves",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S23-Q30",
+  "mch": 7,
+  "topic": "Resonance in a series LCR circuit",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/3",
+  "pq": "Q30",
+  "model": "(a) X_L = ωL = 100π × 4/π = 400 Ω. X_C = 1/(ωC) = 1/(100π × 25 × 10^-6/π) = 400 Ω. Net reactance X_L − X_C = 0 (resonance).\n(b) Z = √(R^2 + 0) = 50 Ω.\n(c) V_rms = 70/√2 ≈ 49.5 V. I_rms = 49.5/50 ≈ 0.99 A.",
+  "text": "A 50 Ω resistor, a (25/π) μF capacitor and a (4/π) H inductor are connected in series across an ac source V = 70 sin(100πt) V. Find (a) the net reactance, (b) the impedance and (c) the rms current.",
+  "scheme": [
+   [
+    "(a) Zero",
+    1
+   ],
+   [
+    "(b) 50 Ω",
+    1
+   ],
+   [
+    "(c) ≈ 0.99 A",
+    1
+   ]
+  ]
+ }
+]

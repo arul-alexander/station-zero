@@ -1,0 +1,393 @@
+[
+ {
+  "same": "C09-Y2023-S21-Q08",
+  "pq": "Q3"
+ },
+ {
+  "same": "C14-Y2023-S21-Q15",
+  "pq": "Q4"
+ },
+ {
+  "same": "C13-Y2023-S21-Q12",
+  "pq": "Q6"
+ },
+ {
+  "same": "C03-Y2023-S21-Q04",
+  "pq": "Q11"
+ },
+ {
+  "same": "C01-Y2023-S21-Q05",
+  "pq": "Q13"
+ },
+ {
+  "same": "C04-Y2023-S21-Q06",
+  "pq": "Q15"
+ },
+ {
+  "same": "C02-Y2023-S21-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "C10-Y2023-S21-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C05-Y2023-S21-Q16",
+  "pq": "Q18"
+ },
+ {
+  "same": "C14-Y2023-S21-Q24",
+  "pq": "Q20"
+ },
+ {
+  "same": "C14-Y2023-S21-Q25",
+  "pq": "Q21"
+ },
+ {
+  "same": "C08-Y2023-S21-Q20a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C08-Y2023-S21-Q20b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S21-Q19",
+  "pq": "Q23"
+ },
+ {
+  "same": "C12-Y2023-S21-Q23a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C13-Y2023-S21-Q23b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C13-Y2023-S21-Q30a",
+  "pq": "Q28"
+ },
+ {
+  "same": "C13-Y2023-S21-Q30b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "C02-Y2023-S21-Q26a",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2023-S21-Q26b",
+  "pq": "Q30 (OR)"
+ },
+ {
+  "same": "C10-Y2023-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2023-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2023-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2023-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C06-Y2023-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C06-Y2023-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C11-Y2023-S21-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "C06-Y2023-S21-Q34",
+  "pq": "Q35"
+ },
+ {
+  "id": "C08-Y2023-S22-Q01",
+  "mch": 8,
+  "topic": "Speed of EM waves and the relations c = fλ, E0 = c B0",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q1",
+  "model": "E_0 = cB_0, so E/B = c.",
+  "text": "The ratio of the magnitudes of the electric and magnetic fields in a plane electromagnetic wave is",
+  "opts": [
+   "1",
+   "1/c",
+   "c",
+   "1/c^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2023-S22-Q02",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q2",
+  "model": "Longest wavelength means smallest energy gap. 1/λ = R(1/n_f^2 − 1/n_i^2): 3 → 1: 8R/9; 3 → 2: 5R/36; 4 → 1: 15R/16; 4 → 2: 3R/16. The smallest is 3 → 2.",
+  "text": "In the Bohr model of hydrogen, which transition gives the spectral line of longest wavelength among these?",
+  "opts": [
+   "n = 3 to n = 1",
+   "n = 3 to n = 2",
+   "n = 4 to n = 1",
+   "n = 4 to n = 2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C01-Y2023-S22-Q05",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q5",
+  "model": "E ∝ 1/r^2. A quarter of the field needs twice the distance: 6 m.",
+  "text": "An isolated point charge produces a field E at a point 3 m away. At what distance is the field E/4?",
+  "opts": [
+   "2 m",
+   "3 m",
+   "4 m",
+   "6 m"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C03-Y2023-S22-Q07",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q7",
+  "model": "n = It/e = (8 × 10^-3 × 10)/(1.6 × 10^-19) = 5.0 × 10^17.",
+  "text": "A steady current of 8 mA flows in a wire. The number of electrons crossing a cross-section in 10 s is",
+  "opts": [
+   "4.0 × 10^16",
+   "5.0 × 10^17",
+   "1.6 × 10^16",
+   "1.0 × 10^17"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C14-Y2023-S22-Q08",
+  "mch": 14,
+  "topic": "Energy bands in solids",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q8",
+  "model": "Carbon (diamond) has the largest band gap (about 5.4 eV), against about 1.1 eV for Si, 0.7 eV for Ge and none for Pb.",
+  "text": "Which of Pb, Ge, C and Si needs the most energy to free an electron (from the valence band)?",
+  "opts": [
+   "Ge",
+   "C",
+   "Si",
+   "Pb"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2023-S22-Q09",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q9",
+  "model": "P = V^2/R = 36/10 = 3.6 W.",
+  "text": "A 10 Ω conductor is connected across an ideal 6 V source. The power supplied to it is",
+  "opts": [
+   "1.8 W",
+   "2.4 W",
+   "3.6 W",
+   "7.2 W"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2023-S22-Q10",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q10",
+  "model": "n_e n_h = n_i^2, so n_e = (1.2 × 10^15)^2/(4 × 10^20) = 1.44 × 10^30/4 × 10^20 = 3.6 × 10^9 m^-3.",
+  "text": "In an extrinsic semiconductor the hole density is 4 × 10^20 m^-3 and the intrinsic carrier density is 1.2 × 10^15 m^-3. The electron density is",
+  "opts": [
+   "1.8 × 10^9 m^-3",
+   "2.4 × 10^10 m^-3",
+   "3.6 × 10^9 m^-3",
+   "3.2 × 10^10 m^-3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2023-S22-Q12",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q12",
+  "model": "E = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(663 × 10^-9) = 3.0 × 10^-19 J = 1.875 eV.\nK_max = 1.875 − 1.50 = 0.375 eV = 0.375 × 1.6 × 10^-19 = 6.0 × 10^-20 J.",
+  "text": "Light of wavelength 663 nm falls on a metal of work function 1.50 eV. The maximum kinetic energy of the photoelectrons is",
+  "opts": [
+   "3.0 × 10^-20 J",
+   "6.0 × 10^-20 J",
+   "4.5 × 10^-20 J",
+   "9.0 × 10^-20 J"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C10-Y2023-S22-Q14",
+  "mch": 10,
+  "topic": "Refraction of plane waves; wavelength in a medium",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q14",
+  "model": "The frequency is unchanged, so n = λ_air/λ_medium = 600/400 = 1.5.",
+  "text": "Light of wavelength 600 nm passes from air into a medium where its wavelength is 400 nm. The refractive index of the medium is",
+  "opts": [
+   "1.4",
+   "1.5",
+   "1.6",
+   "1.8"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C10-Y2023-S22-Q19",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q19",
+  "model": "First minimum: path difference λ/2, at y = λD/(2d).\nλ(1000d)/(2d) = d, so 500λ = d, that is d = 500λ.",
+  "text": "In a Young's double-slit experiment the slit separation is d and the screen is 1000d from the slits. The first minimum is at a distance d from the central maximum. Find the relation between d and λ.",
+  "scheme": [
+   [
+    "y = λD/2d for the first minimum",
+    1
+   ],
+   [
+    "d = 500λ",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S22-Q25",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q25",
+  "model": "n_2/v − n_1/u = (n_2 − n_1)/R with n_1 = 1, n_2 = 1.5, u = −60 cm, R = −20 cm (concave towards the object).\n1.5/v + 1/60 = 0.5/(−20) = −1/40.\n1.5/v = −1/40 − 1/60 = −1/24, so v = −36 cm.\nA virtual image 36 cm from the surface, on the same side as the object.",
+  "text": "A point object in air is 60 cm in front of a concave spherical surface of glass (refractive index 1.5), on its axis. The radius of curvature is 20 cm. Find the position of the image.",
+  "scheme": [
+   [
+    "Formula with signs",
+    1
+   ],
+   [
+    "v = −36 cm, virtual",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S22-Q26",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q26",
+  "model": "(a) X_L = ωL = 100π × (0.1/π) = 10 Ω. Z = √(10^2 + 10^2) = 10√2 ≈ 14.1 Ω.\n(b) tan φ = X_L/R = 1, so φ = 45° (π/4); the current lags the voltage.\n(c) V_rms = 141/√2 ≈ 100 V. I_rms = 100/14.1 ≈ 7.07 A. V_L = I_rmsX_L ≈ 70.7 V (rms).",
+  "text": "A series RL circuit with R = 10 Ω and L = (100/π) mH is connected to an ac source V = 141 sin(100πt) V. Find (a) the impedance, (b) the phase angle and (c) the rms voltage across the inductor.",
+  "scheme": [
+   [
+    "(a) Z = 10√2 Ω",
+    1
+   ],
+   [
+    "(b) 45°",
+    1
+   ],
+   [
+    "(c) ≈ 70.7 V",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S22-Q27",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q27",
+  "model": "At the second face the angle of incidence just equals the critical angle C: r_2 = C, where sin C = 1/μ.\nIn a prism r_1 + r_2 = A, so r_1 = A − C.\nAt the first face sin i = μ sin r_1 = μ sin(A − C).\nSo i = sin^-1[μ sin(A − C)] (with μ = 1/sin C): sin i = sin(A − C)/sin C.",
+  "text": "A ray falls on a glass prism of refractive index μ and refracting angle A. It just suffers total internal reflection at the second face. Find the relation between the angle of incidence, the prism angle and the critical angle.",
+  "scheme": [
+   [
+    "r_2 = C and r_1 + r_2 = A",
+    1
+   ],
+   [
+    "Snell's law at the first face",
+    1
+   ],
+   [
+    "sin i = μ sin(A − C)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S22-Q29",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/2",
+  "pq": "Q29",
+  "model": "Let V be the common terminal voltage and I the current to the external circuit, with I_1 and I_2 from the cells: I = I_1 + I_2.\nV = E_1 − I_1r_1, so I_1 = (E_1 − V)/r_1; likewise I_2 = (E_2 − V)/r_2.\nI = (E_1/r_1 + E_2/r_2) − V(1/r_1 + 1/r_2).\nV = (E_1r_2 + E_2r_1)/(r_1 + r_2) − I r_1r_2/(r_1 + r_2).\nComparing with V = E_eq − Ir_eq: E_eq = (E_1r_2 + E_2r_1)/(r_1 + r_2) and r_eq = r_1r_2/(r_1 + r_2).",
+  "text": "Two cells of emf E_1 and E_2 and internal resistances r_1 and r_2 are connected in parallel, like terminals together. Derive the equivalent emf of the combination.",
+  "scheme": [
+   [
+    "I = I_1 + I_2 with cell equations",
+    1
+   ],
+   [
+    "Expression for V",
+    1
+   ],
+   [
+    "E_eq = (E_1r_2 + E_2r_1)/(r_1 + r_2)",
+    1
+   ]
+  ]
+ }
+]

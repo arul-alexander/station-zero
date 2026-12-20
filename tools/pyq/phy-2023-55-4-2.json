@@ -1,0 +1,357 @@
+[
+ {
+  "same": "C07-Y2023-S41-Q04",
+  "pq": "Q1"
+ },
+ {
+  "same": "C08-Y2023-S41-Q05",
+  "pq": "Q2"
+ },
+ {
+  "same": "C10-Y2023-S41-Q06",
+  "pq": "Q3"
+ },
+ {
+  "same": "C13-Y2023-S41-Q08",
+  "pq": "Q5"
+ },
+ {
+  "same": "C13-Y2023-S41-Q14",
+  "pq": "Q9"
+ },
+ {
+  "same": "C14-Y2023-S41-Q15",
+  "pq": "Q10"
+ },
+ {
+  "same": "C06-Y2023-S41-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "C07-Y2023-S41-Q10",
+  "pq": "Q12"
+ },
+ {
+  "same": "C10-Y2023-S41-Q11",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2023-S41-Q12",
+  "pq": "Q14"
+ },
+ {
+  "same": "C12-Y2023-S41-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2023-S41-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2023-S41-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2023-S41-Q16",
+  "pq": "Q18"
+ },
+ {
+  "same": "C02-Y2023-S41-Q25a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C02-Y2023-S41-Q25b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C08-Y2023-S41-Q22a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C08-Y2023-S41-Q22b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C11-Y2023-S41-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "C07-Y2023-S41-Q28a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C07-Y2023-S41-Q28b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C10-Y2023-S41-Q29a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C10-Y2023-S41-Q29b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2023-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C14-Y2023-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C14-Y2023-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C03-Y2023-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2023-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S41-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "C02-Y2023-S41-Q34",
+  "pq": "Q35"
+ },
+ {
+  "id": "C11-Y2023-S42-Q04",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q4",
+  "model": "eV_0 = 4.3 − 2.3 = 2.0 eV, so V_0 = 2.0 V.\nNote: the board printed the options in eV (a unit of energy) and gave the mark to everyone; the options here are in volts.",
+  "text": "Photons of energy 4.3 eV fall on a surface of work function 2.3 eV. The stopping potential is",
+  "opts": [
+   "2.0 V",
+   "2.3 V",
+   "4.3 V",
+   "6.6 V"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2023-S42-Q06",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q6",
+  "model": "E = λ/(2πε_0r), so F = qλ/(2πε_0r).",
+  "text": "A point charge q is at a distance r from an infinitely long straight wire of linear charge density λ. The size of the force on q is",
+  "opts": [
+   "zero",
+   "qλ/(2πε_0r)",
+   "qλ/(4πε_0r)",
+   "qλ/(πε_0r)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2023-S42-Q07",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q7",
+  "model": "μ/L = e/(2m) = 1.6 × 10^-19/(2 × 9.1 × 10^-31) ≈ 8.8 × 10^10 C/kg.",
+  "text": "For the electron revolving round the nucleus of a hydrogen atom, the ratio of the size of its magnetic moment to that of its angular momentum is",
+  "opts": [
+   "zero",
+   "9.27 × 10^-24 C/kg",
+   "8.8 × 10^10 C/kg",
+   "6.6 × 10^-12 C/kg"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C05-Y2023-S42-Q08",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q8",
+  "model": "Negative susceptibility means diamagnetic: lead. Nickel and iron are ferromagnetic; aluminium is paramagnetic.",
+  "text": "Which has a negative magnetic susceptibility?",
+  "opts": [
+   "nickel",
+   "aluminium",
+   "lead",
+   "iron"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C05-Y2023-S42-Q20",
+  "mch": 5,
+  "topic": "Magnetic field lines and Gauss's law for magnetism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q20",
+  "model": "(a) No. The magnetic force F = q(v × B) is perpendicular to B, not along the field line, so field lines do not show the direction of the force.\n(b) The net magnetic flux through a closed surface would no longer be zero; it would be proportional to the net magnetic charge enclosed: ∮B · dA = μ_0q_m.",
+  "text": "Answer with reasons: (a) Are magnetic field lines also 'lines of force' on a moving charged particle at every point? (b) If magnetic monopoles existed, how would Gauss's law of magnetism change?",
+  "scheme": [
+   [
+    "(a) No, F ⊥ B",
+    1
+   ],
+   [
+    "(b) ∮B · dA = μ_0q_m",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S42-Q23",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q23",
+  "model": "Mass ≈ mA (m = nucleon mass). Volume = (4/3)πR^3 with R = R_0A^(1/3), so volume = (4/3)πR_0^3A.\nDensity = mA/[(4/3)πR_0^3A] = 3m/(4πR_0^3): independent of A.\nVery heavy nuclei need many extra neutrons (high n/p ratio) to offset the growing Coulomb repulsion of their protons, which the short-range nuclear force cannot fully balance; lighter nuclei have n/p close to 1 and are more tightly bound per nucleon.",
+  "text": "Show that the density of a nucleus does not depend on its mass number. Why are lighter nuclei generally more stable than very heavy ones?",
+  "scheme": [
+   [
+    "Density = 3m/(4πR_0^3)",
+    1.5
+   ],
+   [
+    "Reason (n/p ratio, Coulomb repulsion)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2023-S42-Q24",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q24",
+  "model": "Take a cylinder of cross-section A crossing the sheet perpendicularly. By symmetry E is normal to the sheet, so the curved surface has no flux; each flat end has flux EA.\nTotal flux 2EA = charge enclosed/ε_0 = σA/ε_0.\nE = σ/(2ε_0), directed away from the sheet for positive σ, and independent of distance.",
+  "text": "Use Gauss's law to find the electric field due to a uniformly charged infinite plane thin sheet.",
+  "scheme": [
+   [
+    "Gaussian surface and flux 2EA",
+    1
+   ],
+   [
+    "E = σ/2ε_0",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S42-Q25",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q25",
+  "model": "Series: I_s = 2E/(2r + R). Parallel: emf E, internal resistance r/2, I_p = E/(r/2 + R).\nI_s = I_p: 2/(2r + R) = 1/(r/2 + R), so r + 2R = 2r + R, giving R = r.",
+  "text": "Two identical cells, each of emf E and internal resistance r, are connected to a load R, first in series and then in parallel. Find the condition for the current through R to be the same in both cases.",
+  "scheme": [
+   [
+    "I_s and I_p",
+    1
+   ],
+   [
+    "R = r",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S42-Q28",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q28",
+  "model": "(a) Impact parameter: the perpendicular distance of the alpha particle's initial velocity line from the centre of the nucleus. Distance of closest approach: the least distance from the nucleus reached in a head-on collision, where all kinetic energy becomes potential energy.\n(i) Smallest (zero) for a head-on collision, when the particle bounces straight back (θ ≈ 180°). (ii) Very large when the particle passes far off and is hardly deflected (θ ≈ 0°).\n(b) By Bohr's quantum condition only orbits with angular momentum mvr = nh/2π are allowed, giving radii r_n = n^2a_0 (a_0 ≈ 0.53 Å). Orbits in between are not allowed, so the electron cannot be at any distance. (De Broglie: a whole number of wavelengths must fit round the orbit.)",
+  "text": "(a) Distinguish between impact parameter and distance of closest approach in alpha-particle scattering. When is the impact parameter (i) smallest and (ii) very large?<br>(b) Explain why an electron cannot revolve round the nucleus of a hydrogen atom at any arbitrary distance.",
+  "scheme": [
+   [
+    "(a) Distinction",
+    1
+   ],
+   [
+    "Minimum and large cases",
+    1
+   ],
+   [
+    "(b) Quantisation of orbits",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S42-Q29",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q29",
+  "model": "(a) Midway, r = 1 cm. B_A = 2 × 10^-7 × 6/0.01 = 1.2 × 10^-4 T; B_B = 2 × 10^-7 × 2/0.01 = 0.4 × 10^-4 T. For opposite currents the two fields point the same way between the wires: B = 1.6 × 10^-4 T.\n(b) F/l = μ_0I_AI_B/(2πd) = 2 × 10^-7 × 6 × 2/0.02 = 1.2 × 10^-4 N/m, repulsive (away from A).",
+  "text": "Two infinitely long parallel wires A and B, 2 cm apart, carry 6 A and 2 A in opposite directions. Find (a) the net magnetic field midway between them and (b) the force per unit length on B.",
+  "scheme": [
+   [
+    "B_A and B_B",
+    1
+   ],
+   [
+    "Net 1.6 × 10^-4 T",
+    1
+   ],
+   [
+    "(b) 1.2 × 10^-4 N/m, repulsive",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S42-Q30",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/4/2",
+  "pq": "Q30",
+  "model": "(a) A current I in the large loop gives a field μ_0I/(2R) at the centre, nearly uniform over the small loop. Flux through it: φ = (μ_0I/2R)πr^2 = MI, so M = μ_0πr^2/(2R).\n(b) The emf appears only while the flux changes. The loop starts entering at t = 10/5 = 2 s and is fully inside at t = 30/5 = 6 s. The leading edge reaches the far side at t = 50/5 = 10 s and the loop is fully out at t = 70/5 = 14 s.\nEmf is induced for 2 s ≤ t ≤ 6 s and 10 s ≤ t ≤ 14 s.",
+  "text": "(a) Two coplanar concentric circular loops have radii R and r (r &lt;&lt; R). Derive their mutual inductance.<br>(b) A square loop of side 20 cm starts at t = 0, moving at 5 cm/s towards a region of uniform magnetic field 40 cm wide. Its leading edge is 10 cm from the field at the start. During which time intervals is an emf induced?",
+  "scheme": [
+   [
+    "(a) Field at centre and flux",
+    1
+   ],
+   [
+    "M = μ_0πr^2/2R",
+    1
+   ],
+   [
+    "(b) 2-6 s and 10-14 s",
+    1
+   ]
+  ]
+ }
+]

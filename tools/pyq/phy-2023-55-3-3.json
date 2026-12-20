@@ -1,0 +1,365 @@
+[
+ {
+  "same": "C10-Y2023-S31-Q08",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2023-S31-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C07-Y2023-S31-Q15",
+  "pq": "Q10"
+ },
+ {
+  "same": "C14-Y2023-S31-Q13",
+  "pq": "Q11"
+ },
+ {
+  "same": "C10-Y2023-S31-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "C12-Y2023-S31-Q12",
+  "pq": "Q13"
+ },
+ {
+  "same": "C07-Y2023-S31-Q06",
+  "pq": "Q15"
+ },
+ {
+  "same": "C13-Y2023-S31-Q18",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2023-S31-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "C14-Y2023-S31-Q25",
+  "pq": "Q19"
+ },
+ {
+  "same": "C13-Y2023-S31-Q23a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C12-Y2023-S31-Q23b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C08-Y2023-S31-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "C10-Y2023-S31-Q21a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C10-Y2023-S31-Q21b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S31-Q22",
+  "pq": "Q24"
+ },
+ {
+  "same": "C07-Y2023-S31-Q28a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C07-Y2023-S31-Q28b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C13-Y2023-S31-Q30a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C12-Y2023-S31-Q30b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C09-Y2023-S31-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2023-S31-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2023-S31-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C02-Y2023-S31-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S31-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2023-S31-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C04-Y2023-S31-Q34",
+  "pq": "Q34"
+ },
+ {
+  "same": "C10-Y2023-S31-Q35",
+  "pq": "Q35"
+ },
+ {
+  "same": "C04-Y2023-S31-Q04",
+  "pq": "Q8"
+ },
+ {
+  "same": "C04-Y2023-S31-Q17",
+  "pq": "Q18"
+ },
+ {
+  "id": "C03-Y2023-S33-Q01",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q1",
+  "model": "The drop inside the battery is Ir: proportional to the current in the circuit.",
+  "text": "A battery of emf E and internal resistance r is connected to an external circuit. The potential drop inside the battery is proportional to",
+  "opts": [
+   "the current in the circuit",
+   "the total resistance of the circuit",
+   "the emf of the battery",
+   "the power dissipated in the circuit"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2023-S33-Q02",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q2",
+  "model": "p = E/c = hν/c = h/λ.",
+  "text": "The momentum of a photon of wavelength λ is",
+  "opts": [
+   "h/(λc^2)",
+   "h/(λc)",
+   "h/λ",
+   "zero"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2023-S33-Q03",
+  "mch": 4,
+  "topic": "Force on a current-carrying conductor and between parallel wires",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q3",
+  "model": "F/l = μ_0I^2/(2πr); currents in the same direction attract.",
+  "text": "Two thin, long parallel wires A and B, a distance r apart, each carry current I in the same direction. The force per unit length of A on B is",
+  "opts": [
+   "μ_0I^2/(2r), attractive",
+   "μ_0I/(2πr), repulsive",
+   "μ_0I^2/(2πr), attractive",
+   "μ_0I^2/(2πr), repulsive"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S33-Q04",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q4",
+  "model": "R = ρl/(πr^2). R_1/R_2 = (2ρ/r^2)/(ρ/4r^2) = 8. In series V ∝ R: 8 : 1.",
+  "text": "Two wires of equal length, radii r and 2r and resistivities 2ρ and ρ, are connected in series. For the same current, the potential drops across them are in the ratio",
+  "opts": [
+   "2 : 1",
+   "1 : 2",
+   "4 : 1",
+   "8 : 1"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2023-S33-Q05",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q5",
+  "model": "No charge crosses the gap, so there is no conduction current there; the changing electric field gives only a displacement current.",
+  "text": "A capacitor is being charged by a battery. In the space between its plates, during charging,",
+  "opts": [
+   "only displacement current exists",
+   "only conduction current exists",
+   "both displacement and conduction currents exist",
+   "no current exists"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C14-Y2023-S33-Q07",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q7",
+  "model": "In forward bias the barrier falls and the depletion layer narrows; minority carriers are injected across the junction and the current is due to diffusion of holes and electrons. So 'the depletion layer widens' is wrong.",
+  "text": "Which statement about a forward-biased p-n junction is NOT correct?",
+  "opts": [
+   "The potential barrier decreases.",
+   "Minority carrier injection occurs.",
+   "The depletion layer becomes wider.",
+   "The forward current is due to diffusion of both holes and electrons."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S33-Q14",
+  "mch": 3,
+  "topic": "Cells in series and parallel",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q14",
+  "model": "For parallel cells E_eq = (E_1r_2 + E_2r_1)/(r_1 + r_2), with E_2 taken negative when reversed: (E × 2r − E × r)/(3r) = E/3.",
+  "text": "Two cells, each of emf E, with internal resistances r and 2r, are connected in parallel but with opposite polarity (the positive terminal of one joined to the negative terminal of the other on each side). The equivalent emf is",
+  "opts": [
+   "zero",
+   "E/2",
+   "E/3",
+   "E"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2023-S33-Q22",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q22",
+  "model": "m = IA.\nSquare: side L/4, A = L^2/16. Triangle: side L/3, A = (√3/4)(L/3)^2 = √3L^2/36.\nm_square/m_triangle = (1/16)/(√3/36) = 36/(16√3) = 3√3/4 ≈ 1.3.",
+  "text": "A wire of length L is bent into (i) a square and then (ii) an equilateral triangle. The same current I flows in each. Find the ratio of the magnetic moment of the square to that of the triangle.",
+  "scheme": [
+   [
+    "Areas of both loops",
+    1
+   ],
+   [
+    "Ratio 3√3 : 4",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2023-S33-Q25",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q25",
+  "model": "(a) Forward bias: p side to the battery's positive terminal through a milliammeter and rheostat, a voltmeter across the diode. The current is very small until the threshold (knee) voltage (about 0.7 V for Si, 0.2 V for Ge), then rises steeply.\n(b) Reverse bias: p side to the negative terminal, a microammeter in series. A tiny, almost constant reverse current (μA) flows until the breakdown voltage, where the current rises sharply.",
+  "text": "Draw circuit diagrams of a p-n junction diode in (a) forward bias and (b) reverse bias, and sketch the V-I characteristic in each case.",
+  "scheme": [
+   [
+    "Two circuit diagrams",
+    1
+   ],
+   [
+    "Forward and reverse characteristics",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S33-Q28",
+  "mch": 6,
+  "topic": "Motional emf",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q28",
+  "model": "(a) ε = Blv = 0.2 × 0.10 × 0.05 = 1.0 × 10^-3 V. i = ε/R = 10^-3/0.4 = 2.5 × 10^-3 A.\n(b) P = i^2R = (2.5 × 10^-3)^2 × 0.4 = 2.5 × 10^-6 W (equal to Fv with F = Bil).",
+  "text": "A rectangular conductor PQRS lies in a uniform field B = 0.2 T into its plane. Arm PQ, 10 cm long with resistance 0.4 Ω, slides at 5 cm/s; the other arms have negligible resistance. Find (a) the induced current and (b) the power needed to move the arm.",
+  "scheme": [
+   [
+    "(a) ε = Blv",
+    0.5
+   ],
+   [
+    "i = 2.5 mA",
+    1
+   ],
+   [
+    "(b) P = 2.5 × 10^-6 W",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S33-Q29",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q29",
+  "model": "In time Δt electrons drifting at v_d cover a distance v_dΔt, so the charge crossing area A is neA v_dΔt. I = neAv_d.\nIn a field E, v_d = eEτ/m, with E = V/l.\nI = neA(eτ/m)(V/l), so V = [ml/(ne^2τA)]I = RI, with R = ml/(ne^2τA) constant for given conditions. This is Ohm's law (V ∝ I), and ρ = m/(ne^2τ).",
+  "text": "Obtain the relation between the current in a conductor and the drift velocity of its electrons. Hence obtain Ohm's law.",
+  "scheme": [
+   [
+    "I = neAv_d",
+    1
+   ],
+   [
+    "v_d = eEτ/m",
+    1
+   ],
+   [
+    "V = IR with R constant",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S33-Q30",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/3",
+  "pq": "Q30",
+  "model": "(a) λ = h/√(2mqV) = [h/√(2mq)](1/√V).\n(i) Slope = h/√(2mq) ∝ 1/√m. B's slope is smaller, so B is heavier.\n(ii) The slope is h/√(2mq).\n(b) p = h/λ = 6.63 × 10^-34/(3.0 × 10^-10) ≈ 2.21 × 10^-24 kg m/s.",
+  "text": "(a) Graphs of de Broglie wavelength λ against 1/√V for particles A and B (same charge, different masses) accelerated through V are straight lines through the origin, A's steeper than B's. (i) Which is heavier, and why? (ii) What does the slope represent?<br>(b) Find the momentum of an electron of de Broglie wavelength 3.0 Å.",
+  "scheme": [
+   [
+    "(i) B heavier, with reason",
+    1
+   ],
+   [
+    "(ii) Slope h/√(2mq)",
+    1
+   ],
+   [
+    "(b) 2.21 × 10^-24 kg m/s",
+    1
+   ]
+  ]
+ }
+]

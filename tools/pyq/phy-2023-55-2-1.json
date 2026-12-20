@@ -1,0 +1,994 @@
+[
+ {
+  "id": "C01-Y2023-S21-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q1",
+  "model": "E ∝ 1/r^2: 9 × 4^2 = 16 × r^2, so r^2 = 9 and r = 3 m.",
+  "text": "A point charge gives a field of 9 N/C at a distance of 4.0 m. At what distance is its field 16 N/C?",
+  "opts": [
+   "1 m",
+   "2 m",
+   "3 m",
+   "6 m"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C02-Y2023-S21-Q02",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q2",
+  "model": "On the axis V = (1/4πε_0)p/x^2 for x ≫ a, so V ∝ 1/x^2.",
+  "text": "Point P is on the axis of an electric dipole at a distance x from its centre (x much larger than the dipole). The potential at P is proportional to",
+  "opts": [
+   "1/x^2",
+   "1/x^3",
+   "1/x^4",
+   "1/x^(1/2)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2023-S21-Q03",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q3",
+  "model": "H = I^2Rt = 0.64 × 40 × 60 = 1536 J.",
+  "text": "A current of 0.8 A flows through a 40 Ω conductor for 1 minute. The heat produced is",
+  "opts": [
+   "1445 J",
+   "1536 J",
+   "1569 J",
+   "1640 J"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2023-S21-Q04",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q4",
+  "model": "E − V = Ir and V = IR, so r = (E − V)/I = (E − V)R/V.",
+  "text": "A cell of emf E drives a current I through an external resistance R, and its terminal voltage falls to V. Its internal resistance r is",
+  "opts": [
+   "((E − V)/E)R",
+   "(E − V)/R",
+   "(E − V)R/I",
+   "((E − V)/V)R"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C01-Y2023-S21-Q05",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q5",
+  "model": "Opposite charges attract electrically. As currents, the beams are antiparallel (electrons moving forward carry current backwards), so the magnetic force between them is repulsive, but it is smaller than the electric force by a factor v^2/c^2. The net force is attractive.\nNote: the board's marking scheme gave (b) repel, which counts only the magnetic force. The app uses the physically correct answer.",
+  "text": "Beams of electrons and protons move side by side in the same direction. They",
+  "opts": [
+   "attract each other",
+   "repel each other",
+   "neither attract nor repel",
+   "attract or repel depending on their speeds"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2023-S21-Q06",
+  "mch": 4,
+  "topic": "Ampere's circuital law, straight wire and solenoid",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q6",
+  "model": "Inside: B = μ_0Ir/(2πa^2), so B_1 = μ_0I/(4πa). Outside: B = μ_0I/(2πr), so B_2 = μ_0I/(4πa). Ratio = 1.",
+  "text": "A long straight wire of radius a carries a steady current I spread evenly over its cross-section. The ratio of the field B_1 at distance a/2 from the axis to the field B_2 at distance 2a is",
+  "opts": [
+   "1/2",
+   "1",
+   "2",
+   "4"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C08-Y2023-S21-Q07",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q7",
+  "model": "The direction of propagation is that of E × B.",
+  "text": "E and B are the electric and magnetic fields of an electromagnetic wave. The wave travels along",
+  "opts": [
+   "B",
+   "E",
+   "E × B",
+   "B × E"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2023-S21-Q08",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q8",
+  "model": "Frequency is set by the source and never changes on reflection or refraction. Speed and wavelength change in water, and the energy splits between the two rays.",
+  "text": "A ray of monochromatic light in air strikes a water surface. Which quantity is the same for the reflected and refracted rays?",
+  "opts": [
+   "Energy carried",
+   "Speed",
+   "Frequency",
+   "Wavelength"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2023-S21-Q09",
+  "mch": 10,
+  "topic": "Refraction of plane waves; wavelength in a medium",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q9",
+  "model": "Frequency is unchanged, so λ ∝ v: λ_air = 230 × (3 × 10^8)/(1.5 × 10^8) = 460 nm.",
+  "text": "Light goes from air into a medium where its speed is 1.5 × 10^8 m/s and its wavelength 230 nm. Its wavelength in air is",
+  "opts": [
+   "230 nm",
+   "345 nm",
+   "460 nm",
+   "690 nm"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2023-S21-Q10",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q10",
+  "model": "Cadmium has a work function of about 4.2 eV, above the energy of visible photons (about 1.8-3.1 eV). The alkali metals rubidium, sodium and caesium have work functions near 2 eV.",
+  "text": "Which metal does not emit electrons when lit by visible light?",
+  "opts": [
+   "Rubidium",
+   "Sodium",
+   "Cadmium",
+   "Caesium"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2023-S21-Q11",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q11",
+  "model": "1/λ ∝ (1/n_f^2 − 1/n_i^2). 5 → 1: 1 − 1/25 = 24/25. 5 → 2: 1/4 − 1/25 = 21/100.\nλ'/λ = (24/25)/(21/100) = 96/21 = 32/7.",
+  "text": "A hydrogen atom going from n = 5 to n = 1 emits a photon of wavelength λ. The wavelength for the jump from n = 5 to n = 2 is",
+  "opts": [
+   "8λ/7",
+   "16λ/7",
+   "24λ/7",
+   "32λ/7"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C13-Y2023-S21-Q12",
+  "mch": 13,
+  "topic": "The binding energy per nucleon curve",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q12",
+  "model": "A higher binding energy per nucleon than its neighbours means it is more tightly bound: more stable.",
+  "text": "The binding energy per nucleon curve has a sharp peak at helium-4. This means the helium nucleus is",
+  "opts": [
+   "radioactive",
+   "unstable",
+   "easily fissionable",
+   "more stable than its neighbours"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2023-S21-Q13",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q13",
+  "model": "n_e = n_i^2/n_h = (1.2 × 10^16)^2/(4 × 10^22) = 1.44 × 10^32/(4 × 10^22) = 3.6 × 10^9 m^-3.",
+  "text": "In an extrinsic semiconductor the hole density is 4 × 10^22 m^-3 and the intrinsic carrier density is 1.2 × 10^16 m^-3. The electron density is",
+  "opts": [
+   "1.8 × 10^9 m^-3",
+   "2.4 × 10^10 m^-3",
+   "3.6 × 10^9 m^-3",
+   "3.2 × 10^10 m^-3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2023-S21-Q14",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q14",
+  "model": "Copper: more collisions, so its conductivity falls. Silicon: more electron-hole pairs, so its conductivity rises.",
+  "text": "A piece of copper and a piece of silicon, both at room temperature, are heated to a temperature T. The conductivity of",
+  "opts": [
+   "both increases",
+   "both decreases",
+   "copper increases and silicon decreases",
+   "copper decreases and silicon increases"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2023-S21-Q15",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q15",
+  "model": "Electrons diffuse from n to p and holes from p to n, leaving behind uncovered ions on both sides.",
+  "text": "The depletion region of a p-n junction forms because of",
+  "opts": [
+   "movement of dopant atoms",
+   "diffusion of both electrons and holes",
+   "drift of electrons only",
+   "drift of holes only"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C05-Y2023-S21-Q16",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q16",
+  "model": "Both true, but R does not explain A. Diamagnetism is a weak induced magnetism opposing the applied field; the lack of a permanent moment explains why there is no paramagnetism, not why there is magnetism.",
+  "text": "Assertion (A): Diamagnetic substances show magnetism.<br>Reason (R): Diamagnetic materials have no permanent magnetic dipole moment.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C02-Y2023-S21-Q17",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q17",
+  "model": "Both true, and R explains A: the work done by a conservative force depends only on the end points, so round a closed path it is zero. (This holds for electrostatic fields.)",
+  "text": "Assertion (A): The work done in moving a charge round a closed path in an electric field is always zero.<br>Reason (R): The electrostatic force is conservative.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C10-Y2023-S21-Q18",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q18",
+  "model": "Both true, and R explains A (board answer): β = λD/d involves only λ, D and d, none of which changes from fringe to fringe (for small angles).",
+  "text": "Assertion (A): In Young's double-slit experiment all the fringes have the same width.<br>Reason (R): The fringe width depends on the wavelength λ, the slit-to-screen distance D and the slit separation d.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2023-S21-Q19",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q19",
+  "model": "Why: a galvanometer is very sensitive (full-scale deflection at a few mA) and has a fairly large resistance, so on its own it cannot measure large currents and would change the current in the circuit.\nHow: connect a low resistance (shunt) S in parallel with its coil, S = I_gG/(I − I_g). Most of the current bypasses the coil, and the combination has a very small resistance.",
+  "text": "Briefly explain why and how a galvanometer is converted into an ammeter.",
+  "scheme": [
+   [
+    "Why",
+    1
+   ],
+   [
+    "How: low shunt in parallel",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2023-S21-Q20a",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q20",
+  "model": "Produced by hot bodies, through the vibration of atoms and molecules.\nCalled heat waves because water molecules in most materials absorb them readily, which raises their thermal energy and heats the material.\nUses (any two): remote controls, physiotherapy (treating muscular strain), drying fruit, the greenhouse effect keeping the earth warm, night-vision cameras.",
+  "text": "How are infrared waves produced? Why are they called heat waves? Give two uses.",
+  "scheme": [
+   [
+    "Production",
+    0.5
+   ],
+   [
+    "Why heat waves",
+    0.5
+   ],
+   [
+    "Two uses",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2023-S21-Q20b",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q20 (OR)",
+  "model": "When fast electrons strike a heavy metal target such as tungsten, they are suddenly decelerated and emit X-rays.\nUses (any two): medical diagnosis (imaging bones), treating some cancers, studying crystal structure.",
+  "text": "How are X-rays produced? Give two uses.",
+  "scheme": [
+   [
+    "Production",
+    1
+   ],
+   [
+    "Two uses",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S21-Q21",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q21",
+  "model": "Lens maker: 1/f = (μ − 1)(1/R_1 − 1/R_2) gives f = 30 cm for the plano-convex lens and −30 cm for the plano-concave lens.\nThe convex lens alone would focus the beam 30 cm beyond it, which is 10 cm beyond the concave lens: a virtual object, u = +10 cm.\n1/v = 1/f + 1/u = −1/30 + 1/10 = 2/30, so v = +15 cm.\nThe final image is real, 15 cm beyond the plano-concave lens.",
+  "text": "A parallel beam falls on a plano-convex lens (flat face towards the light). 20 cm beyond it, on the same axis, is a plano-concave lens. Both curved faces have radius 15 cm and the glass has μ = 1.5. Find where the final image forms.",
+  "scheme": [
+   [
+    "f_1 = +30 cm, f_2 = −30 cm",
+    1
+   ],
+   [
+    "u = +10 cm for the second lens",
+    0.5
+   ],
+   [
+    "v = 15 cm beyond the concave lens",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2023-S21-Q22",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q22",
+  "model": "β = λD/d.\n(a) d very small: β becomes very large, so a single fringe fills the whole field of view and no pattern is seen.\n(b) d very large: β becomes so small that the fringes cannot be resolved; the screen looks uniformly lit.",
+  "text": "What happens to the interference pattern when the two coherent sources are (a) extremely close together, (b) far apart?",
+  "scheme": [
+   [
+    "(a) β very large, one patch",
+    1
+   ],
+   [
+    "(b) β too small to resolve",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S21-Q23a",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q23",
+  "model": "Ionisation energy is the minimum energy needed to remove an electron completely from an isolated atom in its ground state (taking it from n = 1 to n = ∞).\nFor hydrogen it is 13.6 eV.",
+  "text": "What is ionisation energy? Give its value for the hydrogen atom.",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "13.6 eV",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S21-Q23b",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q23 (OR)",
+  "model": "Mass defect ΔM is the difference between the total mass of the separate nucleons and the actual mass of the nucleus: ΔM = [Zm_p + (A − Z)m_n] − M.\nThe binding energy is ΔMc^2, so a larger mass defect (per nucleon) means more binding energy and a more stable nucleus.",
+  "text": "Define mass defect. How is it related to the stability of a nucleus?",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "Larger mass defect, more stable",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2023-S21-Q24",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q24",
+  "model": "n-type: a donor level E_D just below the conduction band (about 0.01-0.05 eV below E_C). Many electrons from it are in the conduction band; only a few holes are in the valence band.\np-type: an acceptor level E_A just above the valence band. Electrons from the valence band fill it, leaving many holes in the valence band; only a few electrons are in the conduction band.",
+  "text": "Draw energy band diagrams of an n-type and a p-type semiconductor at T > 0 K.",
+  "scheme": [
+   [
+    "n-type diagram",
+    1
+   ],
+   [
+    "p-type diagram",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2023-S21-Q25",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q25",
+  "model": "(i) A large current heats the junction (I^2R heating). The heat breaks many covalent bonds, the current grows further, and the junction is destroyed.\n(ii) A pure semiconductor conducts very poorly. Doping greatly raises the number of carriers (and lets us choose electrons or holes), which is what makes useful devices possible.",
+  "text": "Give reasons: (i) A strong current damages a p-n junction diode. (ii) Impurities are added to intrinsic semiconductors.",
+  "scheme": [
+   [
+    "(i) Heating breaks bonds",
+    1
+   ],
+   [
+    "(ii) Raises conductivity",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S21-Q26a",
+  "mch": 2,
+  "topic": "Conductors in electrostatics",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q26",
+  "model": "Joined by a wire, they reach the same potential: kq_1/a = kq_2/b, so q_1/q_2 = a/b.\nE_1/E_2 = (kq_1/a^2)/(kq_2/b^2) = (q_1/q_2)(b^2/a^2) = (a/b)(b^2/a^2) = b/a.\nThe field is stronger on the smaller sphere.",
+  "text": "Two charged conducting spheres of radii a and b are joined by a wire. Find the ratio of the electric fields at their surfaces.",
+  "scheme": [
+   [
+    "Same potential",
+    1
+   ],
+   [
+    "q_1/q_2 = a/b",
+    0.5
+   ],
+   [
+    "E_1/E_2 = b/a",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S21-Q26b",
+  "mch": 2,
+  "topic": "Energy stored in a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q26 (OR)",
+  "model": "(i) They share a common voltage, so q ∝ C: q_A/q_B = C/2C = 1/2.\n(ii) Charge is conserved: q_A + q_B = CV, so the common voltage is V' = CV/3C = V/3.\nU_f = (1/2)(3C)(V/3)^2 = CV^2/6. U_i = CV^2/2. Ratio U_f/U_i = 1/3. (The rest is lost as heat in the wires.)",
+  "text": "Capacitor A (capacitance C) is charged to voltage V and the battery removed. An uncharged capacitor B (capacitance 2C) is then connected across A. Find (i) the ratio of the final charges on A and B, (ii) the ratio of the total energy finally stored in A and B to the energy stored in A at first.",
+  "scheme": [
+   [
+    "(i) Common voltage",
+    0.5
+   ],
+   [
+    "q_A/q_B = 1/2",
+    0.5
+   ],
+   [
+    "(ii) V' = V/3",
+    0.5
+   ],
+   [
+    "U_f = CV^2/6",
+    1
+   ],
+   [
+    "Ratio 1/3",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S21-Q27",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q27",
+  "model": "Current density j: current per unit cross-sectional area, j = I/A.\nRelaxation time τ: the average time between successive collisions of the drifting electrons.\nv_d = eEτ/m. I = nAev_d, so j = I/A = ne^2τE/m.\nSince j = E/ρ, ρ = m/(ne^2τ).",
+  "text": "Define current density and relaxation time. Derive the resistivity of a conductor in terms of the carrier density n and the relaxation time τ.",
+  "scheme": [
+   [
+    "Current density",
+    0.5
+   ],
+   [
+    "Relaxation time",
+    0.5
+   ],
+   [
+    "v_d = eEτ/m",
+    0.5
+   ],
+   [
+    "j = ne^2τE/m",
+    1
+   ],
+   [
+    "ρ = m/(ne^2τ)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S21-Q28",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q28",
+  "model": "X_C = 1/(2πνC) = 1/(2π × 50 × 50 × 10^-6/π) = 1/(5 × 10^-3) = 200 Ω.\n(a) Z = √(R^2 + X_C^2) = √(200^2 + 200^2) = 200√2 ≈ 283 Ω.\n(b) tan φ = X_C/R = 1, so φ = 45° (π/4), with the current leading the voltage.\n(c) V_rms = 100/√2 V. I_rms = V_rms/Z = (100/√2)/(200√2) = 0.25 A. V_R = I_rmsR = 50 V (rms); its peak is about 70.7 V.",
+  "text": "A series CR circuit with R = 200 Ω and C = (50/π) μF is connected to an ac source of peak voltage 100 V and frequency 50 Hz. Find (a) the impedance Z, (b) the phase angle φ, (c) the voltage across the resistor.",
+  "scheme": [
+   [
+    "(a) X_C = 200 Ω",
+    0.5
+   ],
+   [
+    "Z = 200√2 Ω",
+    0.5
+   ],
+   [
+    "(b) tan φ = X_C/R",
+    0.5
+   ],
+   [
+    "φ = 45°",
+    0.5
+   ],
+   [
+    "(c) V_R = I_rmsR",
+    0.5
+   ],
+   [
+    "= 50 V",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S21-Q29",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q29",
+  "model": "Critical angle: for light going from a denser to a rarer medium, the angle of incidence for which the angle of refraction is 90°.\nTotal internal reflection: when the angle of incidence in the denser medium exceeds the critical angle, the light is reflected back entirely, with no refraction.\nSnell's law at the critical angle: μ_d sin i_c = μ_r sin 90°, so sin i_c = μ_r/μ_d. For a denser medium of index μ in air: μ = 1/sin i_c.",
+  "text": "Define the critical angle for a pair of media, and total internal reflection. Obtain the relation between the critical angle and the refractive index.",
+  "scheme": [
+   [
+    "Critical angle",
+    1
+   ],
+   [
+    "Total internal reflection",
+    1
+   ],
+   [
+    "μ = 1/sin i_c",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S21-Q30a",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q30",
+  "model": "(i) Fission: a heavy nucleus, excited (for example by a slow neutron), splits into two medium nuclei of comparable mass. Example: n + U-235 → U-236 → Ba-144 + Kr-89 + 3n + energy.\nFusion: two light nuclei join, at extremely high temperature, into a heavier one. Example: H-2 + H-2 → He-3 + n + energy.\n(ii) The curve peaks near A ≈ 56. Splitting a heavy nucleus (B/A ≈ 7.6 MeV) gives products with higher B/A (≈ 8.5 MeV); fusing light nuclei also moves towards higher B/A. In both, the products are more tightly bound than the reactants, and the extra binding energy is released.",
+  "text": "(i) Distinguish between nuclear fission and fusion, with an example of each.<br>(ii) Use the binding energy per nucleon curve to explain why both release energy.",
+  "scheme": [
+   [
+    "(i) Distinction",
+    1
+   ],
+   [
+    "Examples",
+    1
+   ],
+   [
+    "(ii) Products have higher B/A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S21-Q30b",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q30 (OR)",
+  "model": "(i) By scattering experiments: fast electrons (or alpha particles) are fired at a target and the scattering pattern gives the nuclear size. R = R_0A^(1/3), with R_0 ≈ 1.2 fm.\n(ii) Mass ≈ mA (m = mass of a nucleon). Volume = (4/3)πR^3 = (4/3)πR_0^3A.\nDensity ρ = mA/((4/3)πR_0^3A) = 3m/(4πR_0^3), which contains no A. (About 2.3 × 10^17 kg/m^3.)",
+  "text": "(i) How is the size of a nucleus found experimentally? Give the relation between nuclear radius and mass number.<br>(ii) Prove that nuclear density does not depend on the mass number.",
+  "scheme": [
+   [
+    "(i) Scattering experiments",
+    0.5
+   ],
+   [
+    "R = R_0A^(1/3)",
+    1
+   ],
+   [
+    "(ii) Mass and volume",
+    0.5
+   ],
+   [
+    "ρ = 3m/(4πR_0^3), independent of A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2023-S21-Q31a",
+  "mch": 1,
+  "topic": "Applications: wire, plane sheet, spherical shell",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q31",
+  "model": "(i) Gaussian cylinder of radius r and length l around the wire. By symmetry E is radial, so only the curved surface has flux: E × 2πrl. Charge enclosed λl.\nE × 2πrl = λl/ε_0, so E = λ/(2πε_0r).\n(ii) The electric force provides the centripetal force: mv^2/r = eE = eλ/(2πε_0r).\nSo mv^2 = eλ/(2πε_0) and K = (1/2)mv^2 = eλ/(4πε_0), the same for any radius.\n(iii) K ∝ λ: a straight line through the origin.",
+  "text": "(i) Use Gauss's law to find the field of an infinitely long thin straight wire with uniform linear charge density λ.<br>(ii) An infinitely long positively charged wire has linear charge density λ. An electron circles the wire at constant speed v, in a plane perpendicular to it, with the wire through the centre. Find the electron's kinetic energy in terms of e and λ.<br>(iii) Sketch the kinetic energy against λ.",
+  "scheme": [
+   [
+    "(i) Gaussian cylinder and flux",
+    1
+   ],
+   [
+    "E = λ/(2πε_0r)",
+    1
+   ],
+   [
+    "(ii) mv^2/r = eE",
+    1
+   ],
+   [
+    "K = eλ/(4πε_0)",
+    1
+   ],
+   [
+    "(iii) Straight line through origin",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S21-Q31b",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q31 (OR)",
+  "model": "(i) (1) Yes: at the midpoint (a/2, 0) the two equal fields are equal and opposite, and as vectors they cancel.\n(2) No: potential is a scalar, and two identical charges give potentials of the same sign that add; it cannot be zero anywhere on that line (at finite distance).\n(ii) Negative potential energy means the system is bound: the forces are net attractive, and work must be done to pull the charges apart.\nU = k(q_Aq_B + q_Bq_C + q_Cq_A)/r = 9 × 10^9 × (−16 − 8 + 8) × 10^-12/2 = 9 × 10^9 × (−16 × 10^-12)/2 = −7.2 × 10^-2 J.",
+  "text": "(i) Two identical point charges sit at (0, 0) and (a, 0). Justify your answers: (1) Is there a point on the line joining them where the field is zero? (2) Is there a point on that line where the potential is zero?<br>(ii) What does a negative electrostatic potential energy of a system of charges signify? Charges +4.0 μC at A, −4.0 μC at B and +2.0 μC at C sit at the corners of an equilateral triangle of side 2.0 m. Find the potential energy of the system.",
+  "scheme": [
+   [
+    "(i)(1) Yes, midpoint",
+    1
+   ],
+   [
+    "(2) No, scalar of same sign",
+    1
+   ],
+   [
+    "(ii) Meaning of negative U",
+    1
+   ],
+   [
+    "Sum over pairs",
+    1
+   ],
+   [
+    "U = −7.2 × 10^-2 J",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S21-Q32a",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q32",
+  "model": "(i) Self-inductance L is the flux linked with a coil per unit current through it (Nφ = LI), or the emf induced per unit rate of change of current.\nCurrent I gives B = μ_0NI/l inside. Flux linked: Nφ = N × (μ_0NI/l) × A. L = Nφ/I = μ_0N^2A/l.\n(ii) AC: Z = V/I = 6 Ω. DC: R = V/I = 4 Ω.\nX_L^2 = Z^2 − R^2 = 36 − 16 = 20, so X_L = 2√5 ≈ 4.47 Ω.\nω = 2π × 200/π = 400 rad/s. L = X_L/ω = 4.47/400 ≈ 1.1 × 10^-2 H = 11 mH.",
+  "text": "(i) Define the coefficient of self-induction. Derive the self-inductance of a long solenoid of length l, cross-section A and N turns.<br>(ii) Find the self-inductance of a coil from these readings, taken with an ac source of frequency (200/π) Hz and with a dc source.<br>AC: V = 3.0, 6.0, 9.0 V with I = 0.5, 1.0, 1.5 A.<br>DC: V = 4.0, 6.0, 8.0 V with I = 1.0, 1.5, 2.0 A.",
+  "scheme": [
+   [
+    "(i) Definition",
+    1
+   ],
+   [
+    "B = μ_0NI/l and flux",
+    1
+   ],
+   [
+    "L = μ_0N^2A/l",
+    1
+   ],
+   [
+    "(ii) Z = 6 Ω, R = 4 Ω, X_L = 2√5 Ω",
+    1
+   ],
+   [
+    "L ≈ 11 mH",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S21-Q32b",
+  "mch": 6,
+  "topic": "AC generator",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q32 (OR)",
+  "model": "(i) Diagram: a rectangular coil (armature) between the poles of a magnet, its ends joined to slip rings touching carbon brushes.\nPrinciple: electromagnetic induction; a changing flux through a coil induces an emf.\nWorking: as the coil turns, the flux through it changes continuously and its direction relative to B reverses every half turn. φ = NBA cos ωt, so ε = −dφ/dt = NBAω sin ωt.\n(ii) ε_0 = NBAω = 100 × 0.8 × 0.5 × 60 = 2400 V.\nP = ε_rms^2/R = (2400/√2)^2/100 = 28,800 W = 28.8 kW.",
+  "text": "(i) With a labelled diagram, describe the principle and working of an ac generator and derive the instantaneous emf.<br>(ii) An ac generator's coil has 100 turns, each of area 0.5 m^2, and resistance 100 Ω. It turns at 60 rad/s in a 0.8 T field perpendicular to its axis of rotation. Find the maximum emf and the power dissipated in the coil.",
+  "scheme": [
+   [
+    "(i) Labelled diagram",
+    1
+   ],
+   [
+    "Principle",
+    0.5
+   ],
+   [
+    "Working",
+    0.5
+   ],
+   [
+    "ε = NBAω sin ωt",
+    1
+   ],
+   [
+    "(ii) ε_0 = 2400 V",
+    1
+   ],
+   [
+    "P = 28.8 kW",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2023-S21-Q33a",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q33",
+  "model": "(i) Every point on a wavefront is a source of secondary wavelets that spread out at the speed of the wave; the common tangent to these wavelets gives the wavefront at a later time.\nA plane wavefront AB meets the mirror at A at incidence i. While B travels BC = vt to the mirror, the wavelet from A grows to AE = vt. The tangent CE is the reflected wavefront.\nTriangles AEC and CBA: AE = BC, right angles at E and B, AC common. They are congruent (RHS), so i = r.\n(ii) Virtual, magnified: m = +3, so v = −3u. f = −12 cm.\n1/v + 1/u = 1/f: −1/(3u) + 1/u = 2/(3u) = −1/12, so u = −8 cm. The object is 8 cm in front of the mirror.",
+  "text": "(i) State Huygens' principle. With a diagram, show how a plane wave is reflected from a surface, and verify the law of reflection.<br>(ii) A concave mirror of focal length 12 cm forms a virtual image three times the size of the object. Find the object distance.",
+  "scheme": [
+   [
+    "(i) Statement",
+    1
+   ],
+   [
+    "Diagram of reflected wavefront",
+    1
+   ],
+   [
+    "Congruent triangles, i = r",
+    1
+   ],
+   [
+    "(ii) m = +3, v = −3u",
+    0.5
+   ],
+   [
+    "Mirror formula",
+    0.5
+   ],
+   [
+    "u = −8 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S21-Q33b",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q33 (OR)",
+  "model": "(i) Diagram: parallel rays from a distant object pass through the objective (long focal length) and form a real, inverted image at its focus, which is also the focus of the eyepiece; the eyepiece sends the rays out parallel, so the final image is at infinity.\nMagnifying power: the ratio of the angle subtended at the eye by the final image to the angle the object subtends at the eye (or the objective). In normal adjustment m = f_o/f_e.\nLimitations (any two): chromatic aberration, spherical aberration, large lenses are heavy and hard to support, lower resolving power, dimmer images (some light absorbed in thick glass).\n(ii) m = (L/f_o)(D/f_e): 300 = (L/1.0)(25/2.5) = 10L, so L = 30 cm.",
+  "text": "(i) Draw a labelled ray diagram of image formation by a refracting telescope. Define its magnifying power. Give two limitations of a refracting telescope compared with a reflecting one.<br>(ii) A compound microscope has an objective of focal length 1.0 cm and an eyepiece of 2.5 cm. Find the tube length needed for a magnification of 300.",
+  "scheme": [
+   [
+    "(i) Ray diagram",
+    1.5
+   ],
+   [
+    "Magnifying power",
+    1
+   ],
+   [
+    "Two limitations",
+    1
+   ],
+   [
+    "(ii) m = (L/f_o)(D/f_e)",
+    0.5
+   ],
+   [
+    "L = 30 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S21-Q34",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q34",
+  "model": "(i) Closing the switch makes the flux through the ring grow suddenly. This induces a current in the ring that opposes the growth: the ring's facing pole is the same as the coil's top pole, so they repel and the ring is thrown up.\n(ii) The ring still jumps. The coil's polarity reverses, and so does the induced current in the ring; like poles still face each other and repel.\n(iii) Faraday's law: a changing flux through a circuit induces an emf equal to the rate of change of flux, ε = −dφ/dt. Lenz's law: the induced current flows in the direction that opposes the change in flux causing it.\nOR (iii) Put a soft-iron core inside the solenoid; increase the current; increase the number of turns per unit length.",
+  "text": "Case study: In the jumping-ring experiment a conducting, non-magnetic (copper) ring sits loosely over the vertical iron core of a solenoid, which is connected to a battery through a switch. When the switch is closed, the ring is thrown upward.<br>(i) Why does the ring jump when the switch is closed? (1)<br>(ii) What happens if the battery terminals are reversed and the switch is closed? Explain. (1)<br>(iii) Explain the two laws that help us understand this. (2)<br>OR<br>(iii) Briefly explain ways to increase the strength of the magnetic field produced by a given solenoid. (2)",
+  "scheme": [
+   [
+    "(i) Induced current opposes, like poles repel",
+    1
+   ],
+   [
+    "(ii) Ring still jumps",
+    1
+   ],
+   [
+    "(iii) Faraday's law",
+    1
+   ],
+   [
+    "Lenz's law; or for the OR part, two ways (iron core, more current or turns)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S21-Q35",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 55/2/1",
+  "pq": "Q35",
+  "model": "(i) B. It needs the largest retarding potential to stop the current, and eV_0 = hν − φ_0, so its frequency is highest.\n(ii) C. It has the smallest stopping potential, so the lowest frequency and the longest wavelength.\n(iii) B. The highest frequency gives the largest maximum kinetic energy, and p = √(2mK), so the greatest momentum.\nOR (iii) The threshold frequency does not change: it is a property of the metal (ν_0 = φ_0/h). The stopping potential increases: eV_0 = hν − φ_0, so faster electrons need a larger potential to stop them.",
+  "text": "Case study: A graph shows photoelectric current against the potential difference across a photocell, for light beams A, B, C and D of different wavelengths. Saturation currents: A highest, then B, C, D. Stopping potentials (where each current falls to zero on the negative side): B the largest in size, then A, then D, with C the smallest.<br>(i) Which beam has the highest frequency, and why? (1)<br>(ii) Which beam has the longest wavelength, and why? (1)<br>(iii) Which beam ejects photoelectrons with the greatest momentum, and why? (2)<br>OR<br>(iii) What happens to the threshold frequency and the stopping potential when the frequency of the light is increased? Justify. (2)",
+  "scheme": [
+   [
+    "(i) B, largest stopping potential",
+    1
+   ],
+   [
+    "(ii) C, smallest stopping potential",
+    1
+   ],
+   [
+    "(iii) B",
+    1
+   ],
+   [
+    "Highest K, so highest p; or for the OR part, ν_0 unchanged and V_0 rises",
+    1
+   ]
+  ]
+ }
+]

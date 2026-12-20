@@ -1,0 +1,986 @@
+[
+ {
+  "id": "C01-Y2023-S31-Q01",
+  "mch": 1,
+  "topic": "Coulomb's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q1",
+  "model": "F = −eE, so E = −F/e = −(1.6 × 10^-16/1.6 × 10^-19) î = −(1.0 × 10^3 N/C) î.",
+  "text": "An electron feels a force (1.6 × 10^-16 N) î in an electric field E. The field E is",
+  "opts": [
+   "(1.0 × 10^3 N/C) î",
+   "−(1.0 × 10^3 N/C) î",
+   "(1.0 × 10^-3 N/C) î",
+   "−(1.0 × 10^-3 N/C) î"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C01-Y2023-S31-Q02",
+  "mch": 1,
+  "topic": "Electric field lines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q2",
+  "model": "Electric field has direction: it is a vector. Voltage, resistivity and power are scalars.",
+  "text": "Which one is NOT a scalar quantity?",
+  "opts": [
+   "Electric field",
+   "Voltage",
+   "Resistivity",
+   "Power"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2023-S31-Q03",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q3",
+  "model": "I = neAv_d, so j = I/A = nev_d.",
+  "text": "The current density due to the drift of electrons in a conductor is",
+  "opts": [
+   "neAv_d",
+   "nAv_d/e",
+   "nv_d/(eA)",
+   "nev_d"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2023-S31-Q04",
+  "mch": 4,
+  "topic": "Ampere's circuital law, straight wire and solenoid",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q4",
+  "model": "Outside, B = μ_0I/(2πr): a curve falling as 1/r, starting at its largest value at r = a and approaching zero, never a straight line.",
+  "text": "Which graph shows the magnitude of the magnetic field OUTSIDE a long straight current-carrying wire of radius a, against the distance r from its centre (for r ≥ a)?",
+  "opts": [
+   "A straight line falling from r = a",
+   "A straight line falling from r = 0",
+   "A curve falling as 1/r, starting at r = a",
+   "A curve falling as 1/r, starting at r = 0"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2023-S31-Q05",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q5",
+  "model": "v_0x (perpendicular to B) makes it circle in the x-z plane; v_0y (along B) carries it along y: a helix. The electric field along y then accelerates it along the axis, so each turn covers more distance: the pitch keeps increasing.",
+  "text": "A particle of mass m and charge q moves with velocity v = v_0x î + v_0y ĵ into a region with a magnetic field B = B_0 ĵ. Later an electric field E = E_0 ĵ is also switched on. The path will be",
+  "opts": [
+   "a circle in the x-z plane",
+   "a parabola in the x-y plane",
+   "a helix with constant pitch",
+   "a helix with increasing pitch"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2023-S31-Q06",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q6",
+  "model": "X_L = ωL falls with frequency; X_C = 1/(ωC) rises.",
+  "text": "An inductor, a capacitor and a resistor are in series across an ac source. If the source frequency is lowered gradually, the reactance of",
+  "opts": [
+   "both the inductor and the capacitor decreases",
+   "the inductor decreases and the capacitor increases",
+   "both increases",
+   "the inductor increases and the capacitor decreases"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C08-Y2023-S31-Q07",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q7",
+  "model": "Ultraviolet radiation destroys the DNA of microbes.",
+  "text": "The electromagnetic radiation used to kill germs in water purifiers is",
+  "opts": [
+   "infrared waves",
+   "X-rays",
+   "gamma rays",
+   "ultraviolet rays"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C10-Y2023-S31-Q08",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q8",
+  "model": "Energy carried by a wave is proportional to the square of its amplitude: I ∝ A^2.",
+  "text": "In the wave picture of light, the intensity I is related to the amplitude A as",
+  "opts": [
+   "I ∝ A",
+   "I ∝ √A",
+   "I ∝ A^2",
+   "I ∝ 1/A"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2023-S31-Q09",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q9",
+  "model": "Width of central maximum = 2λD/a. Halving a doubles it.",
+  "text": "In a single-slit diffraction experiment the slit width is halved. The width of the central maximum becomes",
+  "opts": [
+   "half",
+   "twice",
+   "four times",
+   "one-fourth"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2023-S31-Q10",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q10",
+  "model": "eV_0 = hν − φ_0, so V_0 = (h/e)ν − φ_0/e. Slope = h/e; slope × e = h.",
+  "text": "For a metal, stopping potential (y-axis) is plotted against frequency (x-axis). The slope of the line multiplied by the electron's charge equals",
+  "opts": [
+   "h",
+   "h/c",
+   "2h/c",
+   "h/(2c)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2023-S31-Q11",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q11",
+  "model": "hν = 6.63 × 10^-34 × 6.4 × 10^14/1.6 × 10^-19 ≈ 2.65 eV. K_max = 2.65 − 2.14 ≈ 0.51 eV.",
+  "text": "Light of frequency 6.4 × 10^14 Hz falls on a metal of work function 2.14 eV. The maximum kinetic energy of the emitted electrons is about",
+  "opts": [
+   "0.25 eV",
+   "0.51 eV",
+   "1.02 eV",
+   "0.10 eV"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C12-Y2023-S31-Q12",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q12",
+  "model": "ν ∝ (1/4 − 1/n^2). Highest (n = ∞): 1/4 = 9/36. Lowest (n = 3): 1/4 − 1/9 = 5/36. Ratio 9/5.",
+  "text": "In Bohr's model, the ratio of the highest to the lowest frequency emitted in the Balmer series is",
+  "opts": [
+   "11/9",
+   "9/5",
+   "11/7",
+   "16/7"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C14-Y2023-S31-Q13",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q13",
+  "model": "n_e = n_i^2/n_h = 2.25 × 10^32/4.5 × 10^22 = 5 × 10^9 m^-3.",
+  "text": "An intrinsic semiconductor has 1.5 × 10^16 m^-3 electrons and holes. Doped with a trivalent impurity, its hole concentration rises to 4.5 × 10^22 m^-3. The electron concentration is now",
+  "opts": [
+   "3 × 10^6 m^-3",
+   "5 × 10^7 m^-3",
+   "5 × 10^9 m^-3",
+   "6.75 × 10^38 m^-3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C14-Y2023-S31-Q14",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q14",
+  "model": "The applied voltage adds to the junction's own barrier, so the barrier rises and the depletion layer widens. The small current is due to minority carriers.",
+  "text": "When a p-n junction diode is reverse biased,",
+  "opts": [
+   "the potential barrier is lowered",
+   "the potential barrier is unaffected",
+   "the potential barrier is raised",
+   "the current is mainly due to majority carriers"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2023-S31-Q15",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q15",
+  "model": "Mean of v^2 over a cycle = V_0^2 × (1/2). V_rms = √(V_0^2/2) = V_0/√2.",
+  "text": "A voltage signal is v = V_0 for 0 ≤ t ≤ T/2 and v = 0 for T/2 < t ≤ T, repeating each cycle. Its rms value is",
+  "opts": [
+   "V_0/√2",
+   "V_0",
+   "V_0/2",
+   "√2 V_0"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2023-S31-Q16",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q16",
+  "model": "Both false. As a cell is used, the electrolyte's ionic concentration changes, and its internal resistance changes (it usually rises) too.",
+  "text": "Assertion (A): The internal resistance of a cell is constant.<br>Reason (R): The ionic concentration of the electrolyte stays the same while the cell is used.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2023-S31-Q17",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q17",
+  "model": "Both true, and R explains A: m = IA = Iπr^2, so doubling r multiplies m by 4.",
+  "text": "Assertion (A): Doubling the radius of a circular loop carrying a steady current makes its magnetic moment four times larger.<br>Reason (R): The magnetic moment of a current loop is proportional to its area.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C13-Y2023-S31-Q18",
+  "mch": 13,
+  "topic": "The binding energy per nucleon curve",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q18",
+  "model": "A is true: with 3 protons and only 1 neutron the A = 4 nucleus is very unstable, while Li-7 (3 protons, 4 neutrons) is stable. R is false: both have Z = 3, the same number of protons.",
+  "text": "Assertion (A): The nucleus Li-7 (Z = 3, A = 7) is more stable than a nucleus with Z = 3 and A = 4.<br>Reason (R): The Z = 3, A = 7 nucleus contains more protons.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2023-S31-Q19",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q19",
+  "model": "B = μ_0NI/(2r). Loop A: l = 2πr_A. Loop B: l = 3 × 2πr_B, so r_B = r_A/3.\nB_A/B_B = (1/r_A)/(3/r_B) = r_B/(3r_A) = 1/9.",
+  "text": "A wire of length l is bent into a one-turn circular loop A. It is then reshaped into a three-turn loop B. Find the ratio of the fields at the centres of A and B for the same current.",
+  "scheme": [
+   [
+    "B = μ_0NI/2r",
+    0.5
+   ],
+   [
+    "r_B = r_A/3",
+    0.5
+   ],
+   [
+    "Ratio expression",
+    0.5
+   ],
+   [
+    "B_A : B_B = 1 : 9",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2023-S31-Q20",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q20",
+  "model": "Displacement current is the current that arises from a changing electric field (flux): I_d = ε_0 dφ_E/dt. Maxwell added it so that current is continuous, for example across the gap of a charging capacitor.\nDifference: conduction current is due to the actual flow of charges (electrons), I_c = dq/dt; displacement current involves no moving charge, only a changing electric flux.",
+  "text": "What is displacement current? Briefly explain how it differs from conduction current.",
+  "scheme": [
+   [
+    "Definition, I_d = ε_0 dφ_E/dt",
+    1
+   ],
+   [
+    "Difference",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2023-S31-Q21a",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q21",
+  "model": "Each point on a wavefront is a source of secondary wavelets that spread out in all directions at the speed of the wave; the common forward tangent (envelope) to these wavelets gives the new wavefront.\nHuygens simply assumed that the secondary wavelets have zero amplitude in the backward direction (the amplitude is greatest forward and falls to zero backward), so no wave travels back.",
+  "text": "State Huygens' principle. How did Huygens explain why there is no backward wave?",
+  "scheme": [
+   [
+    "Statement",
+    1
+   ],
+   [
+    "Wavelets have zero amplitude backwards",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2023-S31-Q21b",
+  "mch": 10,
+  "topic": "Wavefronts and Huygens principle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q21 (OR)",
+  "model": "(i) Concave mirror: a plane wavefront reaches the centre of the mirror last, because the edges meet the curved surface first and their reflected wavelets have already travelled back. The reflected wavefront is spherical and converging, centred on the focus F.\n(ii) Convex lens: the central part of the wavefront travels through the thickest glass and is slowed most, so it lags behind the edges. The emerging wavefront is spherical and converging towards the focus.",
+  "text": "Use Huygens' principle to show the reflection or refraction of a plane wave by (i) a concave mirror, (ii) a convex lens.",
+  "scheme": [
+   [
+    "(i) Concave mirror: converging spherical wavefront",
+    1
+   ],
+   [
+    "(ii) Convex lens: converging spherical wavefront",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S31-Q22",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q22",
+  "model": "Light must go from A (denser) to B. μ_A sin i_c = μ_B sin 90°: sin i_c = √2/2 = 1/√2, so i_c = 45°.",
+  "text": "Media A and B have refractive indices 2 and √2. What is the critical angle for their interface?",
+  "scheme": [
+   [
+    "μ_A sin i_c = μ_B",
+    1
+   ],
+   [
+    "sin i_c = 1/√2",
+    0.5
+   ],
+   [
+    "i_c = 45°",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S31-Q23a",
+  "mch": 13,
+  "topic": "The binding energy per nucleon curve",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q23",
+  "model": "Graph: rises steeply for light nuclei, peaks at about 8.75 MeV near A = 56 (iron), then falls slowly to about 7.6 MeV at A = 238.\nNuclear forces are short-range and saturate: a nucleon attracts only its near neighbours. The Coulomb repulsion acts between all pairs of protons and keeps growing. In heavy nuclei the repulsion becomes significant, so the binding energy per nucleon falls.",
+  "text": "Sketch the binding energy per nucleon against mass number A. Explain why it decreases with A for heavy nuclei (A > 170).",
+  "scheme": [
+   [
+    "Graph",
+    1
+   ],
+   [
+    "Short-range, saturating nuclear force vs growing Coulomb repulsion",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S31-Q23b",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q23 (OR)",
+  "model": "Coulomb attraction provides the centripetal force: mv^2/r_n = e^2/(4πε_0r_n^2). (1)\nQuantisation: mvr_n = nh/(2π), so v = nh/(2πmr_n). (2)\nPutting (2) into (1): m(n^2h^2/(4π^2m^2r_n^2)) = e^2/(4πε_0r_n), giving r_n = n^2h^2ε_0/(πme^2) ≈ 0.53n^2 Å.",
+  "text": "Use Bohr's postulates to derive the radius of the nth stable orbit of the hydrogen atom.",
+  "scheme": [
+   [
+    "Force balance",
+    0.5
+   ],
+   [
+    "mvr = nh/2π",
+    0.5
+   ],
+   [
+    "r_n = n^2h^2ε_0/(πme^2)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2023-S31-Q24",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q24",
+  "model": "Diffusion: because of the concentration difference, holes diffuse from p to n and electrons from n to p. Each leaves behind an immobile ion (positive donor ions on the n side, negative acceptor ions on the p side). This layer of uncovered ions is the depletion region.\nDrift: the ions set up an electric field from n to p, which pushes minority carriers back across (electrons p to n, holes n to p). At first diffusion is large and drift small; as the field grows, drift rises until the two currents are equal and the layer stops growing.",
+  "text": "Explain the roles of diffusion current and drift current in forming the depletion layer of a p-n junction.",
+  "scheme": [
+   [
+    "Diffusion creates the ion layer",
+    1
+   ],
+   [
+    "Drift grows until equal to diffusion",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2023-S31-Q25",
+  "mch": 14,
+  "topic": "Diode as a rectifier",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q25",
+  "model": "A p-n junction conducts (with low resistance) only when forward biased: it lets current through in one direction only.\nA half-wave rectifier gives output only during one half of each input cycle; a full-wave rectifier gives output during both halves (output frequency twice the input).",
+  "text": "Which property of a p-n junction makes it suitable for rectifying alternating voltages? Distinguish between a half-wave and a full-wave rectifier.",
+  "scheme": [
+   [
+    "Conducts only in forward bias",
+    1
+   ],
+   [
+    "Half-wave vs full-wave",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2023-S31-Q26",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q26",
+  "model": "E = V/l, v_d = eEτ/m and j = nev_d, so all three are proportional to V/l.\n(a) V doubled: E, v_d and j all double.\n(b) l halved: E, v_d and j all double too.",
+  "text": "A potential difference V is applied across a conductor of length l and uniform cross-section A. How do (i) the electric field E, (ii) the drift speed v_d, (iii) the current density j change when (a) V is doubled, (b) l is halved, other things unchanged?",
+  "scheme": [
+   [
+    "(a) E doubles",
+    0.5
+   ],
+   [
+    "v_d doubles",
+    0.5
+   ],
+   [
+    "j doubles",
+    0.5
+   ],
+   [
+    "(b) E doubles",
+    0.5
+   ],
+   [
+    "v_d doubles",
+    0.5
+   ],
+   [
+    "j doubles",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2023-S31-Q27",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q27",
+  "model": "Mutual inductance M is the flux linked with one coil per unit current in the other (or the emf induced in one per unit rate of change of current in the other).\nCurrent I_2 in the outer solenoid S_2 gives B = μ_0(N_2/l)I_2 inside it. The flux linked with the inner solenoid S_1: N_1φ_1 = N_1(πr_1^2)(μ_0N_2I_2/l) = MI_2.\nM = μ_0N_1N_2πr_1^2/l.",
+  "text": "What is meant by the mutual inductance of a pair of coils? Derive the mutual inductance of two long coaxial solenoids, each of length l, with N_1 and N_2 turns and radii r_1 and r_2 (r_2 > r_1).",
+  "scheme": [
+   [
+    "Meaning",
+    1
+   ],
+   [
+    "N_1φ_1 = MI_2",
+    0.5
+   ],
+   [
+    "B = μ_0N_2I_2/l",
+    0.5
+   ],
+   [
+    "Flux through S_1",
+    0.5
+   ],
+   [
+    "M = μ_0N_1N_2πr_1^2/l",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S31-Q28a",
+  "mch": 7,
+  "topic": "AC through a capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q28",
+  "model": "(i) q = Cv = Cv_m sin ωt. i = dq/dt = ωCv_m cos ωt = i_m sin(ωt + π/2), with i_m = ωCv_m. The current leads the voltage by π/2.\n(ii) i_m = v_m/(1/ωC), so the reactance is X_C = 1/(ωC).\nGraph: i is a cosine curve, reaching its peak a quarter-cycle before v.",
+  "text": "An ac source v = v_m sin ωt is connected across an ideal capacitor. Derive (i) the current in the circuit, (ii) the capacitor's reactance. Plot i against ωt.",
+  "scheme": [
+   [
+    "(i) i = ωCv_m cos ωt",
+    1
+   ],
+   [
+    "(ii) X_C = 1/ωC",
+    1
+   ],
+   [
+    "Graph",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2023-S31-Q28b",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q28 (OR)",
+  "model": "With v = v_m sin ωt and i = i_m sin(ωt + φ):\np = vi = v_mi_m sin ωt sin(ωt + φ) = (v_mi_m/2)[cos φ − cos(2ωt + φ)].\nThe second term averages to zero over a cycle, so P = (v_mi_m/2) cos φ = V_rmsI_rms cos φ.\n(i) Purely inductive: φ = π/2, power factor cos φ = 0.\n(ii) Purely resistive: φ = 0, power factor = 1.",
+  "text": "A series LCR circuit is connected to an ac source. Derive the average power consumed. Find the power factor for (i) a purely inductive circuit, (ii) a purely resistive circuit.",
+  "scheme": [
+   [
+    "p = vi expanded",
+    1
+   ],
+   [
+    "P = V_rmsI_rms cos φ",
+    1
+   ],
+   [
+    "(i) 0",
+    0.5
+   ],
+   [
+    "(ii) 1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2023-S31-Q29",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q29",
+  "model": "λ = h/√(2mK). K = (500/1.673) × 1.6 × 10^-19 J.\n2mK = 2 × 1.673 × 10^-27 × (500/1.673) × 1.6 × 10^-19 = 1.6 × 10^-43, and √(1.6 × 10^-43) = 4 × 10^-22.\nλ = 6.63 × 10^-34/4 × 10^-22 ≈ 1.66 × 10^-12 m.\nAlpha particle: m = 4m_p, so λ ∝ 1/√m halves: λ_α ≈ 0.83 × 10^-12 m.",
+  "text": "Find the de Broglie wavelength of a proton of kinetic energy (500/1.673) eV. How does the wavelength change for an alpha particle of the same energy?",
+  "scheme": [
+   [
+    "λ = h/√(2mK)",
+    0.5
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "λ ≈ 1.66 × 10^-12 m",
+    0.5
+   ],
+   [
+    "Alpha: λ halves",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2023-S31-Q30a",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q30",
+  "model": "(i) Mass ≈ Am; volume = (4/3)πR^3 = (4/3)πR_0^3A. Density = 3m/(4πR_0^3), with no A in it.\n(ii) Graph: PE is large and positive at very small separations, falls to a minimum (about −100 MeV) near r_0 ≈ 0.8 fm, then rises towards zero, almost vanishing beyond a few fm.\nInferences: for r > r_0 the force is attractive; for r < r_0 it is strongly repulsive; and it is short-range (negligible beyond about 3 fm).",
+  "text": "(i) Prove that nuclear density is the same for all nuclei.<br>(ii) Sketch the potential energy of a pair of nucleons against their separation, and give two inferences from it.",
+  "scheme": [
+   [
+    "(i) Density = 3m/(4πR_0^3)",
+    1
+   ],
+   [
+    "(ii) Graph",
+    1
+   ],
+   [
+    "Two inferences",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2023-S31-Q30b",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q30 (OR)",
+  "model": "(i) N is very large at small θ and falls off steeply; only a handful of particles appear at large angles near 180°.\n(ii) Most alpha particles pass through almost undeflected: most of the atom is empty space. A very few are turned back through large angles: the positive charge and most of the mass are concentrated in a tiny region.\nTurning an alpha particle back needs a very large repulsive force, which is possible only if the positive charge and mass are packed tightly at the centre. This tiny, dense core was named the nucleus.",
+  "text": "(i) Sketch the number of scattered alpha particles N against scattering angle θ in the Geiger-Marsden experiment.<br>(ii) Give two conclusions from it and explain how they led to the discovery of the nucleus.",
+  "scheme": [
+   [
+    "(i) Graph",
+    1
+   ],
+   [
+    "(ii) Two conclusions",
+    1
+   ],
+   [
+    "Large-angle scattering needs a concentrated nucleus",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2023-S31-Q31a",
+  "mch": 1,
+  "topic": "Gauss's law",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q31",
+  "model": "(i) Electric flux through a surface: φ = ∮E·dA, a measure of the field lines crossing it. SI unit N m^2/C (or V m).\n(ii) Gaussian cylinder through the sheet, end area A: flux only through the two ends, 2EA. Charge enclosed σA. 2EA = σA/ε_0, so E = σ/(2ε_0), normal to the sheet.\n(iii) Only the faces at x = 0 and x = L carry flux. Left face (x = 0): E = B, flux = −BL^2 (E points in). Right face (x = L): flux = (AL + B)L^2.\nNet flux = AL^3. By Gauss's law q = ε_0φ = ε_0AL^3.",
+  "text": "(i) Define electric flux and give its SI unit.<br>(ii) Use Gauss's law to find the field of a uniformly charged infinite plane sheet.<br>(iii) A cube of side L has one corner at the origin and edges along +x, +y and +z. A field E = (Ax + B) î N/C fills the region. Find the net charge enclosed by the cube.",
+  "scheme": [
+   [
+    "(i) Definition and unit",
+    1
+   ],
+   [
+    "(ii) Gaussian surface",
+    1
+   ],
+   [
+    "E = σ/2ε_0",
+    1
+   ],
+   [
+    "(iii) Fluxes through x = 0 and x = L",
+    1
+   ],
+   [
+    "q = ε_0AL^3",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2023-S31-Q31b",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q31 (OR)",
+  "model": "(i) The work done in bringing a unit positive charge from infinity to that point, without acceleration. SI unit: volt (J/C).\n(ii) In series each capacitor carries the same charge Q, and the voltages add: V = V_1 + V_2 = Q/C_1 + Q/C_2. With V = Q/C_eq: 1/C_eq = 1/C_1 + 1/C_2.\n(iii) Distances: Q to +q is 3a, Q to −q is 4a, +q to −q is 5a.\nU = k[Qq/(3a) − Qq/(4a) − q^2/(5a)] = 0, so Q(1/3 − 1/4) = q/5, Q/12 = q/5 and Q = 12q/5.",
+  "text": "(i) Define the electric potential at a point and give its SI unit.<br>(ii) Derive the equivalent capacitance of two capacitors in series.<br>(iii) Charges +q and −q sit at (3a, 0) and (0, 4a). A third charge Q is placed at the origin. Find Q (in terms of q) so that the electrostatic potential energy of the system is zero.",
+  "scheme": [
+   [
+    "(i) Definition and unit",
+    1
+   ],
+   [
+    "(ii) Same Q, voltages add",
+    1
+   ],
+   [
+    "1/C_eq = 1/C_1 + 1/C_2",
+    1
+   ],
+   [
+    "(iii) Sum of three pair terms = 0",
+    1
+   ],
+   [
+    "Q = 12q/5",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S31-Q32a",
+  "mch": 4,
+  "topic": "Moving coil galvanometer",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q32",
+  "model": "(i) Principle: a current-carrying coil in a magnetic field feels a torque.\nWorking: current I in the coil (N turns, area A) gives a torque NIAB (sin θ = 1 in a radial field). The spring supplies a restoring torque kφ. At equilibrium kφ = NIAB, so φ = (NAB/k)I: the deflection is proportional to the current.\nIt can't be used directly because it is very sensitive (full deflection at tiny currents) and its resistance would change the circuit current.\n(ii) A radial field keeps the plane of the coil parallel to B (the magnetic moment perpendicular to B) in every position, so the torque is always NIAB and the scale is linear. It is achieved with concave (curved) pole pieces and a soft-iron cylindrical core inside the coil.",
+  "text": "(i) Give the principle and explain the working of a moving coil galvanometer. Why can't a galvanometer as such measure the current in a circuit?<br>(ii) Why is the magnetic field made radial in a moving coil galvanometer, and how is this done?",
+  "scheme": [
+   [
+    "(i) Principle",
+    1
+   ],
+   [
+    "Working, φ ∝ I",
+    1
+   ],
+   [
+    "Why not used directly",
+    1
+   ],
+   [
+    "(ii) Why radial",
+    1
+   ],
+   [
+    "How achieved",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S31-Q32b",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q32 (OR)",
+  "model": "(i) Loop of radius R, current I; point P on the axis at distance x. Each element dl is perpendicular to the line r to P, with r^2 = x^2 + R^2.\ndB = (μ_0/4π) I dl/(x^2 + R^2). The components perpendicular to the axis cancel in pairs; the axial components add: dB_x = dB × R/√(x^2 + R^2).\nB = (μ_0I/4π) × R/(x^2 + R^2)^(3/2) × ∮dl = μ_0IR^2/(2(x^2 + R^2)^(3/2)), along the axis.\n(ii) Any two: susceptibility small and negative (diamagnetic) vs small and positive (paramagnetic); μ_r slightly less than 1 vs slightly more than 1; repelled by a magnet and moves towards weaker field vs weakly attracted, moves towards stronger field; field inside reduced vs slightly increased.",
+  "text": "(i) Derive the magnetic field on the axis of a circular loop carrying a current.<br>(ii) Give two differences between diamagnetic and paramagnetic substances.",
+  "scheme": [
+   [
+    "(i) dB for an element",
+    1
+   ],
+   [
+    "Perpendicular parts cancel",
+    1
+   ],
+   [
+    "B = μ_0IR^2/2(x^2 + R^2)^(3/2)",
+    1
+   ],
+   [
+    "(ii) Two differences",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S31-Q33a",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q33",
+  "model": "(i) A ray parallel to the axis reflects through F; a ray through C returns on itself. They meet at A'B', real and inverted.\nTriangles A'B'F and MPF are similar: A'B'/AB = B'F/FP (taking MP ≈ AB). Triangles A'B'P and ABP: A'B'/AB = B'P/BP.\nSo B'F/FP = B'P/BP, i.e. (B'P − FP)/FP = B'P/BP. With B'P = −v, FP = −f, BP = −u: (−v + f)/(−f) = v/u, which gives 1/v + 1/u = 1/f = 2/R.\n(ii) u = −5 m, f = +1 m: 1/v = 1/f + 1/u = 1 − 1/5 = 4/5, v = +1.25 m (real, behind the lens).\nm = v/u = 1.25/(−5) = −0.25. Height = −0.25 × 1.8 = −0.45 m: 0.45 m tall, inverted.",
+  "text": "(i) Draw a ray diagram of a real image formed by a concave mirror, and use it to derive the relation between u, v and R.<br>(ii) A 1.8 m tall person stands 5 m in front of a convex lens of focal length 1 m. Find the position and height of the image.",
+  "scheme": [
+   [
+    "(i) Ray diagram",
+    1
+   ],
+   [
+    "Similar triangles",
+    1
+   ],
+   [
+    "1/v + 1/u = 2/R",
+    1
+   ],
+   [
+    "(ii) v = 1.25 m",
+    1
+   ],
+   [
+    "h' = −0.45 m (inverted)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2023-S31-Q33b",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q33 (OR)",
+  "model": "(i) The ray refracts at both faces (i, r_1 and r_2, e). From the quadrilateral and triangle formed with the normals: r_1 + r_2 = A. Deviation δ = (i − r_1) + (e − r_2) = i + e − A.\nAt minimum deviation i = e and r_1 = r_2 = r, so r = A/2 and i = (A + δ_m)/2.\nμ = sin i/sin r = sin((A + δ_m)/2)/sin(A/2).\n(ii) A concave lens has P = −5 D, so f = −20 cm. R_1 = −20 cm, R_2 = +20 cm.\n1/f = (μ − 1)(1/R_1 − 1/R_2): −1/20 = (μ − 1)(−2/20), so μ − 1 = 1/2 and μ = 1.5.",
+  "text": "(i) Draw a ray diagram of refraction through a triangular glass prism, and obtain μ in terms of the prism angle A and the minimum deviation δ_m.<br>(ii) Both surfaces of a concave lens have radius of curvature 20 cm. Its power has magnitude 5.0 D. Find the refractive index of the glass.",
+  "scheme": [
+   [
+    "(i) Ray diagram",
+    1
+   ],
+   [
+    "r_1 + r_2 = A, δ = i + e − A",
+    1
+   ],
+   [
+    "μ = sin((A + δ_m)/2)/sin(A/2)",
+    1
+   ],
+   [
+    "(ii) f = −20 cm",
+    1
+   ],
+   [
+    "μ = 1.5",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2023-S31-Q34",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q34",
+  "model": "(a) Horizontal speed is constant: t = 3 × 10^-2/3 × 10^7 = 1 × 10^-9 s.\n(b) A parabola: the force (and acceleration) is constant and perpendicular to the initial velocity, as for a projectile.\n(c) It falls 0.5 cm in that time: 0.5 × 10^-2 = (1/2)a(10^-9)^2, so a = 10^16 m/s^2.\na = eV/(md), so V = mad/e = 9.1 × 10^-31 × 10^16 × 10^-2/1.6 × 10^-19 ≈ 569 V.\nOR (c) Balance eE = evB, with E = ma/e: B = ma/(ev) = 9.1 × 10^-31 × 10^16/(1.6 × 10^-19 × 3 × 10^7) ≈ 1.9 × 10^-3 T. The electric force on the electron is downward, so the magnetic force must be upward: with the beam moving left to right, B points out of the plane of the paper.",
+  "text": "Case study: A horizontal beam of electrons moving at 3 × 10^7 m/s enters midway between two parallel plates 1 cm apart and 3 cm long. A potential difference across the plates bends the beam so that it just strikes the far edge of the lower plate.<br>(a) How long does an electron take to reach the edge? (1)<br>(b) What is the shape of its path, and why? (1)<br>(c) Find the potential difference applied. (2)<br>OR<br>(c) Find the size and direction of a magnetic field between the plates that would let the beam go straight through undeviated. (2)",
+  "scheme": [
+   [
+    "(a) t = 10^-9 s",
+    1
+   ],
+   [
+    "(b) Parabola, constant perpendicular force",
+    1
+   ],
+   [
+    "(c) a = 10^16 m/s^2; or for the OR part, eE = evB",
+    1
+   ],
+   [
+    "V ≈ 569 V; or for the OR part, B ≈ 1.9 × 10^-3 T out of the page",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2023-S31-Q35",
+  "mch": 10,
+  "topic": "Diffraction at a single slit",
+  "marks": 4,
+  "fmt": "case4",
+  "paper": "CBSE 2023 · 55/3/1",
+  "pq": "Q35",
+  "model": "(a) Width = 2λD/a, so it increases with λ.\n(b) When the path difference between the waves from the two edges of the slit is one wavelength: a sin θ = λ.\n(c) Any two: interference fringes are all of equal width, while the diffraction central maximum is twice as wide as the others; interference maxima have equal intensity, while diffraction maxima fade quickly away from the centre; interference minima are fully dark, diffraction minima are not; interference comes from two sources, diffraction from many points of one slit.\nOR (c) The gap above the wall is 3 m, comparable with the wavelength of sound (about 1 m) but enormous compared with that of light (about 500 nm). Sound diffracts strongly round the wall; light barely bends at all.",
+  "text": "Case study: Diffraction is the bending of light round the corners of an object whose size is comparable with its wavelength. It sets the limits of ray optics, and the limit for optical instruments is set by the wavelength. A set-up is arranged to observe diffraction at a single slit.<br>(a) How does the width of the central maximum change if the wavelength is increased? (1)<br>(b) Under what condition is the first minimum obtained? (1)<br>(c) Give two differences between interference and diffraction patterns. (2)<br>OR<br>(c) Two students are on either side of a 7 m partition wall in a room 10 m high. Both light and sound bend round obstacles, so why can they talk to each other but not see each other? (2)",
+  "scheme": [
+   [
+    "(a) Increases",
+    1
+   ],
+   [
+    "(b) a sin θ = λ",
+    1
+   ],
+   [
+    "(c) First difference; or for the OR part, 3 m gap vs wavelengths",
+    1
+   ],
+   [
+    "Second difference; or sound bends, light does not",
+    1
+   ]
+  ]
+ }
+]

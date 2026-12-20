@@ -261,6 +261,15 @@
   /* ---------- past board papers ---------- */
   const SECOF = { mcq: 'A', ar: 'A', vsa: 'A', sa2: 'B', sa3: 'C', case4: 'D', la5: 'E' };
   const papersFor = sub => PAPERS.filter(p => p.sub === sub.id).sort((a, b) => b.year - a.year || a.key.localeCompare(b.key));
+  const paperLabel = p => p.series ? `Series ${p.series}, Set ${p.set} <span class="small mute">(${esc(p.code)})</span>` : esc(p.paper);
+  function pastPaperList() {
+    // CBSE sets a different paper for each group of regions (series), each in three sets. Group them by year so the list stays short.
+    const all = papersFor(SUB), years = [...new Set(all.map(p => p.year))];
+    const row = p => `<tr><td>${paperLabel(p)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < SUB.total ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`;
+    return years.map((y, k) => { const ps = all.filter(p => p.year === y).sort((a, b) => (a.series - b.series) || (a.set - b.set) || a.key.localeCompare(b.key)), done = ps.filter(p => mockHistory(paperTitle(p)).length).length;
+      return `<details class="card pastyear" ${k === 0 ? 'open' : ''}><summary><b>${y}</b> <span class="small mute">${ps.length} paper${ps.length > 1 ? 's' : ''}${ps.length > 1 ? ' from ' + new Set(ps.map(p => p.series)).size + ' regional series' : ''}${done ? `, ${done} sat` : ''}</span></summary>
+        <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>${ps.map(row).join('')}</tbody></table></div></details>`; }).join('');
+  }
   const paperTitle = p => 'Past paper: ' + p.paper;
   function buildPastPaper(p) { return p.order.map(id => { const q = BYID[id]; return { id, seed: 1, sec: q.pyq.sec, marks: q.pyq.marks, why: 'Question ' + q.pyq.q.replace(/^Q/, '') }; }); }
   function chapterPyq(ch) { return SZQ.concat(SZPQ).filter(q => q.pyq && q.ch === ch); }
@@ -352,10 +361,8 @@
     app.innerHTML = `<div class="pagehead"><div><span class="eyebrow">${SUB.name}</span><h1>Mocks and past papers</h1>
       <p>Exam conditions: no hints and one attempt per question. Start with a real past paper, then use the focused mocks on weak areas.</p></div></div>
       ${papersFor(SUB).length ? `<h2 style="margin-top:8px">Past board papers</h2>
-      <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
-      <div class="scroll"><table class="mock past"><thead><tr><th>Paper</th><th>Last result</th><th></th></tr></thead><tbody>
-      ${papersFor(SUB).map(p => `<tr><td>${esc(p.paper)}<br><span class="small mute">${p.order.length} questions, ${p.marks} marks${p.marks < SUB.total ? ' (questions on topics no longer in the syllabus, or that need a printed figure, are left out)' : ''}</span></td><td>${lastResult(paperTitle(p))}</td><td><button class="btn ${mockHistory(paperTitle(p)).length ? '' : 'primary'}" data-past="${p.key}">${mockHistory(paperTitle(p)).length ? 'Retake' : 'Start'}</button></td></tr>`).join('')}
-      </tbody></table></div>` : ''}
+      <p class="small mute">Real CBSE papers in their original order, one choice taken from each internal choice. Each year CBSE sets a different paper for each group of regions (a series), in three sets that share most questions; a question that repeats across sets is the same question here, so progress on it counts once. Every question is reworded in our own words; check the originals on the <a href="${SZPAPERS_LINKS.qp}" target="_blank" rel="noopener">CBSE question paper page</a> and the <a href="${SZPAPERS_LINKS.ms}" target="_blank" rel="noopener">marking schemes</a>. Objective questions are marked on screen; written answers you mark yourself against the CBSE value points.</p>
+      ${pastPaperList()}` : ''}
       <h2>Practice papers</h2>
       <div class="card"><h2 style="margin-top:0">Choose chapters</h2>
         <p class="small mute">Used by the board pattern paper and the one mark mock. Keep all chapters for a full subject mock, or pick the ones you have revised.</p>

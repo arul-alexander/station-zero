@@ -1,0 +1,387 @@
+[
+ {
+  "same": "CH03-Y2024-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH10-Y2024-S51-Q01",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH09-Y2024-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH06-Y2024-Q20a",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH06-Y2024-Q20b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-Q17",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2024-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH10-Y2024-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH07-Y2024-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH05-Y2024-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2024-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH03-Y2024-Q23",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH02-Y2024-Q22",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH05-Y2024-Q30a",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH02-Y2024-Q29a",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2024-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2024-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH01-Y2024-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH01-Y2024-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH09-Y2024-Q32",
+  "pq": "Q33"
+ },
+ {
+  "id": "CH04-Y2024-S12-Q01",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q1",
+  "model": "Fe3+ is 3d^5, a stable half-filled subshell, so +3 is iron's most stable oxidation state.",
+  "text": "The most stable oxidation state of iron is",
+  "opts": [
+   "+2",
+   "+3",
+   "+4",
+   "+6"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2024-S12-Q02",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q2",
+  "model": "The Grignard reagent adds to CO2 to give CH3COOMgBr, which on hydrolysis gives ethanoic acid, CH3COOH.",
+  "text": "CH3MgBr reacts with CO2, and the product is hydrolysed. The product is",
+  "opts": [
+   "CH3CHO",
+   "CH3COCH3",
+   "HCOOH",
+   "CH3COOH"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2024-S12-Q03",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q3",
+  "model": "Nucleotide = nitrogenous base + pentose sugar + phosphoric acid (phosphate). Base + sugar alone is a nucleoside.",
+  "text": "A nucleotide is made of",
+  "opts": [
+   "a pentose sugar and phosphoric acid",
+   "a nitrogenous base, a pentose sugar and phosphoric acid",
+   "a nitrogenous base and phosphoric acid",
+   "a pentose sugar and a nitrogenous base"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2024-S12-Q04",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q4",
+  "model": "All four have the same tertiary carbocation, so the leaving group decides: C-I is the weakest bond and I- the best leaving group, so (CH3)3C-I reacts fastest.<br>Note: the board's options left out the central carbon (printed as (CH3)3I etc.), and CBSE gave the mark to everyone who attempted it; the options here are corrected.",
+  "text": "Which alkyl halide undergoes SN1 most readily?",
+  "opts": [
+   "(CH3)3C-I",
+   "(CH3)3C-Cl",
+   "(CH3)3C-Br",
+   "(CH3)3C-F"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2024-S12-Q05",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q5",
+  "model": "For dimerisation, 2A ⇌ A2: i = 1 − α + α/2 = 1 − α/2. So 0.54 = 1 − α/2, α = 0.92.",
+  "text": "Ethanoic acid dimerises in benzene; its van't Hoff factor is 0.54. Its degree of association is",
+  "opts": [
+   "0.54",
+   "0.46",
+   "0.92",
+   "0.27"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2024-S12-Q06",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q6",
+  "model": "The slow step decides the rate: rate = k[A2], so the order is 1.",
+  "text": "A2 + B2 → 2AB goes by: A2 → A + A (slow); A + B2 → AB + B (fast); A + B → AB (fast). Its order is",
+  "opts": [
+   "1",
+   "2",
+   "0",
+   "1/2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH08-Y2024-S12-Q07",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q7",
+  "model": "Decarboxylation: C6H5COONa + NaOH (CaO) → C6H6 + Na2CO3. The product is benzene.",
+  "text": "Heating sodium benzoate with soda lime gives",
+  "opts": [
+   "benzene",
+   "benzoic acid",
+   "benzaldehyde",
+   "toluene"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH08-Y2024-S12-Q08",
+  "mch": 8,
+  "topic": "Carbonyl group: structure and nomenclature",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q8",
+  "model": "The aldehyde carbon is C1 (principal group); the ketone is at C3 as an oxo substituent: 3-oxobutanal.",
+  "text": "The IUPAC name of CH3-CO-CH2-CHO is",
+  "opts": [
+   "1-oxobutanal-3-one",
+   "1-oxobutanal",
+   "3-oxobutanal",
+   "3-oxobutanone"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2024-S12-Q09",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q9",
+  "model": "With no hydrogen on the carbinol carbon, a 3° alcohol cannot be dehydrogenated; it is dehydrated to an alkene instead.",
+  "text": "A tertiary alcohol passed over Cu at 573 K gives",
+  "opts": [
+   "an alkyne",
+   "an alkene",
+   "an aldehyde",
+   "a ketone"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2024-S12-Q11",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q11",
+  "model": "In water the ring is so activated that all ortho and para positions are brominated: a white precipitate of 2,4,6-tribromophenol.",
+  "text": "Phenol reacts with bromine water at room temperature to give",
+  "opts": [
+   "2-bromophenol",
+   "3-bromophenol",
+   "4-bromophenol",
+   "2,4,6-tribromophenol"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH08-Y2024-S12-Q14",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q14",
+  "model": "Both are true and (R) explains (A): -NO2 (−I effect) stabilises the carboxylate ion, so nitroacetic acid is the stronger acid and has the lower pKa.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): O2N-CH2-COOH has a lower pKa than CH3-COOH.<br>Reason (R): The electron-withdrawing -NO2 group makes O2N-CH2-COOH more acidic.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2024-S12-Q15",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q15",
+  "model": "(A) is true and (R) is false. Their many unpaired d electrons give strong metallic bonding, so both their atomisation enthalpies and their melting points are high.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Transition metals have high enthalpies of atomisation.<br>Reason (R): Transition metals have low melting points.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2024-S12-Q16",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q16",
+  "model": "Both are true, but (R) does not explain (A). The boiling point rises because the dissolved ions lower the vapour pressure of the water. Being colligative only says the rise depends on the number of particles.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Adding NaCl to water raises its boiling point.<br>Reason (R): Elevation of boiling point is a colligative property.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2024-S12-Q18",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q18",
+  "model": "(a) The -CHO group is oxidised: glucose → gluconic acid, HOOC-(CHOH)4-CH2OH.<br>(b) HCN adds to -CHO to give the cyanohydrin: NC-CH(OH)-(CHOH)4-CH2OH.",
+  "text": "What happens when D-glucose is treated with (a) bromine water; (b) HCN?",
+  "scheme": [
+   [
+    "(a) Gluconic acid",
+    1
+   ],
+   [
+    "(b) Cyanohydrin",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2024-S12-Q19",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q19",
+  "model": "(a) Wolff-Kishner reduction: CH3CH2COCH2CH3 + NH2NH2 → hydrazone → (KOH, heat) CH3CH2CH2CH2CH3 (pentane) + N2.<br>(b) Cannizzaro reaction (no α-H): 2(CH3)3C-CHO + conc. NaOH → (CH3)3C-CH2OH + (CH3)3C-COONa.",
+  "text": "Write equations: (a) pentan-3-one with NH2NH2, then heated with KOH in ethylene glycol; (b) two molecules of (CH3)3C-CHO with conc. NaOH.",
+  "scheme": [
+   [
+    "(a) Pentane",
+    1
+   ],
+   [
+    "(b) Alcohol + carboxylate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2024-S12-Q21",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/2",
+  "pq": "Q21",
+  "model": "Order can be zero or fractional; molecularity is always a whole number (1, 2 or 3). Order is found by experiment; molecularity is a theoretical count of colliding species. Order applies to complex reactions; molecularity applies only to elementary steps.",
+  "text": "Give two differences between order and molecularity of a reaction.",
+  "scheme": [
+   [
+    "First difference",
+    1
+   ],
+   [
+    "Second difference",
+    1
+   ]
+  ]
+ },
+ {
+  "same": "CH05-Y2024-Q30b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-Q29b",
+  "pq": "Q30 (OR)"
+ }
+]

@@ -1,0 +1,271 @@
+[
+ {
+  "same": "CH07-Y2024-S51-Q10",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH06-Y2024-S51-Q04",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q06",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH10-Y2024-S51-Q01",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q05",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH07-Y2024-S51-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH06-Y2024-S51-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH03-Y2024-S51-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH03-Y2024-S51-Q20",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q19a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q19b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH07-Y2024-S51-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q28",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH03-Y2024-S51-Q27",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH05-Y2024-S51-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q24",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q25",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2024-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2024-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH07-Y2024-S51-Q03",
+  "pq": "Q7"
+ },
+ {
+  "id": "CH09-Y2024-S52-Q06",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q6",
+  "model": "Replacing the diazo group by a halogen using the halogen acid and copper powder is the Gattermann reaction. (With CuBr/HBr it would be the Sandmeyer reaction.)",
+  "text": "Ar-N2+X- with HBr and copper powder gives Ar-Br + N2. This reaction is called the",
+  "opts": [
+   "Hofmann bromamide degradation",
+   "Gabriel phthalimide synthesis",
+   "carbylamine reaction",
+   "Gattermann reaction"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2024-S52-Q08",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q8",
+  "model": "KCl → K+ + Cl-: two ions per formula unit, so i = 2.",
+  "text": "The van't Hoff factor of KCl in solution, with complete dissociation, is",
+  "opts": [
+   "1",
+   "2",
+   "0.5",
+   "1.5"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH02-Y2024-S52-Q10",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q10",
+  "model": "Inverters need a rechargeable cell that delivers large currents: the lead storage battery.",
+  "text": "Which cell is used in an inverter?",
+  "opts": [
+   "Fuel cell",
+   "Mercury cell",
+   "Lead storage cell",
+   "Dry cell"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH06-Y2024-S52-Q11",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q11",
+  "model": "A chiral carbon carries four different groups. I has two CH3 groups, so it is not chiral. II, III and IV each have four different groups (D and H count as different).",
+  "text": "In which molecules is the marked carbon C* chiral? I: C*(CH3)(CH3)(Br)(H); II: C*(H)(CH3)(Cl)(Br); III: C*(D)(I)(CH2CH3)(CH3); IV: C*(CH3)(CH2CH3)(H)(D).",
+  "opts": [
+   "I, II, III",
+   "II, III, IV",
+   "I, II, III, IV",
+   "I, III, IV"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2024-S52-Q12",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q12",
+  "model": "Order is found by experiment; it need not match the stoichiometric coefficients unless the reaction is known to be elementary.",
+  "text": "For the reaction A + 2B → C + D, the order of reaction is",
+  "opts": [
+   "1 with respect to A",
+   "2 with respect to B",
+   "cannot be predicted: order is found by experiment",
+   "3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2024-S52-Q17",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q17",
+  "model": "(a) When the same quantity of electricity passes through different electrolytes, the masses of substances liberated are proportional to their chemical equivalent weights (molar mass ÷ number of electrons needed to reduce the cation).<br>(b) The slow attack on a metal surface by its surroundings (air, moisture) that turns it into oxides or other compounds, e.g. rusting of iron. It is an electrochemical process.",
+  "text": "Define (a) Faraday's second law of electrolysis; (b) corrosion.",
+  "scheme": [
+   [
+    "(a) Statement",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S52-Q21",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q21",
+  "model": "Monosaccharides: fructose, glucose.<br>Disaccharides: lactose (glucose + galactose), maltose (glucose + glucose).",
+  "text": "Classify as monosaccharides or disaccharides: fructose, lactose, glucose, maltose.",
+  "scheme": [
+   [
+    "Monosaccharides",
+    1
+   ],
+   [
+    "Disaccharides",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S52-Q28",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/5/2",
+  "pq": "Q28",
+  "model": "(a) CN- is an ambidentate nucleophile: it can attack through C (giving R-CN, the main product with ionic NaCN/KCN) or through N (giving R-NC).<br>(b) The C-X bond has partial double bond character from resonance with the ring, the carbon is sp2 (shorter, stronger bond), the phenyl cation is unstable, and the electron-rich ring repels nucleophiles.<br>(c) It ionises to the benzyl carbocation, C6H5CH2+, which is stabilised by resonance with the ring.",
+  "text": "Account for: (a) haloalkanes react with NaCN to give both cyanides and isocyanides; (b) haloarenes do not easily undergo nucleophilic substitution; (c) benzyl chloride reacts by SN1.",
+  "scheme": [
+   [
+    "(a) Ambidentate CN-",
+    1
+   ],
+   [
+    "(b) Partial double bond / sp2",
+    1
+   ],
+   [
+    "(c) Resonance-stabilised benzyl cation",
+    1
+   ]
+  ]
+ }
+]

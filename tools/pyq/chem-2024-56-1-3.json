@@ -1,0 +1,419 @@
+[
+ {
+  "same": "CH03-Y2024-Q09",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH06-Y2024-Q20a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH06-Y2024-Q20b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH03-Y2024-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH02-Y2024-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH06-Y2024-Q25",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH05-Y2024-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH08-Y2024-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH07-Y2024-Q26",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2024-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH02-Y2024-Q29a",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2024-Q30a",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH09-Y2024-Q32",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2024-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2024-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH01-Y2024-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH01-Y2024-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2024-S13-Q01",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q1",
+  "model": "Dichromate and chromate interconvert with pH: Cr2O7^2- + 2OH- ⇌ 2CrO4^2- + H2O. Chromate is favoured in basic medium, so this equilibrium (written towards CrO4^2-) exists in basic medium.",
+  "text": "The equilibrium Cr2O7^2- ⇌ 2CrO4^2-",
+  "opts": [
+   "exists in basic medium",
+   "exists in acidic medium",
+   "exists in neutral medium",
+   "does not exist"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH08-Y2024-S13-Q02",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q2",
+  "model": "Electron-withdrawing groups stabilise the carboxylate ion. -NO2 is the strongest withdrawer here, so p-nitrobenzoic acid is the strongest; -OH (electron releasing by resonance) weakens the acid.",
+  "text": "Which is the strongest acid?",
+  "opts": [
+   "p-Cl-C6H4-COOH",
+   "p-HO-C6H4-COOH",
+   "C6H5COOH",
+   "p-O2N-C6H4-COOH"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2024-S13-Q03",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q3",
+  "model": "Maltose is two α-D-glucose units joined by a C1-C4 glycosidic link.",
+  "text": "Maltose is made of",
+  "opts": [
+   "glucose and fructose",
+   "glucose and galactose",
+   "glucose and glucose",
+   "glucose and ribose"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2024-S13-Q04",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q4",
+  "model": "Maximum boiling azeotropes come from large negative deviation. Chloroform and acetone hydrogen bond to each other, giving negative deviation. CS2-acetone and ethanol-acetone show positive deviation; benzene-toluene is nearly ideal.",
+  "text": "Which pair forms a maximum boiling azeotrope?",
+  "opts": [
+   "CS2 and acetone",
+   "Benzene and toluene",
+   "Ethanol and acetone",
+   "Chloroform and acetone"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2024-S13-Q05",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q5",
+  "model": "Rate = k[R]^0 = k: the rate does not depend on the concentration of the reactant.",
+  "text": "The rate of a zero order reaction does not depend on",
+  "opts": [
+   "the presence of light",
+   "the concentration of the reactant",
+   "the temperature",
+   "the pressure"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2024-S13-Q07",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q7",
+  "model": "Allyl chloride, CH2=CH-CH2-Cl, reacts fastest: the allylic carbocation (SN1) and the SN2 transition state are both stabilised by the adjacent double bond. Chlorobenzene and vinyl chloride have C-Cl bonds with partial double bond character and hardly react.",
+  "text": "Which is the most reactive in nucleophilic substitution?",
+  "opts": [
+   "Chlorobenzene",
+   "CH3CH2CH2Cl",
+   "CH2=CH-Cl",
+   "CH2=CH-CH2-Cl"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH08-Y2024-S13-Q08",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q8",
+  "model": "Tollens' reagent oxidises only the aldehyde group; the ketone is unchanged. In the alkaline reagent the acid is present as its anion: 4-oxocyclohexane-1-carboxylate.",
+  "text": "4-Oxocyclohexane-1-carbaldehyde (a cyclohexanone with a -CHO group at C4) is treated with Tollens' reagent, [Ag(NH3)2]+ OH-. The product X is",
+  "opts": [
+   "4-hydroxycyclohexane-1-carbaldehyde",
+   "4-oxocyclohexane-1-carboxylate ion",
+   "4-(hydroxymethyl)cyclohexan-1-one",
+   "4-(hydroxymethyl)cyclohexan-1-ol"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2024-S13-Q09",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q9",
+  "model": "Carboxylic acids are strongly associated by hydrogen bonding (dimers), so CH3COOH boils highest (391 K).",
+  "text": "Which has the highest boiling point?",
+  "opts": [
+   "CH3CHO",
+   "CH3COCl",
+   "CH3COCH3",
+   "CH3COOH"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2024-S13-Q10",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q10",
+  "model": "Resonance of the O lone pair with the ring gives the C-OH bond partial double bond character, so it is hard to break.",
+  "text": "Phenol does not easily undergo nucleophilic substitution because",
+  "opts": [
+   "the C-OH bond has partial double bond character",
+   "the C-C bonds have partial double bond character",
+   "phenol is acidic",
+   "the phenoxide ion is unstable"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2024-S13-Q11",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q11",
+  "model": "Methanal adds one CH2OH carbon: R-MgBr + HCHO → R-CH2OH. For (CH3)2CH-CH2OH, R = (CH3)2CH-, so the reagent is isopropylmagnesium bromide.",
+  "text": "Which Grignard reagent, with methanal and then water, gives (CH3)2CH-CH2-OH (2-methylpropan-1-ol)?",
+  "opts": [
+   "(CH3)2CH-CH2MgBr",
+   "CH3MgBr",
+   "(CH3)2CHMgBr",
+   "CH3CH2CH2MgBr"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2024-S13-Q12",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q12",
+  "model": "Proteins are polymers of α-amino acids joined by peptide bonds, so complete hydrolysis gives α-amino acids.",
+  "text": "All proteins on hydrolysis give",
+  "opts": [
+   "enzymes",
+   "α-amino acids",
+   "glucose",
+   "polypeptides"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2024-S13-Q13",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A): the stronger −I effect of F stabilises the carboxylate ion more.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Fluoroacetic acid is a stronger acid than chloroacetic acid.<br>Reason (R): F withdraws electrons more strongly than Cl.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2024-S13-Q14",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q14",
+  "model": "(A) is true and (R) is false. -NO2 is electron withdrawing; it pulls the N lone pair into the ring and weakens the base. -CH3 in p-toluidine donates electrons.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): p-Nitroaniline is a weaker base than p-toluidine.<br>Reason (R): The electron-donating -NO2 group in p-nitroaniline makes it a weaker base.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2024-S13-Q15",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q15",
+  "model": "(A) is false and (R) is true. Because the interactions are the same, no heat is absorbed or released on mixing: ΔmixH = 0 (and ΔmixV = 0) for an ideal solution.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): ΔmixH for an ideal solution is not zero.<br>Reason (R): In an ideal solution, A-B interactions are the same as A-A and B-B interactions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2024-S13-Q16",
+  "mch": 4,
+  "topic": "Lanthanoids and the lanthanoid contraction",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q16",
+  "model": "(A) is true and (R) is false. They are hard to separate because the lanthanoid contraction makes their radii almost identical (160 and 159 pm). Neither is radioactive.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Zr and Hf are difficult to separate.<br>Reason (R): Zr and Hf are radioactive.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2024-S13-Q17",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q17",
+  "model": "(a) It forms an oxime: CHO-(CHOH)4-CH2OH + NH2OH → HO-N=CH-(CHOH)4-CH2OH + H2O.<br>(b) All five -OH groups are acetylated: glucose pentaacetate, CHO-(CHOCOCH3)4-CH2OCOCH3.",
+  "text": "What happens when D-glucose is treated with (a) NH2OH; (b) acetic anhydride?",
+  "scheme": [
+   [
+    "(a) Oxime",
+    1
+   ],
+   [
+    "(b) Pentaacetate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2024-S13-Q19",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q19",
+  "model": "(a) [R] = [R]0 − kt is linear in t for a zero order reaction. Unit of k: mol L-1 s-1.<br>(b) Slope = −k.",
+  "text": "For R → P, a plot of [R] against time is a straight line falling from [R]0. (a) Give the order and the unit of k. (b) What is the slope?",
+  "scheme": [
+   [
+    "(a) Zero order",
+    0.5
+   ],
+   [
+    "(a) mol L-1 s-1",
+    0.5
+   ],
+   [
+    "(b) −k",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2024-S13-Q20",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/1/3",
+  "pq": "Q20",
+  "model": "(a) CH3CHO + H2N-NH-C6H3(NO2)2 → CH3CH=N-NH-C6H3(NO2)2 (ethanal 2,4-DNP derivative, orange-red) + H2O.<br>(b) Clemmensen reduction: CH3COCH3 + 4[H] → CH3CH2CH3 + H2O.",
+  "text": "Write equations: (a) ethanal with 2,4-dinitrophenylhydrazine; (b) propanone with Zn(Hg) and conc. HCl.",
+  "scheme": [
+   [
+    "(a) 2,4-DNP derivative",
+    1
+   ],
+   [
+    "(b) Propane",
+    1
+   ]
+  ]
+ },
+ {
+  "same": "CH02-Y2024-Q29b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "CH05-Y2024-Q30b",
+  "pq": "Q30 (OR)"
+ }
+]

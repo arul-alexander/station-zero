@@ -1,0 +1,337 @@
+[
+ {
+  "same": "CH10-Y2024-S41-Q03",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q04",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH04-Y2024-S41-Q06",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH06-Y2024-S41-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH04-Y2024-S41-Q12",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH07-Y2024-S41-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH03-Y2024-S41-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH10-Y2024-S41-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q20a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q20b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH07-Y2024-S41-Q24",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q25",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2024-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH09-Y2024-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH09-Y2024-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2024-S41-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH01-Y2024-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH01-Y2024-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q02",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH03-Y2024-S41-Q28",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q23",
+  "pq": "Q28"
+ },
+ {
+  "id": "CH02-Y2024-S43-Q01",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q1",
+  "model": "Kohlrausch's law, counting each ion: Λ°m = 2λ°(Al3+) + 3λ°(SO4^2-) = 2 × 189 + 3 × 160 = 378 + 480 = 858 S cm2 mol-1.",
+  "text": "λ°(Al3+) = 189 and λ°(SO4^2-) = 160 S cm2 mol-1. Λ°m of Al2(SO4)3 is",
+  "opts": [
+   "198 S cm2 mol-1",
+   "858 S cm2 mol-1",
+   "588 S cm2 mol-1",
+   "891 S cm2 mol-1"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2024-S43-Q07",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q7",
+  "model": "The Boltzmann factor e^(−Ea/RT) is the fraction of molecules with energy ≥ Ea. A is the frequency factor and A e^(−Ea/RT) is k itself.",
+  "text": "In k = A e^(−Ea/RT), the fraction of molecules with energy equal to or above Ea is",
+  "opts": [
+   "A",
+   "e^(−Ea/RT)",
+   "k",
+   "A e^(−Ea/RT)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2024-S43-Q08",
+  "mch": 9,
+  "topic": "Classification, nomenclature and structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q8",
+  "model": "A primary amine has one carbon group on N, -NH2: C2H5NH2. (C2H5)2NH is secondary; (C2H5)3N and (CH3)3N are tertiary.",
+  "text": "Which is a primary amine?",
+  "opts": [
+   "(C2H5)3N",
+   "(C2H5)2NH",
+   "C2H5NH2",
+   "(CH3)3N"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2024-S43-Q13",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q13",
+  "model": "A is true. R is false: the phenoxide ion is the more stable one, because its negative charge is delocalised over the ring; the alkoxide charge stays on O (and +I alkyl groups make it worse).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenols are stronger acids than alcohols.<br>Reason (R): The alkoxide ion is more stable than the phenoxide ion.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2024-S43-Q17",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q17",
+  "model": "(a) The time in which the concentration of a reactant falls to half its initial value.<br>(b) Collisions that lead to products: the molecules collide with at least the threshold energy and with the proper orientation.",
+  "text": "Define (a) half-life (t1/2) of a reaction; (b) effective collisions.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2024-S43-Q18",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q18",
+  "model": "ΔTf = 273.15 − 270.67 = 2.48 K.<br>M = Kf × w2 × 1000 / (w1 × ΔTf) = 1.86 × 60 × 1000 / (250 × 2.48) = 111 600 / 620 = 180 g mol-1.",
+  "text": "60 g of a non-volatile solute in 250 g of water freezes at 270.67 K. Find the molar mass of the solute. (Kf of water = 1.86 K kg mol-1)",
+  "scheme": [
+   [
+    "Formula",
+    0.5
+   ],
+   [
+    "ΔTf and substitution",
+    1
+   ],
+   [
+    "M = 180 g mol-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S43-Q19",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q19",
+  "model": "(a) (CH3)3C-Br: it ionises to a tertiary carbocation, which is far more stable than the primary ethyl cation.<br>(b) Chloromethane &lt; bromomethane &lt; dibromomethane &lt; bromoform: boiling point rises with molar mass and the number of heavy halogen atoms (stronger van der Waals forces).",
+  "text": "(a) Which reacts faster by SN1, (CH3)3C-Br or CH3CH2Br? Why?<br>(b) Arrange in increasing boiling point: bromoform, dibromomethane, chloromethane, bromomethane.",
+  "scheme": [
+   [
+    "(a) Tertiary bromide, stable carbocation",
+    1
+   ],
+   [
+    "(b) Correct order",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S43-Q21",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q21",
+  "model": "(a) Both end groups (-CHO and -CH2OH) are oxidised: saccharic (glucaric) acid, HOOC-(CHOH)4-COOH.<br>(b) DNA is a double helix; RNA is single stranded. (Also: DNA has deoxyribose and thymine, RNA has ribose and uracil.)",
+  "text": "(a) What happens when glucose reacts with nitric acid? Write the equation.<br>(b) Give one structural difference between DNA and RNA.",
+  "scheme": [
+   [
+    "(a) Saccharic acid equation",
+    1
+   ],
+   [
+    "(b) One difference",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2024-S43-Q22",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q22",
+  "model": "(a) cis: the two Cl on adjacent corners of the square (and the two NH3 adjacent); trans: the two Cl opposite each other across Pt.<br>(b) Weak field, high spin: t2g^3 eg^2.<br>(c) A ligand with two different donor atoms that binds through only one of them at a time, e.g. NO2- (N or O), SCN- (S or N).<br>Note: the board paper printed the complex as [Pt(NH3)2Cl2]2+; the square planar Pt(II) complex drawn in the scheme is neutral.",
+  "text": "(a) Draw the geometrical isomers of the square planar complex [Pt(NH3)2Cl2].<br>(b) Write the configuration of a d5 ion when Δo &lt; P.<br>(c) What is an ambidentate ligand?",
+  "scheme": [
+   [
+    "(a) cis and trans",
+    1
+   ],
+   [
+    "(b) t2g^3 eg^2",
+    1
+   ],
+   [
+    "(c) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S43-Q26",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q26",
+  "model": "(a) The oxide (-O-) link that joins two monosaccharide units, formed between the anomeric carbon of one and an -OH of the other with loss of water.<br>(b) The sequence in which amino acids are joined in the polypeptide chain(s) of a protein.<br>(c) Carbohydrates that give two monosaccharide units on hydrolysis, e.g. sucrose, maltose, lactose.",
+  "text": "Define (a) glycosidic linkage; (b) primary structure of a protein; (c) disaccharides.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(c) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S43-Q27",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/3",
+  "pq": "Q27",
+  "model": "(a) 4-Chlorobut-1-ene.<br>(b) ROH + SOCl2 → RCl + SO2↑ + HCl↑: both by-products are gases that escape, leaving a pure alkyl chloride.<br>(c) CN- replaces Br: CH3Br + KCN → CH3CN (ethanenitrile) + KBr.",
+  "text": "(a) Give the IUPAC name of CH2=CH-CH2-CH2-Cl.<br>(b) Why is thionyl chloride preferred for making alkyl chlorides from alcohols?<br>(c) What happens when methyl bromide reacts with KCN?",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) Gaseous by-products",
+    1
+   ],
+   [
+    "(c) Ethanenitrile",
+    1
+   ]
+  ]
+ }
+]

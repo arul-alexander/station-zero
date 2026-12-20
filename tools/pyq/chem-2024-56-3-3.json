@@ -1,0 +1,407 @@
+[
+ {
+  "same": "CH01-Y2024-S31-Q17a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q17b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH03-Y2024-S31-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH06-Y2024-S31-Q25",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH03-Y2024-S31-Q24",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH07-Y2024-S31-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q22",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH04-Y2024-S31-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2024-S31-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH09-Y2024-S31-Q28",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q23",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH05-Y2024-S31-Q33",
+  "pq": "Q32"
+ },
+ {
+  "id": "CH05-Y2024-S33-Q01",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q1",
+  "model": "SCN- can bind through S (thiocyanato-S) or through N (thiocyanato-N, isothiocyanato). CO, NH3 and H2O each have only one donor atom that binds.",
+  "text": "Which is an ambidentate ligand?",
+  "opts": [
+   "CO",
+   "SCN-",
+   "NH3",
+   "H2O"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2024-S33-Q02",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q2",
+  "model": "One Cl- is ionisable, so the complex is [Co(NH3)4Cl2]Cl. Four NH3 and two Cl- are in the coordination sphere: secondary valency 6.",
+  "text": "Adding AgNO3 to 1 mol of CoCl3·4NH3 precipitates 1 mol AgCl. The secondary valency of Co is",
+  "opts": [
+   "6",
+   "4",
+   "3",
+   "7"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2024-S33-Q03",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q3",
+  "model": "Zn (3d10 4s2) has no unpaired d electrons for metallic bonding, so its metallic bonds are weakest and ΔaH° is the lowest in the series.",
+  "text": "Which 3d element has the lowest enthalpy of atomisation, ΔaH°?",
+  "opts": [
+   "Sc",
+   "Cr",
+   "Cu",
+   "Zn"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2024-S33-Q04",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q4",
+  "model": "SOCl2 replaces the alcoholic -OH (on the sp3 CH2) by Cl. The phenolic -OH has partial double bond character with the ring and is not replaced: HO-C6H4-CH2Cl.",
+  "text": "4-(Hydroxymethyl)phenol, HO-C6H4-CH2OH, is treated with SOCl2. The main product is",
+  "opts": [
+   "Cl-C6H4-CH2Cl",
+   "HO-C6H4-CH2Cl (4-(chloromethyl)phenol)",
+   "Cl-C6H4-CH2OH",
+   "HO-C6H4-CH2OH with Cl added to the ring"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2024-S33-Q05",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q5",
+  "model": "R-MgBr + HCHO → R-CH2OH. For C6H11-CH2OH, R is cyclohexyl, so the reagent is cyclohexylmagnesium bromide.",
+  "text": "Which Grignard reagent, with methanal and then water, gives cyclohexylmethanol, C6H11-CH2OH?",
+  "opts": [
+   "C6H11-CH2MgBr",
+   "C6H11-CH2CH2MgBr",
+   "C6H5MgBr",
+   "C6H11-MgBr"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2024-S33-Q06",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q6",
+  "model": "HI first gives CH3I + CH3OH. With excess HI, the methanol is also converted to CH3I, so the final product is 2CH3I (+ H2O).",
+  "text": "Dimethyl ether, CH3-O-CH3, is heated with excess HI. The products are",
+  "opts": [
+   "CH3OH + CH3I",
+   "2CH3OH",
+   "2CH3I",
+   "CH3I + CH4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2024-S33-Q07",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q7",
+  "model": "Hinsberg's reagent needs an N-H bond. Triethylamine, (C2H5)3N, is tertiary and has none, so it does not react.",
+  "text": "Which compound does NOT react with benzenesulphonyl chloride?",
+  "opts": [
+   "(C2H5)3N",
+   "C2H5NH2",
+   "(C2H5)2NH",
+   "C6H5NH2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2024-S33-Q08",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q8",
+  "model": "Vitamin C (ascorbic acid) deficiency causes scurvy: bleeding gums.",
+  "text": "Scurvy is caused by a lack of vitamin",
+  "opts": [
+   "E",
+   "A",
+   "C",
+   "D"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2024-S33-Q10",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q10",
+  "model": "t1/2 = 0.693/k = 0.693/3 = 0.231 min.",
+  "text": "A first order reaction has k = 3 min-1. Its half-life is",
+  "opts": [
+   "0.693 min",
+   "2.31 min",
+   "6.93 min",
+   "0.231 min"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2024-S33-Q11",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q11",
+  "model": "The mercury cell gives a constant voltage (about 1.35 V) over its life and is small, so it is used in hearing aids and watches.",
+  "text": "Which cell is used in hearing aids?",
+  "opts": [
+   "Dry cell",
+   "Mercury cell",
+   "Nickel-cadmium cell",
+   "Fuel cell"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2024-S33-Q12",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q12",
+  "model": "-NH2 strongly activates the ring, so all ortho and para positions are brominated at once: a white precipitate of 2,4,6-tribromoaniline.",
+  "text": "Aniline reacts with bromine water to give",
+  "opts": [
+   "o-bromoaniline",
+   "2,4,6-tribromoaniline",
+   "m-bromoaniline",
+   "p-bromoaniline"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2024-S33-Q13",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q13",
+  "model": "Both are true, but R is only the definition of an ideal solution; it does not explain why ΔmixH and ΔmixV are zero (that follows from A-B interactions being equal to A-A and B-B). The board keys B.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): ΔmixH and ΔmixV are zero for an ideal solution.<br>Reason (R): A solution that obeys Raoult's law over the whole concentration range is called ideal.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2024-S33-Q14",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q14",
+  "model": "A is false: rate rises with temperature (roughly doubling for every 10 K for many reactions). R is true and is why the rate rises.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The rate of reaction falls as temperature rises.<br>Reason (R): The number of effective collisions rises with temperature.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2024-S33-Q15",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q15",
+  "model": "Both are true and R explains A: phenol neutralises NaOH (alcohols do not), which shows it is acidic.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenol reacts with aqueous NaOH to give sodium phenoxide.<br>Reason (R): This reaction shows that phenol is acidic.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2024-S33-Q16",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q16",
+  "model": "Both are true and R explains A: O is more electronegative than N, so O-H···O hydrogen bonds are stronger than N-H···N.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Butan-1-ol boils at a higher temperature than butan-1-amine.<br>Reason (R): Butan-1-ol is more polar and forms stronger intermolecular hydrogen bonds than butan-1-amine.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2024-S33-Q17",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q17",
+  "model": "(a) Glucose is reduced to n-hexane: CHO-(CHOH)4-CH2OH + HI, heat → CH3-(CH2)4-CH3. This shows the six carbons are in a straight chain.<br>(b) All five -OH groups are acetylated: glucose pentaacetate, CHO-(CHOCOCH3)4-CH2OCOCH3.",
+  "text": "Write the reaction of glucose with (a) HI (prolonged heating); (b) acetic anhydride.",
+  "scheme": [
+   [
+    "(a) n-Hexane",
+    1
+   ],
+   [
+    "(b) Pentaacetate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2024-S33-Q20",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q20",
+  "model": "(a) Manganate disproportionates in acid: 3MnO4^2- + 4H+ → 2MnO4- + MnO2 + 2H2O.<br>(b) Cr2O7^2- + 14H+ + 6Fe2+ → 2Cr3+ + 6Fe3+ + 7H2O.",
+  "text": "Complete and balance: (a) 3MnO4^2- + 4H+ →; (b) Cr2O7^2- + 14H+ + 6Fe2+ →",
+  "scheme": [
+   [
+    "(a) Balanced equation",
+    1
+   ],
+   [
+    "(b) Balanced equation",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S33-Q21",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/3",
+  "pq": "Q21",
+  "model": "(a) 1-Chlorobutane: it is a primary halide, so the carbon under attack is less hindered for the backside approach of the nucleophile.<br>(b) -NO2 withdraws electrons and, from o/p positions, delocalises the negative charge of the carbanion (Meisenheimer) intermediate onto its oxygens, stabilising it.",
+  "text": "(a) Which reacts faster by SN2, 1-chlorobutane or 2-chlorobutane? Why?<br>(b) Why do nitro groups at ortho and para positions make haloarenes more reactive to nucleophilic substitution?",
+  "scheme": [
+   [
+    "(a) 1-Chlorobutane, less steric hindrance",
+    1
+   ],
+   [
+    "(b) Stabilises carbanion by resonance",
+    1
+   ]
+  ]
+ }
+]

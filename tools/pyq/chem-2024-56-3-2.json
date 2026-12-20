@@ -1,0 +1,407 @@
+[
+ {
+  "same": "CH01-Y2024-S31-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q17a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q17b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH03-Y2024-S31-Q18",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH07-Y2024-S31-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2024-S31-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2024-S31-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q23",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2024-S31-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH04-Y2024-S31-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2024-S31-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2024-S31-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH05-Y2024-S32-Q01",
+  "mch": 5,
+  "topic": "Structural isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q1",
+  "model": "Linkage isomerism needs an ambidentate ligand. NO2- can bind through N (nitrito-N) or through O (nitrito-O).",
+  "text": "Which ligand can give linkage isomerism?",
+  "opts": [
+   "NH3",
+   "SO4^2-",
+   "NO2-",
+   "C2O4^2-"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2024-S32-Q02",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q2",
+  "model": "Both Cl- are ionisable, so the complex is [Ni(NH3)4]Cl2. The four NH3 ligands make the secondary valency (coordination number) 4.",
+  "text": "Adding AgNO3 to 1 mol of NiCl2·4NH3 precipitates 2 mol AgCl. The secondary valency of Ni is",
+  "opts": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2024-S32-Q03",
+  "mch": 4,
+  "topic": "Catalysis, complexes, interstitial compounds and alloys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q3",
+  "model": "Atoms of similar size can replace one another in the crystal lattice. Transition metal radii are very close, so they form alloys easily.",
+  "text": "Transition elements form alloys readily because they have",
+  "opts": [
+   "the same electronic configuration",
+   "the same enthalpies of atomisation",
+   "the same oxidation states",
+   "nearly the same atomic size"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2024-S32-Q04",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q4",
+  "model": "Free radical bromination is highly selective for the most stable (tertiary) radical, so H on the ring carbon carrying CH3 is replaced: 1-bromo-1-methylcyclobutane.",
+  "text": "Methylcyclobutane is treated with Br2 in UV light. The major product is",
+  "opts": [
+   "1-bromo-2-methylcyclobutane",
+   "1-bromo-1-methylcyclobutane",
+   "(bromomethyl)cyclobutane",
+   "1-bromo-3-methylcyclobutane"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2024-S32-Q05",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q5",
+  "model": "-CH3 releases electrons and destabilises the phenoxide ion, so p-cresol is the weakest acid and has the highest pKa. Nitro groups raise acidity; picric acid is the strongest.",
+  "text": "Which has the highest pKa (is the weakest acid)?",
+  "opts": [
+   "p-Nitrophenol",
+   "m-Nitrophenol",
+   "p-Cresol",
+   "2,4,6-Trinitrophenol"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2024-S32-Q06",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q6",
+  "model": "The O-aryl bond has partial double bond character and phenyl cannot undergo SN1 or SN2, so I- attacks the methyl carbon: C6H5-OH + CH3-I.",
+  "text": "Anisole, C6H5-O-CH3, is heated with HI. The products are",
+  "opts": [
+   "C6H5-I + CH3-OH",
+   "C6H5-OH + CH3-I",
+   "C6H5-OH + CH3-OH",
+   "C6H5-I + CH3-I"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2024-S32-Q07",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q7",
+  "model": "A secondary amine gives C6H5SO2-N(CH3)2, which has no H on N and so is not acidic: insoluble in alkali. Primary amines give alkali-soluble sulphonamides; tertiary amines do not react.",
+  "text": "Which amine reacts with benzenesulphonyl chloride to give a product that does not dissolve in alkali?",
+  "opts": [
+   "(CH3)3N",
+   "(CH3)2NH",
+   "CH3CH2NH2",
+   "C6H5NH2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2024-S32-Q08",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q8",
+  "model": "Only primary amines (aliphatic or aromatic) give the isocyanide test with CHCl3 and alcoholic KOH. C2H5NH2 is primary; the others are secondary or tertiary.",
+  "text": "Which amine gives the carbylamine reaction?",
+  "opts": [
+   "C2H5NH2",
+   "(C2H5)2NH",
+   "(C2H5)3N",
+   "C6H5-NH-CH3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2024-S32-Q09",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q9",
+  "model": "Vitamin A deficiency causes night blindness and xerophthalmia.",
+  "text": "Night blindness is caused by a lack of vitamin",
+  "opts": [
+   "B",
+   "C",
+   "K",
+   "A"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2024-S32-Q11",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q11",
+  "model": "For a first order reaction t1/2 = 0.693/k, which does not depend on concentration.",
+  "text": "Doubling the initial concentration of the reactant leaves the half-life unchanged. The order of reaction is",
+  "opts": [
+   "first",
+   "second",
+   "zero",
+   "third"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2024-S32-Q12",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q12",
+  "model": "The lead storage battery can be recharged by passing current in the opposite direction. Dry and mercury cells are primary cells.",
+  "text": "Which is a secondary (rechargeable) cell?",
+  "opts": [
+   "Dry cell",
+   "Lead storage cell",
+   "Mercury cell",
+   "Daniell cell"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2024-S32-Q13",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q13",
+  "model": "A is false: ΔmixH = 0 and ΔmixV = 0 hold only for ideal solutions. R is true, and is why non-ideal solutions have non-zero ΔmixH and ΔmixV.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): ΔmixH and ΔmixV are zero for non-ideal solutions.<br>Reason (R): In non-ideal solutions, solute-solvent interactions differ from pure solute-solute and solvent-solvent interactions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2024-S32-Q14",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q14",
+  "model": "Both are true and R explains A: at higher temperature more molecules have energy ≥ Ea, so the fraction of effective collisions rises.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The rate of reaction rises with temperature.<br>Reason (R): More collisions are effective at higher temperature.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2024-S32-Q15",
+  "mch": 7,
+  "topic": "Physical properties: boiling point and solubility",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q15",
+  "model": "A is true: ethanol molecules hydrogen bond through their -OH groups. R is false: dimethyl ether has no O-H, so its molecules cannot hydrogen bond to each other.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Ethanol boils at a higher temperature than dimethyl ether.<br>Reason (R): Dimethyl ether molecules are associated by hydrogen bonding.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2024-S32-Q16",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q16",
+  "model": "A is false: aniline does not undergo Friedel-Crafts. R is true and is the reason: the salt puts a positive charge on N, which strongly deactivates the ring.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aniline undergoes the Friedel-Crafts reaction.<br>Reason (R): Aniline forms a salt with AlCl3, the Lewis acid used in the Friedel-Crafts reaction.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2024-S32-Q17",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q17",
+  "model": "(a) Oxime: CHO-(CHOH)4-CH2OH + NH2OH → HO-N=CH-(CHOH)4-CH2OH + H2O.<br>(b) Bromine water oxidises -CHO to -COOH: gluconic acid, HOOC-(CHOH)4-CH2OH.",
+  "text": "Write the reaction of glucose with (a) NH2OH; (b) bromine water.",
+  "scheme": [
+   [
+    "(a) Glucose oxime",
+    1
+   ],
+   [
+    "(b) Gluconic acid",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2024-S32-Q18",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q18",
+  "model": "(a) 2KMnO4 → K2MnO4 + MnO2 + O2.<br>(b) 2MnO4- + 5C2O4^2- + 16H+ → 2Mn2+ + 10CO2 + 8H2O.",
+  "text": "Complete and balance: (a) KMnO4 on heating; (b) 2MnO4- + 5C2O4^2- + 16H+ →",
+  "scheme": [
+   [
+    "(a) Balanced equation",
+    1
+   ],
+   [
+    "(b) Balanced equation",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S32-Q20",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/3/2",
+  "pq": "Q20",
+  "model": "(a) (CH3)3CBr: it gives a tertiary carbocation, which is more stable (three +I methyl groups and hyperconjugation) than the secondary one.<br>(b) In chlorobenzene the C-Cl carbon is sp2, more electronegative than the sp3 carbon of cyclohexyl chloride, and resonance gives C-Cl partial double bond character. Both make the C-Cl bond less polar.",
+  "text": "(a) Which reacts faster by SN1, (CH3)2CHBr or (CH3)3CBr? Why?<br>(b) Why is the dipole moment of chlorobenzene lower than that of cyclohexyl chloride?",
+  "scheme": [
+   [
+    "(a) Tertiary bromide, stable 3° carbocation",
+    1
+   ],
+   [
+    "(b) sp2 carbon / resonance",
+    1
+   ]
+  ]
+ },
+ {
+  "same": "CH09-Y2024-S31-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH01-Y2024-S31-Q22",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH05-Y2024-S31-Q33",
+  "pq": "Q31"
+ }
+]

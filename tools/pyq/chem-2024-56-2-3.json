@@ -1,0 +1,362 @@
+[
+ {
+  "same": "CH01-Y2024-S21-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q19a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q19b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH03-Y2024-S21-Q18",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH01-Y2024-S21-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH07-Y2024-S21-Q24",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH06-Y2024-S21-Q25",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH01-Y2024-S21-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2024-S21-Q28",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH09-Y2024-S21-Q22",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2024-S21-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2024-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2024-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH05-Y2024-S21-Q31",
+  "pq": "Q33"
+ },
+ {
+  "id": "CH04-Y2024-S23-Q01",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q1",
+  "model": "Oxidising power rises with the oxidation state of the metal across the series: VO2+ (V +5) &lt; Cr2O7^2- (Cr +6) &lt; MnO4- (Mn +7).",
+  "text": "Which order of oxidising power (increasing) is correct for these 3d oxo-ions?",
+  "opts": [
+   "MnO4- &lt; Cr2O7^2- &lt; VO2+",
+   "Cr2O7^2- &lt; VO2+ &lt; MnO4-",
+   "VO2+ &lt; Cr2O7^2- &lt; MnO4-",
+   "VO2+ &lt; MnO4- &lt; Cr2O7^2-"
+  ],
+  "ans": 2
+ },
+ {
+  "same": "CH05-Y2024-S31-Q02",
+  "pq": "Q2"
+ },
+ {
+  "id": "CH05-Y2024-S23-Q03",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q3",
+  "model": "Low spin octahedral complexes pair up the d electrons and use inner (n−1)d orbitals: d2sp3. sp3d2 is the outer orbital, high spin case.",
+  "text": "Which hybridisation goes with a low spin (inner orbital) complex?",
+  "opts": [
+   "sp3d",
+   "sp3",
+   "sp3d2",
+   "d2sp3"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2024-S23-Q04",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q4",
+  "model": "CN- replaces Cl and adds one carbon: CH3CH2CH2Cl + KCN → CH3CH2CH2CN + KCl. Butyl chloride would give pentanenitrile; alcohols do not react with KCN.",
+  "text": "Butanenitrile, CH3CH2CH2CN, can be made by heating",
+  "opts": [
+   "propyl chloride with KCN",
+   "butyl chloride with KCN",
+   "propyl alcohol with KCN",
+   "butyl alcohol with KCN"
+  ],
+  "ans": 0
+ },
+ {
+  "same": "CH07-Y2024-S31-Q06",
+  "pq": "Q6"
+ },
+ {
+  "id": "CH07-Y2024-S23-Q07",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q7",
+  "model": "C3H6O2 is propanoic acid, CH3CH2COOH. Only a primary alcohol oxidises to an acid with the same carbon count, so X is propan-1-ol, CH3CH2CH2OH. Propan-2-ol gives acetone; the ether is not oxidised.",
+  "text": "Compound X, C3H8O, is oxidised by a strong oxidising agent to Y, C3H6O2. X is",
+  "opts": [
+   "CH3CH2-O-CH3",
+   "CH3CH(OH)CH3",
+   "CH3CH2CH2OH",
+   "None of these"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2024-S23-Q08",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q8",
+  "model": "Acetone and chloroform hydrogen bond to each other: negative deviation, so ΔVmix &lt; 0 and the volume is less than 60 mL.",
+  "text": "10 mL of acetone is mixed with 50 mL of chloroform. The volume of the solution is",
+  "opts": [
+   "less than 60 mL",
+   "more than 60 mL",
+   "exactly 60 mL",
+   "100 mL"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2024-S23-Q09",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q9",
+  "model": "Cell constant G* = l/A, length ÷ area, so its unit is cm-1 (or m-1).",
+  "text": "The unit of the cell constant is",
+  "opts": [
+   "ohm-1 cm-1",
+   "ohm-1",
+   "cm-1",
+   "ohm-1 cm2 mol-1"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2024-S23-Q10",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q10",
+  "model": "log[R] = log[R]0 − kt/2.303 is linear in t only for a first order reaction.",
+  "text": "For R → products, a plot of log[R] against time is a straight line of slope −1.25 s-1. The order is",
+  "opts": [
+   "one",
+   "zero",
+   "two",
+   "fractional"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2024-S23-Q11",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q11",
+  "model": "[A] = [A]0 − kt. Setting [A] = [A]0/2 gives t1/2 = [A]0/(2k).",
+  "text": "For a zero order reaction A → products, t1/2 equals ([A]0 = initial concentration, k = rate constant)",
+  "opts": [
+   "[A]0/k",
+   "2.303 log 2 / k",
+   "1/(k[A]0)",
+   "[A]0/(2k)"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2024-S23-Q13",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q13",
+  "model": "Both statements are true. The board keys B: the basicity difference comes from the N lone pair being delocalised into the ring (less available to bond with H+), and the anilinium ion losing that resonance; a bare statement that aniline is resonance stabilised is not taken as the explanation.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aniline is a weaker base than cyclohexylamine.<br>Reason (R): Aniline is resonance stabilised.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2024-S23-Q14",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q14",
+  "model": "Both are true and R explains A: water-soluble vitamins (B group and C) are excreted readily, so they must be taken regularly in the diet.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Vitamin C cannot be stored in the body.<br>Reason (R): Vitamin C dissolves in water and is quickly passed out in urine.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2024-S23-Q15",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q15",
+  "model": "A is true. R is false: ammonolysis gives a mixture of primary, secondary and tertiary amines and the quaternary salt; with excess NH3 the primary amine is the main product.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Ammonolysis of alkyl halides is the reaction of an alkyl halide with an ethanolic solution of ammonia.<br>Reason (R): Ammonolysis of alkyl halides gives mainly secondary amines.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2024-S23-Q16",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q16",
+  "model": "A is true: aniline, a Lewis base, forms a salt with the Lewis acid AlCl3, and the positive N deactivates the ring. R is false: Friedel-Crafts is electrophilic substitution.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aniline does not undergo the Friedel-Crafts reaction.<br>Reason (R): The Friedel-Crafts reaction is a nucleophilic substitution.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH06-Y2024-S23-Q17",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q17",
+  "model": "(a) CH2=CH-CH2Cl: it ionises to the allyl carbocation CH2=CH-CH2+, which is stabilised by resonance. The propyl cation is primary and unstable.<br>(b) The -NO2 group para to Cl activates the ring for nucleophilic substitution: the product is 4-nitrophenol, p-O2N-C6H4-OH (as the phenoxide before H+ is added).",
+  "text": "(a) Which reacts faster by SN1, CH3CH2CH2Cl or CH2=CH-CH2Cl? Why?<br>(b) Give the major product when 1-chloro-4-nitrobenzene is heated with NaOH at 443 K and then acidified.",
+  "scheme": [
+   [
+    "(a) Allyl chloride, resonance-stabilised carbocation",
+    1
+   ],
+   [
+    "(b) 4-Nitrophenol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S23-Q19",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q19",
+  "model": "(a) The amide bond -CO-NH- formed when the -COOH group of one α-amino acid joins the -NH2 group of another, losing water.<br>(b) Amino acids the body cannot make, so they must come from the diet.",
+  "text": "Define (a) peptide linkage; (b) essential amino acids.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "same": "CH08-Y2024-S21-Q23",
+  "pq": "Q28"
+ },
+ {
+  "id": "CH07-Y2024-S23-Q05",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/3",
+  "pq": "Q5",
+  "model": "Phenols are more acidic than alcohols because the phenoxide ion is resonance stabilised. A -NO2 group para to -OH withdraws electrons (−I and −R) and stabilises the phenoxide further, so 4-nitrophenol is the most acidic.",
+  "text": "Which is the most acidic: phenol, benzyl alcohol (C6H5CH2OH), cyclohexanol or 4-nitrophenol?",
+  "opts": [
+   "Phenol",
+   "Benzyl alcohol",
+   "Cyclohexanol",
+   "4-Nitrophenol"
+  ],
+  "ans": 3
+ }
+]

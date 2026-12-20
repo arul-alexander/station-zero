@@ -1,0 +1,267 @@
+[
+ {
+  "same": "CH01-Y2024-S51-Q12",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH03-Y2024-S51-Q08",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q06",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q05",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH06-Y2024-S51-Q04",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH07-Y2024-S51-Q03",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q02",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH10-Y2024-S51-Q01",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH03-Y2024-S51-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q19a",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q19b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH09-Y2024-S51-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH06-Y2024-S51-Q26",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH05-Y2024-S51-Q22",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH05-Y2024-S51-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2024-S51-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH01-Y2024-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2024-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2024-S51-Q31",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH07-Y2024-S51-Q10",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH06-Y2024-S51-Q09",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH02-Y2024-S51-Q11",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH02-Y2024-S33-Q11",
+  "pq": "Q6"
+ },
+ {
+  "id": "CH07-Y2024-S53-Q15",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q15",
+  "model": "A is false. R is true and is why: at the para position the +R effect of -OCH3 pushes electron density towards the O-, destabilising the phenoxide, so p-methoxyphenol is the weaker acid. At the meta position only the −I effect acts, which helps acidity.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): p-Methoxyphenol is a stronger acid than m-methoxyphenol.<br>Reason (R): The methoxy group exerts a +R effect at the ortho and para positions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2024-S53-Q16",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q16",
+  "model": "Both are true and R explains A: in SN2 the OH- attacks from the side opposite Br, through a single five-coordinate transition state, which flips the configuration (Walden inversion).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Hydrolysis of 1-bromobutane goes with inversion of configuration.<br>Reason (R): The reaction is SN2 and passes through a transition state.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2024-S53-Q18",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q18",
+  "model": "(a) The molar conductivity of an electrolyte when its concentration approaches zero (infinite dilution).<br>(b) A galvanic cell that converts the energy of combustion of a fuel (H2, CH4, CH3OH) directly into electrical energy, e.g. the H2-O2 cell.",
+  "text": "Define (a) limiting molar conductivity (Λ°m); (b) a fuel cell.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S53-Q19",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q19",
+  "model": "Monosaccharides: glucose, fructose.<br>Disaccharides: sucrose (glucose + fructose), lactose (glucose + galactose).",
+  "text": "Classify as monosaccharides or disaccharides: sucrose, lactose, glucose, fructose.",
+  "scheme": [
+   [
+    "Monosaccharides",
+    1
+   ],
+   [
+    "Disaccharides",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2024-S53-Q21",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q21",
+  "model": "k = (2.303/t) log([R]0/[R]) = (2.303/40) log(100/25) = (2.303/40) × 0.60 = 0.0345 min-1.",
+  "text": "A first order reaction is 75% complete in 40 min. Find the rate constant. (log 2 = 0.30, log 4 = 0.60)",
+  "scheme": [
+   [
+    "First order equation",
+    1
+   ],
+   [
+    "k = 0.0345 min-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2024-S53-Q27",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q27",
+  "model": "(a) Butan-2-ol, CH3CH2CH(OH)CH3 (a secondary alcohol from an aldehyde other than HCHO).<br>(b) In a non-polar solvent at low temperature, monobromination: 4-bromophenol (main) with some 2-bromophenol.<br>(c) Hydroboration-oxidation adds water anti-Markovnikov: propan-1-ol, CH3CH2CH2OH.",
+  "text": "Give the structure of the main product: (a) propanal + CH3MgBr, then hydrolysis; (b) phenol + Br2 in CS2; (c) propene + diborane, then oxidation (H2O2/OH-).",
+  "scheme": [
+   [
+    "(a) Butan-2-ol",
+    1
+   ],
+   [
+    "(b) p- and o-bromophenol",
+    1
+   ],
+   [
+    "(c) Propan-1-ol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2024-S53-Q28",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/5/3",
+  "pq": "Q28",
+  "model": "log(k2/k1) = Ea/(2.303 R) × (T2 − T1)/(T1 T2)<br>0.60 = Ea/19.15 × 20/(700 × 720)<br>Ea = 0.60 × 19.15 × 504 000 / 20 = 289 548 J mol-1 ≈ 289.5 kJ mol-1.",
+  "text": "The rate constant of a reaction becomes 4 times larger when the temperature rises from 700 K to 720 K. Find Ea. (log 2 = 0.30, log 4 = 0.60, 2.303 R = 19.15 J K-1 mol-1)",
+  "scheme": [
+   [
+    "Arrhenius equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ea ≈ 289.5 kJ mol-1 (with unit)",
+    1
+   ]
+  ]
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "same": "CH01-Y2024-S21-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH06-Y2024-S21-Q20",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH03-Y2024-S21-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q19a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q19b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH01-Y2024-S21-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH09-Y2024-S21-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH08-Y2024-S21-Q23",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH07-Y2024-S21-Q24",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH06-Y2024-S21-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH04-Y2024-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2024-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2024-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH05-Y2024-S21-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2024-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2024-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2024-S22-Q01",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q1",
+  "model": "In acid, MnO4- is reduced to Mn2+ and sulphite is oxidised to sulphate: 2MnO4- + 5SO3^2- + 6H+ → 2Mn2+ + 5SO4^2- + 3H2O.",
+  "text": "Acidified permanganate (MnO4-) oxidises sulphite ions (SO3^2-). The product is",
+  "opts": [
+   "SO2",
+   "SO4^2-",
+   "S",
+   "S2O3^2-"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2024-S22-Q02",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q2",
+  "model": "Ethane-1,2-diamine (en) is didentate. Three en ligands give 3 × 2 = 6 donor atoms, so the coordination number is 6.",
+  "text": "What is the coordination number of cobalt in [Co(en)3]3+?",
+  "opts": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2024-S22-Q03",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q3",
+  "model": "In [Co(NH3)3Cl3] all three chlorides are in the coordination sphere, and the complex is neutral, so nothing ionises. The others release 1, 2 and 3 Cl- ions.",
+  "text": "Which complex gives no ions in solution?",
+  "opts": [
+   "[Co(NH3)3Cl3]",
+   "[Co(NH3)4Cl2]Cl",
+   "[Co(NH3)5Cl]Cl2",
+   "[Co(NH3)6]Cl3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH06-Y2024-S22-Q04",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q4",
+  "model": "In a benzylic halide the halogen sits on an sp3 carbon joined directly to the benzene ring. Only C6H5-C(CH3)2-X fits (a tertiary benzylic halide). C6H5-CH2-CH2-X and C6H5-CH2-CHX-CH3 have the halogen one carbon further away, and the ring-substituted compound is an aryl halide.",
+  "text": "Which is a benzylic halide?",
+  "opts": [
+   "C6H5-CH2-CH2-X",
+   "2-halotoluene (X on the ring, next to CH3)",
+   "C6H5-C(CH3)2-X",
+   "C6H5-CH2-CH(X)-CH3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2024-S22-Q05",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q5",
+  "model": "The electron-withdrawing -NO2 group stabilises the phenoxide ion, so o-nitrophenol is more acidic than phenol. Ethanol is much weaker; -OCH3 and -CH3 release electrons and lower acidity.",
+  "text": "Phenol is a weaker acid than",
+  "opts": [
+   "ethanol",
+   "o-nitrophenol",
+   "o-methoxyphenol",
+   "o-methylphenol"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2024-S22-Q06",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q6",
+  "model": "After protonation the ether breaks by SN1 because the tertiary carbocation (CH3)3C+ is stable. I- then joins the tertiary carbon: (CH3)3C-I + CH3OH.",
+  "text": "tert-Butyl methyl ether, (CH3)3C-O-CH3, reacts with HI. The products are",
+  "opts": [
+   "(CH3)3C-I + CH3OH",
+   "(CH3)3C-I + CH3I",
+   "(CH3)3C-OH + CH3I",
+   "(CH3)3C-OH + CH3OH"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2024-S22-Q07",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q7",
+  "model": "Aspirin is acetylsalicylic acid: salicylic acid (2-hydroxybenzoic acid) + acetic anhydride → aspirin + CH3COOH.",
+  "text": "Aspirin is made by acetylating",
+  "opts": [
+   "benzoic acid",
+   "phenol",
+   "salicylic acid",
+   "phthalic acid"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2024-S22-Q08",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q8",
+  "model": "Negative deviation means stronger A-B attraction, lower vapour pressure and a higher boiling point: a maximum boiling azeotrope (e.g. HNO3 and water).",
+  "text": "An azeotrope of two liquids boils at a higher temperature than either liquid when the mixture",
+  "opts": [
+   "is saturated",
+   "shows positive deviation from Raoult's law",
+   "shows negative deviation from Raoult's law",
+   "shows no deviation from Raoult's law"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2024-S22-Q09",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q9",
+  "model": "Cu2+ is reduced more easily than water, so copper deposits at the cathode. Cl2 (not O2, because of overpotential) forms at the anode, never at the cathode.",
+  "text": "In the electrolysis of aqueous CuCl2,",
+  "opts": [
+   "H2 gas is given off at the cathode",
+   "Cu is deposited at the cathode",
+   "O2 gas is given off at the anode",
+   "Cl2 gas is given off at the cathode"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2024-S22-Q10",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q10",
+  "model": "k = 0.693 / t1/2 = 0.693 / 1386 = 5.0 × 10^-4 s^-1 = 0.5 × 10^-3 s^-1.",
+  "text": "A first order reaction has a half-life of 1386 s. Its rate constant is",
+  "opts": [
+   "0.5 × 10^-3 s^-1",
+   "5.0 × 10^-3 s^-1",
+   "5 × 10^-2 s^-1",
+   "0.5 × 10^-2 s^-1"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2024-S22-Q12",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q12",
+  "model": "k does not depend on concentration. By the Arrhenius equation, k = A e^(−Ea/RT), it rises with temperature.",
+  "text": "For 2A + B2 → 2AB, rate = k[A]^2[B2]. The rate constant k can be raised by",
+  "opts": [
+   "raising the concentration of A",
+   "raising the concentration of B2",
+   "raising the temperature",
+   "all three of these"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2024-S22-Q13",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q13",
+  "model": "A is false: aryl halides do not undergo nucleophilic substitution with the phthalimide anion, so aniline-type amines cannot be made this way. R is true; that is how aliphatic primary amines are made.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Gabriel phthalimide synthesis can make aromatic primary amines.<br>Reason (R): The phthalimide anion carries out nucleophilic substitution on alkyl halides.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2024-S22-Q14",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q14",
+  "model": "A is true: RNA has uracil in place of thymine. R is false: DNA replicates; RNA is made from DNA by transcription and does not normally replicate.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): RNA contains the base uracil.<br>Reason (R): RNA replicates itself.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2024-S22-Q15",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q15",
+  "model": "A is false: aliphatic diazonium salts decompose at once (giving N2 and a carbocation); arenediazonium salts are stable in cold solution. R is true and explains why the aromatic ones are more stable.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Diazonium salts of aliphatic amines are more stable than those of aromatic amines.<br>Reason (R): Aromatic diazonium salts are stabilised by resonance.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2024-S22-Q16",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q16",
+  "model": "Both are true and R explains A: in acetanilide the N lone pair is delocalised onto the C=O group, so it is less available to take a proton.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Acetanilide is a weaker base than aniline.<br>Reason (R): Acetylating aniline lowers the electron density on nitrogen in acetanilide.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2024-S22-Q17",
+  "mch": 10,
+  "topic": "Amino acids",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q17",
+  "model": "(a) Amino acids the body cannot make, so they must come from the diet (e.g. valine, lysine).<br>(b) A nucleoside (base + pentose sugar) joined to phosphoric acid at the 5′ position of the sugar: base + sugar + phosphate.",
+  "text": "Define (a) essential amino acids; (b) a nucleotide.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2024-S22-Q21",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/2/2",
+  "pq": "Q21",
+  "model": "Isotonic solutions have equal osmotic pressure, so equal molar concentration (same volume basis): 4/60 = 5.2/M.<br>M = 5.2 × 60 / 4 = 78 g mol-1.",
+  "text": "A 4% solution of urea (M = 60 g mol-1) is isotonic with a 5.2% solution of an unknown organic substance. Find the molar mass of the substance.",
+  "scheme": [
+   [
+    "π1 = π2, so C1 = C2",
+    0.5
+   ],
+   [
+    "4/60 = 5.2/M",
+    1
+   ],
+   [
+    "M = 78 g mol-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "same": "CH03-Y2024-S21-Q28",
+  "pq": "Q22"
+ }
+]

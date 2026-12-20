@@ -1,0 +1,333 @@
+[
+ {
+  "same": "CH04-Y2024-S41-Q06",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH06-Y2024-S41-Q05",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH10-Y2024-S41-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q04",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH03-Y2024-S41-Q10",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH04-Y2024-S41-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH07-Y2024-S41-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH10-Y2024-S41-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q20a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q20b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q25",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q23",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH07-Y2024-S41-Q24",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH02-Y2024-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2024-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH01-Y2024-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH01-Y2024-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH09-Y2024-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH09-Y2024-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2024-S41-Q31",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2024-S41-Q02",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH03-Y2024-S41-Q28",
+  "pq": "Q24"
+ },
+ {
+  "id": "CH02-Y2024-S42-Q01",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q1",
+  "model": "Kohlrausch's law: Λ°m(MgSO4) = λ°(Mg2+) + λ°(SO4^2-) = 106.0 + 160.0 = 266 S cm2 mol-1.",
+  "text": "λ°(Mg2+) = 106.0 and λ°(SO4^2-) = 160.0 S cm2 mol-1. Λ°m of MgSO4 is",
+  "opts": [
+   "266 S cm2 mol-1",
+   "622 S cm2 mol-1",
+   "288 S cm2 mol-1",
+   "822 S cm2 mol-1"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2024-S42-Q07",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q7",
+  "model": "Collision theory: molecules must collide with energy at least equal to the threshold energy AND with the proper orientation to form products.",
+  "text": "For a collision to be effective, the colliding molecules must have",
+  "opts": [
+   "proper orientation only",
+   "a certain minimum activation energy only",
+   "threshold energy only",
+   "both threshold energy and proper orientation"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2024-S42-Q08",
+  "mch": 9,
+  "topic": "Classification, nomenclature and structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q8",
+  "model": "A secondary amine has two carbon groups on N: CH3-NH-CH(CH3)2 (N-methylpropan-2-amine). The others are primary amines (-NH2).",
+  "text": "Which is a secondary amine?",
+  "opts": [
+   "(CH3)2CH-NH2",
+   "CH3-NH-CH(CH3)2",
+   "(CH3)3C-NH2",
+   "CH3(CH2)2-NH2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2024-S42-Q13",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q13",
+  "model": "Both are true and R explains A: -OH pushes electron density into the ring (+R effect), so Br2 itself is a strong enough electrophile; no FeBr3 is needed.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenol can be brominated even without a Lewis acid.<br>Reason (R): The -OH group of phenol strongly activates the ring.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2024-S42-Q17",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q17",
+  "model": "(a) The number of reacting species (atoms, ions or molecules) that must collide at the same time in an elementary reaction.<br>(b) A reaction that takes place in more than one step, as a sequence of elementary reactions.",
+  "text": "Define (a) molecularity of a reaction; (b) a complex reaction.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2024-S42-Q18",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q18",
+  "model": "ΔTb = 68.04 − 61.04 = 7.00 °C.<br>M2 = Kb × w2 × 1000 / (ΔTb × w1) = 3.63 × 6.3 × 1000 / (7 × 27) = 22 869 / 189 = 121 g mol-1.",
+  "text": "6.3 g of a compound in 27 g of chloroform boils at 68.04 °C. Pure chloroform boils at 61.04 °C; Kb = 3.63 °C kg mol-1. Find the molar mass.",
+  "scheme": [
+   [
+    "Formula and ΔTb",
+    1
+   ],
+   [
+    "M = 121 g mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S42-Q19",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q19",
+  "model": "(a) CH3CH2CH(Br)CH3 (secondary): the tertiary carbon in (CH3)3CBr is too crowded for the backside attack that SN2 needs.<br>(b) (CH3)3CBr &lt; (CH3)2CHCH2Br &lt; CH3CH2CH2CH2Br: more branching makes the molecule more compact, with less surface area and weaker van der Waals forces.",
+  "text": "(a) Which reacts faster by SN2, (CH3)3C-Br or CH3CH2CH(Br)CH3? Why?<br>(b) Arrange in increasing boiling point: CH3CH2CH2CH2Br, (CH3)2CH-CH2Br, (CH3)3C-Br.",
+  "scheme": [
+   [
+    "(a) 2-Bromobutane, less steric hindrance",
+    1
+   ],
+   [
+    "(b) Correct order",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S42-Q21",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q21",
+  "model": "(a) Prolonged heating with HI reduces glucose to n-hexane: CHO-(CHOH)4-CH2OH + HI → CH3-(CH2)4-CH3. This shows a straight chain of six carbons.<br>(b) Hydrogen bonds between complementary bases (A=T, G≡C).",
+  "text": "(a) What happens when glucose is heated with HI? Write the equation.<br>(b) Which bonds hold the two strands of the DNA double helix together?",
+  "scheme": [
+   [
+    "(a) n-Hexane equation",
+    1
+   ],
+   [
+    "(b) Hydrogen bonds",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2024-S42-Q22",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q22",
+  "model": "(a) cis: the two Cl- on adjacent corners of the octahedron (this form is also optically active); trans: the two Cl- opposite each other, with the two en rings in the plane between them.<br>(b) Strong field, low spin: t2g^4 eg^0.<br>(c) A ligand that binds through two donor atoms at the same time, e.g. ethane-1,2-diamine (H2N-CH2-CH2-NH2) or oxalate (C2O4^2-).",
+  "text": "(a) Draw the geometrical isomers of [Co(en)2Cl2]+.<br>(b) Write the configuration of a d4 ion when Δo &gt; P.<br>(c) What is a didentate ligand? Give one example.",
+  "scheme": [
+   [
+    "(a) cis and trans structures",
+    1
+   ],
+   [
+    "(b) t2g^4 eg^0",
+    1
+   ],
+   [
+    "(c) Definition and example",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2024-S42-Q26",
+  "mch": 10,
+  "topic": "Amino acids",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q26",
+  "model": "(a) Amino acids that the body can make, so they need not come from the diet (e.g. glycine, alanine).<br>(b) Carbohydrates that cannot be hydrolysed into simpler polyhydroxy aldehydes or ketones (e.g. glucose, fructose).<br>(c) Cyclic sugar forms that differ only in the configuration at C1 (the hemiacetal carbon), e.g. α-D-glucose and β-D-glucose.",
+  "text": "Define (a) non-essential amino acids; (b) monosaccharides; (c) anomers.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(c) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2024-S42-Q27",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 56/4/2",
+  "pq": "Q27",
+  "model": "(a) 1-Bromo-4-chlorobenzene.<br>(b) In haloarenes the C-X bond has partial double bond character (resonance with the ring) and the carbon is sp2, so the bond is shorter and stronger; the phenyl cation is unstable, and the electron-rich ring repels the nucleophile.<br>(c) Substitution gives ethanol: CH3CH2Cl + KOH(aq) → CH3CH2OH + KCl.",
+  "text": "(a) Give the IUPAC name of Br-C6H4-Cl with the two halogens para to each other.<br>(b) Why are haloalkanes more reactive than haloarenes in nucleophilic substitution?<br>(c) What happens when ethyl chloride is treated with aqueous KOH?",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) Reason",
+    1
+   ],
+   [
+    "(c) Ethanol",
+    1
+   ]
+  ]
+ }
+]

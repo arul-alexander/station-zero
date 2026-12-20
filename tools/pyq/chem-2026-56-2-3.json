@@ -1,0 +1,339 @@
+[
+ {
+  "same": "CH03-Y2026-S21-Q02",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH02-Y2026-S21-Q01",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH04-Y2026-S21-Q04",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH03-Y2026-S21-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH05-Y2026-S21-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH05-Y2026-S21-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH07-Y2026-S21-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH06-Y2026-S21-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH10-Y2026-S21-Q10",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH09-Y2026-S21-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH10-Y2026-S21-Q12",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH10-Y2026-S21-Q11",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH04-Y2026-S21-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH03-Y2026-S21-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH10-Y2026-S21-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH09-Y2026-S21-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH05-Y2026-S21-Q20",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH03-Y2026-S21-Q17a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH03-Y2026-S21-Q17b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S21-Q23",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2026-S21-Q27",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH01-Y2026-S21-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH09-Y2026-S21-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2026-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2026-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH07-Y2026-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH07-Y2026-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-S21-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2026-S21-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH03-Y2026-S23-Q18",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q18",
+  "model": "(a) A collision between reacting molecules that have enough energy (at least the threshold energy) and the proper orientation, so that it forms products.<br>(b) (i) L mol-1 s-1; (ii) mol L-1 s-1.",
+  "text": "(a) Define an effective collision. (b) Give the units of the rate constant for (i) a second order reaction and (ii) a zero order reaction.",
+  "scheme": [
+   [
+    "(a) Definition",
+    1
+   ],
+   [
+    "(b)(i) L mol-1 s-1",
+    0.5
+   ],
+   [
+    "(b)(ii) mol L-1 s-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S23-Q19",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q19",
+  "model": "(a) Cr+ is 3d^5 (half-filled) and Cu+ is 3d^10 (completely filled). Removing a second electron breaks these stable arrangements, so it needs extra energy.<br>(b) Small atoms such as H, C and N fit into the voids of the metal crystal lattice, giving interstitial compounds.",
+  "text": "(a) Why are the second ionisation enthalpies of chromium and copper exceptionally higher than those of their neighbours? (b) Why do transition elements form interstitial compounds?",
+  "scheme": [
+   [
+    "(a) Stable d^5 / d^10 in Cr+ / Cu+",
+    1
+   ],
+   [
+    "(b) Small atoms trapped in lattice voids",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S23-Q21",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q21",
+  "model": "(a) Wurtz reaction: 2CH3Cl + 2Na → CH3-CH3 + 2NaCl (ethane).<br>(b) Dehydrohalogenation (β-elimination): the major product is but-2-ene (Saytzeff rule), CH3-CH=CH-CH3, with some but-1-ene; KBr and water also form.",
+  "text": "(a) Give the product when CH3Cl reacts with sodium in dry ether. (b) What happens when 2-bromobutane is heated with alcoholic KOH?",
+  "scheme": [
+   [
+    "(a) Ethane (Wurtz)",
+    1
+   ],
+   [
+    "(b) But-2-ene by elimination",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2026-S23-Q22",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q22",
+  "model": "ΔTf = Kf × (w_B × 1000)/(M_B × w_A) = 1.86 × 60 × 1000/(180 × 250) = 2.48 K.<br>Freezing point = 273.15 − 2.48 = 270.67 K (−2.48 °C).",
+  "text": "60 g of glucose (M = 180 g mol-1) is dissolved in 250 g of water. Find the freezing point of the solution. (Kf of water = 1.86 K kg mol-1)",
+  "scheme": [
+   [
+    "Formula",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "ΔTf = 2.48 K",
+    1
+   ],
+   [
+    "Freezing point 270.67 K",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2026-S23-Q24",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q24",
+  "model": "(a)(i) 2Na2CrO4 + 2H+ → Na2Cr2O7 + 2Na+ + H2O<br>(ii) 5S2- + 2MnO4- + 16H+ → 2Mn2+ + 5S + 8H2O<br>(b) Actinoids are radioactive (many are short-lived and made in tiny amounts), and they show a wide range of oxidation states.",
+  "text": "(a) Complete and balance: (i) 2Na2CrO4 + 2H+ → (ii) 5S2- + 2MnO4- + 16H+ →. (b) Why is the chemistry of the actinoids more complicated than that of the lanthanoids?",
+  "scheme": [
+   [
+    "(a)(i)",
+    1
+   ],
+   [
+    "(a)(ii)",
+    1
+   ],
+   [
+    "(b) Radioactive, many oxidation states",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S23-Q25",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q25",
+  "model": "(a) Fe3+ is 3d^5. H2O is a weak field ligand, so the electrons stay unpaired (5 unpaired): strongly paramagnetic. CN- is a strong field ligand, so the electrons pair in t2g (t2g^5), leaving one unpaired electron: weakly paramagnetic.<br>(b) Δo &lt; P gives high spin: t2g^3 eg^2.",
+  "text": "(a) Why is [Fe(H2O)6]3+ strongly paramagnetic whereas [Fe(CN)6]3- is only weakly paramagnetic? (Fe: Z = 26) (b) Using crystal field theory, write the d electron configuration of a d5 ion when Δo &lt; P.",
+  "scheme": [
+   [
+    "(a) H2O weak field, 5 unpaired",
+    1
+   ],
+   [
+    "(a) CN- strong field, 1 unpaired",
+    1
+   ],
+   [
+    "(b) t2g^3 eg^2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S23-Q26",
+  "mch": 6,
+  "topic": "Physical properties",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q26",
+  "model": "(a) 2-Bromo-3-methylbutane.<br>(b) The conversion of one enantiomer into a racemic mixture (equal amounts of both enantiomers).<br>(c) As the halogen gets smaller and lighter from I to F, the molecule's size and polarisability fall, so the van der Waals forces weaken and the boiling point drops.",
+  "text": "(a) Give the IUPAC name of CH3CH(CH3)CH(Br)CH3. (b) Define racemisation. (c) Explain why, for the same alkyl group, boiling points fall in the order RI &gt; RBr &gt; RCl &gt; RF.",
+  "scheme": [
+   [
+    "(a) 2-Bromo-3-methylbutane",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ],
+   [
+    "(c) Van der Waals forces fall with size and mass",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S23-Q28a",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q28",
+  "model": "(a)(i) Sucrose is dextrorotatory; its hydrolysis gives dextrorotatory glucose and laevorotatory fructose, and the laevorotation is larger, so the sign of rotation inverts. The product mixture is invert sugar.<br>(ii) Carbohydrates that give a large number of monosaccharide units on hydrolysis (starch, cellulose, glycogen).<br>(b) Fibrous: polypeptide chains run parallel, held by hydrogen and disulphide bonds, forming fibres. Globular: the chains coil into a spherical shape.",
+  "text": "(a) Define: (i) invert sugar; (ii) polysaccharides. (b) How do fibrous and globular proteins differ in structure?",
+  "scheme": [
+   [
+    "(a)(i) Invert sugar",
+    1
+   ],
+   [
+    "(a)(ii) Polysaccharides",
+    1
+   ],
+   [
+    "(b) Fibrous vs globular",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S23-Q28b",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/2/3",
+  "pq": "Q28 (OR)",
+  "model": "(a) Glycogen is the storage carbohydrate of animals, and its structure is like amylopectin (a branched form of starch).<br>(b) Essential amino acids cannot be made by the body and must come from the diet; non-essential amino acids can be made in the body.<br>(c) The secondary and tertiary structures are destroyed, but the primary structure (amino acid sequence) stays intact.",
+  "text": "(a) Why is glycogen called animal starch? (b) Distinguish between essential and non-essential amino acids. (c) What does denaturation do to the structure of a protein?",
+  "scheme": [
+   [
+    "(a) Stored in animals, like amylopectin",
+    1
+   ],
+   [
+    "(b) Essential vs non-essential",
+    1
+   ],
+   [
+    "(c) 2° and 3° lost, 1° intact",
+    1
+   ]
+  ]
+ }
+]

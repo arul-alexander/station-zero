@@ -1,0 +1,395 @@
+[
+ {
+  "same": "CH05-Y2026-S31-Q04",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q10",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH01-Y2026-S31-Q09",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH03-Y2026-S31-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH06-Y2026-S31-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q20a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q20b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH01-Y2026-S31-Q19",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH01-Y2026-S31-Q24",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q25a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q25b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH03-Y2026-S31-Q22",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH10-Y2026-S31-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2026-S31-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-S31-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2026-S31-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH07-Y2026-S33-Q03",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q3",
+  "model": "Acetylation converts the phenolic -OH to -OCOCH3 and leaves -COOH unchanged: 2-acetoxybenzoic acid (aspirin).",
+  "text": "Salicylic acid (2-hydroxybenzoic acid) is treated with acetic anhydride in the presence of acid. The product is",
+  "opts": [
+   "Methyl salicylate (2-HO-C6H4-COOCH3)",
+   "2-Acetoxyphenol (2-HO-C6H4-OCOCH3)",
+   "2-Acetylbenzoic acid (2-CH3CO-C6H4-COOH)",
+   "2-Acetoxybenzoic acid (2-CH3COO-C6H4-COOH)"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2026-S33-Q04",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q4",
+  "model": "Hinsberg's reagent, benzenesulphonyl chloride (C6H5SO2Cl): 1° amines give a sulphonamide soluble in alkali, 2° give one insoluble in alkali, and 3° do not react.",
+  "text": "Which reagent distinguishes primary, secondary and tertiary amines?",
+  "opts": [
+   "C6H5SO2Cl",
+   "C6H5COCl",
+   "CHCl3 + ethanolic KOH",
+   "NaOH + I2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S33-Q06",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q6",
+  "model": "In water, inductive effect, solvation and steric hindrance combine. For ethyl amines the order is 2° &gt; 3° &gt; 1°: (C2H5)2NH &gt; (C2H5)3N &gt; C2H5NH2.",
+  "text": "The correct order of decreasing basic strength in aqueous solution is",
+  "opts": [
+   "(C2H5)3N &gt; C2H5NH2 &gt; (C2H5)2NH",
+   "(C2H5)2NH &gt; C2H5NH2 &gt; (C2H5)3N",
+   "C2H5NH2 &gt; (C2H5)2NH &gt; (C2H5)3N",
+   "(C2H5)2NH &gt; (C2H5)3N &gt; C2H5NH2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2026-S33-Q08",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q8",
+  "model": "Copper forms Cu+ (3d^10) and Cu2+ (3d^9) compounds. Zn shows only +2 and Sc only +3; Mn shows +2 up to +7 but not +1 in common compounds.",
+  "text": "Which transition metal shows both +1 and +2 oxidation states?",
+  "opts": [
+   "Mn",
+   "Zn",
+   "Cu",
+   "Sc"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2026-S33-Q09",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q9",
+  "model": "Cellulose is a straight chain of β-D-glucose units. Starch and maltose give α-D-glucose, and sucrose gives glucose and fructose.",
+  "text": "Which carbohydrate gives only β-D-glucose on hydrolysis?",
+  "opts": [
+   "Starch",
+   "Sucrose",
+   "Maltose",
+   "Cellulose"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH06-Y2026-S33-Q10",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q10",
+  "model": "Each -NO2 at an ortho or para position stabilises the intermediate carbanion, so reactivity rises with the number of such groups: I &lt; IV &lt; III &lt; II.",
+  "text": "Arrange in increasing ease of nucleophilic substitution: chlorobenzene (I), 2,4,6-trinitrochlorobenzene (II), 2,4-dinitrochlorobenzene (III), 4-nitrochlorobenzene (IV).",
+  "opts": [
+   "I &lt; IV &lt; III &lt; II",
+   "I &lt; III &lt; IV &lt; II",
+   "II &lt; III &lt; IV &lt; I",
+   "IV &lt; III &lt; II &lt; I"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2026-S33-Q11",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q11",
+  "model": "The half-life does not change with the initial pressure (concentration), which is the mark of a first order reaction (t1/2 = 0.693/k).",
+  "text": "For the decomposition of NH3, the half-life is 80 min at initial pressures of 704, 75 and 34.5 torr. The order of the reaction is",
+  "opts": [
+   "Zero",
+   "First",
+   "0.5",
+   "Second"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2026-S33-Q12",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q12",
+  "model": "Raoult's law: p = (1/3)(30) + (2/3)(45) = 10 + 30 = 40 torr. This equals the observed value, so the solution is ideal.",
+  "text": "1 mol of liquid A and 2 mol of liquid B form a solution with total vapour pressure 40 torr. Pure A and pure B have vapour pressures 30 torr and 45 torr. The solution",
+  "opts": [
+   "is ideal",
+   "shows negative deviation from Raoult's law",
+   "shows positive deviation from Raoult's law",
+   "is a maximum boiling azeotrope"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2026-S33-Q13",
+  "mch": 7,
+  "topic": "Physical properties: boiling point and solubility",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A): ethers have no O-H, so they cannot hydrogen bond with each other, and their boiling points are close to those of alkanes.<br>Note: CBSE's key for this item is (B); the app follows the standard NCERT explanation, which gives (A).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Ethers have lower boiling points than alcohols of comparable mass.<br>Reason (R): Alcohol molecules are held together by hydrogen bonds.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2026-S33-Q14",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q14",
+  "model": "Both are true and (R) explains (A): oxygen forms M=O multiple bonds, so it can stabilise very high oxidation states, e.g. Mn(VII) in Mn2O7, more than fluorine can.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Transition metals show their highest oxidation states in their oxides.<br>Reason (R): Oxygen can form multiple bonds to metals.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S33-Q15",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q15",
+  "model": "(A) is true and (R) is false. Acetylation reduces the activating effect: the N lone pair is shared with the C=O of the acetyl group, so the ring is less activated and bromination stops at the mono stage.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aniline can be monobrominated conveniently by first protecting the amino group by acetylation.<br>Reason (R): Acetylation increases the activating effect of the amino group.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2026-S33-Q16",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q16",
+  "model": "Both are true, but (R) does not explain (A). (A) holds because order is an experimental quantity found from the rate law of any reaction. (R) is a separate fact about molecularity.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Order of reaction applies to elementary as well as complex reactions.<br>Reason (R): Molecularity has no meaning for a complex reaction.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2026-S33-Q20",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q20",
+  "model": "(a) Bromine water (a mild oxidant) converts glucose to gluconic acid with the same six carbons, so the carbonyl is an aldehyde -CHO.<br>(b) Nitric acid oxidises both glucose and gluconic acid to saccharic (glucaric) acid, a dicarboxylic acid; the second -COOH comes from oxidation of a -CH2OH (primary alcohol) group.",
+  "text": "What shows that glucose has (a) an aldehyde group; (b) a primary alcoholic group?",
+  "scheme": [
+   [
+    "(a) Br2 water gives gluconic acid",
+    1
+   ],
+   [
+    "(b) HNO3 gives saccharic acid",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S33-Q25",
+  "mch": 9,
+  "topic": "Electrophilic substitution in aniline",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q25",
+  "model": "(a) Heat aniline with conc. H2SO4: anilinium hydrogensulphate forms, and at 453-473 K it rearranges to p-aminobenzenesulphonic acid (sulphanilic acid).<br>(b) C6H5NH2 + 3Br2 (bromine water) → 2,4,6-tribromoaniline (white ppt) + 3HBr<br>(c) C6H5NH2 + (CH3CO)2O → C6H5NHCOCH3 + CH3COOH (in pyridine)",
+  "text": "How would you obtain the following from aniline? Write the equations. (a) Sulphanilic acid (b) 2,4,6-Tribromoaniline (c) Acetanilide",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S33-Q28",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q28",
+  "model": "(a) KCN is ionic and the cyanide ion attacks through carbon (C-C bond is stronger), giving R-CN. AgCN is mainly covalent, so only the N lone pair is free to attack, giving R-NC.<br>(b) C6H11-CH2Cl is a primary halide; the carbon is less hindered than the secondary carbon of chlorocyclohexane, so the nucleophile reaches it more easily.<br>(c) Grignard reagents react with water (any proton source) to give alkanes: RMgX + H2O → RH + Mg(OH)X.",
+  "text": "Give reasons: (a) Haloalkanes give alkyl cyanides with KCN but isocyanides with AgCN. (b) Cyclohexylmethyl chloride (C6H11-CH2Cl) undergoes SN2 faster than chlorocyclohexane (C6H11-Cl). (c) Grignard reagents must be prepared under anhydrous conditions.",
+  "scheme": [
+   [
+    "(a) Ionic vs covalent cyanide",
+    1
+   ],
+   [
+    "(b) 1° less hindered than 2°",
+    1
+   ],
+   [
+    "(c) React with water",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S33-Q02",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/3",
+  "pq": "Q2",
+  "model": "en is neutral and each Cl is 1-: x + 0 − 2 = +2, so x = +4.",
+  "text": "The oxidation number of Pt in [Pt(en)2Cl2]2+ is",
+  "opts": [
+   "+3",
+   "+4",
+   "+2",
+   "+6"
+  ],
+  "ans": 1
+ }
+]

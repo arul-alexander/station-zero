@@ -1,0 +1,395 @@
+[
+ {
+  "same": "CH03-Y2026-Q01",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH09-Y2026-Q10",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH06-Y2026-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH05-Y2026-Q19a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2026-Q19b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH06-Y2026-Q18",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH03-Y2026-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH06-Y2026-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH07-Y2026-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2026-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2026-Q22",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH02-Y2026-Q23a",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH02-Y2026-Q23b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "CH05-Y2026-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH09-Y2026-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2026-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2026-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2026-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2026-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH01-Y2026-Q24",
+  "pq": "Q28"
+ },
+ {
+  "id": "CH04-Y2026-S12-Q01",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q1",
+  "model": "Basic character of a metal's oxides falls as its oxidation state rises. MnO has Mn in +2, the lowest state here, so it is the most basic; Mn2O7 (+7) is acidic.",
+  "text": "Which oxide of manganese is the most basic?",
+  "opts": [
+   "Mn2O7",
+   "MnO2",
+   "MnO",
+   "Mn2O3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2026-S12-Q03",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q3",
+  "model": "π = iCRT, so at equal molarity the solution with the most particles wins. CaCl2 gives 3 ions (i = 3), KCl gives 2, and glucose and urea do not dissociate (i = 1).",
+  "text": "Which 0.1 M aqueous solution has the highest osmotic pressure?",
+  "opts": [
+   "0.1 M KCl",
+   "0.1 M CaCl2",
+   "0.1 M glucose",
+   "0.1 M urea"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2026-S12-Q04",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q4",
+  "model": "Rate = (1/coefficient) × rate of change of concentration, with + for a product: rate = +(1/2) d[NH3]/dt.",
+  "text": "For N2 + 3H2 → 2NH3, the rate of reaction written in terms of NH3 is",
+  "opts": [
+   "+(1/3) d[NH3]/dt",
+   "−(1/2) d[NH3]/dt",
+   "+(1/4) d[NH3]/dt",
+   "+(1/2) d[NH3]/dt"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2026-S12-Q05",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q5",
+  "model": "Cr goes from +6 to +3, a gain of 3 electrons per Cr. One Cr2O7^2- has two Cr atoms, so it takes 6 mol of electrons = 6 F.",
+  "text": "How many faradays are needed to reduce 1 mol of Cr2O7^2- to Cr3+ in acidic medium?",
+  "opts": [
+   "2",
+   "3",
+   "6",
+   "4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S12-Q06",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q6",
+  "model": "Methanal adds one CH2OH carbon to the Grignard's R group: R-MgBr + HCHO → R-CH2-OMgBr → R-CH2OH. For R-CH2OH = C6H11-CH2OH, R must be cyclohexyl, so the reagent is cyclohexylmagnesium bromide.",
+  "text": "Which Grignard reagent, treated with methanal and then hydrolysed, gives cyclohexylmethanol (C6H11-CH2OH)?",
+  "opts": [
+   "CH3MgBr",
+   "C6H11-CH2MgBr (cyclohexylmethylmagnesium bromide)",
+   "C6H11-MgBr (cyclohexylmagnesium bromide)",
+   "C6H11-CH2CH2MgBr"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S12-Q08",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q8",
+  "model": "With a tertiary alkyl group the cleavage goes by SN1: the protonated ether loses the stable tertiary carbocation, which takes I-. So the products are (CH3)3C-I and C2H5-OH.",
+  "text": "(CH3)3C-O-C2H5 reacts with HI to give",
+  "opts": [
+   "(CH3)3C-I and C2H5-I",
+   "(CH3)3C-OH and C2H5-I",
+   "(CH3)3C-I and C2H5-OH",
+   "(CH3)3C-OH and C2H5-OH"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2026-S12-Q11",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q11",
+  "model": "In sucrose the glycosidic bond joins C1 of glucose to C2 of fructose, so both reducing groups are tied up. Glucose, lactose and maltose have a free hemiacetal group and reduce Fehling's and Tollens' reagents.",
+  "text": "Which is a non-reducing sugar?",
+  "opts": [
+   "Glucose",
+   "Sucrose",
+   "Lactose",
+   "Maltose"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2026-S12-Q12",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q12",
+  "model": "This is a coupling reaction: the diazonium ion attacks the para position of phenol, giving the orange dye p-hydroxyazobenzene.",
+  "text": "Benzenediazonium chloride reacts with phenol in weakly basic medium to give",
+  "opts": [
+   "Azobenzene",
+   "Benzene",
+   "Chlorobenzene",
+   "p-Hydroxyazobenzene"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2026-S12-Q14",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q14",
+  "model": "Both are true, but (R) does not explain (A). The irregular configurations come from the extra stability of f0, f7 and f14 occupancies of the 5f subshell. The comparable energies of 5f, 6d and 7s explain the wide range of oxidation states of actinoids.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The electronic configurations of actinoids show irregularities.<br>Reason (R): In actinoids the 5f, 6d and 7s orbitals have comparable energies.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2026-S12-Q15",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q15",
+  "model": "(A) is false and (R) is true. Because the vapour has the same composition as the liquid, boiling an azeotrope does not enrich either component, so fractional distillation cannot separate it.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The components of an azeotrope are easily separated by fractional distillation.<br>Reason (R): An azeotrope has the same composition in the liquid and in the vapour.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2026-S12-Q16",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A). Adenine pairs only with thymine and guanine only with cytosine, so the base sequence of one strand fixes the sequence of the other.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The two strands of DNA are complementary to each other.<br>Reason (R): Hydrogen bonds form only between specific pairs of bases.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2026-S12-Q21",
+  "mch": 10,
+  "topic": "Amino acids",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q21",
+  "model": "(i) An acidic amino acid has more -COOH groups than -NH2 groups (e.g. aspartic acid); a basic amino acid has more -NH2 groups than -COOH groups (e.g. lysine).<br>(ii) A nucleoside is base + pentose sugar; a nucleotide is base + sugar + phosphate group.",
+  "text": "Distinguish between: (i) acidic and basic amino acids; (ii) a nucleotide and a nucleoside.",
+  "scheme": [
+   [
+    "(i) More -COOH than -NH2 vs more -NH2 than -COOH",
+    1
+   ],
+   [
+    "(ii) Nucleoside = base + sugar; nucleotide also has phosphate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S12-Q25",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q25",
+  "model": "(a) Anomers: cyclic monosaccharides that differ only in the configuration at the hemiacetal carbon C1 (C2 for fructose), e.g. α- and β-D-glucose.<br>(b) Invert sugar: sucrose is dextrorotatory; its hydrolysis gives dextrorotatory glucose and laevorotatory fructose, and fructose's laevorotation is larger, so the mixture is laevorotatory. The sign of rotation is inverted, so the product is called invert sugar.<br>(c) Glycosidic linkage: the oxide (-O-) link that joins two monosaccharide units, formed with loss of water.",
+  "text": "Define: (a) anomers; (b) invert sugar; (c) glycosidic linkage.",
+  "scheme": [
+   [
+    "(a) Anomers",
+    1
+   ],
+   [
+    "(b) Invert sugar",
+    1
+   ],
+   [
+    "(c) Glycosidic linkage",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S12-Q07",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q7",
+  "model": "Secondary valency = coordination number. Each en is bidentate (2 donor atoms) and each Cl- is monodentate: 2 × 2 + 2 × 1 = 6.",
+  "text": "The secondary valency of Pt in [Pt(en)2Cl2]2+ is",
+  "opts": [
+   "6",
+   "5",
+   "4",
+   "2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2026-S12-Q13",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A). The lone pair on oxygen is delocalised into the ring (+R effect), raising electron density, most of all at the ortho and para positions. So the ring is activated and substitution goes ortho/para.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The -OH group of phenol directs an incoming group to the ortho and para positions.<br>Reason (R): The -OH group activates the benzene ring of phenol.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2026-S12-Q17",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/1/2",
+  "pq": "Q17",
+  "model": "Positive deviation. In pure ethanol the molecules are hydrogen bonded; acetone molecules come between them and break some of these bonds, and the new ethanol-acetone attractions are weaker. Molecules escape more easily, so the vapour pressure is higher than Raoult's law predicts and the boiling point falls.",
+  "text": "Which deviation from Raoult's law does a mixture of ethanol and acetone show, and why? What happens to the boiling point on mixing?",
+  "scheme": [
+   [
+    "Positive deviation",
+    0.5
+   ],
+   [
+    "Ethanol-acetone attractions weaker than ethanol-ethanol (H-bonds broken)",
+    1
+   ],
+   [
+    "Boiling point decreases",
+    0.5
+   ]
+  ]
+ }
+]

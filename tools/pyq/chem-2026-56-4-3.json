@@ -1,0 +1,380 @@
+[
+ {
+  "same": "CH05-Y2026-S41-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q09",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q17",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q18a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q18b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q27",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q26",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH05-Y2026-S41-Q25a",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH05-Y2026-S41-Q25b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q24",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q23",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH10-Y2026-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2026-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2026-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q07",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH06-Y2026-S41-Q28",
+  "pq": "Q23"
+ },
+ {
+  "id": "CH06-Y2026-S43-Q01",
+  "mch": 6,
+  "topic": "Nucleophilic substitution: SN1 and SN2",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q1",
+  "model": "SN1 is first order, favoured by polar protic solvents, and goes through a planar carbocation, which gives racemisation. Inversion of configuration is the mark of SN2.",
+  "text": "Which statement is NOT correct for an SN1 reaction?",
+  "opts": [
+   "It follows first order kinetics.",
+   "It is favoured by polar protic solvents.",
+   "It proceeds through a carbocation.",
+   "It results in inversion of configuration."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2026-S43-Q02",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q2",
+  "model": "Cu at 573 K dehydrogenates 1° and 2° alcohols to aldehydes and ketones. A 3° alcohol has no H on the carbinol carbon, so it is dehydrated to an alkene instead.",
+  "text": "A tertiary alcohol vapour passed over heated copper at 573 K gives",
+  "opts": [
+   "A ketone",
+   "An alkene",
+   "An aldehyde",
+   "A carboxylic acid"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2026-S43-Q03",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q3",
+  "model": "Two bidentate en ligands give 4 donor atoms and two Cl- give 2: coordination number 6.",
+  "text": "The coordination number of Co in [Co(en)2Cl2]+ is",
+  "opts": [
+   "4",
+   "3",
+   "6",
+   "2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2026-S43-Q05",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q5",
+  "model": "Copper forms Cu+ (3d^10) and Cu2+ (3d^9) compounds. Zn shows only +2; Fe shows +2 and +3; Cr shows +2, +3 and +6.",
+  "text": "Which transition metal shows both +1 and +2 oxidation states?",
+  "opts": [
+   "Zn",
+   "Cu",
+   "Fe",
+   "Cr"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2026-S43-Q07",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q7",
+  "model": "Higher pKb means a weaker base. Aniline (pKb 9.38) is weakest, N-methylaniline (9.30) slightly stronger because of the +I effect of CH3, and ethylamine (3.29), with no delocalisation of the lone pair, is strongest: C6H5NH2 &gt; C6H5NHCH3 &gt; C2H5NH2.",
+  "text": "Which shows the correct decreasing order of pKb?",
+  "opts": [
+   "C6H5NH2 &gt; C6H5NHCH3 &gt; C2H5NH2",
+   "C2H5NH2 &gt; C6H5NH2 &gt; C6H5NHCH3",
+   "C6H5NH2 &gt; C2H5NH2 &gt; C6H5NHCH3",
+   "C6H5NHCH3 &gt; C6H5NH2 &gt; C2H5NH2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2026-S43-Q10",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q10",
+  "model": "The amino acid sequence is the primary structure; any change in it creates a different protein.",
+  "text": "The specific sequence in which amino acids are linked in each polypeptide of a protein is called its",
+  "opts": [
+   "Primary structure",
+   "Secondary structure",
+   "Tertiary structure",
+   "Quaternary structure"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S43-Q12",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q12",
+  "model": "Coupling at the para position of phenol gives the orange dye p-hydroxyazobenzene.",
+  "text": "Benzenediazonium chloride reacts with phenol in weakly basic medium to give",
+  "opts": [
+   "Benzene",
+   "Anisole",
+   "p-Hydroxyazobenzene",
+   "Benzophenone"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S43-Q13",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A). The protonated ether splits off the stable tertiary carbocation, which combines with I-, so the iodide forms on the tertiary group and methanol is released.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): (CH3)3C-O-CH3 reacts with HI to give (CH3)3C-I and CH3OH.<br>Reason (R): The reaction goes by an SN1 mechanism.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH03-Y2026-S43-Q15",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q15",
+  "model": "(A) is true: the slowest (rate-determining) step fixes the rate law and hence the order. (R) is false: order applies to all reactions; it is molecularity that has no meaning for a complex reaction.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): For a complex reaction, the order is decided by the slowest step.<br>Reason (R): Order of reaction does not apply to complex reactions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2026-S43-Q16",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A): the stability of Mn2+ (d^5) makes Mn → Mn2+ very favourable, so the reduction potential of Mn2+/Mn is strongly negative (−1.18 V).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): E°(Mn2+/Mn) is highly negative.<br>Reason (R): Mn2+ is very stable because of its half-filled 3d^5 configuration.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2026-S43-Q18",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q18",
+  "model": "Denaturation destroys the secondary and tertiary structures (hydrogen bonds break, helices uncoil), while the primary structure stays intact; the protein loses its biological activity.<br>Common secondary structures: α-helix and β-pleated sheet.",
+  "text": "What does denaturation do to the structure of a protein? Name the common types of secondary structure of proteins.",
+  "scheme": [
+   [
+    "Secondary and tertiary structures destroyed",
+    1
+   ],
+   [
+    "α-helix",
+    0.5
+   ],
+   [
+    "β-pleated sheet",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S43-Q21",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q21",
+  "model": "(a) Dehydrohalogenation: (CH3)2C=CH2 (2-methylpropene) + KBr + H2O.<br>(b) Free radical bromination at the benzylic carbon: p-O2N-C6H4-C(Br)(CH3)2.",
+  "text": "Give the major products: (a) (CH3)3CBr heated with KOH in ethanol; (b) 1-isopropyl-4-nitrobenzene (p-O2N-C6H4-CH(CH3)2) heated with Br2.",
+  "scheme": [
+   [
+    "(a) 2-Methylpropene",
+    1
+   ],
+   [
+    "(b) Benzylic bromide",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S43-Q22",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q22",
+  "model": "(a) A = p-toluidine (4-CH3-C6H4-NH2); B = 4-methylbenzenediazonium chloride (4-CH3-C6H4-N2+Cl-); C = p-cresol (4-CH3-C6H4-OH).<br>(b) A = benzonitrile (C6H5CN); B = benzamide (C6H5CONH2); C = aniline (C6H5NH2), by Hoffmann bromamide degradation.",
+  "text": "Give the structures of A, B and C. (a) 4-Nitrotoluene → Fe + HCl → A → NaNO2 + HCl, 0-5 °C → B → H2O (warm) → C. (b) Benzenediazonium chloride → CuCN → A → OH- (partial hydrolysis) → B → NaOBr → C.",
+  "scheme": [
+   [
+    "(a) A, B, C",
+    1.5
+   ],
+   [
+    "(b) A, B, C",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S43-Q14",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q14",
+  "model": "(A) is false and (R) is true. Resonance with the ring makes arenediazonium salts more stable than alkyl diazonium salts, which decompose even at low temperature.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Diazonium salts of aromatic amines are less stable than those of aliphatic amines.<br>Reason (R): Aromatic diazonium salts are stabilised by resonance.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2026-S43-Q17",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/3",
+  "pq": "Q17",
+  "model": "(a) Diamminesilver(I) dicyanidoargentate(I).<br>(b) Tris(ethane-1,2-diamine)cobalt(III) sulphate.",
+  "text": "Give the IUPAC names: (a) [Ag(NH3)2][Ag(CN)2]; (b) [Co(en)3]2(SO4)3.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ]
+  ]
+ }
+]

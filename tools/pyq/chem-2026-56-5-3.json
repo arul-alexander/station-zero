@@ -1,0 +1,289 @@
+[
+ {
+  "same": "CH09-Y2026-S51-Q03",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q05",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q01",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q06",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q09",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q10",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q12",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH03-Y2026-S51-Q07",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH05-Y2026-S51-Q08",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q20",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q17a",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q17b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S51-Q22",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH03-Y2026-S51-Q23",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q28a",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q28b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH02-Y2026-S51-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH02-Y2026-S53-Q18",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q18",
+  "model": "(a) The mercury cell.<br>(b) Conductivity (κ) is the reciprocal of resistivity: the conductance of a 1 cm cube of the solution. DC would electrolyse the solution, changing its concentration and polarising the electrodes, so AC is used.",
+  "text": "(a) Name the cell used in hearing aids and watches. (b) Define conductivity. Why is direct current not used to measure the resistance of an ionic solution?",
+  "scheme": [
+   [
+    "(a) Mercury cell",
+    1
+   ],
+   [
+    "(b) Definition and reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S53-Q19",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q19",
+  "model": "(a) C6H5N2+Cl- + C6H5NH2 → p-H2N-C6H4-N=N-C6H5 (p-aminoazobenzene, yellow dye) + HCl.<br>(b) Nitrate with conc. HNO3 + conc. H2SO4: Cl is ortho/para directing, giving p-chloronitrobenzene (major). Reduce with Sn/HCl (or Fe/HCl): p-Cl-C6H4-NH2.",
+  "text": "(a) Complete: C6H5N2+Cl- + C6H5NH2 (coupling at the para position) →. (b) How would you convert chlorobenzene to p-chloroaniline?",
+  "scheme": [
+   [
+    "(a) p-Aminoazobenzene",
+    1
+   ],
+   [
+    "(b) Nitration then reduction",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S53-Q21",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q21",
+  "model": "(a) Xerophthalmia (night blindness).<br>(b) Bromine water, a mild oxidant, converts glucose to gluconic acid, a six-carbon acid. Only an aldehyde -CHO is oxidised this way.",
+  "text": "(a) Name a disease caused by lack of vitamin A. (b) How can you show that the carbonyl group of glucose is an aldehyde group?",
+  "scheme": [
+   [
+    "(a) Xerophthalmia / night blindness",
+    1
+   ],
+   [
+    "(b) Br2 water gives gluconic acid",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S53-Q24",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q24",
+  "model": "log(k2/k1) = Ea/(2.303R) × (T2 − T1)/(T1T2).<br>0.60 = Ea/(2.303 × 8.314) × 20/(300 × 320).<br>Ea = 0.60 × 19.147 × 300 × 320/20 ≈ 55 140 J mol-1 = 55.1 kJ mol-1.",
+  "text": "The rate of a reaction becomes four times when the temperature rises from 300 K to 320 K. Find the activation energy, assuming it does not change with temperature. (log 4 = 0.60, R = 8.314 J K-1 mol-1)",
+  "scheme": [
+   [
+    "Arrhenius two-temperature equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ea ≈ 55.1 kJ mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S53-Q25",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q25",
+  "model": "(a) Potassium tetrahydroxidozincate(II).<br>(b) A double salt (e.g. Mohr's salt) splits completely into its simple ions in water; a complex ion (e.g. [Fe(CN)6]4-) stays intact and does not give the simple ions.<br>(c) Geometrical (cis-trans) isomerism; it is square planar of type MABX2.",
+  "text": "(a) Give the IUPAC name of K2[Zn(OH)4]. (b) Distinguish a double salt from a complex. (c) What type of isomerism does [Pt(NH3)(H2O)Cl2] show?",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) Difference",
+    1
+   ],
+   [
+    "(c) Geometrical",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S53-Q26",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q26",
+  "model": "(a) All three Cl- are outside the coordination sphere: [Cr(H2O)6]Cl3.<br>(b) +3; Cr3+ is 3d^3, leaving two empty 3d orbitals: d2sp3.<br>(c) Sc3+ is 3d^0. With no d electrons there is no d-d transition, so no visible light is absorbed.",
+  "text": "(a) CrCl3·6H2O with excess AgNO3 gives 3 mol of AgCl per mole of compound. Write its structural formula. (b) Give the oxidation state and hybridisation of Cr in [Cr(NH3)6]3+. (Cr: Z = 24) (c) Why is [Sc(H2O)6]3+ colourless?",
+  "scheme": [
+   [
+    "(a) [Cr(H2O)6]Cl3",
+    1
+   ],
+   [
+    "(b) +3, d2sp3",
+    1
+   ],
+   [
+    "(c) d^0, no d-d transition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S53-Q27",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/3",
+  "pq": "Q27",
+  "model": "(a) Friedel-Crafts acylation: C6H6 + CH3COCl (anhyd. AlCl3) → C6H5COCH3; then nitration (conc. HNO3 + H2SO4): the -COCH3 group is meta directing, giving m-nitroacetophenone.<br>(b) C6H5Br + Mg (dry ether) → C6H5MgBr; + CH3CHO, then H3O+ → C6H5CH(OH)CH3.<br>(c) Haloform reaction: CH2=CH-CO-CH3 + NaOI (I2/NaOH) → CH2=CH-COONa + CHI3; acidify → CH2=CH-COOH.",
+  "text": "How would you convert: (a) benzene to m-nitroacetophenone; (b) bromobenzene to 1-phenylethanol; (c) but-3-en-2-one to prop-2-enoic acid?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ }
+]

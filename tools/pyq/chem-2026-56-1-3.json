@@ -1,0 +1,395 @@
+[
+ {
+  "same": "CH03-Y2026-Q01",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH09-Y2026-Q10",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH06-Y2026-Q09",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH03-Y2026-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2026-Q19a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH05-Y2026-Q19b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH06-Y2026-Q18",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH01-Y2026-Q24",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH07-Y2026-Q27",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2026-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH03-Y2026-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2026-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH02-Y2026-Q23a",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH09-Y2026-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH05-Y2026-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2026-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH04-Y2026-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2026-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2026-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-Q23b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "id": "CH10-Y2026-S13-Q01",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q1",
+  "model": "Fructose is a ketose with its C=O at C2. Ring closure makes C2 the hemiketal carbon, so C2 is the anomeric carbon.",
+  "text": "In the ring (furanose) structure of fructose, the anomeric carbon is",
+  "opts": [
+   "C-1",
+   "C-2",
+   "C-3",
+   "C-5"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2026-S13-Q02",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q2",
+  "model": "Kf = R × M1 × Tf² / (1000 × ΔfusH). It contains only properties of the solvent.",
+  "text": "The freezing point depression constant Kf depends only on the solvent. Which expression is correct? (M1 = molar mass of solvent in g mol-1, Tf = freezing point of solvent, ΔfusH = enthalpy of fusion)",
+  "opts": [
+   "Kf = R × Tf² × ΔfusH / (1000 × M1)",
+   "Kf = R × M1 × ΔfusH / (1000 × Tf²)",
+   "Kf = R × Tf × ΔfusH / (1000 × M1)",
+   "Kf = R × M1 × Tf² / (1000 × ΔfusH)"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2026-S13-Q03",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q3",
+  "model": "Enthalpy of atomisation rises with the number of unpaired d electrons available for metallic bonding. Mn (3d^5 4s^2) holds its half-filled d^5 set tightly, so its metallic bonding is weak and its atomisation enthalpy is the lowest of the 3d series after Zn.",
+  "text": "Which transition metal has the lowest enthalpy of atomisation?",
+  "opts": [
+   "Cr",
+   "V",
+   "Mn",
+   "Fe"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S13-Q08",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q8",
+  "model": "In a low-polarity solvent such as CS2 the ring is only mildly brominated, giving monobromophenols: a mixture of ortho- and para-bromophenol (para major). Bromine water instead gives 2,4,6-tribromophenol.",
+  "text": "At low temperature, phenol reacts with Br2 in CS2 to give",
+  "opts": [
+   "2,4,6-Tribromophenol",
+   "A mixture of ortho- and para-bromophenol",
+   "Ortho-bromophenol only",
+   "Para-bromophenol only"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH02-Y2026-S13-Q09",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q9",
+  "model": "Conductivity is the conductance of 1 cm3 of solution. On dilution the number of ions per unit volume falls, so κ decreases for both weak and strong electrolytes. (Molar conductivity, by contrast, increases on dilution.)",
+  "text": "How does conductivity (κ) change as the concentration falls, for weak and for strong electrolytes?",
+  "opts": [
+   "Increases for weak, decreases for strong",
+   "Decreases for weak, increases for strong",
+   "Increases for both",
+   "Decreases for both"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2026-S13-Q10",
+  "mch": 9,
+  "topic": "Salt formation, alkylation and acylation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q10",
+  "model": "Acetylation replaces an N-H hydrogen by CH3CO: CH3NH2 + (CH3CO)2O → CH3-NH-CO-CH3 (N-methylacetamide) + CH3COOH.",
+  "text": "CH3-NH2 reacts with (CH3CO)2O to give",
+  "opts": [
+   "CH3CONH2",
+   "CH3COONHCH3",
+   "CH3-NH-CO-CH3",
+   "CH3-CO-CH2-NH2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2026-S13-Q11",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q11",
+  "model": "ln k = ln A − Ea/(RT). A plot of ln k against 1/T is a straight line of slope −Ea/R.",
+  "text": "The activation energy of a reaction can be found from the slope of which plot?",
+  "opts": [
+   "ln k vs T",
+   "ln k vs 1/T",
+   "ln T vs 1/k",
+   "T/ln k vs 1/T"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2026-S13-Q12",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q12",
+  "model": "NaBH4 is a mild reducing agent: it reduces the ketone C=O to CH-OH but leaves the ester group alone. X = CH3-CH(OH)-CH2-CO-O-CH3.",
+  "text": "CH3-CO-CH2-CO-O-CH3 is treated with NaBH4. The product X is",
+  "opts": [
+   "CH3-CH(OH)-CH2-CO-O-CH3",
+   "CH3-CO-CH2-CH2-OH",
+   "CH3-CH(OH)-CH2-CH2-OH",
+   "CH3-CH(OH)-CH2-COOH"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2026-S13-Q13",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q13",
+  "model": "(A) is true and (R) is false. The -OH group activates the ring: its oxygen lone pair is delocalised into the ring, building up electron density at the ortho and para positions.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The -OH group of phenol directs an incoming group to the ortho and para positions.<br>Reason (R): The -OH group deactivates the ring of phenol.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2026-S13-Q14",
+  "mch": 4,
+  "topic": "Actinoids and comparison with lanthanoids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q14",
+  "model": "Both are true and (R) explains (A): electrons arrange themselves to reach the extra-stable empty, half-filled or full 5f subshell, which makes the configurations irregular.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The electronic configurations of actinoids show irregularities.<br>Reason (R): The f0, f7 and f14 occupancies of the 5f orbitals have different (extra) stabilities.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2026-S13-Q16",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q16",
+  "model": "Both are true, but (R) does not explain (A). (A) holds because an azeotrope boils with the same composition in liquid and vapour. (R) is a correct fact about which solutions form minimum boiling azeotropes.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The components of an azeotrope cannot be separated by fractional distillation.<br>Reason (R): Solutions with a large positive deviation from Raoult's law form minimum boiling azeotropes.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2026-S13-Q07",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q7",
+  "model": "Secondary valency = coordination number. Three bidentate en ligands give 3 × 2 = 6 donor atoms.",
+  "text": "The secondary valency of Co in [Co(en)3]3+ is",
+  "opts": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2026-S13-Q17",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q17",
+  "model": "Negative deviation. The C-H of chloroform (made acidic by three Cl atoms) forms a hydrogen bond with the C=O oxygen of acetone. These chloroform-acetone attractions are stronger than those in either pure liquid, so the vapour pressure is lower than predicted and the boiling point rises.",
+  "text": "Which deviation from Raoult's law does a mixture of chloroform and acetone show, and why? What happens to the boiling point on mixing?",
+  "scheme": [
+   [
+    "Negative deviation",
+    0.5
+   ],
+   [
+    "H-bond between CHCl3 and acetone stronger than pure-liquid interactions",
+    1
+   ],
+   [
+    "Boiling point increases",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S13-Q20",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q20",
+  "model": "(i) Fibrous proteins: polypeptide chains run parallel, held by hydrogen and disulphide bonds, giving fibres; insoluble in water (keratin, myosin). Globular proteins: chains coil into a spherical shape; soluble in water (insulin, albumin).<br>(ii) A peptide linkage is the amide bond -CO-NH- between the -COOH of one amino acid and the -NH2 of another (in proteins). A phosphodiester linkage joins two nucleotides through a phosphate between the sugars (in nucleic acids).",
+  "text": "Distinguish between: (i) fibrous and globular proteins; (ii) a peptide linkage and a phosphodiester linkage.",
+  "scheme": [
+   [
+    "(i) Fibrous vs globular",
+    1
+   ],
+   [
+    "(ii) Peptide vs phosphodiester",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S13-Q26",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q26",
+  "model": "(a) Prolonged heating with HI gives n-hexane, so the six carbons form a straight chain.<br>(b) Acetylation with acetic anhydride gives a stable glucose pentaacetate, so there are five -OH groups, on different carbons (the compound is stable).<br>(c) Bromine water oxidises glucose to gluconic acid (six carbons, one -COOH), so the carbonyl is an aldehyde group.",
+  "text": "What evidence shows that the open-chain structure of glucose has (a) all six carbon atoms in a straight chain; (b) five -OH groups on different carbon atoms; (c) an aldehyde group?",
+  "scheme": [
+   [
+    "(a) HI gives n-hexane",
+    1
+   ],
+   [
+    "(b) Pentaacetate",
+    1
+   ],
+   [
+    "(c) Br2 water gives gluconic acid",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S13-Q15",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/1/3",
+  "pq": "Q15",
+  "model": "Both are true and (R) explains (A). In the pentaacetate the C1 carbon is tied up in the cyclic hemiacetal, so there is no free aldehyde to form an oxime; this is evidence for the ring structure of glucose.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Glucose pentaacetate does not react with hydroxylamine, H2N-OH.<br>Reason (R): This shows that glucose has no free -CHO group.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ }
+]

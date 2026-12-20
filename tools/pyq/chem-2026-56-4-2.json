@@ -1,0 +1,394 @@
+[
+ {
+  "same": "CH01-Y2026-S41-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q10",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q18a",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q18b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q17",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q23",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH05-Y2026-S41-Q25a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH05-Y2026-S41-Q25b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH06-Y2026-S41-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH01-Y2026-S41-Q26",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH03-Y2026-S41-Q27",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH07-Y2026-S41-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2026-S41-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2026-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2026-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2026-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH04-Y2026-S42-Q01",
+  "mch": 4,
+  "topic": "Catalysis, complexes, interstitial compounds and alloys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q1",
+  "model": "Alloys form easily between metals whose atomic radii are within about 15% of each other; transition metals have similar radii, so one atom can replace another in the lattice.",
+  "text": "Which property of transition metals lets them form alloys readily?",
+  "opts": [
+   "High ionisation enthalpy",
+   "Similar atomic radii",
+   "Catalytic property",
+   "Complex formation"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2026-S42-Q03",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q3",
+  "model": "Br is on an sp3 carbon next to the C=C double bond, so it is allylic. (Vinylic would be on the double-bond carbon itself; benzylic would be on the carbon next to the ring.)",
+  "text": "In C6H5-CH=CH-CH(Br)-CH3, the -Br is",
+  "opts": [
+   "Vinylic",
+   "Allylic",
+   "Benzylic",
+   "Aryl"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2026-S42-Q04",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q4",
+  "model": "R-X + R'-O-Na+ → R-O-R' + NaX: the alkoxide ion displaces the halide by an SN2 attack, a nucleophilic substitution.",
+  "text": "The Williamson synthesis is an example of",
+  "opts": [
+   "Nucleophilic addition",
+   "Electrophilic substitution",
+   "Nucleophilic substitution",
+   "Electrophilic addition"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2026-S42-Q05",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q5",
+  "model": "The trans isomer has a mirror plane and is optically inactive; the cis isomer is chiral and exists as two enantiomers. Total 3.",
+  "text": "How many stereoisomers does [Co(en)2Cl2]Cl have?",
+  "opts": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S42-Q06",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q6",
+  "model": "For methylamines the combined inductive, solvation and steric effects give (CH3)2NH &gt; CH3NH2 &gt; (CH3)3N.",
+  "text": "The decreasing order of basic strength of CH3NH2, (CH3)2NH and (CH3)3N in water is",
+  "opts": [
+   "(CH3)3N &gt; (CH3)2NH &gt; CH3NH2",
+   "CH3NH2 &gt; (CH3)2NH &gt; (CH3)3N",
+   "(CH3)2NH &gt; CH3NH2 &gt; (CH3)3N",
+   "(CH3)2NH &gt; (CH3)3N &gt; CH3NH2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH09-Y2026-S42-Q11",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q11",
+  "model": "Mild reducing agents such as ethanol (or H3PO2) replace -N2+ by H: C6H5N2+Cl- + CH3CH2OH → C6H6 + N2 + CH3CHO + HCl.",
+  "text": "Which reagent converts benzenediazonium chloride to benzene?",
+  "opts": [
+   "H2O",
+   "LiAlH4",
+   "C2H5OH",
+   "CuCN"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2026-S42-Q12",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q12",
+  "model": "B-group vitamins and vitamin C are water soluble. Vitamins A, D, E and K are fat soluble.",
+  "text": "Which vitamin is water soluble?",
+  "opts": [
+   "Vitamin K",
+   "Vitamin A",
+   "Vitamin B",
+   "Vitamin D"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2026-S42-Q13",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q13",
+  "model": "Both are true, but (R) does not explain (A). (A) holds because the O-H bond can give up H+ (acid) and the lone pair on O can accept H+ (base). (R) describes how the C-O and O-H bonds react with other reagents.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Alcohols act both as Brønsted bases and as Brønsted acids.<br>Reason (R): Alcohols react both as nucleophiles and as electrophiles.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2026-S42-Q15",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q15",
+  "model": "(A) is false: the slowest (rate-determining) step decides the order. (R) is true.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): For a complex reaction, the order is decided by the fast step.<br>Reason (R): Order of reaction is found by experiment.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2026-S42-Q16",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q16",
+  "model": "Both are true and (R) explains (A). Turning Cu(s) into Cu2+(aq) needs a lot of energy (high ΔaH and ionisation enthalpies) and the hydration enthalpy does not pay it back, so Cu is not easily oxidised and E° is positive.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): E°(Cu2+/Cu) is positive (+0.34 V).<br>Reason (R): Copper has a high enthalpy of atomisation and Cu2+ a hydration enthalpy that does not compensate for it.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2026-S42-Q18",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q18",
+  "model": "(a) Hg[Co(SCN)4]<br>(b) [Pt(en)2Cl2](NO3)2",
+  "text": "Write the formulas: (a) mercury(I) tetrathiocyanato-S-cobaltate(III); (b) dichloridobis(ethane-1,2-diamine)platinum(IV) nitrate.",
+  "scheme": [
+   [
+    "(a) Hg[Co(SCN)4]",
+    1
+   ],
+   [
+    "(b) [Pt(en)2Cl2](NO3)2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S42-Q19",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q19",
+  "model": "Sucrose. Hydrolysis gives D-(+)-glucose and D-(−)-fructose. It is a non-reducing sugar, because the glycosidic bond joins the reducing groups of both units (C1 of glucose and C2 of fructose).",
+  "text": "Name the sugar in sugarcane. What are its hydrolysis products? Is it a reducing sugar?",
+  "scheme": [
+   [
+    "Sucrose",
+    1
+   ],
+   [
+    "Glucose and fructose",
+    0.5
+   ],
+   [
+    "Non-reducing",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S42-Q21",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q21",
+  "model": "(a) Wurtz-Fittig reaction: C6H5-CH3 (toluene) + 2NaCl.<br>(b) Only the alcoholic -OH is replaced (the phenolic C-OH bond has partial double bond character): p-HO-C6H4-CH2CH2Br.",
+  "text": "Give the major products: (a) chlorobenzene + CH3Cl + Na in dry ether; (b) 4-(2-hydroxyethyl)phenol (p-HO-C6H4-CH2CH2OH) + HBr.",
+  "scheme": [
+   [
+    "(a) Toluene",
+    1
+   ],
+   [
+    "(b) p-HO-C6H4-CH2CH2Br",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S42-Q23",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q23",
+  "model": "(a) A = 2,4,6-tribromoaniline; B = 2,4,6-tribromobenzenediazonium chloride; C = 1,3,5-tribromobenzene.<br>(b) A = CH3CN (ethanenitrile); B = CH3CH2NH2 (ethanamine); C = CH3CH2NC (ethyl isocyanide, carbylamine reaction).",
+  "text": "Give the structures of A, B and C. (a) Aniline → Br2/H2O → A → NaNO2 + HCl, 0-5 °C → B → H3PO2 + H2O → C. (b) CH3Cl → KCN → A → LiAlH4 → B → CHCl3 + alc. KOH, heat → C.",
+  "scheme": [
+   [
+    "(a) A, B, C",
+    1.5
+   ],
+   [
+    "(b) A, B, C",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S42-Q02",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q2",
+  "model": "In a tetrahedral complex the ligands approach between the axes, so the d_xy, d_yz and d_xz orbitals (t2 set) point more towards them and are raised in energy. The splitting is the reverse of the octahedral case.",
+  "text": "In a tetrahedral crystal field, which d orbitals feel more repulsion from the ligands?",
+  "opts": [
+   "d_x2-y2, d_z2",
+   "d_x2-y2, d_xy",
+   "d_xy, d_yz, d_z2",
+   "d_xy, d_yz, d_xz"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2026-S42-Q14",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/4/2",
+  "pq": "Q14",
+  "model": "Both are true and (R) explains (A). In an arenediazonium ion the positive charge is spread over the benzene ring by resonance, so it can be kept in cold solution; alkyl diazonium salts have no such stabilisation and decompose at once.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Diazonium salts of aromatic amines are more stable than those of aliphatic amines.<br>Reason (R): Aromatic diazonium salts are stabilised by resonance.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ }
+]

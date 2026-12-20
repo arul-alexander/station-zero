@@ -1,0 +1,395 @@
+[
+ {
+  "same": "CH01-Y2026-S31-Q09",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q10",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH01-Y2026-S31-Q19",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q20a",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q20b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "CH06-Y2026-S31-Q17",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH03-Y2026-S31-Q18",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q28",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH01-Y2026-S31-Q24",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q25a",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH05-Y2026-S31-Q25b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q23",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH03-Y2026-S31-Q22",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH07-Y2026-S31-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH10-Y2026-S31-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2026-S31-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-S31-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2026-S31-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2026-S31-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH06-Y2026-S32-Q03",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q3",
+  "model": "Electron-withdrawing -NO2 groups at the ortho and para positions to Cl stabilise the negative intermediate (Meisenheimer complex), so 1-chloro-2,4-dinitrobenzene reacts most easily. -CH3 and -OCH3 donate electrons and slow the reaction.",
+  "text": "Which compound reacts most readily with aqueous NaOH by nucleophilic substitution?",
+  "opts": [
+   "Chlorobenzene",
+   "2,5-Dimethylchlorobenzene",
+   "4-Chloroanisole (p-CH3O-C6H4-Cl)",
+   "1-Chloro-2,4-dinitrobenzene"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2026-S32-Q04",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q4",
+  "model": "Dehydration goes through a carbocation; 3° carbocations are the most stable, so 3° &gt; 2° &gt; 1°.",
+  "text": "The ease of acid-catalysed dehydration of primary (1°), secondary (2°) and tertiary (3°) alcohols follows the order",
+  "opts": [
+   "2° &gt; 1° &gt; 3°",
+   "3° &gt; 2° &gt; 1°",
+   "1° &gt; 2° &gt; 3°",
+   "1° &gt; 3° &gt; 2°"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2026-S32-Q05",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q5",
+  "model": "SO4 is 2-, so the complex ion is 2+. NH3 is neutral and ONO (nitrito) is 1-: x + 0 − 1 = +2, x = +3.",
+  "text": "The oxidation number of Co in [Co(NH3)5(ONO)]SO4 is",
+  "opts": [
+   "+3",
+   "+2",
+   "+4",
+   "+6"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S32-Q07",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q7",
+  "model": "The carbylamine test (CHCl3 + ethanolic KOH, heat) gives a foul-smelling isocyanide only with primary amines, so ethylamine responds and diethylamine does not.",
+  "text": "Which reagent distinguishes C2H5NH2 from (C2H5)2NH?",
+  "opts": [
+   "KMnO4",
+   "CHCl3 + ethanolic KOH",
+   "NaOH + I2",
+   "Neutral FeCl3"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2026-S32-Q08",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q8",
+  "model": "In benzylamine, C6H5CH2NH2, the lone pair on N is not delocalised into the ring (the CH2 separates them), so it behaves like an alkylamine and is the strongest base. In the arylamines the lone pair is delocalised into the ring; -NO2 weakens the base further and -CH3 only slightly strengthens it.",
+  "text": "Which has the lowest pKb (is the strongest base)?",
+  "opts": [
+   "C6H5CH2NH2 (benzylamine)",
+   "p-CH3-C6H4-NH2 (p-toluidine)",
+   "p-O2N-C6H4-NH2 (p-nitroaniline)",
+   "C6H5NH2 (aniline)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2026-S32-Q09",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q9",
+  "model": "Chromate and dichromate interconvert with pH: 2CrO4^2- + 2H+ → Cr2O7^2- + H2O. In acid, dichromate forms.",
+  "text": "In acidified aqueous solution the chromate ion CrO4^2- changes into",
+  "opts": [
+   "CrO3",
+   "Cr3+",
+   "Cr2O7^2-",
+   "CrO"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2026-S32-Q10",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q10",
+  "model": "A maximum boiling azeotrope has a lower vapour pressure than expected, which is a negative deviation from Raoult's law (stronger water-acid attractions).",
+  "text": "An azeotrope of water and nitric acid boils at a higher temperature than either pure water or pure nitric acid. The mixture shows",
+  "opts": [
+   "No deviation from Raoult's law",
+   "Ideal behaviour",
+   "Positive deviation from Raoult's law",
+   "Negative deviation from Raoult's law"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2026-S32-Q11",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q11",
+  "model": "Starch is a polymer of α-D-glucose only. Sucrose gives glucose + fructose, lactose gives glucose + galactose, and galactose is itself a monosaccharide.",
+  "text": "Which carbohydrate gives only glucose on hydrolysis?",
+  "opts": [
+   "Starch",
+   "Sucrose",
+   "Lactose",
+   "Galactose"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2026-S32-Q13",
+  "mch": 4,
+  "topic": "Lanthanoids and the lanthanoid contraction",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q13",
+  "model": "Both are true and (R) explains (A). Hf follows the lanthanoids, whose contraction cancels the expected size increase, so Zr (160 pm) and Hf (159 pm) are nearly the same size and behave almost identically.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Zr and Hf are difficult to separate.<br>Reason (R): Because of the lanthanoid contraction, Zr and Hf have almost identical atomic and ionic radii.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2026-S32-Q15",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q15",
+  "model": "(A) is false and (R) is true. Aryl halides do not undergo nucleophilic substitution with the phthalimide anion, so the method works only for aliphatic primary amines.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Aromatic primary amines are easily made by the Gabriel phthalimide synthesis.<br>Reason (R): The Gabriel phthalimide synthesis gives only aliphatic primary amines.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2026-S32-Q16",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q16",
+  "model": "(A) is false: order applies to both elementary and complex reactions (it is molecularity that has no meaning for a complex reaction). (R) is true: order is found by experiment.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Order of reaction applies to complex reactions but not to elementary reactions.<br>Reason (R): Order of reaction is an experimental quantity.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2026-S32-Q21",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q21",
+  "model": "(a) Glucose reacts with hydroxylamine to form an oxime and with HCN to form a cyanohydrin, so it has a C=O group.<br>(b) Acetylation with acetic anhydride gives a stable glucose pentaacetate, so it has five -OH groups.",
+  "text": "What shows that glucose has (a) a carbonyl group; (b) five -OH groups?",
+  "scheme": [
+   [
+    "(a) Oxime / cyanohydrin",
+    1
+   ],
+   [
+    "(b) Pentaacetate",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2026-S32-Q22",
+  "mch": 6,
+  "topic": "Physical properties",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q22",
+  "model": "(a) Dissolving needs energy to break the hydrogen bonds between water molecules; the new attractions between alkyl halide and water are weaker and do not repay it.<br>(b) The para isomer is symmetrical and packs better in the crystal lattice, so more energy is needed to melt it.<br>(c) The C-I bond is weaker than C-Br and I- is a better leaving group, so substitution is faster.",
+  "text": "Give reasons: (a) Alkyl halides are polar, yet only slightly soluble in water. (b) p-Dichlorobenzene melts higher than the o- and m-isomers. (c) CH3-I reacts faster than CH3-Br in SN2 reactions.",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2026-S32-Q23",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q23",
+  "model": "(a) C6H5N2+Cl- + H2O (warm) → C6H5OH + N2 + HCl<br>(b) C6H5N2+Cl- + KI → C6H5I + KCl + N2<br>(c) Coupling with aniline in mildly acidic medium: C6H5N2+Cl- + C6H5NH2 → p-H2N-C6H4-N=N-C6H5 + HCl",
+  "text": "How would you obtain the following from benzenediazonium chloride? Write the equations. (a) Phenol (b) Iodobenzene (c) p-Aminoazobenzene",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S32-Q12",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q12",
+  "model": "Rate = −(1/2) d[A]/dt = +(1/3) d[B]/dt, so d[B]/dt = −(3/2) d[A]/dt.",
+  "text": "For the reaction 2A → 3B, the rate +d[B]/dt equals",
+  "opts": [
+   "−(3/2) d[A]/dt",
+   "−(2/3) d[A]/dt",
+   "−(1/2) d[A]/dt",
+   "+3 d[A]/dt"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2026-S32-Q14",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2026 · 56/3/2",
+  "pq": "Q14",
+  "model": "(A) is true and (R) is false. An electron-releasing group such as -CH3 destabilises the phenoxide ion by pushing more charge onto it, so it makes the phenol less acidic. That is why 4-methylphenol is weaker than phenol.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Phenol is more acidic than 4-methylphenol.<br>Reason (R): An electron-releasing group on the ring makes phenol more acidic.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ }
+]

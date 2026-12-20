@@ -1,0 +1,289 @@
+[
+ {
+  "same": "CH09-Y2026-S51-Q02",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q06",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q04",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q05",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q03",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q01",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH05-Y2026-S51-Q08",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH03-Y2026-S51-Q07",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q12",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q11",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q10",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH10-Y2026-S51-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH09-Y2026-S51-Q19",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q17a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q17b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S51-Q22",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH03-Y2026-S51-Q23",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q28a",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH08-Y2026-S51-Q28b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "CH02-Y2026-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2026-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH06-Y2026-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH01-Y2026-S51-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2026-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "CH10-Y2026-S52-Q20",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q20",
+  "model": "(a) β-D-galactose and β-D-glucose.<br>(b) Amino acids that the body can make itself, so they need not come from the diet (e.g. glycine, alanine).",
+  "text": "(a) What does lactose give on hydrolysis? (b) What are non-essential amino acids?",
+  "scheme": [
+   [
+    "(a) Galactose and glucose",
+    1
+   ],
+   [
+    "(b) Made in the body",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH02-Y2026-S52-Q18",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q18",
+  "model": "(a) Methane and methanol.<br>(b) Molar conductivity Λm is the conductivity of a solution divided by its molar concentration, Λm = κ/C: the conducting power of all the ions from one mole of electrolyte, placed between electrodes 1 cm apart.",
+  "text": "(a) Name two fuels other than hydrogen that can be used in fuel cells. (b) Define molar conductivity.",
+  "scheme": [
+   [
+    "(a) Two fuels",
+    1
+   ],
+   [
+    "(b) Definition",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2026-S52-Q21",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q21",
+  "model": "(a) Vitamin B complex (e.g. B1) and vitamin C.<br>(b) Glucose pentaacetate does not react with hydroxylamine to form an oxime, so the -CHO group is not free; it is tied up in the cyclic hemiacetal.",
+  "text": "(a) Name two water-soluble vitamins. (b) How can you show that the cyclic structure of glucose has no free -CHO group?",
+  "scheme": [
+   [
+    "(a) Two vitamins",
+    1
+   ],
+   [
+    "(b) Pentaacetate gives no oxime",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2026-S52-Q23",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q23",
+  "model": "(a) Etard reaction: toluene + CrO2Cl2 in CS2, then H3O+ → benzaldehyde. (Or CrO3 in acetic anhydride to benzylidene diacetate, then hydrolysis.)<br>(b) 2C6H5COCl + (CH3)2Cd → 2C6H5COCH3 + CdCl2.<br>(c) C6H5Br + Mg (dry ether) → C6H5MgBr; + CO2, then H3O+ → C6H5COOH.",
+  "text": "How would you convert: (a) toluene to benzaldehyde; (b) benzoyl chloride to acetophenone; (c) bromobenzene to benzoic acid?",
+  "scheme": [
+   [
+    "(a)",
+    1
+   ],
+   [
+    "(b)",
+    1
+   ],
+   [
+    "(c)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2026-S52-Q24",
+  "mch": 3,
+  "topic": "Temperature dependence and the Arrhenius equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q24",
+  "model": "log(k2/k1) = Ea/(2.303R) × (T2 − T1)/(T1T2).<br>0.60 = Ea/(2.303 × 8.314) × 20/(293 × 313).<br>Ea = 0.60 × 19.147 × 293 × 313/20 ≈ 52 680 J mol-1 = 52.7 kJ mol-1.",
+  "text": "The rate of a reaction becomes four times when the temperature rises from 293 K to 313 K. Find the activation energy, assuming it does not change with temperature. (log 4 = 0.60, R = 8.314 J K-1 mol-1)",
+  "scheme": [
+   [
+    "Arrhenius two-temperature equation",
+    1
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "Ea ≈ 52.7 kJ mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S52-Q25",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q25",
+  "model": "(a) Tetraammineaquachloridocobalt(III) chloride.<br>(b) A ligand with several donor atoms that can all bind the same metal, e.g. EDTA^4- (hexadentate).<br>(c) Optical isomerism: the three en rings make a chiral complex with two non-superimposable mirror images.",
+  "text": "(a) Give the IUPAC name of [Co(NH3)4(H2O)Cl]Cl2. (b) What is a polydentate ligand? Give an example. (c) What type of isomerism does [Co(en)3]Cl3 show?",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) Definition + example",
+    1
+   ],
+   [
+    "(c) Optical",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2026-S52-Q26",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 56/5/2",
+  "pq": "Q26",
+  "model": "(a) Only one Cl- is outside the coordination sphere: [Cr(H2O)4Cl2]Cl·2H2O.<br>(b) +3; CN- is a strong field ligand, the 3d^5 electrons pair into three orbitals, leaving two 3d orbitals free: d2sp3.<br>(c) Ti3+ is 3d^1. The single electron absorbs visible light to jump from t2g to eg (d-d transition); the transmitted light looks violet.",
+  "text": "(a) CrCl3·6H2O with excess AgNO3 gives 1 mol of AgCl per mole of compound. Write its structural formula. (b) Give the oxidation state and hybridisation of the metal in [Fe(CN)6]3-. (Fe: Z = 26) (c) Why is [Ti(H2O)6]3+ coloured? (Ti: Z = 22)",
+  "scheme": [
+   [
+    "(a) [Cr(H2O)4Cl2]Cl·2H2O",
+    1
+   ],
+   [
+    "(b) +3, d2sp3",
+    1
+   ],
+   [
+    "(c) d-d transition",
+    1
+   ]
+  ]
+ }
+]

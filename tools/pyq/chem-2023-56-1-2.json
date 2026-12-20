@@ -1,0 +1,366 @@
+[
+ {
+  "same": "CH10-Y2023-Q13",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH09-Y2023-Q12",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH09-Y2023-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH07-Y2023-Q10",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH01-Y2023-Q01",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH01-Y2023-Q02",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH03-Y2023-Q05",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH05-Y2023-Q08",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH04-Y2023-Q07",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH03-Y2023-Q06",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH03-Y2023-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH09-Y2023-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH09-Y2023-Q24",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH02-Y2023-Q20a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH02-Y2023-Q20b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-Q29a",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH05-Y2023-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH05-Y2023-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH03-Y2023-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH04-Y2023-Q34",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH10-Y2023-Q14",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH06-Y2023-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH06-Y2023-Q22",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH10-Y2023-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH08-Y2023-Q29b",
+  "pq": "Q30 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-Q35a",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH08-Y2023-Q35b",
+  "pq": "Q34 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-Q33a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH02-Y2023-Q33b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH02-Y2023-S12-Q03",
+  "mch": 2,
+  "topic": "Electrode potentials, SHE and cell emf",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q3",
+  "model": "Fe is oxidised (anode) and Ag+ reduced (cathode): E°cell = E°cathode − E°anode = 0.80 − (−0.44) = 1.24 V. (E° does not change when the half-reaction is doubled.)",
+  "text": "E°(Ag+/Ag) = +0.80 V and E°(Fe2+/Fe) = −0.44 V. Find E°cell for Fe(s) + 2Ag+(aq) → Fe2+(aq) + 2Ag(s).",
+  "opts": [
+   "1.6 V",
+   "1.16 V",
+   "2.04 V",
+   "1.24 V"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2023-S12-Q04",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q4",
+  "model": "k = 0.693/t1/2 = 0.693/30 = 0.0231 min-1 = 2.31 × 10^-2 min-1.<br>Note: none of the printed options was correct (the board gave the mark for any answer); the last option has been corrected to 2.31 × 10^-2 min-1.",
+  "text": "A first order reaction is 50% complete in 30 minutes. Its rate constant is",
+  "opts": [
+   "2.5 × 10^-3 min-1",
+   "2.75 × 10^-4 min-1",
+   "1.25 × 10^-3 min-1",
+   "2.31 × 10^-2 min-1"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2023-S12-Q15",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q15",
+  "model": "A is true: in water, basicity depends on +I effect, solvation (H-bonding of the cation) and steric hindrance together, and with ethyl groups the secondary amine wins. R is false: the tertiary amine has more steric hindrance and more +I effect, not less.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): (C2H5)2NH is more basic than (C2H5)3N in water.<br>Reason (R): (C2H5)2NH has more steric hindrance and a greater +I effect than (C2H5)3N.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S12-Q18",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q18",
+  "model": "A is true: Ca2+ and Mg2+ are titrated with EDTA, which forms stable complexes with them. R is false: EDTA^4- is hexadentate (two N and four O donors).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): EDTA is used to find the hardness of water.<br>Reason (R): EDTA is a didentate ligand.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2023-S12-Q19",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q19",
+  "model": "(p0 − p)/p0 = (w2 M1)/(M2 w1) for a dilute solution.<br>0.16/32 = (10 × 18)/(M × 200) → 0.005 = 0.9/M → M = 180 g mol-1.",
+  "text": "10 g of a non-volatile solute is dissolved in 200 g of water. The vapour pressure is 31.84 mm Hg at 308 K (pure water: 32 mm Hg). Find the molar mass of the solute.",
+  "scheme": [
+   [
+    "Formula",
+    0.5
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "M = 180 g mol-1",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S12-Q21",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q21",
+  "model": "(a) Mn2+ is 3d5, a stable half-filled configuration, so Mn3+ is easily reduced to it. Cr3+ (d3, stable half-filled t2g) resists reduction, and Fe3+ is itself d5, so their couples are less positive.<br>(b) 2MnO4- + 16H+ + 5C2O4^2- → 2Mn2+ + 10CO2 + 8H2O.",
+  "text": "(a) Why is E°(Mn3+/Mn2+) much more positive than E°(Cr3+/Cr2+) or E°(Fe3+/Fe2+)?<br>(b) Complete: 2MnO4- + 16H+ + 5C2O4^2- →",
+  "scheme": [
+   [
+    "(a) Stable d5 of Mn2+",
+    1
+   ],
+   [
+    "(b) Balanced equation",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S12-Q23a",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q23",
+  "model": "(i) Dehydrogenation: CH3CH2OH → CH3CHO (ethanal) + H2.<br>(ii) 2,4,6-Tribromophenol, a white precipitate (+ 3HBr).<br>Note: the paper printed the copper temperature as 273 K; the reaction is carried out at 573 K.",
+  "text": "Predict the products: (i) CH3CH2OH passed over hot Cu; (ii) C6H5OH with bromine water.",
+  "scheme": [
+   [
+    "(i) Ethanal",
+    1
+   ],
+   [
+    "(ii) 2,4,6-Tribromophenol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S12-Q23b",
+  "mch": 7,
+  "topic": "Acidity of alcohols and phenols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q23 (OR)",
+  "model": "(i) -NO2 withdraws electrons and delocalises the negative charge of the phenoxide ion, stabilising it; -CH3 releases electrons and destabilises it.<br>(ii) CH3O- is a strong base and the tertiary carbon is too hindered for SN2 attack, so elimination wins: (CH3)2C=CH2 forms.",
+  "text": "Give reasons: (i) p-nitrophenol is more acidic than p-methylphenol; (ii) (CH3)3C-Br with NaOCH3 gives an alkene as the main product, not an ether.",
+  "scheme": [
+   [
+    "(i) Reason",
+    1
+   ],
+   [
+    "(ii) Reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S12-Q25",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q25",
+  "model": "Denaturation: loss of the biological activity of a native protein when it is exposed to heat or a change in pH, which disrupts its hydrogen bonds.<br>Effect: the globules unfold and helices uncoil, so the secondary and tertiary structures are lost; the primary structure (amino acid sequence) stays the same. E.g. curdling of milk, coagulation of egg white.",
+  "text": "Define denaturation of a protein. What does it do to the structure of the protein?",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "2° and 3° structure lost, 1° intact",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2023-S12-Q26",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q26",
+  "model": "(a) Osmotic pressure is measurable at room temperature (no denaturing heat) and its value is large even for very dilute solutions, unlike ΔTb or ΔTf.<br>(b) Gas solubility falls as temperature rises (KH rises), so cold water holds more dissolved oxygen.<br>(c) KCl gives two ions (i ≈ 2) while sugar does not dissociate (i = 1), and ΔTb = i Kb m.",
+  "text": "Give reasons: (a) osmotic pressure is the preferred method for the molar masses of macromolecules such as proteins and polymers; (b) aquatic animals are more comfortable in cold water than in warm water; (c) the boiling point elevation of 1 M KCl is nearly double that of 1 M sugar solution.",
+  "scheme": [
+   [
+    "(a) Reason",
+    1
+   ],
+   [
+    "(b) Reason",
+    1
+   ],
+   [
+    "(c) Reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2023-S12-Q27",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q27",
+  "model": "(a) A = CH3CH=CH2 (propene, by dehydrohalogenation); B = CH3CHBrCH3 (2-bromopropane, Markovnikov).<br>(b) B must be 2-chloropropane, (CH3)2CHCl, since NaOCH3 turns it into (CH3)2CH-OCH3. So A = propan-2-ol, (CH3)2CHOH; C = 2,3-dimethylbutane, (CH3)2CH-CH(CH3)2 (Wurtz reaction).",
+  "text": "Complete: (a) CH3CH2CH2Br + alcoholic KOH, heat → A; A + HBr → B. (b) A + SOCl2 → B; B + Na/dry ether → C; B + NaOCH3 → 2-methoxypropane. Identify A, B and C in each.",
+  "scheme": [
+   [
+    "(a) A and B",
+    1.5
+   ],
+   [
+    "(b) A, B and C",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S12-Q28",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/1/2",
+  "pq": "Q28",
+  "model": "(a) Reimer-Tiemann: phenol + CHCl3 + aq. NaOH, then H+ → salicylaldehyde.<br>(b) Friedel-Crafts acylation: anisole + CH3COCl, anhydrous AlCl3 → 2-methoxyacetophenone (with the 4-isomer).<br>(c) Acid catalysed hydration: CH3CH=CH2 + H2O (H+) → CH3CH(OH)CH3 (Markovnikov).<br>(d) Mild oxidation with PCC (or Cu at 573 K): CH3CH2OH → CH3CHO.",
+  "text": "Do any three conversions: (a) phenol to 2-hydroxybenzaldehyde; (b) anisole to 2-methoxyacetophenone; (c) propene to propan-2-ol; (d) ethanol to ethanal.",
+  "scheme": [
+   [
+    "Any three conversions, 1 mark each",
+    3
+   ]
+  ]
+ }
+]

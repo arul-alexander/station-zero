@@ -1,0 +1,434 @@
+[
+ {
+  "same": "CH07-Y2023-S21-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH07-Y2023-S21-Q23",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH03-Y2023-S21-Q21",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH01-Y2023-S21-Q19",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH02-Y2023-S21-Q20a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH02-Y2023-S21-Q20b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH05-Y2023-S21-Q22a",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH05-Y2023-S21-Q22b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "CH06-Y2023-S21-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH07-Y2023-S21-Q26a",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH07-Y2023-S21-Q26b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "CH05-Y2023-S21-Q30",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH03-Y2023-S21-Q28",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH08-Y2023-S21-Q31",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH10-Y2023-S21-Q32",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH09-Y2023-S21-Q34a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH09-Y2023-S21-Q34b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S21-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH04-Y2023-S21-Q33a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH01-Y2023-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2023-S21-Q33b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH06-Y2023-S23-Q01",
+  "mch": 6,
+  "topic": "Physical properties",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q1",
+  "model": "2CHCl3 + O2 → 2COCl2 + 2HCl. COCl2 is phosgene (carbonyl chloride), so chloroform is kept in closed dark bottles filled to the top.",
+  "text": "Chloroform slowly oxidised by air in sunlight gives a poisonous gas called",
+  "opts": [
+   "tear gas",
+   "mustard gas",
+   "phosgene",
+   "chlorine"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S23-Q02",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q2",
+  "model": "NO2- can bind through N (nitrito-N) or through O (nitrito-O). CO, NH3 and H2O bind through one atom only.",
+  "text": "Which ligand is ambidentate?",
+  "opts": [
+   "CO",
+   "NO2-",
+   "NH3",
+   "H2O"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2023-S23-Q03",
+  "mch": 9,
+  "topic": "Physical properties and basic character",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q3",
+  "model": "-NO2 withdraws electrons from the ring and the N lone pair, so p-nitroaniline is the weakest base (highest pKb). Benzylamine is the strongest: its N is not attached to the ring.",
+  "text": "Which has the highest pKb (is the weakest base)?",
+  "opts": [
+   "Aniline",
+   "Benzylamine, C6H5CH2NH2",
+   "p-Toluidine",
+   "p-Nitroaniline"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2023-S23-Q04",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q4",
+  "model": "log([R]0/[R]) = kt/2.303, a straight line through the origin with slope +k/2.303.",
+  "text": "For a first order reaction, the slope of the plot of log([R]0/[R]) against time is",
+  "opts": [
+   "+k/2.303",
+   "+k",
+   "−k/2.303",
+   "−k"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S23-Q05",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q5",
+  "model": "Prolonged heating with HI reduces glucose to n-hexane, which shows its six carbons are in a straight chain.",
+  "text": "D-Glucose heated with HI gives",
+  "opts": [
+   "gluconic acid",
+   "n-hexane",
+   "saccharic acid",
+   "iodohexane"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH06-Y2023-S23-Q06",
+  "mch": 6,
+  "topic": "Optical isomerism and stereochemistry of substitution",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q6",
+  "model": "In SN2 the nucleophile attacks from the side opposite the leaving group in one step, which flips the configuration (Walden inversion). SN1 gives racemisation.",
+  "text": "Inversion of configuration takes place in",
+  "opts": [
+   "SN2 reaction",
+   "SN1 reaction",
+   "neither SN2 nor SN1",
+   "both SN1 and SN2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2023-S23-Q07",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q7",
+  "model": "Dissolving a gas is exothermic, so solubility falls as temperature rises (KH rises). It rises with pressure.",
+  "text": "The solubility of a gas in a liquid decreases as which quantity increases?",
+  "opts": [
+   "Pressure",
+   "Temperature",
+   "Volume",
+   "Number of solute molecules"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH02-Y2023-S23-Q08",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q8",
+  "model": "R = (1/κ)(l/a), so G = 1/R = κ(a/l), and Λm = κ/c. G = κ(l/a) has the length and area the wrong way round.",
+  "text": "Which relation is incorrect? (R = resistance, G = conductance, κ = conductivity, l = length, a = area, c = concentration)",
+  "opts": [
+   "R = (1/κ)(l/a)",
+   "G = κ(a/l)",
+   "G = κ(l/a)",
+   "Λm = κ/c"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH08-Y2023-S23-Q09",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q9",
+  "model": "Acetophenone, C6H5COCH3, has a CH3CO- group and gives yellow iodoform with I2/NaOH. Benzophenone does not. Both give 2,4-DNP derivatives and neither reduces Fehling's solution.",
+  "text": "Which reagent distinguishes acetophenone from benzophenone?",
+  "opts": [
+   "2,4-Dinitrophenylhydrazine",
+   "Aqueous NaHSO3",
+   "Fehling's solution",
+   "I2 and NaOH"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH08-Y2023-S23-Q11",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q11",
+  "model": "Aldol condensation needs an α-hydrogen. CH3CH2CHO has two; C6H5CHO, (CH3)3C-CHO and HCHO have none (they give the Cannizzaro reaction).",
+  "text": "Which compound undergoes self-condensation in dilute NaOH?",
+  "opts": [
+   "C6H5CHO",
+   "CH3CH2CHO",
+   "(CH3)3C-CHO",
+   "HCHO"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2023-S23-Q12",
+  "mch": 3,
+  "topic": "Rate of a reaction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q12",
+  "model": "Rate = −(1/3) d[A]/dt = +(1/2) d[B]/dt. So −d[A]/dt = (3/2) d[B]/dt.",
+  "text": "For 3A → 2B, the rate −d[A]/dt equals",
+  "opts": [
+   "(3/2) d[B]/dt",
+   "(2/3) d[B]/dt",
+   "(1/3) d[B]/dt",
+   "(1/2) d[B]/dt"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2023-S23-Q13",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q13",
+  "model": "Copper (3d10 4s1) forms Cu+ (3d10) and Cu2+ (3d9).",
+  "text": "Which transition metal shows the +1 and +2 oxidation states?",
+  "opts": [
+   "Mn",
+   "Zn",
+   "Sc",
+   "Cu"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2023-S23-Q14",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q14",
+  "model": "The anion is [Fe(CN)6]4- (Fe2+ with six CN-). Balancing with Fe3+: 4 × (+3) = 3 × (−4), so Fe4[Fe(CN)6]3 (Prussian blue).",
+  "text": "The formula of iron(III) hexacyanidoferrate(II) is",
+  "opts": [
+   "Fe2[Fe(CN)6]3",
+   "Fe4[Fe(CN)6]3",
+   "Fe[Fe(CN)6]",
+   "Fe3[Fe(CN)6]2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2023-S23-Q15",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q15",
+  "model": "A is true. R is false: in an ideal solution the A-B attractions are the same as A-A and B-B, which is why no heat is absorbed or released. Stronger A-B attraction gives negative deviation.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): ΔmixH is zero for an ideal solution.<br>Reason (R): In an ideal solution, solute-solvent attractions are stronger than solute-solute or solvent-solvent attractions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2023-S23-Q16",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q16",
+  "model": "Both are true, but R is only a definition and does not explain A. Λm falls with concentration because interionic attractions rise (strong electrolytes) or the degree of dissociation falls (weak electrolytes).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Molar conductivity falls as concentration rises.<br>Reason (R): The molar conductivity as concentration approaches zero is called the limiting molar conductivity.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2023-S23-Q17",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q17",
+  "model": "Both are true and R explains A: by forming M=O π bonds, oxygen stabilises high oxidation states, e.g. Mn(+7) in MnO4- and Cr(+6) in CrO4^2-.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Transition metals show their highest oxidation states with oxygen.<br>Reason (R): Oxygen can form multiple bonds to metals.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH06-Y2023-S23-Q18",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q18",
+  "model": "A is true. R is false: resonance gives the C-Cl bond partial double bond character, which makes it stronger and harder to break.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Chlorobenzene resists nucleophilic substitution at room temperature.<br>Reason (R): Resonance makes the C-Cl bond weaker.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2023-S23-Q19",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q19",
+  "model": "Nucleic acids are polymers of nucleotides (polynucleotides), DNA and RNA, that carry hereditary information.<br>The strands are held by hydrogen bonds between specific base pairs, A with T and G with C, so the base sequence of one strand fixes the other: they are complementary, not identical.",
+  "text": "What are nucleic acids? Why are the two strands of DNA not identical but complementary?",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "Specific base pairing",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S23-Q20",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/2/3",
+  "pq": "Q20",
+  "model": "(a) CH3COOH + SOCl2 → CH3COCl; then 2CH3COCl + (CH3)2Cd → 2CH3COCH3 + CdCl2.<br>(b) C6H5CH2CH3 + KMnO4/KOH, heat → C6H5COOK; then H3O+ → C6H5COOH (the whole side chain is oxidised to -COOH).",
+  "text": "Convert in at most two steps: (a) CH3COOH to CH3COCH3; (b) ethylbenzene to benzoic acid.",
+  "scheme": [
+   [
+    "(a) Conversion",
+    1
+   ],
+   [
+    "(b) Conversion",
+    1
+   ]
+  ]
+ }
+]

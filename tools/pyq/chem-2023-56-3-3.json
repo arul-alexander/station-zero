@@ -1,0 +1,399 @@
+[
+ {
+  "same": "CH02-Y2023-S31-Q08",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH01-Y2023-S31-Q09",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH06-Y2023-S31-Q17",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH03-Y2023-S31-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q24",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q20a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q22a",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q22b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q21a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q21b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-S31-Q29",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q30",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q27a",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q27b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "CH01-Y2023-S31-Q28",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH06-Y2023-S31-Q31",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH05-Y2023-S31-Q32",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2023-S31-Q34a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2023-S31-Q34b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH07-Y2023-S31-Q26",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q33a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q33b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH06-Y2023-S33-Q02",
+  "mch": 6,
+  "topic": "Preparation of haloalkanes and haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q2",
+  "model": "CH2=CH-CH2-CH2-Cl has Cl on an sp3 carbon two carbons away from the double bond, so it behaves as an ordinary alkyl halide. CH2=CHCl is vinylic; CH2=CH-CHCl-CH3 and HC≡C-CH2Cl are allylic/propargylic.",
+  "text": "Which is an alkyl halide (halogen on an sp3 carbon that is not allylic, benzylic or vinylic)?",
+  "opts": [
+   "CH2=CHCl",
+   "CH2=CH-CH2-CH2-Cl",
+   "CH2=CH-CH(Cl)-CH3",
+   "HC≡C-CH2Cl"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2023-S33-Q04",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q4",
+  "model": "Hydroboration-oxidation (B2H6, then H2O2/OH-) adds water anti-Markovnikov, giving CH3CH2CH2OH. Acid catalysed hydration gives propan-2-ol.",
+  "text": "Which reagents convert propene into propan-1-ol?",
+  "opts": [
+   "Conc. H2SO4; H2O, heat",
+   "B2H6; H2O2/OH-",
+   "Dilute H2SO4",
+   "H2O/H+"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2023-S33-Q05",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q5",
+  "model": "Dialkylcadmium reacts with acyl chlorides only once: 2CH3COCl + (CH3)2Cd → 2CH3COCH3 + CdCl2. A Grignard reagent would go on to the tertiary alcohol.",
+  "text": "Which reagent turns CH3COCl into acetone?",
+  "opts": [
+   "(CH3)2Cd",
+   "CH3MgBr",
+   "CH3Cl",
+   "(CH3O)2Mg"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2023-S33-Q06",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q6",
+  "model": "Each N-H is replaced in turn, and with excess CH3Cl alkylation goes to the end: (CH3)4N+Cl-, tetramethylammonium chloride.",
+  "text": "Ammonia with a large excess of methyl chloride gives mainly",
+  "opts": [
+   "methylamine",
+   "dimethylamine",
+   "tetramethylammonium chloride",
+   "trimethylamine"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2023-S33-Q07",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q7",
+  "model": "C1, the former aldehyde carbon, becomes the hemiacetal carbon; α and β anomers differ only in the configuration at C1.",
+  "text": "In the ring form of glucose, the anomeric carbon is",
+  "opts": [
+   "C-2",
+   "C-3",
+   "C-4",
+   "C-1"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2023-S33-Q08",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q8",
+  "model": "Vitamin B1 deficiency causes beri-beri. Rickets: vitamin D; scurvy: vitamin C; muscular weakness: vitamin E.",
+  "text": "Deficiency of vitamin B1 (thiamine) causes",
+  "opts": [
+   "rickets",
+   "muscular weakness",
+   "scurvy",
+   "beri-beri"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH02-Y2023-S33-Q09",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q9",
+  "model": "On charging, the cell runs as an electrolytic cell. At the cathode PbSO4 + 2e- → Pb + SO4^2-: Pb2+ is reduced to Pb, which is deposited at the cathode.<br>Note: none of the printed options was correct (the board gave the mark for any answer); the last option has been corrected to read \"at the cathode\".",
+  "text": "While a lead storage battery is being charged, the reaction at the cathode leads to",
+  "opts": [
+   "formation of PbSO4",
+   "reduction of Pb2+ to Pb4+",
+   "formation of PbO2 and Pb",
+   "deposition of Pb at the cathode"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2023-S33-Q10",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q10",
+  "model": "Nitric acid and water attract each other strongly (H-bonding, ionisation): large negative deviation, giving a maximum boiling azeotrope. The other pairs are similar molecules and nearly ideal.",
+  "text": "Which pair will NOT form an ideal solution?",
+  "opts": [
+   "Benzene and toluene",
+   "Nitric acid and water",
+   "Hexane and heptane",
+   "Ethyl chloride and ethyl bromide"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2023-S33-Q11",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q11",
+  "model": "For zero order t1/2 = [R]0/2k, which is proportional to [R]0.",
+  "text": "The half-life of a reaction doubles when the initial concentration is doubled. The order is",
+  "opts": [
+   "1",
+   "2",
+   "4",
+   "0"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2023-S33-Q12",
+  "mch": 4,
+  "topic": "Magnetic properties and colour",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q12",
+  "model": "Fe3+ is 3d5 with five unpaired electrons. V3+ is 3d2 (2), Ti3+ 3d1 (1), Sc3+ 3d0 (0).",
+  "text": "Which ion has the most unpaired d electrons? (Fe 26, V 23, Ti 22, Sc 21)",
+  "opts": [
+   "Fe3+",
+   "V3+",
+   "Ti3+",
+   "Sc3+"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2023-S33-Q13",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q13",
+  "model": "EDTA^4- binds through six donor atoms (two N, four O): hexadentate. en and C2O4^2- are didentate; NH3 is unidentate.",
+  "text": "Which is a polydentate ligand?",
+  "opts": [
+   "NH3",
+   "H2N-CH2-CH2-NH2",
+   "EDTA^4-",
+   "C2O4^2-"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S33-Q14",
+  "mch": 5,
+  "topic": "Structural isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q14",
+  "model": "NO2- is ambidentate: [Co(NH3)5(NO2)](NO3)2 can bind it through N (nitrito-N) or O (nitrito-O).",
+  "text": "Which compound shows linkage isomerism?",
+  "opts": [
+   "[Co(NH3)3Cl3]",
+   "[Co(NH3)5(CO3)]Cl",
+   "[Co(NH3)5(NO2)](NO3)2",
+   "[Co(en)3]Cl3"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2023-S33-Q18",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q18",
+  "model": "Both are true and R explains A: Fe2+ (3d6) easily loses one electron to reach the stable half-filled 3d5 of Fe3+.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Fe2+ acts as a reducing agent.<br>Reason (R): Fe3+ is stable because of its 3d5 configuration.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2023-S33-Q19",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q19",
+  "model": "(a) C6H11MgBr + HCHO → C6H11CH2OMgBr → (H3O+) C6H11CH2OH, cyclohexylmethanol.<br>(b) 2,4,6-Tribromophenol, a white precipitate.",
+  "text": "Give the structures and IUPAC names of the products: (a) methanal + cyclohexylmagnesium bromide, then hydrolysis; (b) phenol + bromine water.",
+  "scheme": [
+   [
+    "(a) Cyclohexylmethanol",
+    1
+   ],
+   [
+    "(b) 2,4,6-Tribromophenol",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2023-S33-Q20",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q20",
+  "model": "k = 0.693/60 min-1. t = (2.303/k) log(100/10) = 2.303 × 60/0.693 × 1.<br>Since 0.693 = 2.303 × 0.3010, t = 60/0.3010 = 199.3 min.",
+  "text": "A first order reaction has a half-life of 60 min. How long will it take to consume 90% of the reactant? (log 2 = 0.3010, log 10 = 1)",
+  "scheme": [
+   [
+    "k from t1/2",
+    0.5
+   ],
+   [
+    "First order equation",
+    0.5
+   ],
+   [
+    "t ≈ 199.3 min",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S33-Q25",
+  "mch": 8,
+  "topic": "Carboxylic acids: preparation, properties and acidity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/3",
+  "pq": "Q25",
+  "model": "(a) The -CH3 group (+I) in acetic acid pushes electrons onto the carboxylate ion and destabilises it; formate has no such group.<br>(b) The C=O group withdraws electrons, and the carbanion left after losing an α-H is stabilised by resonance (enolate ion).",
+  "text": "Give reasons: (a) formic acid is a stronger acid than acetic acid; (b) α-hydrogens of aldehydes and ketones are acidic.",
+  "scheme": [
+   [
+    "(a) +I effect of CH3",
+    1
+   ],
+   [
+    "(b) Resonance-stabilised enolate",
+    1
+   ]
+  ]
+ }
+]

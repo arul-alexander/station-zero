@@ -1,0 +1,346 @@
+[
+ {
+  "same": "CH05-Y2023-S51-Q14",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q13",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q12",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q02",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH06-Y2023-S51-Q01",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q04",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH04-Y2023-S51-Q05",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q08",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH08-Y2023-S51-Q11",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q23",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH05-Y2023-S51-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q20",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q19a",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q19b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q24a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q24b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH10-Y2023-S51-Q29",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q30a",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q28",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH06-Y2023-S51-Q31",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q32",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2023-S51-Q34a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2023-S51-Q34b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q03",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q30b",
+  "pq": "Q28 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q26",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH01-Y2023-S51-Q33a",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH01-Y2023-S51-Q33b",
+  "pq": "Q34 (OR)"
+ },
+ {
+  "id": "CH02-Y2023-S53-Q06",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q6",
+  "model": "Λm = κ/c = (S cm-1)/(mol cm-3) = S cm2 mol-1.",
+  "text": "The unit of molar conductivity is",
+  "opts": [
+   "S cm-2 mol-1",
+   "S cm2 mol-1",
+   "S-1 cm2 mol-1",
+   "S cm2 mol"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2023-S53-Q07",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q7",
+  "model": "ΔTf ∝ i. Al2(SO4)3 gives 2Al3+ + 3SO4^2-: i = 5, the largest. Na2SO4 i = 3, NaCl i = 2, glucose i = 1.",
+  "text": "Which 1.0 M aqueous solution shows the largest depression of freezing point?",
+  "opts": [
+   "NaCl",
+   "Na2SO4",
+   "C6H12O6",
+   "Al2(SO4)3"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2023-S53-Q09",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q9",
+  "model": "Carbylamine reaction: C6H5NH2 + CHCl3 + 3KOH → C6H5NC (phenyl isocyanide, foul smell) + 3KCl + 3H2O.",
+  "text": "In C6H5NH2 + CHCl3 + 3KOH → A + 3B + 3C, product A is",
+  "opts": [
+   "C6H5NC",
+   "C6H5CN",
+   "C6H5Cl",
+   "C6H5NHCH3"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S53-Q10",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q10",
+  "model": "α-Helix and β-pleated sheet are the two common secondary structures (shape of the chain held by H-bonds).",
+  "text": "The β-pleated sheet in proteins is part of the",
+  "opts": [
+   "primary structure",
+   "secondary structure",
+   "tertiary structure",
+   "quaternary structure"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2023-S53-Q15",
+  "mch": 10,
+  "topic": "Nucleic acids: DNA and RNA",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q15",
+  "model": "Both are true, but R does not explain A: R only defines how a nucleotide differs from a nucleoside. The board keys B. (The sugar-phosphate links form the chain's backbone; the bases hang off it.)",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): DNA and RNA are chains of nucleotides, each built from a heterocyclic base, a pentose sugar and a phosphate group.<br>Reason (R): Nucleotides and nucleosides differ mainly in the presence of the phosphate group.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2023-S53-Q16",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q16",
+  "model": "Both are true, but R does not explain A. Order is found from the experimental rate law for any reaction; molecularity is defined only for each elementary step.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Order of reaction applies to both elementary and complex reactions.<br>Reason (R): For a complex reaction, molecularity has no meaning.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2023-S53-Q17",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q17",
+  "model": "Both are true and R explains A: the β-hydroxy carbonyl (aldol) readily loses water because the C=C formed is conjugated with C=O.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): The final product of aldol condensation is an α,β-unsaturated carbonyl compound.<br>Reason (R): α,β-Unsaturated carbonyl compounds are stabilised by conjugation.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2023-S53-Q18",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q18",
+  "model": "A is true: the ionisable Cl- gives white AgCl. R is false: SO4^2- is a ligand inside the coordination sphere, so only [Co(NH3)5SO4]+ and Cl- form.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): [Co(NH3)5SO4]Cl gives a white precipitate with AgNO3 solution.<br>Reason (R): The complex dissociates to give Cl- and SO4^2- ions.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH06-Y2023-S53-Q22",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q22",
+  "model": "(i) Resonance gives the C-X bond partial double bond character, so it is shorter and stronger.<br>(ii) The carbon is sp2 (more electronegative than sp3), which holds the bonding pair more tightly. (Also: the phenyl cation is unstable, and the electron-rich ring repels nucleophiles.)",
+  "text": "Why are haloarenes unreactive towards nucleophilic substitution? Give two reasons.",
+  "scheme": [
+   [
+    "Reason 1",
+    1
+   ],
+   [
+    "Reason 2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S53-Q25",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q25",
+  "model": "CHO-(CHOH)4-CH2OH + NH2OH → HO-N=CH-(CHOH)4-CH2OH (glucose oxime) + H2O.<br>It confirms a carbonyl group (&gt;C=O) in glucose.",
+  "text": "Give the reaction of glucose heated with hydroxylamine. Which group does it confirm?",
+  "scheme": [
+   [
+    "Equation",
+    1
+   ],
+   [
+    "Carbonyl group",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2023-S53-Q27",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q27",
+  "model": "(a) t2g^4 eg^0 (low spin).<br>(b) In [Ni(H2O)6]2+, Ni2+ is 3d8 with two unpaired electrons; weak field H2O allows d-d transitions in visible light, so red light is absorbed and the solution looks green. In [Ni(CO)4], Ni(0) is 3d10 after pairing (sp3, diamagnetic): no d-d transition is possible, so it is colourless.",
+  "text": "(a) Write the configuration of a d4 ion with a strong field ligand (Δo &gt; P). (b) [Ni(H2O)6]2+ solution is green but [Ni(CO)4] is colourless. Explain. (Ni = 28)",
+  "scheme": [
+   [
+    "(a) t2g4 eg0",
+    1
+   ],
+   [
+    "(b) d-d transition vs none",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S53-Q35",
+  "mch": 4,
+  "topic": "Magnetic properties and colour",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/5/3",
+  "pq": "Q35",
+  "model": "(a) Cr3+ is 3d3: three unpaired electrons.<br>(b) Cr2O7^2- + 3H2S + 8H+ → 2Cr3+ + 3S + 7H2O.<br>(c)(i) Mn2+ is 3d5 (stable half-filled), while Fe2+ (3d6) reaches the stable 3d5 by losing one electron.<br>(ii) The high enthalpy of atomisation and ionisation of Cu is not balanced by its hydration enthalpy.<br>(iii) Eu2+ easily loses one more electron to reach the common, stable +3 state.",
+  "text": "(a) How many unpaired electrons does Cr3+ have? (Cr = 24)<br>(b) Complete, giving all products: Cr2O7^2- + 3H2S + 8H+ →<br>(c) Account for: (i) Mn2+ resists oxidation to +3 more than Fe2+; (ii) copper has an exceptionally positive E°(M2+/M); (iii) Eu2+, [Xe]4f7, is a strong reducing agent.",
+  "scheme": [
+   [
+    "(a) Three",
+    1
+   ],
+   [
+    "(b) Balanced equation",
+    1
+   ],
+   [
+    "(c) Three reasons",
+    3
+   ]
+  ]
+ }
+]

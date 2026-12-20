@@ -1,0 +1,362 @@
+[
+ {
+  "same": "CH09-Y2023-Q11",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH07-Y2023-Q10",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH05-Y2023-Q08",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH09-Y2023-Q12",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH10-Y2023-Q13",
+  "pq": "Q7"
+ },
+ {
+  "same": "CH03-Y2023-Q06",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH04-Y2023-Q07",
+  "pq": "Q10"
+ },
+ {
+  "same": "CH02-Y2023-Q03",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH02-Y2023-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH03-Y2023-Q05",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH03-Y2023-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH05-Y2023-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH09-Y2023-Q16",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH10-Y2023-Q25",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH02-Y2023-Q20b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "CH07-Y2023-Q23a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH07-Y2023-Q23b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "CH04-Y2023-Q21",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH06-Y2023-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH07-Y2023-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH01-Y2023-Q26",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH08-Y2023-Q29a",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH03-Y2023-Q31a",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH03-Y2023-Q31b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "CH05-Y2023-Q32a",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH05-Y2023-Q32b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-Q35a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2023-Q35b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-Q33a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH01-Y2023-Q19",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH02-Y2023-Q33b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH01-Y2023-S13-Q01",
+  "mch": 1,
+  "topic": "Solubility and Henry's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q1",
+  "model": "Cooling shows the dissolution is endothermic, so solubility and rate rise with temperature (Le Chatelier). Powdering gives a larger surface area. So: powdered salt in hot water.",
+  "text": "Ammonium chloride dissolving in water makes the solution feel cool. Under which conditions does the salt dissolve fastest?",
+  "opts": [
+   "Powdered salt in cold water",
+   "Powdered salt in hot water",
+   "Salt crystals in cold water",
+   "Salt crystals in hot water"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2023-S13-Q02",
+  "mch": 4,
+  "topic": "Lanthanoids and the lanthanoid contraction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q2",
+  "model": "Across the series each added 4f electron shields the outer electrons poorly, so the effective nuclear charge felt by the outer electrons rises and the atoms and ions shrink.",
+  "text": "The lanthanoid contraction is due to an increase in",
+  "opts": [
+   "atomic number",
+   "shielding by 4f electrons",
+   "effective nuclear charge",
+   "atomic radius"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH06-Y2023-S13-Q09",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q9",
+  "model": "AlCl3 polarises Cl2: Cl2 + AlCl3 → Cl+ + AlCl4-. The electrophile Cl+ attacks the benzene ring.",
+  "text": "In chlorination of benzene with Cl2 and anhydrous AlCl3, the species that attacks the ring is",
+  "opts": [
+   "Cl-",
+   "AlCl4-",
+   "AlCl3",
+   "Cl+"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2023-S13-Q14",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q14",
+  "model": "In sucrose the glycosidic bond joins C1 of glucose to C2 of fructose, so neither reducing group is free. Maltose, lactose and glucose have a free hemiacetal group.",
+  "text": "Which is a non-reducing sugar?",
+  "opts": [
+   "Sucrose",
+   "Maltose",
+   "Glucose",
+   "Lactose"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2023-S13-Q15",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q15",
+  "model": "A is true: the primary amine formed reacts further, giving a mixture of primary, secondary and tertiary amines and the quaternary salt. R is false: the product is a mixture, not mainly secondary amine (with excess NH3 the primary amine dominates).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Ammonolysis of alkyl halides is not a good way to make pure primary amines.<br>Reason (R): Ammonolysis of alkyl halides gives mainly secondary amines.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2023-S13-Q20",
+  "mch": 2,
+  "topic": "Nernst equation, Gibbs energy and equilibrium constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q20",
+  "model": "E°cell = E°cathode − E°anode = −0.40 − (−0.76) = 0.36 V; n = 2.<br>ΔrG° = −nFE°cell = −2 × 96 500 × 0.36 = −69 480 J mol-1 = −69.48 kJ mol-1.",
+  "text": "Find ΔrG° at 25 °C for Zn | Zn2+ || Cd2+ | Cd. E°(Zn2+/Zn) = −0.76 V, E°(Cd2+/Cd) = −0.40 V, 1 F = 96 500 C mol-1.",
+  "scheme": [
+   [
+    "E°cell = 0.36 V",
+    0.5
+   ],
+   [
+    "ΔrG° = −nFE°",
+    0.5
+   ],
+   [
+    "−69.48 kJ mol-1",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH06-Y2023-S13-Q22",
+  "mch": 6,
+  "topic": "Elimination and reactions with metals",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q22",
+  "model": "(a) Dehydrohalogenation: CH3CH2CH2CH2Cl → CH3CH2CH=CH2 (but-1-ene).<br>(b) The three -NO2 groups activate the ring, so warm water alone replaces Cl: 2,4,6-trinitrophenol (picric acid).",
+  "text": "Give the main product when (a) n-butyl chloride is heated with alcoholic KOH; (b) 2,4,6-trinitrochlorobenzene is hydrolysed.",
+  "scheme": [
+   [
+    "(a) But-1-ene",
+    1
+   ],
+   [
+    "(b) Picric acid",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH09-Y2023-S13-Q24",
+  "mch": 9,
+  "topic": "Classification, nomenclature and structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q24",
+  "model": "(a) N-Ethyl-N-methylaniline (N-ethyl-N-methylbenzenamine).<br>(b) A = aniline, C6H5NH2; B = 2,4,6-tribromoaniline (white precipitate).",
+  "text": "(a) Give the IUPAC name of C6H5-N(CH3)-CH2CH3.<br>(b) Complete: C6H5NO2 + Sn/HCl → A; A + Br2/H2O → B.",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) A and B",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH08-Y2023-S13-Q29b",
+  "mch": 8,
+  "topic": "α-Hydrogen reactions: aldol and Cannizzaro",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q29 (OR)",
+  "model": "(i) Aldol condensation: 2CH3COCH3 → (CH3)2C(OH)CH2COCH3 (4-hydroxy-4-methylpentan-2-one), which can lose water to give (CH3)2C=CHCOCH3.<br>(ii) Clemmensen reduction: C6H5COCH3 → C6H5CH2CH3 (ethylbenzene).<br>(iii) Rosenmund reduction: C6H5COCl + H2 → C6H5CHO (benzaldehyde) + HCl.",
+  "text": "Give the equation when (i) propanone is treated with dilute Ba(OH)2; (ii) acetophenone is treated with Zn(Hg)/conc. HCl; (iii) benzoyl chloride is hydrogenated over Pd-BaSO4.",
+  "scheme": [
+   [
+    "(i) Aldol",
+    1
+   ],
+   [
+    "(ii) Ethylbenzene",
+    1
+   ],
+   [
+    "(iii) Benzaldehyde",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S13-Q30",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q30",
+  "model": "(a) Saccharic (glucaric) acid, HOOC-(CHOH)4-COOH: both end groups are oxidised.<br>(b) In water they exist as zwitterions, H3N+-CHR-COO-: the -COO- accepts a proton (base) and the -NH3+ gives one (acid).<br>(c) α-Helix: one chain coils into a right-handed spiral held by H-bonds within the chain. β-Pleated sheet: chains lie side by side, held by H-bonds between neighbouring chains.",
+  "text": "(a) What forms when D-glucose reacts with conc. HNO3? (b) Why do amino acids behave as amphoteric compounds? (c) Give one difference between the α-helix and β-pleated sheet structures of proteins.",
+  "scheme": [
+   [
+    "(a) Saccharic acid",
+    1
+   ],
+   [
+    "(b) Zwitterion",
+    1
+   ],
+   [
+    "(c) Difference",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S13-Q34",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/1/3",
+  "pq": "Q34",
+  "model": "(a)(i) Copper (E° = +0.34 V): its high enthalpy of atomisation plus ionisation enthalpies is not balanced by its hydration enthalpy.<br>(ii) Cerium (Ce4+).<br>(b)(i) Oxygen can form multiple bonds (π bonding) with the metal, which stabilises high oxidation states, e.g. Mn(+7) in MnO4-.<br>(ii) KMnO4 oxidises HCl to Cl2, so part of the oxidant is wasted and the titration is wrong.",
+  "text": "(a) (i) Which 3d element has a positive E°(M2+/M), and why? (ii) Name a lanthanoid well known for the +4 state.<br>(b) Give reasons: (i) the highest oxidation states appear in oxoanions of transition metals; (ii) HCl is not used to acidify KMnO4 solution.",
+  "scheme": [
+   [
+    "(a)(i) Cu with reason",
+    2
+   ],
+   [
+    "(a)(ii) Ce",
+    1
+   ],
+   [
+    "(b)(i) Reason",
+    1
+   ],
+   [
+    "(b)(ii) Reason",
+    1
+   ]
+  ]
+ }
+]

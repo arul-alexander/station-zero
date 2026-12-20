@@ -1,0 +1,402 @@
+[
+ {
+  "same": "CH10-Y2023-S41-Q03",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH06-Y2023-S41-Q06",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH09-Y2023-S41-Q18",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q20a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q24a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q24b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-S41-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH06-Y2023-S41-Q19",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH06-Y2023-S41-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH03-Y2023-S41-Q30",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q29",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH07-Y2023-S41-Q26a",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2023-S41-Q26b",
+  "pq": "Q29 (OR)"
+ },
+ {
+  "same": "CH05-Y2023-S41-Q28",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH10-Y2023-S41-Q31",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH09-Y2023-S41-Q32",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH04-Y2023-S41-Q34a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH04-Y2023-S41-Q34b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q35",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q33a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q20b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q33b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH01-Y2023-S43-Q01",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q1",
+  "model": "CaCl2 → Ca2+ + 2Cl-: three ions, so i = 3. Water of crystallisation just joins the solvent.",
+  "text": "CaCl2·6H2O dissociates completely in water. Its van't Hoff factor is",
+  "opts": [
+   "9",
+   "6",
+   "3",
+   "4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2023-S43-Q02",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q2",
+  "model": "[A] = [A]0 − kt, so k = ([A]0 − [A])/t.",
+  "text": "For a zero order reaction A → products, the rate constant is given by",
+  "opts": [
+   "k = ([A]0 − [A])/t",
+   "k = ([A] − [A]0)/t",
+   "k = ([A]0 − [A])·t",
+   "k = [A]0/2t"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2023-S43-Q03",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q3",
+  "model": "I- is a reducing agent: 2Cu2+ + 4I- → Cu2I2 + I2, so CuI2 cannot exist.",
+  "text": "Which copper halide is not known?",
+  "opts": [
+   "CuBr2",
+   "CuI2",
+   "CuCl2",
+   "CuF2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2023-S43-Q05",
+  "mch": 5,
+  "topic": "Structural isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q5",
+  "model": "They differ in how many water molecules are ligands and how many are water of crystallisation: hydrate (solvate) isomerism.",
+  "text": "[Cr(H2O)6]Cl3, [Cr(H2O)5Cl]Cl2·H2O and [Cr(H2O)4Cl2]Cl·2H2O show",
+  "opts": [
+   "linkage isomerism",
+   "geometrical isomerism",
+   "ionisation isomerism",
+   "hydrate isomerism"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH07-Y2023-S43-Q06",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q6",
+  "model": "(CH3)2C=CH2 (2-methylpropene) protonates to the tertiary cation (CH3)3C+, giving (CH3)3COH.",
+  "text": "Which alkene gives a tertiary alcohol on acid catalysed hydration?",
+  "opts": [
+   "But-2-ene",
+   "2-Methylpropene",
+   "Propene",
+   "But-1-ene"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH09-Y2023-S43-Q07",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q7",
+  "model": "Sn/HCl reduces -NO2 to -NH2: C6H5NO2 + 6[H] → C6H5NH2 + 2H2O. In the acid it is present as anilinium chloride, and adding alkali frees aniline. The board keys aniline.",
+  "text": "Nitrobenzene is heated with tin and conc. HCl. The product (after the work-up the board intends) is",
+  "opts": [
+   "C6H5NH2",
+   "C6H5NH3+Cl-",
+   "C6H5-N=N-C6H5",
+   "C6H5Cl"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2023-S43-Q09",
+  "mch": 2,
+  "topic": "Batteries and fuel cells",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q9",
+  "model": "Rusting is electrochemical: Fe is oxidised at anodic spots (Fe → Fe2+ + 2e-) and O2 is reduced at cathodic spots, through a film of water.",
+  "text": "Corrosion of iron is",
+  "opts": [
+   "a decomposition process",
+   "a photochemical process",
+   "an electrochemical process",
+   "a reduction process"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2023-S43-Q10",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q10",
+  "model": "That number is the molecularity.",
+  "text": "The number of molecules that collide and react in an elementary reaction measures its",
+  "opts": [
+   "activation energy",
+   "order",
+   "stoichiometry",
+   "molecularity"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2023-S43-Q11",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q11",
+  "model": "Lactose (milk sugar) = β-D-galactose + β-D-glucose. Sucrose gives glucose + fructose; maltose and cellulose give only glucose.",
+  "text": "Which carbohydrate gives glucose and galactose on hydrolysis?",
+  "opts": [
+   "Sucrose",
+   "Lactose",
+   "Maltose",
+   "Cellulose"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2023-S43-Q12",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q12",
+  "model": "Vitamin D deficiency causes rickets in children (osteomalacia in adults).",
+  "text": "Rickets is caused by a lack of",
+  "opts": [
+   "vitamin A",
+   "vitamin D",
+   "vitamin B",
+   "vitamin C"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2023-S43-Q13",
+  "mch": 8,
+  "topic": "Nucleophilic addition and addition-elimination",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q13",
+  "model": "An acetal has two -OR groups on the carbon of a former aldehyde: CH3CH(OCH3)2. CH3CH(OH)(OCH3) is a hemiacetal; the cyclic compound from acetone is a ketal; CH3CH2OCH3 is an ether.",
+  "text": "Which is an acetal?",
+  "opts": [
+   "CH3CH2-O-CH3",
+   "2,2-dimethyl-1,3-dioxolane (from acetone and ethylene glycol)",
+   "CH3CH(OCH3)2",
+   "CH3CH(OH)(OCH3)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S43-Q14",
+  "mch": 5,
+  "topic": "Crystal field theory, colour and spin",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q14",
+  "model": "Δt = (4/9)Δo: fewer ligands, and none point straight at the d orbitals.",
+  "text": "The tetrahedral splitting Δt equals",
+  "opts": [
+   "(4/9)Δo",
+   "(9/4)Δo",
+   "(4/3)Δo",
+   "2Δo"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH01-Y2023-S43-Q15",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q15",
+  "model": "A is true. R is false: a non-volatile solute lowers the vapour pressure, and that lowering causes the depression in freezing point.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Adding NaCl to water lowers its freezing point.<br>Reason (R): The vapour pressure of the solution is increased, which lowers the freezing point.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH02-Y2023-S43-Q17",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q17",
+  "model": "Both are true, but R does not explain A. For strong electrolytes Λm varies linearly with √C, so extrapolation works; for weak electrolytes it does not, which is why Kohlrausch's law is used.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Λ°m of a strong electrolyte is found by extrapolating the Λm against √C line to zero concentration.<br>Reason (R): Λ°m of a weak electrolyte is found using Kohlrausch's law.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH04-Y2023-S43-Q18",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q18",
+  "model": "Both are true and R explains A: the energy needed to turn Cu(s) into Cu2+(aq) is not balanced by the hydration enthalpy, so Cu is not oxidised by H+ and its E° is positive.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): E°(Cu2+/Cu) is positive (+0.34 V).<br>Reason (R): Copper has a high enthalpy of atomisation and a low enthalpy of hydration.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH05-Y2023-S43-Q19",
+  "mch": 5,
+  "topic": "IUPAC nomenclature",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q19",
+  "model": "(a) Aquacyanidobis(ethane-1,2-diamine)cobalt(III) ion.<br>(b) Hexaamminenickel(II) chloride.",
+  "text": "Give the IUPAC names: (a) [Co(en)2(H2O)(CN)]2+; (b) [Ni(NH3)6]Cl2.",
+  "scheme": [
+   [
+    "(a) Name",
+    1
+   ],
+   [
+    "(b) Name",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S43-Q25",
+  "mch": 7,
+  "topic": "Reactions of alcohols: Lucas test, dehydration, oxidation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/4/3",
+  "pq": "Q25",
+  "model": "Step 1, protonation: CH3CH2-OH + H+ → CH3CH2-OH2+.<br>Step 2, loss of water (slow): CH3CH2-OH2+ → CH3CH2+ + H2O.<br>Step 3, loss of a proton: CH3-CH2+ → CH2=CH2 + H+.",
+  "text": "Write the mechanism of the acid catalysed dehydration of ethanol to ethene (conc. H2SO4, 443 K).",
+  "scheme": [
+   [
+    "Three steps",
+    2
+   ]
+  ]
+ }
+]

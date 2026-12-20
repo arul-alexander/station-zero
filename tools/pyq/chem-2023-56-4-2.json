@@ -1,0 +1,389 @@
+[
+ {
+  "same": "CH06-Y2023-S41-Q06",
+  "pq": "Q3"
+ },
+ {
+  "same": "CH10-Y2023-S41-Q03",
+  "pq": "Q6"
+ },
+ {
+  "same": "CH09-Y2023-S41-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q20a",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH06-Y2023-S41-Q19",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH03-Y2023-S41-Q22",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q21",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH05-Y2023-S41-Q25",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q24a",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q24b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-S41-Q30",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q29",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH05-Y2023-S41-Q28",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH06-Y2023-S41-Q27",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH07-Y2023-S41-Q26a",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH07-Y2023-S41-Q26b",
+  "pq": "Q30 (OR)"
+ },
+ {
+  "same": "CH09-Y2023-S41-Q32",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH10-Y2023-S41-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2023-S41-Q35",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q33a",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH01-Y2023-S41-Q20b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S41-Q33b",
+  "pq": "Q34 (OR)"
+ },
+ {
+  "same": "CH04-Y2023-S41-Q34a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH04-Y2023-S41-Q34b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH01-Y2023-S42-Q01",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q1",
+  "model": "2A → A2: every two molecules become one particle, so i = 1/2 = 0.5.",
+  "text": "A compound dimerises completely in an organic solvent. Its van't Hoff factor is",
+  "opts": [
+   "2.0",
+   "0.5",
+   "0.25",
+   "1.0"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2023-S42-Q02",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q2",
+  "model": "The rate depends on [B]^2, so doubling [B] multiplies the rate by 2^2 = 4.",
+  "text": "For A + 2B → C + D, rate = k[A][B]^2. [A] is kept constant and [B] is doubled. The rate will",
+  "opts": [
+   "double",
+   "halve",
+   "not change",
+   "become four times"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH04-Y2023-S42-Q04",
+  "mch": 4,
+  "topic": "Catalysis, complexes, interstitial compounds and alloys",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q4",
+  "model": "Small atoms (H, C, N) trapped in the lattice holes make the metal harder and less ductile; they keep metallic conductivity and have high melting points.",
+  "text": "Compared with the metal itself, interstitial compounds of transition metals are",
+  "opts": [
+   "softer",
+   "more ductile",
+   "harder",
+   "more metallic"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S42-Q05",
+  "mch": 5,
+  "topic": "Structural isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q5",
+  "model": "The ligands swap between the cationic and anionic complex: coordination isomerism.",
+  "text": "[Co(NH3)6][Cr(CN)6] and [Cr(NH3)6][Co(CN)6] show",
+  "opts": [
+   "linkage isomerism",
+   "hydrate isomerism",
+   "coordination isomerism",
+   "ionisation isomerism"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH08-Y2023-S42-Q07",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q7",
+  "model": "NaBH4 reduces aldehydes and ketones but not esters, so only C=O of the ring becomes CH-OH: ethyl 3-hydroxycyclohexane-1-carboxylate.",
+  "text": "Ethyl 3-oxocyclohexane-1-carboxylate (a cyclohexanone ring carrying -COOC2H5) is treated with NaBH4. The product is",
+  "opts": [
+   "ethyl 3-hydroxycyclohexane-1-carboxylate",
+   "3-(hydroxymethyl)cyclohexan-1-one",
+   "3-(hydroxymethyl)cyclohexan-1-ol",
+   "ethyl cyclohexanecarboxylate"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2023-S42-Q08",
+  "mch": 9,
+  "topic": "Carbylamine, nitrous acid and Hinsberg tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q8",
+  "model": "Primary aliphatic amines form unstable diazonium salts that lose N2 at once, and water gives the alcohol: C2H5NH2 + HNO2 → C2H5OH + N2 + H2O.",
+  "text": "Nitrous acid with ethylamine gives mainly",
+  "opts": [
+   "ethyl nitrite",
+   "ethyl alcohol",
+   "nitroethane",
+   "ethane"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH02-Y2023-S42-Q09",
+  "mch": 2,
+  "topic": "Electrolysis and Faraday's laws",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q9",
+  "model": "Cu2+ + 2e- → Cu: 1 mol Cu needs 2 mol electrons = 2 F. (The same 2 F releases 0.5 mol O2 at the anode.)",
+  "text": "How many faradays must pass through CuSO4 solution to deposit 1 mol of Cu (oxygen is given off at the anode)?",
+  "opts": [
+   "1.0",
+   "4.0",
+   "8.0",
+   "2.0"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH03-Y2023-S42-Q10",
+  "mch": 3,
+  "topic": "Zero order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q10",
+  "model": "t1/2 = [R]0/2k for zero order, so it falls in proportion: one-fourth of the original.",
+  "text": "In a zero order reaction the initial concentration is made one-fourth. The time for half the reaction to complete",
+  "opts": [
+   "stays the same",
+   "becomes one-fourth",
+   "becomes four times",
+   "doubles"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH10-Y2023-S42-Q11",
+  "mch": 10,
+  "topic": "Disaccharides and polysaccharides",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q11",
+  "model": "Sucrose → glucose + fructose (invert sugar). Starch and maltose give only glucose; lactose gives glucose and galactose.",
+  "text": "Which carbohydrate gives glucose and fructose on hydrolysis?",
+  "opts": [
+   "Sucrose",
+   "Starch",
+   "Lactose",
+   "Maltose"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S42-Q12",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q12",
+  "model": "Vitamin C (ascorbic acid) deficiency causes scurvy (bleeding gums).",
+  "text": "Scurvy is caused by a lack of",
+  "opts": [
+   "vitamin A",
+   "vitamin B6",
+   "vitamin C",
+   "vitamin B12"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH08-Y2023-S42-Q13",
+  "mch": 8,
+  "topic": "Preparation of aldehydes and ketones",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q13",
+  "model": "Chromyl chloride oxidises the methyl group to a chromium complex, which water hydrolyses to benzaldehyde: the Etard reaction.",
+  "text": "Toluene treated with CrO2Cl2 in CS2, then H3O+, gives benzaldehyde. This is the",
+  "opts": [
+   "Cannizzaro reaction",
+   "Etard reaction",
+   "Rosenmund reduction",
+   "aldol condensation"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2023-S42-Q14",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q14",
+  "model": "[Pt(en)2Cl2]2+: x + 0 + 2(−1) = +2, so x = +4. Ni is +2 in K2[Ni(CN)4], Cu +2 in [Cu(NH3)4]2+, Pt +2 in [Pt(NH3)2Cl2].",
+  "text": "In which does the central atom have oxidation state +4?",
+  "opts": [
+   "K2[Ni(CN)4]",
+   "[Cu(NH3)4]2+",
+   "[Pt(NH3)2Cl2]",
+   "[Pt(en)2Cl2]2+"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH01-Y2023-S42-Q15",
+  "mch": 1,
+  "topic": "Colligative properties: relative lowering of vapour pressure and elevation of boiling point",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q15",
+  "model": "Both are true and R explains A: the solution must be heated further before its lowered vapour pressure reaches the outside pressure.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Adding glucose to water raises its boiling point.<br>Reason (R): Lowering of the vapour pressure causes the rise in boiling point.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH02-Y2023-S42-Q16",
+  "mch": 2,
+  "topic": "Conductivity and molar conductivity",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q16",
+  "model": "A is true. R is false: the degree of dissociation rises on dilution, which is why Λm rises sharply.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Λm of a weak electrolyte rises sharply on dilution.<br>Reason (R): The degree of dissociation of a weak electrolyte falls on dilution.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2023-S42-Q18",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q18",
+  "model": "Both are true, but R does not explain A. Mn reaches +7 because it can use all seven of its 3d and 4s electrons (3d5 4s2).",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Manganese shows the highest oxidation state, +7, in the 3d series.<br>Reason (R): Transition metals show variable oxidation states.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH07-Y2023-S42-Q24",
+  "mch": 7,
+  "topic": "Ethers: preparation and reactions",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/4/2",
+  "pq": "Q24",
+  "model": "(a). In Williamson synthesis the alkoxide/phenoxide attacks an alkyl halide by SN2, and CH3Br is ideal. In (b) the C-Br bond of an aryl halide has partial double bond character, so it does not easily undergo nucleophilic substitution.",
+  "text": "Which reagent pair is right for making 1-methoxy-4-nitrobenzene, and why: (a) sodium 4-nitrophenoxide + CH3Br; (b) 1-bromo-4-nitrobenzene + CH3ONa?",
+  "scheme": [
+   [
+    "Pair (a)",
+    1
+   ],
+   [
+    "Reason",
+    1
+   ]
+  ]
+ }
+]

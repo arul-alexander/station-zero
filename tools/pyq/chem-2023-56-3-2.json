@@ -1,0 +1,398 @@
+[
+ {
+  "same": "CH01-Y2023-S31-Q09",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q18",
+  "pq": "Q15"
+ },
+ {
+  "same": "CH06-Y2023-S31-Q17",
+  "pq": "Q16"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q16",
+  "pq": "Q17"
+ },
+ {
+  "same": "CH03-Y2023-S31-Q15",
+  "pq": "Q18"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q24",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q22a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q22b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q21a",
+  "pq": "Q22"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q21b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-S31-Q23",
+  "pq": "Q25"
+ },
+ {
+  "same": "CH10-Y2023-S31-Q30",
+  "pq": "Q27"
+ },
+ {
+  "same": "CH03-Y2023-S31-Q29",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH01-Y2023-S31-Q28",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q27a",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH05-Y2023-S31-Q32",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH06-Y2023-S31-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH02-Y2023-S31-Q35",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2023-S31-Q34a",
+  "pq": "Q35"
+ },
+ {
+  "same": "CH09-Y2023-S31-Q27b",
+  "pq": "Q30 (OR)"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q33a",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH04-Y2023-S31-Q33b",
+  "pq": "Q34 (OR)"
+ },
+ {
+  "same": "CH08-Y2023-S31-Q34b",
+  "pq": "Q35 (OR)"
+ },
+ {
+  "id": "CH06-Y2023-S32-Q01",
+  "mch": 6,
+  "topic": "Physical properties",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q1",
+  "model": "p-Dichlorobenzene is the most symmetrical isomer and packs best in the crystal lattice, so it melts much higher than the o- and m-isomers.",
+  "text": "Which has the highest melting point?",
+  "opts": [
+   "o-Dichlorobenzene",
+   "m-Dichlorobenzene",
+   "p-Dichlorobenzene",
+   "All melt at the same temperature"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH07-Y2023-S32-Q02",
+  "mch": 7,
+  "topic": "Reactions of phenol: substitution, Kolbe, Reimer-Tiemann",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q2",
+  "model": "Kolbe's reaction: the phenoxide ion attacks CO2 at the ortho position, giving salicylic acid (2-hydroxybenzoic acid) after acidification.",
+  "text": "Sodium phenoxide heated with CO2 under pressure, then acidified, gives",
+  "opts": [
+   "sodium benzoate",
+   "salicylic acid",
+   "salicylaldehyde",
+   "benzoic acid"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH08-Y2023-S32-Q03",
+  "mch": 8,
+  "topic": "Reduction, oxidation and distinguishing tests",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q3",
+  "model": "Clemmensen reduction turns &gt;C=O into &gt;CH2 without changing the chain, so A is a straight-chain C5 carbonyl compound. Not an aldehyde (no Tollens' test) and no CH3CO- group (no iodoform): pentan-3-one, CH3CH2COCH2CH3.<br>Note: the board question gave only the reduction to n-pentane, which pentanal and pentan-2-one also satisfy; the two extra tests make pentan-3-one, the board's answer, the only choice.",
+  "text": "Compound A, C5H10O, gives n-pentane on Clemmensen reduction. A gives no iodoform test and does not reduce Tollens' reagent. A is",
+  "opts": [
+   "Pentan-3-one",
+   "Pentanal",
+   "Pentan-1-ol",
+   "Pentan-2-one"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH09-Y2023-S32-Q04",
+  "mch": 9,
+  "topic": "Diazonium salts: preparation and reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q4",
+  "model": "C6H5N2+Cl- + H2O → C6H5OH + N2 + HCl: phenol.",
+  "text": "Warming an aqueous solution of benzenediazonium chloride gives",
+  "opts": [
+   "phenol",
+   "chlorobenzene",
+   "benzene",
+   "aniline"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S32-Q05",
+  "mch": 10,
+  "topic": "Peptide bond, protein structure and denaturation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q5",
+  "model": "Hydrogen bonds between the C=O of one peptide unit and the N-H of the fourth unit along the same chain hold the helix.",
+  "text": "The α-helix of proteins is held in shape by",
+  "opts": [
+   "ionic bonds",
+   "covalent bonds",
+   "hydrogen bonds",
+   "van der Waals forces"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH10-Y2023-S32-Q06",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q6",
+  "model": "Vitamin K: its deficiency increases blood clotting time.",
+  "text": "Which vitamin is vital for the clotting of blood?",
+  "opts": [
+   "Vitamin A",
+   "Vitamin K",
+   "Vitamin D",
+   "Vitamin B"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH03-Y2023-S32-Q07",
+  "mch": 3,
+  "topic": "Molecularity, mechanism and pseudo first order reactions",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q7",
+  "model": "[B] hardly changes, so rate = k'[A] with k' = k[B]: a pseudo first order reaction.",
+  "text": "For A + B → products, rate = k[A][B]. If B is taken in large excess, the order becomes",
+  "opts": [
+   "2",
+   "0",
+   "1",
+   "cannot be predicted"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH01-Y2023-S32-Q10",
+  "mch": 1,
+  "topic": "Depression of freezing point and osmotic pressure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q10",
+  "model": "Isotonic solutions have the same osmotic pressure (same molar concentration of solute particles at a given temperature).",
+  "text": "Isotonic solutions have the same",
+  "opts": [
+   "osmotic pressure",
+   "boiling point",
+   "melting point",
+   "vapour pressure"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH04-Y2023-S32-Q11",
+  "mch": 4,
+  "topic": "Potassium dichromate and potassium permanganate",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q11",
+  "model": "In neutral or faintly alkaline solution: 2MnO4- + H2O + I- → 2MnO2 + 2OH- + IO3-. Iodide becomes iodate.",
+  "text": "Alkaline KMnO4 oxidises iodide ion to",
+  "opts": [
+   "I2",
+   "IO-",
+   "IO3-",
+   "IO4-"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2023-S32-Q12",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q12",
+  "model": "Scandium (3d1 4s2) shows only +3, after which it has the stable argon core.",
+  "text": "Which transition metal does NOT show variable oxidation states?",
+  "opts": [
+   "Ti",
+   "Cr",
+   "Cu",
+   "Sc"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH05-Y2023-S32-Q13",
+  "mch": 5,
+  "topic": "Werner's theory and key terms",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q13",
+  "model": "A chelate has a ligand bound through two or more donor atoms in a ring. en is didentate, so [Co(en)3]3+ is a chelate.",
+  "text": "Which is a chelate complex?",
+  "opts": [
+   "[Co(NH3)6]3+",
+   "[Co(en)3]3+",
+   "[Co(NH3)4Cl2]+",
+   "[CoF6]3-"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH05-Y2023-S32-Q14",
+  "mch": 5,
+  "topic": "Geometrical and optical isomerism",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q14",
+  "model": "trans-[Co(en)2Cl2]+ has a mirror plane through the two Cl and Co, so it is superimposable on its mirror image. The cis form, [Cr(ox)3]3- and [Cr(en)3]3+ are chiral.",
+  "text": "Which complex does NOT show optical isomerism?",
+  "opts": [
+   "trans-[Co(en)2Cl2]+",
+   "cis-[Co(en)2Cl2]+",
+   "[Cr(ox)3]3-",
+   "[Cr(en)3]3+"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH07-Y2023-S32-Q19",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q19",
+  "model": "(a) Acid catalysed hydration of 1-methylcyclohexene (H2O, H+): Markovnikov addition puts -OH on the tertiary carbon.<br>(b) Cyclohexylmagnesium bromide + HCHO, then H3O+: C6H11MgBr + HCHO → C6H11CH2OMgBr → C6H11CH2OH.",
+  "text": "Show how you would make (a) 1-methylcyclohexan-1-ol from a suitable alkene; (b) cyclohexylmethanol from methanal and a suitable Grignard reagent.",
+  "scheme": [
+   [
+    "(a) Hydration of 1-methylcyclohexene",
+    1
+   ],
+   [
+    "(b) C6H11MgBr + HCHO",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH01-Y2023-S32-Q23",
+  "mch": 1,
+  "topic": "Vapour pressure and Raoult's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q23",
+  "model": "ΔmixV &lt; 0 means stronger X-Y attraction: negative deviation.<br>ΔmixH is then negative (heat is released), so the temperature rises.",
+  "text": "Mixing liquids X and Y gives a solution whose volume is less than the total. What deviation from Raoult's law does it show? What temperature change would you notice on mixing?",
+  "scheme": [
+   [
+    "Negative deviation",
+    1
+   ],
+   [
+    "Temperature rises",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH03-Y2023-S32-Q24",
+  "mch": 3,
+  "topic": "Rate law, order and rate constant",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q24",
+  "model": "Rate = k[NO2]^x[F2]^y.<br>Exp 2 ÷ exp 1: [NO2] doubles, rate doubles → x = 1.<br>Exp 3 ÷ exp 2: both double, rate × 4 = 2 × 2^y → y = 1.<br>Overall order = 2.",
+  "text": "For 2NO2(g) + F2(g) → 2NO2F(g): exp 1 [NO2] 0.2 M, [F2] 0.05 M, rate 6 × 10^-3 M min-1; exp 2: 0.4, 0.05, 1.2 × 10^-2; exp 3: 0.8, 0.10, 4.8 × 10^-2. Find the overall order.",
+  "scheme": [
+   [
+    "Order in NO2 = 1",
+    1
+   ],
+   [
+    "Order in F2 = 1, overall 2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH07-Y2023-S32-Q26",
+  "mch": 7,
+  "topic": "Preparation of alcohols and phenols",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/3/2",
+  "pq": "Q26",
+  "model": "(a) Step 1: H2O + H+ → H3O+; the alkene takes a proton: CH2=CH2 + H3O+ → CH3-CH2+ + H2O. Step 2: water attacks the carbocation: CH3CH2+ + H2O → CH3CH2-OH2+. Step 3: loss of a proton: CH3CH2OH2+ + H2O → CH3CH2OH + H3O+.<br>(b) C6H5-O-CH3 + HI → C6H5OH (phenol) + CH3I (the O-aryl bond does not break).",
+  "text": "(a) Write the mechanism of CH2=CH2 + H2O (H+) → CH3CH2OH. (b) Give the products when anisole is heated with conc. HI.",
+  "scheme": [
+   [
+    "(a) Three steps",
+    2
+   ],
+   [
+    "(b) Phenol + CH3I",
+    1
+   ]
+  ]
+ }
+]

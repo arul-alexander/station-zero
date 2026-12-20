@@ -1,0 +1,360 @@
+[
+ {
+  "same": "CH08-Y2023-S51-Q11",
+  "pq": "Q1"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q12",
+  "pq": "Q2"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q13",
+  "pq": "Q4"
+ },
+ {
+  "same": "CH05-Y2023-S51-Q14",
+  "pq": "Q5"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q03",
+  "pq": "Q8"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q02",
+  "pq": "Q11"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "CH04-Y2023-S51-Q05",
+  "pq": "Q13"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q08",
+  "pq": "Q14"
+ },
+ {
+  "same": "CH05-Y2023-S51-Q21",
+  "pq": "Q19"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q23",
+  "pq": "Q20"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q24a",
+  "pq": "Q21"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q24b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q20",
+  "pq": "Q23"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q19a",
+  "pq": "Q24"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q19b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q30a",
+  "pq": "Q26"
+ },
+ {
+  "same": "CH10-Y2023-S51-Q29",
+  "pq": "Q28"
+ },
+ {
+  "same": "CH03-Y2023-S51-Q26",
+  "pq": "Q29"
+ },
+ {
+  "same": "CH02-Y2023-S51-Q32",
+  "pq": "Q31"
+ },
+ {
+  "same": "CH06-Y2023-S51-Q31",
+  "pq": "Q32"
+ },
+ {
+  "same": "CH08-Y2023-S51-Q34a",
+  "pq": "Q33"
+ },
+ {
+  "same": "CH08-Y2023-S51-Q34b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "CH07-Y2023-S51-Q30b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "CH09-Y2023-S51-Q28",
+  "pq": "Q30"
+ },
+ {
+  "same": "CH01-Y2023-S51-Q33a",
+  "pq": "Q34"
+ },
+ {
+  "same": "CH01-Y2023-S51-Q33b",
+  "pq": "Q34 (OR)"
+ },
+ {
+  "id": "CH02-Y2023-S52-Q03",
+  "mch": 2,
+  "topic": "Electrode potentials, SHE and cell emf",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q3",
+  "model": "MnO4- (higher E°) is reduced and Fe2+ is oxidised: E°cell = 1.51 − 0.77 = +0.74 V.",
+  "text": "E°(Fe3+/Fe2+) = +0.77 V and E°(MnO4-/Mn2+) = +1.51 V. What is E°cell for the spontaneous redox reaction between them?",
+  "opts": [
+   "−2.28 V",
+   "−0.74 V",
+   "+0.74 V",
+   "+2.28 V"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH04-Y2023-S52-Q06",
+  "mch": 4,
+  "topic": "Position and electronic configuration",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q6",
+  "model": "Co3+: Co is [Ar]3d7 4s2; removing 4s2 and one 3d electron leaves 3d6. Ni3+ is 3d7, Mn2+ 3d5, Mn3+ 3d4.",
+  "text": "Which ion is 3d6? (Mn 25, Co 27, Ni 28)",
+  "opts": [
+   "Ni3+",
+   "Co3+",
+   "Mn2+",
+   "Mn3+"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "CH01-Y2023-S52-Q07",
+  "mch": 1,
+  "topic": "Abnormal molar mass and the van't Hoff factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q7",
+  "model": "ΔTb is proportional to i × m. 2.0 M K2SO4 gives 3 × 2 = 6 mol of ions per litre, the most particles.",
+  "text": "Which aqueous solution has the highest boiling point?",
+  "opts": [
+   "1.0 M KCl",
+   "1.0 M K2SO4",
+   "2.0 M KCl",
+   "2.0 M K2SO4"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH09-Y2023-S52-Q09",
+  "mch": 9,
+  "topic": "Methods of preparation of amines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q9",
+  "model": "Hofmann bromamide degradation: RCONH2 + Br2 + 4NaOH → RNH2 + Na2CO3 + 2NaBr + 2H2O (one carbon fewer).",
+  "text": "Amides are converted into amines by the",
+  "opts": [
+   "Hofmann degradation",
+   "ammonolysis",
+   "carbylamine reaction",
+   "diazotisation"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH10-Y2023-S52-Q10",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q10",
+  "model": "Glucose does not give the 2,4-DNP test (or Schiff's test) although it has a -CHO group, because it exists mainly in the cyclic hemiacetal (pyranose) form. The other statements are true.",
+  "text": "Which statement about glucose is NOT true?",
+  "opts": [
+   "It is an aldohexose.",
+   "Heating with HI gives n-hexane.",
+   "It exists in the pyranose form.",
+   "It gives the 2,4-DNP test."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "CH10-Y2023-S52-Q15",
+  "mch": 10,
+  "topic": "Vitamins: classification, sources and deficiency diseases",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q15",
+  "model": "A is true. R is false: vitamin C is water soluble, which is why it is excreted in urine and cannot be stored.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Vitamin C cannot be stored in the body.<br>Reason (R): Vitamin C is fat soluble and is excreted in urine.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH03-Y2023-S52-Q16",
+  "mch": 3,
+  "topic": "First order reactions and half-life",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q16",
+  "model": "A is true (definition). R is false: first order t1/2 = 0.693/k does not depend on concentration.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Half-life is the time in which the reactant concentration falls to half its initial value.<br>Reason (R): For first order kinetics, doubling the reactant concentration doubles the half-life.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH08-Y2023-S52-Q17",
+  "mch": 8,
+  "topic": "Reactions of carboxylic acids",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q17",
+  "model": "A is true. R is false: -COOH withdraws electrons and deactivates the ring, most strongly at ortho and para, so the meta position is merely the least deactivated.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): Bromination of benzoic acid gives m-bromobenzoic acid.<br>Reason (R): The carboxyl group increases the electron density at the meta position.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 2
+ },
+ {
+  "id": "CH05-Y2023-S52-Q18",
+  "mch": 5,
+  "topic": "Ligands, coordination number and oxidation state",
+  "marks": 1,
+  "fmt": "ar",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q18",
+  "model": "Both are true and R explains A: the six donor atoms (two N of the amines, four O of the carboxylates) can all bind one metal ion.",
+  "text": "Assertion (A) and Reason (R) are given. Choose the correct option.<br>Assertion (A): EDTA is a hexadentate ligand.<br>Reason (R): EDTA has 2 nitrogen and 4 oxygen donor atoms.",
+  "opts": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+   "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+   "Assertion (A) is true, but Reason (R) is false.",
+   "Both Assertion (A) and Reason (R) are false."
+  ],
+  "ans": 0
+ },
+ {
+  "id": "CH06-Y2023-S52-Q22",
+  "mch": 6,
+  "topic": "Reactions of haloarenes",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q22",
+  "model": "(a) 2CHCl3 + O2 (light) → 2COCl2 (phosgene) + 2HCl.<br>(b) Friedel-Crafts alkylation: C6H5Cl + CH3Cl → 2-chlorotoluene + 4-chlorotoluene (major) + HCl.",
+  "text": "Write equations for (a) the oxidation of chloroform by air in light; (b) chlorobenzene with CH3Cl and anhydrous AlCl3.",
+  "scheme": [
+   [
+    "(a) Equation",
+    1
+   ],
+   [
+    "(b) Equation",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH10-Y2023-S52-Q25",
+  "mch": 10,
+  "topic": "Glucose: preparation, open-chain and cyclic structure",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q25",
+  "model": "CHO-(CHOH)4-CH2OH + 5(CH3CO)2O → CHO-(CHOCOCH3)4-CH2OCOCH3 (glucose pentaacetate) + 5CH3COOH.<br>It confirms five -OH groups, on different carbons.",
+  "text": "Give the reaction of glucose with acetic anhydride. Which feature does it confirm?",
+  "scheme": [
+   [
+    "Equation",
+    1
+   ],
+   [
+    "Five -OH groups",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "CH05-Y2023-S52-Q27",
+  "mch": 5,
+  "topic": "Valence bond theory and magnetism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q27",
+  "model": "(a) t2g^3 eg^2 (high spin, five unpaired electrons).<br>(b) Both contain Fe3+, 3d5. CN- is a strong field ligand: it pairs the electrons into three 3d orbitals, leaving two 3d orbitals free, so the hybridisation is d2sp3 (inner orbital, one unpaired electron). F- is weak: the five electrons stay unpaired, so the outer 4d orbitals are used: sp3d2 (outer orbital, five unpaired electrons).",
+  "text": "(a) Write the configuration of a d5 ion with a weak field ligand (Δo &lt; P). (b) Explain why [Fe(CN)6]3- is an inner orbital complex while [FeF6]3- is an outer orbital complex (Fe = 26).",
+  "scheme": [
+   [
+    "(a) t2g3 eg2",
+    1
+   ],
+   [
+    "(b) d2sp3 vs sp3d2 with reason",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "CH04-Y2023-S52-Q35",
+  "mch": 4,
+  "topic": "Physical properties, radii and ionisation enthalpies",
+  "marks": 5,
+  "fmt": "la5",
+  "paper": "CBSE 2023 · 56/5/2",
+  "pq": "Q35",
+  "model": "(a) X is vanadium: +2, +3, +4 and +5 (most stable +5, using all five 3d + 4s electrons).<br>(b) 2KMnO4 → K2MnO4 + MnO2 + O2.<br>(c)(i) Zn (3d10 4s2) has no unpaired d electrons, so its metallic bonding is weakest.<br>(ii) 2Cu+(aq) → Cu2+(aq) + Cu(s): the very high hydration enthalpy of Cu2+ more than repays the second ionisation enthalpy.<br>(iii) In actinoids the 5f, 6d and 7s levels are close in energy, so more electrons can take part in bonding.",
+  "text": "(a) Element X is [Ar] 3d3 4s2. Predict its likely oxidation states.<br>(b) Complete, giving all products: 2KMnO4, heat →<br>(c) Account for: (i) zinc has the lowest enthalpy of atomisation in the 3d series; (ii) Cu+ is unstable in water; (iii) actinoids show more oxidation states than lanthanoids.",
+  "scheme": [
+   [
+    "(a) Oxidation states",
+    1
+   ],
+   [
+    "(b) Equation",
+    1
+   ],
+   [
+    "(c) Three reasons",
+    3
+   ]
+  ]
+ }
+]

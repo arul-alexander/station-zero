@@ -1,0 +1,428 @@
+[
+{
+"same": "MA05-Y2024-S51-Q08",
+"pq": "Q1"
+},
+{
+"id": "MA04-Y2024-S52-Q02",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q2",
+"text": "\\(A\\) is a square matrix of order 2 with \\(|A|=-2\\). Then \\(|5A^{\\prime}|\\) is",
+"model": "\\(|5A^{\\prime}|=5^2|A^{\\prime}|=25|A|=-50\\).",
+"opts": [
+"\\(-50\\)",
+"\\(-10\\)",
+"\\(10\\)",
+"\\(50\\)"
+],
+"ans": 0
+},
+{
+"same": "MA06-Y2024-S51-Q09",
+"pq": "Q3"
+},
+{
+"same": "MA06-Y2024-S51-Q10",
+"pq": "Q4"
+},
+{
+"id": "MA03-Y2024-S52-Q05",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q5",
+"text": "The product \\(PQ\\) is a diagonal matrix. If \\(Q\\) has order \\(3\\times2\\), the order of \\(P\\) is",
+"model": "A diagonal matrix is square. \\(P\\) must have 3 columns to multiply \\(Q\\), and \\(PQ\\) then has as many rows as \\(P\\) and 2 columns, so \\(P\\) is \\(2\\times3\\).",
+"opts": [
+"\\(2\\times2\\)",
+"\\(3\\times3\\)",
+"\\(2\\times3\\)",
+"\\(3\\times2\\)"
+],
+"ans": 2
+},
+{
+"same": "MA01-Y2024-S51-Q01",
+"pq": "Q6"
+},
+{
+"id": "MA05-Y2024-S52-Q07",
+"ch": 305,
+"leaf": "implicit",
+"mch": 305,
+"topic": "implicit",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q7",
+"text": "If \\(\\sin(xy)=1\\), then \\(\\dfrac{dy}{dx}\\) is",
+"model": "\\(\\sin(xy)=1\\) means \\(xy\\) is a constant, so \\(y+x\\dfrac{dy}{dx}=0\\) and \\(\\dfrac{dy}{dx}=-\\dfrac yx\\).",
+"opts": [
+"\\(\\dfrac xy\\)",
+"\\(-\\dfrac xy\\)",
+"\\(\\dfrac yx\\)",
+"\\(-\\dfrac yx\\)"
+],
+"ans": 3
+},
+{
+"same": "MA04-Y2024-S51-Q04",
+"pq": "Q8"
+},
+{
+"same": "MA03-Y2024-S51-Q06",
+"pq": "Q9"
+},
+{
+"same": "MA04-Y2024-S51-Q03",
+"pq": "Q10"
+},
+{
+"id": "MA07-Y2024-S52-Q11",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q11",
+"text": "The value of \\(\\displaystyle\\int_{\\pi/4}^{\\pi/2}\\cot\\theta\\operatorname{cosec}^2\\theta\\,d\\theta\\) is",
+"model": "Put \\(t=\\cot\\theta\\), \\(dt=-\\operatorname{cosec}^2\\theta\\,d\\theta\\); \\(t\\) runs from 1 to 0: \\(\\displaystyle\\int_0^1t\\,dt=\\dfrac12\\).",
+"opts": [
+"\\(\\dfrac12\\)",
+"\\(-\\dfrac12\\)",
+"\\(0\\)",
+"\\(-\\dfrac\\pi8\\)"
+],
+"ans": 0
+},
+{
+"id": "MA07-Y2024-S52-Q12",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q12",
+"text": "\\(\\displaystyle\\int\\frac{dx}{\\sqrt{9-4x^2}}\\) equals",
+"model": "\\(\\sqrt{9-4x^2}=2\\sqrt{\\frac94-x^2}\\), so the integral is \\(\\dfrac12\\sin^{-1}\\dfrac x{3/2}+c\\).",
+"opts": [
+"\\(\\dfrac16\\sin^{-1}\\left(\\dfrac{2x}3\\right)+c\\)",
+"\\(\\dfrac12\\sin^{-1}\\left(\\dfrac{2x}3\\right)+c\\)",
+"\\(\\sin^{-1}\\left(\\dfrac{2x}3\\right)+c\\)",
+"\\(\\dfrac32\\sin^{-1}\\left(\\dfrac{2x}3\\right)+c\\)"
+],
+"ans": 1
+},
+{
+"id": "MA08-Y2024-S52-Q13",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q13",
+"text": "The area of the region bounded by the curve \\(y^2=4x\\) and the line \\(x=1\\) is",
+"model": "The region is symmetric about the \\(x\\)-axis: \\(2\\displaystyle\\int_0^12\\sqrt x\\,dx=\\dfrac83\\).",
+"opts": [
+"\\(\\dfrac43\\)",
+"\\(\\dfrac83\\)",
+"\\(\\dfrac{64}3\\)",
+"\\(\\dfrac{32}3\\)"
+],
+"ans": 1
+},
+{
+"id": "MA09-Y2024-S52-Q14",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q14",
+"text": "The general solution of \\(\\dfrac{dy}{dx}=e^{x+y}\\) is",
+"model": "\\(e^{-y}dy=e^xdx\\Rightarrow-e^{-y}=e^x+k\\Rightarrow e^x+e^{-y}=c\\).",
+"opts": [
+"\\(e^x+e^{-y}=c\\)",
+"\\(e^{-x}+e^{-y}=c\\)",
+"\\(e^{x+y}=c\\)",
+"\\(2e^{x+y}=c\\)"
+],
+"ans": 0
+},
+{
+"same": "MA11-Y2024-S51-Q16",
+"pq": "Q15"
+},
+{
+"same": "MA11-Y2024-S51-Q17",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2024-S51-Q18",
+"pq": "Q17"
+},
+{
+"same": "MA10-Y2024-S51-Q15",
+"pq": "Q18"
+},
+{
+"same": "MA10-Y2024-S51-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA02-Y2024-S51-Q19",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2024-S52-Q21",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q21",
+"text": "If \\(a=\\sin^{-1}\\left(\\dfrac{\\sqrt2}2\\right)+\\cos^{-1}\\left(-\\dfrac12\\right)\\) and \\(b=\\tan^{-1}(\\sqrt3)-\\cot^{-1}\\left(-\\dfrac1{\\sqrt3}\\right)\\), find \\(a+b\\).",
+"model": "Principal values: \\(\\cos^{-1}(-\\frac12)=\\frac{2\\pi}3\\) and \\(\\cot^{-1}(-\\frac1{\\sqrt3})=\\frac{2\\pi}3\\) (range \\((0,\\pi)\\)).",
+"scheme": [
+[
+"\\(a=\\dfrac\\pi4+\\dfrac{2\\pi}3=\\dfrac{11\\pi}{12}\\)",
+0.5
+],
+[
+"\\(b=\\dfrac\\pi3-\\dfrac{2\\pi}3=-\\dfrac\\pi3\\)",
+1
+],
+[
+"\\(a+b=\\dfrac{11\\pi}{12}-\\dfrac{4\\pi}{12}=\\dfrac{7\\pi}{12}\\)",
+0.5
+]
+]
+},
+{
+"same": "MA07-Y2024-S51-Q24a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA07-Y2024-S51-Q24b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"id": "MA06-Y2024-S52-Q23",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q23",
+"text": "Sand pours from a pipe at 15 cm³/min and forms a cone whose height is always one-third of the radius of its base. How fast is the height increasing when the height is 4 cm?",
+"model": "Write the volume in terms of \\(h\\) alone, then differentiate with respect to time.",
+"scheme": [
+[
+"\\(r=3h\\Rightarrow V=\\dfrac13\\pi(3h)^2h=3\\pi h^3\\)",
+1
+],
+[
+"\\(\\dfrac{dV}{dt}=9\\pi h^2\\dfrac{dh}{dt}\\Rightarrow15=144\\pi\\dfrac{dh}{dt}\\Rightarrow\\dfrac{dh}{dt}=\\dfrac5{48\\pi}\\) cm/min",
+1
+]
+]
+},
+{
+"same": "MA11-Y2024-S51-Q25",
+"pq": "Q24"
+},
+{
+"same": "MA05-Y2024-S51-Q22a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2024-S51-Q22b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA09-Y2024-S51-Q29a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA09-Y2024-S51-Q29b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA05-Y2024-S52-Q27",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q27",
+"text": "Find \\(a\\) and \\(b\\) so that \\(f(x)=ax+b\\) for \\(x>-1\\) and \\(f(x)=bx^2-3\\) for \\(x\\le-1\\) is differentiable for all \\(x\\).",
+"model": "Away from \\(-1\\) both pieces are polynomials. At \\(-1\\) match the values and the slopes.",
+"scheme": [
+[
+"Continuity at \\(-1\\): \\(-a+b=b-3\\Rightarrow a=3\\)",
+1
+],
+[
+"Differentiability: RHD \\(=a\\), LHD \\(=2b(-1)=-2b\\Rightarrow a=-2b\\)",
+1.5
+],
+[
+"\\(a=3,\\ b=-\\dfrac32\\)",
+0.5
+]
+]
+},
+{
+"same": "MA05-Y2024-S51-Q26a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA05-Y2024-S51-Q26b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA07-Y2024-S51-Q28a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2024-S51-Q28b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA10-Y2024-S52-Q30",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q30",
+"text": "Given \\(\\vec a=2\\hat i-\\hat j+\\hat k\\), \\(\\vec b=3\\hat i-\\hat k\\) and \\(\\vec c=2\\hat i+\\hat j-2\\hat k\\), find a vector \\(\\vec d\\) perpendicular to both \\(\\vec a\\) and \\(\\vec b\\) with \\(\\vec c\\cdot\\vec d=3\\).",
+"model": "A vector perpendicular to both is parallel to \\(\\vec a\\times\\vec b\\); the dot-product condition fixes the multiple.",
+"scheme": [
+[
+"\\(\\vec a\\times\\vec b=\\hat i+5\\hat j+3\\hat k\\), so \\(\\vec d=\\lambda(\\hat i+5\\hat j+3\\hat k)\\)",
+1.5
+],
+[
+"\\(\\vec c\\cdot\\vec d=\\lambda(2+5-6)=\\lambda=3\\)",
+1
+],
+[
+"\\(\\vec d=3\\hat i+15\\hat j+9\\hat k\\)",
+0.5
+]
+]
+},
+{
+"id": "MA13-Y2024-S52-Q31",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q31",
+"text": "Bag I has 3 red and 4 black balls; Bag II has 5 red and 2 black balls. Two balls are moved at random from Bag I to Bag II, and then one ball is drawn from Bag II. Find the probability that it is red.",
+"model": "Total probability over the three possible transfers; Bag II has 9 balls after the move.",
+"scheme": [
+[
+"Transfers: both red \\(\\dfrac3{21}\\), one of each \\(\\dfrac{12}{21}\\), both black \\(\\dfrac6{21}\\)",
+1
+],
+[
+"Then \\(P(\\text{red})=\\dfrac7{9},\\ \\dfrac69,\\ \\dfrac59\\) respectively",
+1
+],
+[
+"\\(P=\\dfrac{3\\cdot7+12\\cdot6+6\\cdot5}{21\\cdot9}=\\dfrac{123}{189}=\\dfrac{41}{63}\\)",
+1
+]
+]
+},
+{
+"same": "MA11-Y2024-S51-Q34a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2024-S51-Q34b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"same": "MA04-Y2024-S51-Q32a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA04-Y2024-S51-Q32b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"same": "MA08-Y2024-S51-Q33",
+"pq": "Q34"
+},
+{
+"id": "MA12-Y2024-S52-Q35",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/5/2",
+"pq": "Q35",
+"text": "Solve graphically: maximise \\(Z=300x+600y\\) subject to \\(x+2y\\le12\\), \\(2x+y\\le12\\), \\(x+\\dfrac54y\\ge5\\), \\(x,y\\ge0\\).",
+"model": "The objective is parallel to \\(x+2y=12\\), so the maximum is reached along that whole edge.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((5,0)\\), \\((6,0)\\), \\((4,4)\\), \\((0,6)\\), \\((0,4)\\)",
+2
+],
+[
+"\\(Z=1500,\\ 1800,\\ 3600,\\ 3600,\\ 2400\\)",
+2
+],
+[
+"Maximum \\(Z=3600\\) at \\((4,4)\\) and \\((0,6)\\), so at every point of the segment joining them",
+1
+]
+]
+},
+{
+"same": "MA13-Y2024-S51-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA01-Y2024-S51-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2024-S51-Q37",
+"pq": "Q38"
+}
+]

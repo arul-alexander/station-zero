@@ -1,0 +1,434 @@
+[
+{
+"id": "MA05-Y2024-S13-Q01",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q1",
+"text": "If \\(x=at\\) and \\(y=\\dfrac at\\), then \\(\\dfrac{dy}{dx}\\) is",
+"model": "\\(\\dfrac{dy}{dt}=-\\dfrac a{t^2}\\), \\(\\dfrac{dx}{dt}=a\\), so \\(\\dfrac{dy}{dx}=-\\dfrac1{t^2}\\).",
+"opts": [
+"\\(t^2\\)",
+"\\(-t^2\\)",
+"\\(\\dfrac1{t^2}\\)",
+"\\(-\\dfrac1{t^2}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA09-Y2024-S13-Q02",
+"ch": 309,
+"leaf": "separable",
+"mch": 309,
+"topic": "separable",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q2",
+"text": "The solution of \\(\\dfrac{dy}{dx}=\\dfrac1{\\log y}\\) is",
+"model": "Separate: \\(\\log y\\,dy=dx\\). By parts, \\(\\int\\log y\\,dy=y\\log y-y\\), so \\(y\\log y-y=x+c\\).",
+"opts": [
+"\\(\\log y=x+c\\)",
+"\\(y\\log y-y=x+c\\)",
+"\\(\\log y-y=x+c\\)",
+"\\(y\\log y+y=x+c\\)"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2024-Q15",
+"pq": "Q3"
+},
+{
+"same": "MA11-Y2024-Q16",
+"pq": "Q4"
+},
+{
+"same": "MA12-Y2024-Q17",
+"pq": "Q5"
+},
+{
+"id": "MA03-Y2024-S13-Q06",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q6",
+"text": "Matrices \\(A\\) and \\(B\\) have orders \\(1\\times3\\) and \\(3\\times1\\). The order of \\(A^{\\prime}B^{\\prime}\\) is",
+"model": "\\(A^{\\prime}\\) is \\(3\\times1\\) and \\(B^{\\prime}\\) is \\(1\\times3\\), so \\(A^{\\prime}B^{\\prime}\\) is \\(3\\times3\\).",
+"opts": [
+"\\(1\\times1\\)",
+"\\(3\\times1\\)",
+"\\(1\\times3\\)",
+"\\(3\\times3\\)"
+],
+"ans": 3
+},
+{
+"id": "MA01-Y2024-S13-Q07",
+"ch": 301,
+"leaf": "relation-types",
+"mch": 301,
+"topic": "relation-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q7",
+"text": "On a set of people, \\(R=\\{(x,y):x\\text{ is 5 cm shorter than }y\\}\\). Then \\(R\\) is",
+"model": "No one is 5 cm shorter than themselves; if \\(x\\) is 5 cm shorter than \\(y\\), \\(y\\) is 5 cm taller; and \\(x\\) is then 10 cm shorter than \\(z\\), not 5. None of the three properties holds.",
+"opts": [
+"reflexive only",
+"reflexive and transitive",
+"symmetric and transitive",
+"neither transitive, nor symmetric, nor reflexive"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2024-Q02",
+"pq": "Q8"
+},
+{
+"same": "MA05-Y2024-Q03",
+"pq": "Q9"
+},
+{
+"same": "MA06-Y2024-Q04",
+"pq": "Q10"
+},
+{
+"same": "MA03-Y2024-Q05",
+"pq": "Q11"
+},
+{
+"id": "MA07-Y2024-S13-Q12",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q12",
+"text": "If \\(f\\) is an odd function, then \\(\\displaystyle\\int_{-\\pi/2}^{\\pi/2}f(x)\\cos^3x\\,dx\\) equals",
+"model": "\\(\\cos^3x\\) is even, so \\(f(x)\\cos^3x\\) is odd; an odd function integrates to 0 over \\([-a,a]\\).",
+"opts": [
+"\\(2\\displaystyle\\int_0^{\\pi/2}f(x)\\cos^3x\\,dx\\)",
+"\\(0\\)",
+"\\(2\\displaystyle\\int_0^{\\pi/2}f(x)\\,dx\\)",
+"\\(2\\displaystyle\\int_0^{\\pi/2}\\cos^3x\\,dx\\)"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2024-Q07",
+"pq": "Q13"
+},
+{
+"same": "MA09-Y2024-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2024-Q09",
+"pq": "Q15"
+},
+{
+"same": "MA12-Y2024-Q10",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2024-Q11",
+"pq": "Q17"
+},
+{
+"same": "MA04-Y2024-Q12",
+"pq": "Q18"
+},
+{
+"same": "MA04-Y2024-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA11-Y2024-Q20",
+"pq": "Q20"
+},
+{
+"same": "MA10-Y2024-Q25",
+"pq": "Q21"
+},
+{
+"id": "MA05-Y2024-S13-Q22a",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q22 (a)",
+"text": "Check whether \\(f(x)=[x]\\) (greatest integer function) is differentiable at \\(x=-3\\).",
+"model": "\\([x]\\) jumps at every integer, so it is not even continuous at \\(-3\\), hence not differentiable.",
+"scheme": [
+[
+"\\(\\displaystyle\\lim_{x\\to-3^-}[x]=-4\\), \\(\\displaystyle\\lim_{x\\to-3^+}[x]=-3\\): not continuous at \\(-3\\)",
+1
+],
+[
+"A function not continuous at a point is not differentiable there (or: LHD \\(=\\displaystyle\\lim_{h\\to0^-}\\frac{-4+3}{h}\\) does not exist)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2024-S13-Q22b",
+"ch": 305,
+"leaf": "implicit",
+"mch": 305,
+"topic": "implicit",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q22 (b) (OR)",
+"text": "If \\(x^{1/3}+y^{1/3}=1\\), find \\(\\dfrac{dy}{dx}\\) at \\(\\left(\\dfrac18,\\dfrac18\\right)\\).",
+"model": "Differentiate implicitly; at a point with \\(x=y\\) the slope is \\(-1\\).",
+"scheme": [
+[
+"\\(\\dfrac13x^{-2/3}+\\dfrac13y^{-2/3}\\dfrac{dy}{dx}=0\\Rightarrow\\dfrac{dy}{dx}=-\\left(\\dfrac yx\\right)^{2/3}\\)",
+1.5
+],
+[
+"At \\(\\left(\\dfrac18,\\dfrac18\\right)\\): \\(\\dfrac{dy}{dx}=-1\\)",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2024-S13-Q23",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q23",
+"text": "Find the local maximum and local minimum values (whichever exist) of \\(f(x)=4x^2+\\dfrac1x\\), \\(x\\ne0\\).",
+"model": "Only one critical point, \\(x=\\tfrac12\\), and it is a minimum with value 3.",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=8x-\\dfrac1{x^2}=0\\Rightarrow x^3=\\dfrac18\\Rightarrow x=\\dfrac12\\)",
+1
+],
+[
+"\\(f^{\\prime\\prime}(x)=8+\\dfrac2{x^3}>0\\) at \\(\\dfrac12\\): local minimum \\(f\\left(\\dfrac12\\right)=3\\); no local maximum",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA07-Y2024-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2024-Q24",
+"pq": "Q25"
+},
+{
+"id": "MA12-Y2024-S13-Q26",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q26",
+"text": "Solve graphically: minimise \\(z=5x-2y\\) subject to \\(x+2y\\le120\\), \\(x+y\\ge60\\), \\(x-2y\\ge0\\), \\(x,y\\ge0\\).",
+"model": "\\(x+y=60\\) meets \\(x=2y\\) at \\((40,20)\\) and \\(x+2y=120\\) meets \\(x=2y\\) at \\((60,30)\\). The smallest corner value is 160 at \\((40,20)\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((60,0)\\), \\((120,0)\\), \\((60,30)\\), \\((40,20)\\)",
+1.5
+],
+[
+"\\(z=300,\\ 600,\\ 240,\\ 160\\)",
+1
+],
+[
+"Minimum \\(z=160\\) at \\((40,20)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2024-Q31",
+"pq": "Q27"
+},
+{
+"same": "MA01-Y2024-Q26a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA01-Y2024-Q26b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA05-Y2024-Q27a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA05-Y2024-Q27b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA07-Y2024-Q28a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA07-Y2024-Q28b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"id": "MA09-Y2024-S13-Q31",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q31",
+"text": "Solve \\((\\tan^{-1}y-x)\\,dy=(1+y^2)\\,dx\\).",
+"model": "Take \\(x\\) as the dependent variable; with \\(t=\\tan^{-1}y\\) the integral becomes \\(\\int te^t\\,dt\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dy}+\\dfrac x{1+y^2}=\\dfrac{\\tan^{-1}y}{1+y^2}\\): linear in \\(x\\); I.F. \\(=e^{\\tan^{-1}y}\\)",
+1
+],
+[
+"\\(xe^{\\tan^{-1}y}=\\displaystyle\\int\\frac{\\tan^{-1}y\\,e^{\\tan^{-1}y}}{1+y^2}dy=(\\tan^{-1}y-1)e^{\\tan^{-1}y}+C\\)",
+1.5
+],
+[
+"\\(x=\\tan^{-1}y-1+Ce^{-\\tan^{-1}y}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA11-Y2024-S13-Q32",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q32",
+"text": "Line \\(l_1\\) passes through \\(P(1,6,3)\\) and is parallel to \\(l:\\ \\dfrac x1=\\dfrac{y-1}2=\\dfrac{z-2}3\\). Find the equation of the line \\(l_2\\), the mirror image of \\(l_1\\) in \\(l\\).",
+"model": "The image of a parallel line is parallel too, so only the image of one point is needed.",
+"scheme": [
+[
+"Foot of perpendicular from \\(P\\) on \\(l\\): \\(Q(\\lambda,1+2\\lambda,2+3\\lambda)\\), \\(\\vec{PQ}\\cdot(1,2,3)=0\\Rightarrow14\\lambda-14=0\\), \\(Q(1,3,5)\\)",
+2
+],
+[
+"Image of \\(P\\): \\(P^{\\prime}=2Q-P=(1,0,7)\\)",
+1.5
+],
+[
+"\\(l_2\\) passes through \\(P^{\\prime}\\), parallel to \\(l\\): \\(\\dfrac{x-1}1=\\dfrac y2=\\dfrac{z-7}3\\)",
+1.5
+]
+]
+},
+{
+"same": "MA04-Y2024-Q32a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA04-Y2024-Q32b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"id": "MA07-Y2024-S13-Q34a",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q34 (a)",
+"text": "Find \\(\\displaystyle\\int\\frac{(3\\cos x-2)\\sin x}{5-\\sin^2x-4\\cos x}\\,dx\\).",
+"model": "Write \\(\\sin^2x=1-\\cos^2x\\); the denominator becomes \\((\\cos x-2)^2\\), then use partial fractions in \\(t=\\cos x\\).",
+"scheme": [
+[
+"Put \\(t=\\cos x\\): denominator \\(=t^2-4t+4=(t-2)^2\\); integral \\(=-\\displaystyle\\int\\frac{3t-2}{(t-2)^2}dt\\)",
+2
+],
+[
+"\\(\\dfrac{3t-2}{(t-2)^2}=\\dfrac3{t-2}+\\dfrac4{(t-2)^2}\\)",
+1.5
+],
+[
+"\\(=-3\\log|2-\\cos x|-\\dfrac4{2-\\cos x}+C\\)",
+1.5
+]
+]
+},
+{
+"id": "MA07-Y2024-S13-Q34b",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/3",
+"pq": "Q34 (b) (OR)",
+"text": "Evaluate \\(\\displaystyle\\int_{-2}^2\\frac{x^3+|x|+1}{x^2+4|x|+4}\\,dx\\).",
+"model": "Split into odd and even parts; the odd part vanishes and the even part doubles over \\([0,2]\\).",
+"scheme": [
+[
+"\\(\\dfrac{x^3}{x^2+4|x|+4}\\) is odd: contributes 0; the rest is even: \\(2\\displaystyle\\int_0^2\\frac{x+1}{(x+2)^2}dx\\)",
+2
+],
+[
+"\\(\\dfrac{x+1}{(x+2)^2}=\\dfrac1{x+2}-\\dfrac1{(x+2)^2}\\)",
+1
+],
+[
+"\\(2\\left[\\log(x+2)+\\dfrac1{x+2}\\right]_0^2=2\\log2-\\dfrac12\\)",
+2
+]
+]
+},
+{
+"same": "MA08-Y2024-Q34",
+"pq": "Q35"
+},
+{
+"same": "MA02-Y2024-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2024-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA13-Y2024-Q37",
+"pq": "Q38"
+}
+]

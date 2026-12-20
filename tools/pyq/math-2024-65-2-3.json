@@ -1,0 +1,453 @@
+[
+{
+"id": "MA05-Y2024-S23-Q01",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q1",
+"text": "If \\(y=\\cos^{-1}(e^x)\\), then \\(\\dfrac{dy}{dx}\\) is",
+"model": "\\(\\dfrac{dy}{dx}=-\\dfrac{e^x}{\\sqrt{1-e^{2x}}}\\). Divide top and bottom by \\(e^x\\): \\(-\\dfrac1{\\sqrt{e^{-2x}-1}}\\).",
+"opts": [
+"\\(\\dfrac1{\\sqrt{e^{-2x}+1}}\\)",
+"\\(-\\dfrac1{\\sqrt{e^{-2x}+1}}\\)",
+"\\(\\dfrac1{\\sqrt{e^{-2x}-1}}\\)",
+"\\(-\\dfrac1{\\sqrt{e^{-2x}-1}}\\)"
+],
+"ans": 3
+},
+{
+"id": "MA09-Y2024-S23-Q02",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q2",
+"text": "The degree and order of \\((y^{\\prime\\prime})^2+\\log(y^{\\prime})=x^5\\) are, respectively,",
+"model": "The highest derivative is \\(y^{\\prime\\prime}\\), so the order is 2. The term \\(\\log(y^{\\prime})\\) is not a polynomial in the derivatives, so the degree is not defined.",
+"opts": [
+"not defined, 5",
+"not defined, 2",
+"5, not defined",
+"2, 2"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2024-S21-Q15",
+"pq": "Q3"
+},
+{
+"same": "MA11-Y2024-S21-Q16",
+"pq": "Q4"
+},
+{
+"id": "MA03-Y2024-S23-Q05",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q5",
+"text": "For \\(A=\\begin{bmatrix}\\tan x&1\\\\-1&\\tan x\\end{bmatrix}\\), \\(A+A^{\\prime}=2\\sqrt3I\\). The value of \\(x\\in\\left[0,\\dfrac\\pi2\\right]\\) is",
+"model": "\\(A+A^{\\prime}=\\begin{bmatrix}2\\tan x&0\\\\0&2\\tan x\\end{bmatrix}=2\\sqrt3I\\Rightarrow\\tan x=\\sqrt3\\Rightarrow x=\\dfrac\\pi3\\).",
+"opts": [
+"\\(0\\)",
+"\\(\\dfrac\\pi4\\)",
+"\\(\\dfrac\\pi3\\)",
+"\\(\\dfrac\\pi6\\)"
+],
+"ans": 2
+},
+{
+"same": "MA11-Y2024-S21-Q18",
+"pq": "Q6"
+},
+{
+"same": "MA03-Y2024-S21-Q01",
+"pq": "Q7"
+},
+{
+"same": "MA01-Y2024-S21-Q02",
+"pq": "Q8"
+},
+{
+"same": "MA04-Y2024-S21-Q03",
+"pq": "Q9"
+},
+{
+"same": "MA05-Y2024-S21-Q04",
+"pq": "Q10"
+},
+{
+"same": "MA06-Y2024-S21-Q05",
+"pq": "Q11"
+},
+{
+"id": "MA07-Y2024-S23-Q12",
+"ch": 307,
+"leaf": "standard",
+"mch": 307,
+"topic": "standard",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q12",
+"text": "An anti-derivative of \\(\\sqrt{1+\\sin2x}\\), \\(x\\in\\left[0,\\dfrac\\pi4\\right]\\), is",
+"model": "\\(1+\\sin2x=(\\sin x+\\cos x)^2\\), and \\(\\sin x+\\cos x>0\\) here, so integrate \\(\\sin x+\\cos x\\) to get \\(\\sin x-\\cos x\\).",
+"opts": [
+"\\(\\cos x+\\sin x\\)",
+"\\(-\\cos x+\\sin x\\)",
+"\\(\\cos x-\\sin x\\)",
+"\\(-\\cos x-\\sin x\\)"
+],
+"ans": 1
+},
+{
+"same": "MA09-Y2024-S21-Q07",
+"pq": "Q13"
+},
+{
+"same": "MA10-Y2024-S21-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2024-S21-Q09",
+"pq": "Q15"
+},
+{
+"same": "MA12-Y2024-S21-Q10",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2024-S21-Q11",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2024-S21-Q12",
+"pq": "Q18"
+},
+{
+"same": "MA03-Y2024-S21-Q19",
+"pq": "Q19"
+},
+{
+"id": "MA10-Y2024-S23-Q20",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q20",
+"text": "Assertion (A): \\((\\vec b\\cdot\\vec c)\\,\\vec a\\) is a scalar quantity.<br>Reason (R): The dot product of two vectors is a scalar quantity.",
+"model": "\\(\\vec b\\cdot\\vec c\\) is a scalar, but a scalar times the vector \\(\\vec a\\) is a vector, so A is false. R is true.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3
+},
+{
+"id": "MA06-Y2024-S23-Q21",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q21",
+"text": "Is \\(f(x)=x^2-6x+3\\) increasing or decreasing on \\([4,6]\\)?",
+"model": "The derivative is positive throughout the interval.",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=2x-6\\)",
+1
+],
+[
+"For \\(x\\in[4,6]\\), \\(f^{\\prime}(x)\\ge2>0\\): \\(f\\) is (strictly) increasing on \\([4,6]\\)",
+1
+]
+]
+},
+{
+"id": "MA02-Y2024-S23-Q22a",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q22 (a)",
+"text": "Find \\(\\sin^{-1}\\left(-\\dfrac12\\right)+\\cos^{-1}\\left(-\\dfrac{\\sqrt3}2\\right)+\\cot^{-1}\\left(\\tan\\dfrac{4\\pi}3\\right)\\).",
+"model": "Use the principal branches: \\(-\\dfrac\\pi6+\\dfrac{5\\pi}6+\\dfrac\\pi6=\\dfrac{5\\pi}6\\).",
+"scheme": [
+[
+"\\(\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6\\), \\(\\cos^{-1}\\left(-\\dfrac{\\sqrt3}2\\right)=\\dfrac{5\\pi}6\\)",
+1
+],
+[
+"\\(\\tan\\dfrac{4\\pi}3=\\sqrt3\\), \\(\\cot^{-1}\\sqrt3=\\dfrac\\pi6\\); total \\(=\\dfrac{5\\pi}6\\)",
+1
+]
+]
+},
+{
+"id": "MA02-Y2024-S23-Q22b",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q22 (b) (OR)",
+"text": "Find the domain of \\(f(x)=\\cos^{-1}(1-x^2)\\). Also find its range.",
+"model": "The argument of \\(\\cos^{-1}\\) must lie in \\([-1,1]\\); it covers that whole interval, so the range is the full principal range.",
+"scheme": [
+[
+"\\(-1\\le1-x^2\\le1\\Rightarrow0\\le x^2\\le2\\Rightarrow x\\in[-\\sqrt2,\\sqrt2]\\)",
+1
+],
+[
+"\\(1-x^2\\) takes every value in \\([-1,1]\\), so the range is \\([0,\\pi]\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2024-S21-Q22a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2024-S21-Q22b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA06-Y2024-S21-Q23",
+"pq": "Q24"
+},
+{
+"same": "MA07-Y2024-S21-Q24",
+"pq": "Q25"
+},
+{
+"same": "MA13-Y2024-S21-Q30",
+"pq": "Q26"
+},
+{
+"id": "MA07-Y2024-S23-Q27",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q27",
+"text": "Find \\(\\displaystyle\\int x^2\\log(x^2-1)\\,dx\\).",
+"model": "Take \\(\\log(x^2-1)\\) as the first function; the leftover rational integral splits by long division.",
+"scheme": [
+[
+"By parts: \\(\\dfrac{x^3}3\\log(x^2-1)-\\dfrac23\\displaystyle\\int\\frac{x^4}{x^2-1}dx\\)",
+1
+],
+[
+"\\(\\dfrac{x^4}{x^2-1}=x^2+1+\\dfrac1{x^2-1}\\)",
+1
+],
+[
+"\\(=\\dfrac{x^3}3\\log(x^2-1)-\\dfrac{2x^3}9-\\dfrac{2x}3-\\dfrac13\\log\\left|\\dfrac{x-1}{x+1}\\right|+C\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2024-S23-Q28a",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q28 (a)",
+"text": "If \\(y=(\\log x)^2\\), prove that \\(x^2y^{\\prime\\prime}+xy^{\\prime}=2\\).",
+"model": "Clear the denominator first (\\(xy^{\\prime}=2\\log x\\)), then differentiate once more.",
+"scheme": [
+[
+"\\(y^{\\prime}=\\dfrac{2\\log x}x\\Rightarrow xy^{\\prime}=2\\log x\\)",
+1
+],
+[
+"Differentiate again: \\(y^{\\prime}+xy^{\\prime\\prime}=\\dfrac2x\\)",
+1.5
+],
+[
+"Multiply by \\(x\\): \\(x^2y^{\\prime\\prime}+xy^{\\prime}=2\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2024-S23-Q28b",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q28 (b) (OR)",
+"text": "If \\(y=\\sin(\\tan^{-1}e^x)\\), find \\(\\dfrac{dy}{dx}\\) at \\(x=0\\).",
+"model": "Chain rule twice; at \\(x=0\\), \\(\\tan^{-1}1=\\dfrac\\pi4\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\cos(\\tan^{-1}e^x)\\cdot\\dfrac{e^x}{1+e^{2x}}\\)",
+2
+],
+[
+"At \\(x=0\\): \\(\\cos\\dfrac\\pi4\\cdot\\dfrac12=\\dfrac1{2\\sqrt2}\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-S21-Q27a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA07-Y2024-S21-Q27b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"same": "MA09-Y2024-S21-Q28a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA09-Y2024-S21-Q28b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA10-Y2024-S21-Q29",
+"pq": "Q31"
+},
+{
+"same": "MA08-Y2024-S21-Q35",
+"pq": "Q32"
+},
+{
+"id": "MA01-Y2024-S23-Q33a",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q33 (a)",
+"text": "Show that \\(f:\\mathbb R\\to\\mathbb R\\), \\(f(x)=x^2+x+1\\), is neither one-one nor onto. Also find all \\(x\\) with \\(f(x)=3\\).",
+"model": "Find two inputs with the same output, then complete the square to see the range is only \\(\\left[\\frac34,\\infty\\right)\\).",
+"scheme": [
+[
+"\\(f(0)=f(-1)=1\\) with \\(0\\ne-1\\): not one-one",
+2
+],
+[
+"\\(f(x)=\\left(x+\\dfrac12\\right)^2+\\dfrac34\\ge\\dfrac34\\): e.g. \\(0\\) has no pre-image, so not onto",
+2
+],
+[
+"\\(x^2+x-2=0\\Rightarrow x=1\\) or \\(x=-2\\)",
+1
+]
+]
+},
+{
+"id": "MA01-Y2024-S23-Q33b",
+"ch": 301,
+"leaf": "equivalence",
+"mch": 301,
+"topic": "equivalence",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q33 (b) (OR)",
+"text": "On \\(\\mathbb N\\times\\mathbb N\\) define \\((a,b)\\,R\\,(c,d)\\iff\\dfrac ac=\\dfrac bd\\). Show that \\(R\\) is an equivalence relation.",
+"model": "Rewrite the condition as \\(ad=bc\\), i.e. \\(\\dfrac ab=\\dfrac cd\\); then all three properties follow from equality of ratios.",
+"scheme": [
+[
+"Reflexive: \\(\\dfrac aa=\\dfrac bb\\), so \\((a,b)R(a,b)\\)",
+1
+],
+[
+"Symmetric: \\(\\dfrac ac=\\dfrac bd\\Rightarrow\\dfrac ca=\\dfrac db\\)",
+1.5
+],
+[
+"Transitive: \\(ad=bc\\) and \\(cf=de\\Rightarrow\\dfrac ab=\\dfrac cd=\\dfrac ef\\Rightarrow af=be\\), i.e. \\(\\dfrac ae=\\dfrac bf\\)",
+2.5
+]
+]
+},
+{
+"id": "MA11-Y2024-S23-Q34",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/3",
+"pq": "Q34",
+"text": "The vertices of \\(\\triangle ABC\\) are \\(A(1,1,0)\\), \\(B(1,2,1)\\) and \\(C(-2,2,-1)\\). Find the equations of the medians through \\(A\\) and \\(B\\), and use them to find the centroid.",
+"model": "Each median joins a vertex to the mid-point of the opposite side; the two medians meet at the centroid.",
+"scheme": [
+[
+"Mid-point of \\(BC\\): \\(D\\left(-\\dfrac12,2,0\\right)\\); median \\(AD\\): \\(\\dfrac{x-1}{-3}=\\dfrac{y-1}2=\\dfrac z0\\)",
+2
+],
+[
+"Mid-point of \\(AC\\): \\(E\\left(-\\dfrac12,\\dfrac32,-\\dfrac12\\right)\\); median \\(BE\\): \\(\\dfrac{x-1}3=\\dfrac{y-2}1=\\dfrac{z-1}3\\)",
+1.5
+],
+[
+"Solve \\((1-3s,1+2s,0)=(1+3t,2+t,1+3t)\\): \\(t=-\\dfrac13\\), \\(s=\\dfrac13\\); centroid \\(\\left(0,\\dfrac53,0\\right)\\)",
+1.5
+]
+]
+},
+{
+"same": "MA04-Y2024-S21-Q34a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2024-S21-Q34b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2024-S21-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA06-Y2024-S21-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA12-Y2024-S21-Q37",
+"pq": "Q38"
+}
+]

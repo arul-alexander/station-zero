@@ -1,0 +1,438 @@
+[
+{
+"same": "MA10-Y2024-Q07",
+"pq": "Q1"
+},
+{
+"id": "MA09-Y2024-S12-Q02",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q2",
+"text": "The integrating factor of \\(x\\dfrac{dy}{dx}-y=x^4-3x\\) is",
+"model": "Standard form \\(\\dfrac{dy}{dx}-\\dfrac yx=x^3-3\\), so \\(P=-\\dfrac1x\\) and I.F. \\(=e^{-\\log x}=x^{-1}\\).",
+"opts": [
+"\\(x\\)",
+"\\(-x\\)",
+"\\(x^{-1}\\)",
+"\\(\\log(x^{-1})\\)"
+],
+"ans": 2
+},
+{
+"same": "MA11-Y2024-Q09",
+"pq": "Q3"
+},
+{
+"same": "MA12-Y2024-Q10",
+"pq": "Q4"
+},
+{
+"same": "MA13-Y2024-Q11",
+"pq": "Q5"
+},
+{
+"id": "MA04-Y2024-S12-Q06",
+"ch": 304,
+"leaf": "value",
+"mch": 304,
+"topic": "value",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q6",
+"text": "For the matrix \\(\\begin{bmatrix}2&-3&5\\\\6&0&4\\\\1&5&-7\\end{bmatrix}\\), \\(a_{ij}\\) is an element and \\(A_{ij}\\) its cofactor. The value of \\(a_{11}A_{21}+a_{12}A_{22}+a_{13}A_{23}\\) is",
+"model": "Elements of row 1 multiplied by the cofactors of a different row (row 2) always sum to \\(0\\).",
+"opts": [
+"\\(0\\)",
+"\\(-28\\)",
+"\\(114\\)",
+"\\(-114\\)"
+],
+"ans": 0
+},
+{
+"same": "MA05-Y2024-Q13",
+"pq": "Q7"
+},
+{
+"same": "MA09-Y2024-Q14",
+"pq": "Q8"
+},
+{
+"same": "MA10-Y2024-Q15",
+"pq": "Q9"
+},
+{
+"same": "MA11-Y2024-Q16",
+"pq": "Q10"
+},
+{
+"same": "MA12-Y2024-Q17",
+"pq": "Q11"
+},
+{
+"same": "MA03-Y2024-Q18",
+"pq": "Q12"
+},
+{
+"id": "MA01-Y2024-S12-Q13",
+"ch": 301,
+"leaf": "equivalence",
+"mch": 301,
+"topic": "equivalence",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q13",
+"text": "On \\(A=\\{x\\in\\mathbb Z:0\\le x\\le10\\}\\), the relation \\(R=\\{(x,y):x=y\\}\\) is an equivalence relation. How many equivalence classes does it have?",
+"model": "Each element is related only to itself, so every class is a single element: \\(11\\) classes for the 11 elements \\(0,1,\\dots,10\\).",
+"opts": [
+"\\(1\\)",
+"\\(2\\)",
+"\\(10\\)",
+"\\(11\\)"
+],
+"ans": 3
+},
+{
+"same": "MA03-Y2024-Q02",
+"pq": "Q14"
+},
+{
+"id": "MA05-Y2024-S12-Q15",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q15",
+"text": "At how many points in \\(0<x<3\\) is \\(f(x)=[x]\\) (greatest integer function) not differentiable?",
+"model": "\\([x]\\) jumps at every integer. Inside \\((0,3)\\) these are \\(x=1\\) and \\(x=2\\): two points.",
+"opts": [
+"\\(1\\)",
+"\\(2\\)",
+"\\(3\\)",
+"\\(4\\)"
+],
+"ans": 1
+},
+{
+"same": "MA06-Y2024-Q04",
+"pq": "Q16"
+},
+{
+"same": "MA03-Y2024-Q05",
+"pq": "Q17"
+},
+{
+"id": "MA07-Y2024-S12-Q18",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q18",
+"text": "If \\(\\displaystyle\\int_0^a\\frac{dx}{4+x^2}=\\frac\\pi6\\), then \\(a\\) is",
+"model": "\\(\\dfrac12\\tan^{-1}\\dfrac a2=\\dfrac\\pi6\\Rightarrow\\dfrac a2=\\tan\\dfrac\\pi3=\\sqrt3\\Rightarrow a=2\\sqrt3\\).",
+"opts": [
+"\\(\\dfrac{\\sqrt3}2\\)",
+"\\(2\\sqrt3\\)",
+"\\(\\sqrt3\\)",
+"\\(\\dfrac1{\\sqrt3}\\)"
+],
+"ans": 1
+},
+{
+"same": "MA11-Y2024-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA04-Y2024-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA07-Y2024-Q23a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA07-Y2024-Q23b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA10-Y2024-Q24",
+"pq": "Q22"
+},
+{
+"same": "MA10-Y2024-Q25",
+"pq": "Q23"
+},
+{
+"id": "MA05-Y2024-S12-Q24a",
+"ch": 305,
+"leaf": "implicit",
+"mch": 305,
+"topic": "implicit",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q24 (a)",
+"text": "If \\(y=\\sqrt{\\cos x+y}\\), prove that \\(\\dfrac{dy}{dx}=\\dfrac{\\sin x}{1-2y}\\).",
+"model": "Square both sides first, then differentiate implicitly and collect the \\(\\dfrac{dy}{dx}\\) terms.",
+"scheme": [
+[
+"Square: \\(y^2=\\cos x+y\\); differentiate: \\(2y\\dfrac{dy}{dx}=-\\sin x+\\dfrac{dy}{dx}\\)",
+1
+],
+[
+"\\((2y-1)\\dfrac{dy}{dx}=-\\sin x\\Rightarrow\\dfrac{dy}{dx}=\\dfrac{\\sin x}{1-2y}\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2024-S12-Q24b",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q24 (b) (OR)",
+"text": "Show that \\(f(x)=|x|^3\\) is differentiable at every point of its domain.",
+"model": "Away from 0 each piece is a polynomial; at 0 both one-sided derivatives are 0.",
+"scheme": [
+[
+"\\(f(x)=x^3\\) for \\(x\\ge0\\), \\(-x^3\\) for \\(x<0\\): polynomials, so differentiable for \\(x\\ne0\\)",
+0.5
+],
+[
+"At \\(0\\): \\(\\displaystyle\\lim_{h\\to0^+}\\frac{h^3}h=0\\), \\(\\displaystyle\\lim_{h\\to0^-}\\frac{-h^3}h=0\\)",
+1
+],
+[
+"Equal, so \\(f\\) is differentiable at \\(0\\) too (\\(f^{\\prime}(x)=3x|x|\\))",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2024-S12-Q25",
+"ch": 306,
+"leaf": "absolute-extrema",
+"mch": 306,
+"topic": "absolute-extrema",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q25",
+"text": "Find the absolute maximum and minimum values of \\(f(x)=12x^{4/3}-6x^{1/3}\\), \\(x\\in[0,1]\\).",
+"model": "Check the critical point \\(x=\\tfrac18\\) and the end points \\(0\\) and \\(1\\).",
+"scheme": [
+[
+"\\(f^{\\prime}(x)=16x^{1/3}-2x^{-2/3}=\\dfrac{2(8x-1)}{x^{2/3}}=0\\Rightarrow x=\\dfrac18\\)",
+1
+],
+[
+"\\(f(0)=0\\), \\(f\\left(\\dfrac18\\right)=-\\dfrac94\\), \\(f(1)=6\\): max \\(6\\) at \\(x=1\\), min \\(-\\dfrac94\\) at \\(x=\\dfrac18\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-Q28a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA07-Y2024-Q28b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA09-Y2024-S12-Q27",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q27",
+"text": "Find the general solution of \\(\\dfrac{dy}{dx}=\\dfrac{x^2+y^2}{2xy}\\).",
+"model": "Substitute \\(y=vx\\), separate, integrate and return to \\(x,y\\): \\(x^2-y^2=Cx\\).",
+"scheme": [
+[
+"Homogeneous: put \\(y=vx\\): \\(v+x\\dfrac{dv}{dx}=\\dfrac{1+v^2}{2v}\\Rightarrow x\\dfrac{dv}{dx}=\\dfrac{1-v^2}{2v}\\)",
+1
+],
+[
+"\\(\\displaystyle\\int\\frac{2v\\,dv}{1-v^2}=\\int\\frac{dx}x\\Rightarrow-\\log|1-v^2|=\\log|x|+c\\)",
+1
+],
+[
+"\\(x(1-v^2)=C\\Rightarrow x^2-y^2=Cx\\)",
+1
+]
+]
+},
+{
+"id": "MA12-Y2024-S12-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q28",
+"text": "Solve graphically: maximise \\(z=5x+4y\\) subject to \\(x+2y\\ge4\\), \\(3x+y\\le6\\), \\(x+y\\le4\\), \\(x,y\\ge0\\).",
+"model": "The region is bounded; evaluate \\(z\\) at its four corners. \\(3x+y=6\\) meets \\(x+y=4\\) at \\((1,3)\\), which gives the maximum 17.",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,2)\\), \\(\\left(\\dfrac85,\\dfrac65\\right)\\), \\((1,3)\\), \\((0,4)\\)",
+1.5
+],
+[
+"\\(z=8,\\ \\dfrac{64}5,\\ 17,\\ 16\\)",
+1
+],
+[
+"Maximum \\(z=17\\) at \\((1,3)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2024-Q31",
+"pq": "Q29"
+},
+{
+"same": "MA01-Y2024-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA01-Y2024-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA05-Y2024-Q27a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA05-Y2024-Q27b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA07-Y2024-S12-Q32a",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q32 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_0^{\\pi/2}e^x\\left(\\frac{1+\\sin x}{1+\\cos x}\\right)dx\\).",
+"model": "Rewrite the bracket as \\(f+f^{\\prime}\\) with \\(f=\\tan\\frac x2\\); then \\(\\int e^x(f+f^{\\prime})dx=e^xf\\).",
+"scheme": [
+[
+"\\(\\dfrac{1+\\sin x}{1+\\cos x}=\\dfrac{1+2\\sin\\frac x2\\cos\\frac x2}{2\\cos^2\\frac x2}=\\tan\\dfrac x2+\\dfrac12\\sec^2\\dfrac x2\\)",
+2
+],
+[
+"Form \\(e^x(f+f^{\\prime})\\) with \\(f=\\tan\\dfrac x2\\): integral \\(=e^x\\tan\\dfrac x2\\)",
+2
+],
+[
+"\\(\\left[e^x\\tan\\dfrac x2\\right]_0^{\\pi/2}=e^{\\pi/2}\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2024-S12-Q32b",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q32 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\frac{\\sin x+\\cos x}{\\sqrt{\\sin2x}}\\,dx\\).",
+"model": "The numerator is the derivative of \\(\\sin x-\\cos x\\), and \\(\\sin2x=1-(\\sin x-\\cos x)^2\\).",
+"scheme": [
+[
+"Put \\(t=\\sin x-\\cos x\\): \\(dt=(\\cos x+\\sin x)dx\\), \\(\\sin2x=1-t^2\\)",
+2
+],
+[
+"Limits \\(t=\\dfrac{1-\\sqrt3}2\\) to \\(\\dfrac{\\sqrt3-1}2\\); \\(\\displaystyle\\int\\frac{dt}{\\sqrt{1-t^2}}=\\sin^{-1}t\\)",
+2
+],
+[
+"\\(=2\\sin^{-1}\\left(\\dfrac{\\sqrt3-1}2\\right)\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2024-Q34",
+"pq": "Q33"
+},
+{
+"id": "MA11-Y2024-S12-Q34",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/1/2",
+"pq": "Q34",
+"text": "The sides of parallelogram \\(ABCD\\) lie on the lines<br>\\(AB:\\ \\dfrac{x+1}1=\\dfrac{y-2}{-2}=\\dfrac{z-1}2\\), \\(BC:\\ \\dfrac{x-1}3=\\dfrac{y+2}{-5}=\\dfrac{z-5}3\\),<br>\\(CD:\\ \\dfrac{x-4}1=\\dfrac{y+7}{-2}=\\dfrac{z-8}2\\), \\(DA:\\ \\dfrac{x-2}3=\\dfrac{y+3}{-5}=\\dfrac{z-4}3\\).<br>Find the equation of the diagonal \\(BD\\).",
+"model": "Find vertices \\(B\\) and \\(D\\) as intersections of adjacent sides, then write the line through them.",
+"scheme": [
+[
+"\\(B=AB\\cap BC\\): \\((-1+s,\\,2-2s,\\,1+2s)=(1+3t,\\,-2-5t,\\,5+3t)\\Rightarrow s=2,\\ t=0\\), \\(B(1,-2,5)\\)",
+2
+],
+[
+"\\(D=CD\\cap DA\\): \\((4+s,\\,-7-2s,\\,8+2s)=(2+3t,\\,-3-5t,\\,4+3t)\\Rightarrow s=-2,\\ t=0\\), \\(D(2,-3,4)\\)",
+2
+],
+[
+"\\(BD:\\ \\dfrac{x-1}1=\\dfrac{y+2}{-1}=\\dfrac{z-5}{-1}\\)",
+1
+]
+]
+},
+{
+"same": "MA04-Y2024-Q32a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA04-Y2024-Q32b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA13-Y2024-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA02-Y2024-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2024-Q36",
+"pq": "Q38"
+}
+]

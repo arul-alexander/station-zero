@@ -1,0 +1,392 @@
+[
+{
+"id": "MA04-Y2024-S33-Q01",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q1",
+"text": "The value of \\(\\begin{vmatrix}8&2&7\\\\12&3&5\\\\16&4&3\\end{vmatrix}\\) is",
+"model": "Column 1 is 4 times column 2 (\\(8=4\\cdot2\\), \\(12=4\\cdot3\\), \\(16=4\\cdot4\\)), so the determinant is 0.",
+"opts": [
+"\\(0\\)",
+"\\(2\\)",
+"\\(7\\)",
+"\\(-2\\)"
+],
+"ans": 0
+},
+{
+"id": "MA05-Y2024-S33-Q02",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q2",
+"text": "If \\(y=\\sin^{-1}x\\), then \\(\\dfrac{d^2y}{dx^2}\\) is",
+"model": "\\(x=\\sin y\\Rightarrow\\dfrac{dy}{dx}=\\sec y\\). Then \\(\\dfrac{d^2y}{dx^2}=\\sec y\\tan y\\cdot\\dfrac{dy}{dx}=\\sec^2y\\tan y\\).",
+"opts": [
+"\\(\\sec y\\)",
+"\\(\\sec y\\tan y\\)",
+"\\(\\sec^2y\\tan y\\)",
+"\\(\\tan^2y\\sec y\\)"
+],
+"ans": 2
+},
+{
+"same": "MA10-Y2024-S31-Q15",
+"pq": "Q3"
+},
+{
+"same": "MA11-Y2024-S31-Q16",
+"pq": "Q4"
+},
+{
+"same": "MA12-Y2024-S31-Q17",
+"pq": "Q5"
+},
+{
+"same": "MA04-Y2024-S31-Q18",
+"pq": "Q6"
+},
+{
+"same": "MA03-Y2024-S31-Q01",
+"pq": "Q7"
+},
+{
+"id": "MA01-Y2024-S33-Q08",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q8",
+"text": "\\(f:\\mathbb Z\\to\\mathbb Z\\), \\(f(x)=x^3-1\\), where \\(\\mathbb Z\\) is the set of integers, is",
+"model": "\\(x^3\\) is one-one. But, for example, \\(1=x^3-1\\) needs \\(x^3=2\\), which has no integer solution, so \\(f\\) is not onto.",
+"opts": [
+"both one-one and onto",
+"one-one but not onto",
+"onto but not one-one",
+"neither one-one nor onto"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2024-S31-Q03",
+"pq": "Q9"
+},
+{
+"same": "MA05-Y2024-S31-Q04",
+"pq": "Q10"
+},
+{
+"id": "MA06-Y2024-S33-Q11",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q11",
+"text": "The rate of change of the surface area of a sphere with respect to its radius \\(r\\), when \\(r=4\\) cm, is",
+"model": "\\(S=4\\pi r^2\\Rightarrow\\dfrac{dS}{dr}=8\\pi r=32\\pi\\) at \\(r=4\\).",
+"opts": [
+"\\(64\\pi\\) cm\\(^2\\)/cm",
+"\\(48\\pi\\) cm\\(^2\\)/cm",
+"\\(32\\pi\\) cm\\(^2\\)/cm",
+"\\(16\\pi\\) cm\\(^2\\)/cm"
+],
+"ans": 2
+},
+{
+"same": "MA07-Y2024-S31-Q06",
+"pq": "Q12"
+},
+{
+"same": "MA09-Y2024-S31-Q07",
+"pq": "Q13"
+},
+{
+"same": "MA10-Y2024-S31-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2024-S31-Q09",
+"pq": "Q15"
+},
+{
+"same": "MA12-Y2024-S31-Q10",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2024-S31-Q11",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2024-S31-Q12",
+"pq": "Q18"
+},
+{
+"id": "MA10-Y2024-S33-Q19",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q19",
+"text": "Assertion (A): For any unit vector \\(\\vec a\\), \\(\\vec a\\cdot(-\\vec a)=(-\\vec a)\\cdot\\vec a=-1\\).<br>Reason (R): The angle between \\(\\vec a\\) and \\(-\\vec a\\) is \\(\\dfrac\\pi2\\).",
+"model": "\\(\\vec a\\cdot(-\\vec a)=-|\\vec a|^2=-1\\), and the dot product is commutative, so A is true. The angle between \\(\\vec a\\) and \\(-\\vec a\\) is \\(\\pi\\), not \\(\\dfrac\\pi2\\), so R is false.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2
+},
+{
+"same": "MA03-Y2024-S31-Q19",
+"pq": "Q20"
+},
+{
+"id": "MA10-Y2024-S33-Q21",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q21",
+"text": "\\(\\vec a\\), \\(\\vec b\\), \\(\\vec c\\) are mutually perpendicular unit vectors. If \\(\\theta\\) is the angle between \\(\\vec a\\) and \\(2\\vec a+3\\vec b+6\\vec c\\), find \\(\\cos\\theta\\).",
+"model": "Cross terms vanish because the vectors are mutually perpendicular unit vectors.",
+"scheme": [
+[
+"\\(\\vec a\\cdot(2\\vec a+3\\vec b+6\\vec c)=2\\); \\(|2\\vec a+3\\vec b+6\\vec c|=\\sqrt{4+9+36}=7\\)",
+1.5
+],
+[
+"\\(\\cos\\theta=\\dfrac27\\)",
+0.5
+]
+]
+},
+{
+"id": "MA02-Y2024-S33-Q22",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q22",
+"text": "Evaluate \\(\\cot^2\\left\\{\\operatorname{cosec}^{-1}3\\right\\}+\\sin^2\\left\\{\\cos^{-1}\\left(\\dfrac13\\right)\\right\\}\\).",
+"model": "Use \\(\\cot^2=\\operatorname{cosec}^2-1\\) and \\(\\sin^2=1-\\cos^2\\).",
+"scheme": [
+[
+"\\(\\cot^2\\theta=\\operatorname{cosec}^2\\theta-1=9-1=8\\)",
+1
+],
+[
+"\\(\\sin^2\\phi=1-\\cos^2\\phi=1-\\dfrac19=\\dfrac89\\); total \\(=\\dfrac{80}9\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2024-S31-Q22a",
+"pq": "Q23 (a)"
+},
+{
+"same": "MA05-Y2024-S31-Q22b",
+"pq": "Q23 (b) (OR)"
+},
+{
+"same": "MA07-Y2024-S31-Q23a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA07-Y2024-S31-Q23b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"same": "MA10-Y2024-S31-Q24",
+"pq": "Q25"
+},
+{
+"id": "MA12-Y2024-S33-Q26",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q26",
+"text": "Solve graphically: maximise \\(z=x+y\\) subject to \\(2x+5y\\le100\\), \\(8x+5y\\le200\\), \\(x,y\\ge0\\).",
+"model": "The two lines meet where \\(6x=100\\), i.e. \\(x=\\dfrac{50}3\\), \\(y=\\dfrac{40}3\\); that corner gives the largest \\(z\\).",
+"scheme": [
+[
+"Feasible region drawn; corners \\((0,0)\\), \\((25,0)\\), \\(\\left(\\dfrac{50}3,\\dfrac{40}3\\right)\\), \\((0,20)\\)",
+1.5
+],
+[
+"\\(z=0,\\ 25,\\ 30,\\ 20\\)",
+1
+],
+[
+"Maximum \\(z=30\\) at \\(\\left(\\dfrac{50}3,\\dfrac{40}3\\right)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2024-S31-Q31",
+"pq": "Q27"
+},
+{
+"same": "MA05-Y2024-S31-Q26a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA05-Y2024-S31-Q26b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA06-Y2024-S31-Q27a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA06-Y2024-S31-Q27b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA07-Y2024-S33-Q30",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q30",
+"text": "Find \\(\\displaystyle\\int\\frac{\\sqrt x}{(x+1)(x-1)}\\,dx\\).",
+"model": "Remove the root with \\(x=t^2\\); the result splits into a log part and an inverse tangent part.",
+"scheme": [
+[
+"Put \\(x=t^2\\), \\(dx=2t\\,dt\\): \\(\\displaystyle\\int\\frac{2t^2}{(t^2+1)(t^2-1)}dt\\)",
+1
+],
+[
+"\\(\\dfrac{2t^2}{(t^2+1)(t^2-1)}=\\dfrac1{t^2-1}+\\dfrac1{t^2+1}\\)",
+1
+],
+[
+"\\(=\\dfrac12\\log\\left|\\dfrac{\\sqrt x-1}{\\sqrt x+1}\\right|+\\tan^{-1}\\sqrt x+C\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-S31-Q29a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA07-Y2024-S31-Q29b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"same": "MA11-Y2024-S31-Q35a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA11-Y2024-S31-Q35b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA01-Y2024-S33-Q33",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q33",
+"text": "Let \\(A=\\mathbb R-\\{3\\}\\) and \\(B=\\mathbb R-\\{a\\}\\). Find \\(a\\) such that \\(f:A\\to B\\), \\(f(x)=\\dfrac{x-2}{x-3}\\), is onto. Also check whether \\(f\\) is one-one.",
+"model": "Solve \\(y=f(x)\\) for \\(x\\); the only value of \\(y\\) with no pre-image is 1, so \\(B=\\mathbb R-\\{1\\}\\). The function is also one-one.",
+"scheme": [
+[
+"\\(y=\\dfrac{x-2}{x-3}\\Rightarrow x=\\dfrac{3y-2}{y-1}\\), defined for \\(y\\ne1\\)",
+2
+],
+[
+"This \\(x\\ne3\\) and \\(f(x)=y\\): every \\(y\\ne1\\) is attained, so \\(a=1\\)",
+1
+],
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow(x_1-2)(x_2-3)=(x_2-2)(x_1-3)\\Rightarrow x_1=x_2\\): one-one",
+2
+]
+]
+},
+{
+"same": "MA06-Y2024-S31-Q33a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA06-Y2024-S31-Q33b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA08-Y2024-S33-Q35",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/3/3",
+"pq": "Q35",
+"text": "Using integration, find the area of the region enclosed by the curve \\(y=\\sqrt{4-x^2}\\), the lines \\(x=-1\\), \\(x=1\\) and the \\(x\\)-axis.",
+"model": "Use the standard result for \\(\\int\\sqrt{a^2-x^2}\\,dx\\) with \\(a=2\\).",
+"scheme": [
+[
+"Sketch: upper half of the circle \\(x^2+y^2=4\\) between \\(x=-1\\) and \\(x=1\\)",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_{-1}^1\\sqrt{4-x^2}\\,dx=\\left[\\frac x2\\sqrt{4-x^2}+2\\sin^{-1}\\frac x2\\right]_{-1}^1\\)",
+2
+],
+[
+"\\(=2\\left(\\dfrac{\\sqrt3}2+\\dfrac\\pi3\\right)=\\sqrt3+\\dfrac{2\\pi}3\\) sq units",
+2
+]
+]
+},
+{
+"same": "MA04-Y2024-S31-Q38",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2024-S31-Q36",
+"pq": "Q37"
+},
+{
+"same": "MA09-Y2024-S31-Q37",
+"pq": "Q38"
+}
+]

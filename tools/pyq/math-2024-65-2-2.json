@@ -1,0 +1,457 @@
+[
+{
+"id": "MA09-Y2024-S22-Q01",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q1",
+"text": "How many solutions does \\(\\dfrac{dy}{dx}-y=1\\) with \\(y(0)=1\\) have?",
+"model": "General solution \\(y=Ce^x-1\\); the condition \\(y(0)=1\\) fixes \\(C=2\\). A first-order equation with one initial condition has exactly one solution here: \\(y=2e^x-1\\).",
+"opts": [
+"\\(0\\)",
+"\\(1\\)",
+"\\(2\\)",
+"infinitely many"
+],
+"ans": 1
+},
+{
+"same": "MA10-Y2024-S21-Q08",
+"pq": "Q2"
+},
+{
+"same": "MA11-Y2024-S21-Q09",
+"pq": "Q3"
+},
+{
+"same": "MA12-Y2024-S21-Q10",
+"pq": "Q4"
+},
+{
+"same": "MA13-Y2024-S21-Q11",
+"pq": "Q5"
+},
+{
+"id": "MA03-Y2024-S22-Q06",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q6",
+"text": "How many scalar matrices of order 3 are there with every entry \\(-1\\), \\(0\\) or \\(1\\)?",
+"model": "A scalar matrix is \\(kI\\): off-diagonal entries are 0 and the diagonal is one value \\(k\\in\\{-1,0,1\\}\\). So 3 matrices.",
+"opts": [
+"\\(1\\)",
+"\\(3\\)",
+"\\(2\\)",
+"\\(3^9\\)"
+],
+"ans": 1
+},
+{
+"id": "MA05-Y2024-S22-Q07",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q7",
+"text": "\\(\\dfrac d{dx}\\left[\\cos(\\log x+e^x)\\right]\\) at \\(x=1\\) is",
+"model": "Derivative \\(-\\sin(\\log x+e^x)\\left(\\dfrac1x+e^x\\right)\\); at \\(x=1\\): \\(-\\sin(e)(1+e)\\).",
+"opts": [
+"\\(-\\sin e\\)",
+"\\(\\sin e\\)",
+"\\(-(1+e)\\sin e\\)",
+"\\((1+e)\\sin e\\)"
+],
+"ans": 2
+},
+{
+"same": "MA09-Y2024-S21-Q14",
+"pq": "Q8"
+},
+{
+"same": "MA10-Y2024-S21-Q15",
+"pq": "Q9"
+},
+{
+"same": "MA11-Y2024-S21-Q16",
+"pq": "Q10"
+},
+{
+"same": "MA03-Y2024-S21-Q17",
+"pq": "Q11"
+},
+{
+"same": "MA11-Y2024-S21-Q18",
+"pq": "Q12"
+},
+{
+"same": "MA03-Y2024-S21-Q01",
+"pq": "Q13"
+},
+{
+"id": "MA01-Y2024-S22-Q14",
+"ch": 301,
+"leaf": "equivalence",
+"mch": 301,
+"topic": "equivalence",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q14",
+"text": "\\(A_1,A_2,\\dots,A_n\\) are the equivalence classes of an equivalence relation on a set \\(A\\). Which statement is NOT true?",
+"model": "Distinct equivalence classes are disjoint, so \\(A_i\\cap A_j=\\phi\\) for \\(i\\ne j\\). Statement B is false.",
+"opts": [
+"\\(\\displaystyle\\bigcup_{i=1}^nA_i=A\\)",
+"\\(A_i\\cap A_j\\ne\\phi\\) for \\(i\\ne j\\)",
+"\\(x\\in A_i\\) and \\(x\\in A_j\\Rightarrow A_i=A_j\\)",
+"All elements of \\(A_i\\) are related to each other, for every \\(i\\)"
+],
+"ans": 1
+},
+{
+"same": "MA04-Y2024-S21-Q03",
+"pq": "Q15"
+},
+{
+"same": "MA05-Y2024-S21-Q04",
+"pq": "Q16"
+},
+{
+"same": "MA06-Y2024-S21-Q05",
+"pq": "Q17"
+},
+{
+"id": "MA07-Y2024-S22-Q18",
+"ch": 307,
+"leaf": "definite",
+"mch": 307,
+"topic": "definite",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q18",
+"text": "If \\(\\displaystyle\\int_0^2 2e^{2x}\\,dx=\\int_0^a e^x\\,dx\\), then \\(a\\) is",
+"model": "Left side \\(=e^4-1\\), right side \\(=e^a-1\\), so \\(a=4\\).",
+"opts": [
+"\\(1\\)",
+"\\(2\\)",
+"\\(4\\)",
+"\\(\\dfrac12\\)"
+],
+"ans": 2
+},
+{
+"same": "MA10-Y2024-S21-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA03-Y2024-S21-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA06-Y2024-S21-Q23",
+"pq": "Q21"
+},
+{
+"id": "MA07-Y2024-S22-Q22",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q22",
+"text": "Evaluate \\(\\displaystyle\\int_0^{a^3}\\frac{x^2}{x^6+a^6}\\,dx\\).",
+"model": "The substitution \\(t=x^3\\) turns it into a standard \\(\\tan^{-1}\\) integral. Note the upper limit is \\(a^3\\), so \\(t\\) runs to \\(a^9\\).",
+"scheme": [
+[
+"Put \\(x^3=t\\), \\(x^2dx=\\dfrac{dt}3\\); limits \\(0\\) to \\(a^9\\): \\(\\dfrac13\\displaystyle\\int_0^{a^9}\\frac{dt}{t^2+(a^3)^2}\\)",
+1
+],
+[
+"\\(=\\dfrac1{3a^3}\\left[\\tan^{-1}\\dfrac t{a^3}\\right]_0^{a^9}=\\dfrac1{3a^3}\\tan^{-1}(a^6)\\)",
+1
+]
+]
+},
+{
+"same": "MA06-Y2024-S21-Q25",
+"pq": "Q23"
+},
+{
+"same": "MA02-Y2024-S21-Q21a",
+"pq": "Q24 (a)"
+},
+{
+"same": "MA02-Y2024-S21-Q21b",
+"pq": "Q24 (b) (OR)"
+},
+{
+"id": "MA05-Y2024-S22-Q25a",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q25 (a)",
+"text": "Check whether \\(f(x)=|\\cos x|\\) is differentiable at \\(x=\\dfrac\\pi2\\).",
+"model": "\\(|\\cos x|\\) has a corner where \\(\\cos x\\) changes sign; the one-sided slopes are \\(-1\\) and \\(1\\).",
+"scheme": [
+[
+"RHD \\(=\\displaystyle\\lim_{h\\to0^+}\\frac{|\\cos(\\frac\\pi2+h)|-0}h=\\lim\\frac{\\sin h}h=1\\)",
+0.5
+],
+[
+"LHD \\(=\\displaystyle\\lim_{h\\to0^+}\\frac{|\\cos(\\frac\\pi2-h)|-0}{-h}=-1\\)",
+1
+],
+[
+"LHD \\(\\ne\\) RHD: not differentiable at \\(\\dfrac\\pi2\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2024-S22-Q25b",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q25 (b) (OR)",
+"text": "If \\(y=A\\sin2x+B\\cos2x\\) and \\(\\dfrac{d^2y}{dx^2}-ky=0\\), find \\(k\\).",
+"model": "Differentiating twice gives \\(y^{\\prime\\prime}=-4y\\), so \\(k=-4\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=2A\\cos2x-2B\\sin2x\\), \\(\\dfrac{d^2y}{dx^2}=-4(A\\sin2x+B\\cos2x)=-4y\\)",
+1.5
+],
+[
+"So \\(-4y-ky=0\\Rightarrow k=-4\\)",
+0.5
+]
+]
+},
+{
+"same": "MA09-Y2024-S21-Q28a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA09-Y2024-S21-Q28b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA10-Y2024-S22-Q27",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q27",
+"text": "If \\(\\vec a\\), \\(\\vec b\\) and \\(2\\vec a+3\\vec b\\) are all unit vectors, find the angle between \\(\\vec a\\) and \\(\\vec b\\).",
+"model": "Square the magnitude of \\(2\\vec a+3\\vec b\\); the dot product comes out as \\(-1\\), so the vectors point in opposite directions.",
+"scheme": [
+[
+"\\(|2\\vec a+3\\vec b|^2=4|\\vec a|^2+9|\\vec b|^2+12\\,\\vec a\\cdot\\vec b=1\\)",
+1
+],
+[
+"\\(4+9+12\\,\\vec a\\cdot\\vec b=1\\Rightarrow\\vec a\\cdot\\vec b=-1\\)",
+1
+],
+[
+"\\(\\cos\\theta=-1\\Rightarrow\\theta=\\pi\\)",
+1
+]
+]
+},
+{
+"same": "MA13-Y2024-S21-Q30",
+"pq": "Q28"
+},
+{
+"same": "MA07-Y2024-S21-Q31",
+"pq": "Q29"
+},
+{
+"id": "MA05-Y2024-S22-Q30a",
+"ch": 305,
+"leaf": "log-diff",
+"mch": 305,
+"topic": "log-diff",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q30 (a)",
+"text": "If \\(x^{30}y^{20}=(x+y)^{50}\\), prove that \\(\\dfrac{dy}{dx}=\\dfrac yx\\).",
+"model": "Logarithmic differentiation; the factor \\(20x-30y\\) cancels, leaving \\(y/x\\).",
+"scheme": [
+[
+"Take logs: \\(30\\log x+20\\log y=50\\log(x+y)\\)",
+0.5
+],
+[
+"\\(\\dfrac{30}x+\\dfrac{20}y\\dfrac{dy}{dx}=\\dfrac{50}{x+y}\\left(1+\\dfrac{dy}{dx}\\right)\\)",
+1
+],
+[
+"\\(\\dfrac{dy}{dx}\\cdot\\dfrac{20x-30y}{y(x+y)}=\\dfrac{20x-30y}{x(x+y)}\\Rightarrow\\dfrac{dy}{dx}=\\dfrac yx\\)",
+1.5
+]
+]
+},
+{
+"id": "MA05-Y2024-S22-Q30b",
+"ch": 305,
+"leaf": "implicit",
+"mch": 305,
+"topic": "implicit",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q30 (b) (OR)",
+"text": "Find \\(\\dfrac{dy}{dx}\\) if \\(5^x+5^y=5^{x+y}\\).",
+"model": "Differentiate implicitly, then use the given relation to simplify both brackets.",
+"scheme": [
+[
+"\\(5^x\\log5+5^y\\log5\\,\\dfrac{dy}{dx}=5^{x+y}\\log5\\left(1+\\dfrac{dy}{dx}\\right)\\)",
+1
+],
+[
+"\\(\\dfrac{dy}{dx}(5^y-5^{x+y})=5^{x+y}-5^x\\)",
+1
+],
+[
+"Using \\(5^{x+y}-5^x=5^y\\) and \\(5^y-5^{x+y}=-5^x\\): \\(\\dfrac{dy}{dx}=-5^{y-x}\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-S21-Q27a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA07-Y2024-S21-Q27b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"id": "MA11-Y2024-S22-Q32",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q32",
+"text": "Find \\(p\\) for which the lines \\(\\vec r=\\lambda\\hat i+(2\\lambda+1)\\hat j+(3\\lambda+2)\\hat k\\) and \\(\\vec r=\\hat i-3\\mu\\hat j+(p\\mu+7)\\hat k\\) are perpendicular to each other and also intersect. Find their point of intersection.",
+"model": "Perpendicularity fixes \\(p=2\\); then solve the coordinate equations and check the third one is satisfied.",
+"scheme": [
+[
+"Directions \\((1,2,3)\\) and \\((0,-3,p)\\): \\(0-6+3p=0\\Rightarrow p=2\\)",
+2
+],
+[
+"Equate: \\(\\lambda=1\\), \\(2\\lambda+1=-3\\mu\\Rightarrow\\mu=-1\\); check \\(3\\lambda+2=5=2(-1)+7\\)",
+2
+],
+[
+"Point of intersection \\((1,3,5)\\)",
+1
+]
+]
+},
+{
+"id": "MA04-Y2024-S22-Q33a",
+"ch": 304,
+"leaf": "inverse",
+"mch": 304,
+"topic": "inverse",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q33 (a)",
+"text": "If \\(A=\\begin{bmatrix}5&0&4\\\\2&3&2\\\\1&2&1\\end{bmatrix}\\) and \\(B^{-1}=\\begin{bmatrix}1&3&3\\\\1&4&3\\\\1&3&4\\end{bmatrix}\\), find \\((AB)^{-1}\\). Also find \\(|(AB)^{-1}|\\).",
+"model": "Use \\((AB)^{-1}=B^{-1}A^{-1}\\): find \\(A^{-1}\\) by cofactors and multiply.",
+"scheme": [
+[
+"\\(|A|=-1\\); \\(A^{-1}=\\begin{bmatrix}1&-8&12\\\\0&-1&2\\\\-1&10&-15\\end{bmatrix}\\)",
+2
+],
+[
+"\\((AB)^{-1}=B^{-1}A^{-1}=\\begin{bmatrix}-2&19&-27\\\\-2&18&-25\\\\-3&29&-42\\end{bmatrix}\\)",
+2
+],
+[
+"\\(|(AB)^{-1}|=|B^{-1}|\\,|A^{-1}|=1\\cdot(-1)=-1\\)",
+1
+]
+]
+},
+{
+"id": "MA04-Y2024-S22-Q33b",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/2",
+"pq": "Q33 (b) (OR)",
+"text": "Given \\(A=\\begin{bmatrix}1&1&1\\\\2&3&2\\\\1&1&2\\end{bmatrix}\\), find \\(A^{-1}\\) and use it to solve \\(x+y+z=1\\), \\(2x+3y+2z=2\\), \\(x+y+2z=4\\).",
+"model": "The system is \\(AX=B\\) with this \\(A\\), so \\(X=A^{-1}B\\).",
+"scheme": [
+[
+"\\(|A|=1\\); \\(\\operatorname{adj}A=\\begin{bmatrix}4&-1&-1\\\\-2&1&0\\\\-1&0&1\\end{bmatrix}=A^{-1}\\)",
+3
+],
+[
+"\\(X=A^{-1}B=A^{-1}\\begin{bmatrix}1\\\\2\\\\4\\end{bmatrix}\\): \\(x=-2,\\ y=0,\\ z=3\\)",
+2
+]
+]
+},
+{
+"same": "MA08-Y2024-S21-Q35",
+"pq": "Q34"
+},
+{
+"same": "MA01-Y2024-S21-Q32a",
+"pq": "Q35 (a)"
+},
+{
+"same": "MA01-Y2024-S21-Q32b",
+"pq": "Q35 (b) (OR)"
+},
+{
+"same": "MA12-Y2024-S21-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2024-S21-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA06-Y2024-S21-Q36",
+"pq": "Q38"
+}
+]

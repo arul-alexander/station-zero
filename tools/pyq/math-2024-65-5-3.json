@@ -1,0 +1,420 @@
+[
+{
+"same": "MA10-Y2024-S51-Q15",
+"pq": "Q1"
+},
+{
+"id": "MA04-Y2024-S53-Q02",
+"ch": 304,
+"leaf": "inverse",
+"mch": 304,
+"topic": "inverse",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q2",
+"text": "For \\(A=\\begin{bmatrix}2&-1&1\\\\\\lambda&2&0\\\\1&-2&3\\end{bmatrix}\\) to be invertible, \\(\\lambda\\) must be",
+"model": "\\(|A|=2(6)+1(3\\lambda)+1(-2\\lambda-2)=\\lambda+10\\). Invertible when \\(\\lambda\\ne-10\\).",
+"opts": [
+"\\(0\\)",
+"\\(10\\)",
+"\\(\\mathbb R-\\{10\\}\\)",
+"\\(\\mathbb R-\\{-10\\}\\)"
+],
+"ans": 3
+},
+{
+"same": "MA11-Y2024-S51-Q16",
+"pq": "Q3"
+},
+{
+"same": "MA11-Y2024-S51-Q17",
+"pq": "Q4"
+},
+{
+"id": "MA03-Y2024-S53-Q05",
+"ch": 303,
+"leaf": "equality",
+"mch": 303,
+"topic": "equality",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q5",
+"text": "If \\(A=\\begin{bmatrix}x&0\\\\1&1\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}4&0\\\\-1&1\\end{bmatrix}\\), the value of \\(x\\) for which \\(A^2=B\\) is",
+"model": "\\(A^2=\\begin{bmatrix}x^2&0\\\\x+1&1\\end{bmatrix}\\). Need \\(x^2=4\\) and \\(x+1=-1\\), so \\(x=-2\\).",
+"opts": [
+"\\(-2\\)",
+"\\(2\\)",
+"\\(2\\) or \\(-2\\)",
+"\\(4\\)"
+],
+"ans": 0
+},
+{
+"same": "MA06-Y2024-S51-Q10",
+"pq": "Q6"
+},
+{
+"id": "MA05-Y2024-S53-Q07",
+"ch": 305,
+"leaf": "product-quotient",
+"mch": 305,
+"topic": "product-quotient",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q7",
+"text": "Let \\(f(x)=\\begin{vmatrix}x^2&\\sin x\\\\p&-1\\end{vmatrix}\\), where \\(p\\) is a constant. The value of \\(p\\) for which \\(f^{\\prime}(0)=1\\) is",
+"model": "\\(f(x)=-x^2-p\\sin x\\), so \\(f^{\\prime}(0)=-p=1\\Rightarrow p=-1\\).",
+"opts": [
+"any real number",
+"\\(1\\)",
+"\\(0\\)",
+"\\(-1\\)"
+],
+"ans": 3
+},
+{
+"same": "MA13-Y2024-S51-Q18",
+"pq": "Q8"
+},
+{
+"same": "MA01-Y2024-S51-Q01",
+"pq": "Q9"
+},
+{
+"same": "MA04-Y2024-S51-Q03",
+"pq": "Q10"
+},
+{
+"id": "MA07-Y2024-S53-Q11",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q11",
+"text": "If \\(\\displaystyle\\int_{-2}^3x^2\\,dx=k\\int_0^2x^2\\,dx+\\int_2^3x^2\\,dx\\), then \\(k\\) is",
+"model": "\\(\\displaystyle\\int_{-2}^3=\\int_{-2}^0+\\int_0^2+\\int_2^3\\), and \\(x^2\\) is even, so \\(\\displaystyle\\int_{-2}^0x^2dx=\\int_0^2x^2dx\\). Hence \\(k=2\\).",
+"opts": [
+"\\(2\\)",
+"\\(1\\)",
+"\\(0\\)",
+"\\(\\dfrac12\\)"
+],
+"ans": 0
+},
+{
+"id": "MA07-Y2024-S53-Q12",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q12",
+"text": "The value of \\(\\displaystyle\\int_1^e\\log x\\,dx\\) is",
+"model": "\\(\\left[x\\log x-x\\right]_1^e=(e-e)-(0-1)=1\\).",
+"opts": [
+"\\(0\\)",
+"\\(1\\)",
+"\\(e\\)",
+"\\(e\\log e\\)"
+],
+"ans": 1
+},
+{
+"id": "MA08-Y2024-S53-Q13",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q13",
+"text": "The area bounded by the curve \\(y=\\sqrt x\\), the \\(y\\)-axis and the lines \\(y=0\\) and \\(y=3\\) is",
+"model": "Integrate along \\(y\\): \\(x=y^2\\), area \\(=\\displaystyle\\int_0^3y^2\\,dy=9\\).",
+"opts": [
+"\\(2\\sqrt3\\)",
+"\\(27\\)",
+"\\(9\\)",
+"\\(3\\)"
+],
+"ans": 2
+},
+{
+"id": "MA09-Y2024-S53-Q14",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q14",
+"text": "The order of \\(\\dfrac{d^3y}{dx^3}+x\\left(\\dfrac{dy}{dx}\\right)^5=4\\log\\left(\\dfrac{d^4y}{dx^4}\\right)\\) is",
+"model": "The highest derivative present is \\(\\dfrac{d^4y}{dx^4}\\), so the order is 4. (It is the degree that is not defined here.)",
+"opts": [
+"not defined",
+"\\(3\\)",
+"\\(4\\)",
+"\\(5\\)"
+],
+"ans": 2
+},
+{
+"same": "MA04-Y2024-S51-Q04",
+"pq": "Q15"
+},
+{
+"same": "MA03-Y2024-S51-Q06",
+"pq": "Q16"
+},
+{
+"same": "MA05-Y2024-S51-Q08",
+"pq": "Q17"
+},
+{
+"same": "MA06-Y2024-S51-Q09",
+"pq": "Q18"
+},
+{
+"same": "MA02-Y2024-S51-Q19",
+"pq": "Q19"
+},
+{
+"same": "MA10-Y2024-S51-Q20",
+"pq": "Q20"
+},
+{
+"id": "MA02-Y2024-S53-Q21",
+"ch": 302,
+"leaf": "properties",
+"mch": 302,
+"topic": "properties",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q21",
+"text": "Simplify \\(\\cos^{-1}x+\\cos^{-1}\\left[\\dfrac x2+\\dfrac{\\sqrt{3-3x^2}}2\\right]\\), \\(\\dfrac12\\le x\\le1\\).",
+"model": "The substitution \\(x=\\cos\\theta\\) turns the bracket into a single cosine; the restriction on \\(x\\) keeps the angle in the principal range.",
+"scheme": [
+[
+"Put \\(x=\\cos\\theta\\), \\(\\theta\\in\\left[0,\\dfrac\\pi3\\right]\\): bracket \\(=\\cos\\theta\\cos\\dfrac\\pi3+\\sin\\theta\\sin\\dfrac\\pi3=\\cos\\left(\\dfrac\\pi3-\\theta\\right)\\)",
+1
+],
+[
+"\\(\\dfrac\\pi3-\\theta\\in\\left[0,\\dfrac\\pi3\\right]\\), so the sum \\(=\\theta+\\dfrac\\pi3-\\theta=\\dfrac\\pi3\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-S51-Q24a",
+"pq": "Q22 (a)"
+},
+{
+"same": "MA07-Y2024-S51-Q24b",
+"pq": "Q22 (b) (OR)"
+},
+{
+"id": "MA06-Y2024-S53-Q23",
+"ch": 306,
+"leaf": "rate",
+"mch": 306,
+"topic": "rate",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q23",
+"text": "The surface area of a cube increases at 72 cm²/s. Find the rate of change of its volume when the edge is 3 cm.",
+"model": "Find the rate of change of the edge first, then use it in \\(\\frac{dV}{dt}\\).",
+"scheme": [
+[
+"\\(S=6a^2\\Rightarrow12a\\dfrac{da}{dt}=72\\Rightarrow\\dfrac{da}{dt}=2\\) cm/s at \\(a=3\\)",
+1
+],
+[
+"\\(V=a^3\\Rightarrow\\dfrac{dV}{dt}=3a^2\\dfrac{da}{dt}=54\\) cm³/s",
+1
+]
+]
+},
+{
+"same": "MA11-Y2024-S51-Q25",
+"pq": "Q24"
+},
+{
+"same": "MA05-Y2024-S51-Q22a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2024-S51-Q22b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"same": "MA07-Y2024-S51-Q28a",
+"pq": "Q26 (a)"
+},
+{
+"same": "MA07-Y2024-S51-Q28b",
+"pq": "Q26 (b) (OR)"
+},
+{
+"id": "MA05-Y2024-S53-Q27",
+"ch": 305,
+"leaf": "second-derivative",
+"mch": 305,
+"topic": "second-derivative",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q27",
+"text": "If \\(y=(\\tan^{-1}x)^2\\), show that \\((x^2+1)^2\\dfrac{d^2y}{dx^2}+2x(x^2+1)\\dfrac{dy}{dx}=2\\).",
+"model": "Clear the denominator before differentiating the second time.",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac{2\\tan^{-1}x}{1+x^2}\\Rightarrow(1+x^2)\\dfrac{dy}{dx}=2\\tan^{-1}x\\)",
+1
+],
+[
+"Differentiate: \\((1+x^2)\\dfrac{d^2y}{dx^2}+2x\\dfrac{dy}{dx}=\\dfrac2{1+x^2}\\)",
+1.5
+],
+[
+"Multiply by \\(1+x^2\\) to get the result",
+0.5
+]
+]
+},
+{
+"same": "MA09-Y2024-S51-Q29a",
+"pq": "Q28 (a)"
+},
+{
+"same": "MA09-Y2024-S51-Q29b",
+"pq": "Q28 (b) (OR)"
+},
+{
+"same": "MA05-Y2024-S51-Q26a",
+"pq": "Q29 (a)"
+},
+{
+"same": "MA05-Y2024-S51-Q26b",
+"pq": "Q29 (b) (OR)"
+},
+{
+"id": "MA10-Y2024-S53-Q30",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q30",
+"text": "Find the projection of \\(\\vec b+\\vec c\\) on \\(\\vec a\\), where \\(\\vec a=2\\hat i+2\\hat j+\\hat k\\), \\(\\vec b=\\hat i+3\\hat j+\\hat k\\) and \\(\\vec c=\\hat i+\\hat k\\).",
+"model": "Projection on \\(\\vec a\\) is the dot product divided by \\(|\\vec a|\\).",
+"scheme": [
+[
+"\\(\\vec b+\\vec c=2\\hat i+3\\hat j+2\\hat k\\); \\(|\\vec a|=3\\)",
+1
+],
+[
+"Projection \\(=\\dfrac{(\\vec b+\\vec c)\\cdot\\vec a}{|\\vec a|}=\\dfrac{4+6+2}3=4\\)",
+2
+]
+]
+},
+{
+"id": "MA13-Y2024-S53-Q31",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q31",
+"text": "An urn has 3 red and 2 white marbles. Two marbles are drawn one by one with replacement. Find the probability distribution of the number of white marbles drawn, and its mean.",
+"model": "With replacement the draws are independent with the same chance \\(\\frac25\\) of white.",
+"scheme": [
+[
+"\\(P(\\text{white})=\\dfrac25\\) each draw; \\(X=0,1,2\\)",
+0.5
+],
+[
+"\\(P(0)=\\dfrac9{25}\\), \\(P(1)=\\dfrac{12}{25}\\), \\(P(2)=\\dfrac4{25}\\)",
+1.5
+],
+[
+"Mean \\(=\\dfrac{12+8}{25}=\\dfrac45\\)",
+1
+]
+]
+},
+{
+"same": "MA08-Y2024-S51-Q33",
+"pq": "Q32"
+},
+{
+"same": "MA11-Y2024-S51-Q34a",
+"pq": "Q33 (a)"
+},
+{
+"same": "MA11-Y2024-S51-Q34b",
+"pq": "Q33 (b) (OR)"
+},
+{
+"same": "MA04-Y2024-S51-Q32a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA04-Y2024-S51-Q32b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA12-Y2024-S53-Q35",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/5/3",
+"pq": "Q35",
+"text": "Solve graphically: minimise \\(Z=6x+3y\\) subject to \\(4x+y\\ge80\\), \\(x+5y\\ge115\\), \\(3x+2y\\le150\\), \\(x,y\\ge0\\).",
+"model": "Find where each pair of boundary lines meets inside the region; the bounded triangle has three corners and the least \\(Z\\) is at \\((15,20)\\).",
+"scheme": [
+[
+"Feasible region drawn: triangle with corners \\((2,72)\\), \\((15,20)\\), \\((40,15)\\)",
+2
+],
+[
+"\\(Z=228,\\ 150,\\ 285\\)",
+2
+],
+[
+"Minimum \\(Z=150\\) at \\((15,20)\\)",
+1
+]
+]
+},
+{
+"same": "MA06-Y2024-S51-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA13-Y2024-S51-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA01-Y2024-S51-Q36",
+"pq": "Q38"
+}
+]

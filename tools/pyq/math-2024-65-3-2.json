@@ -1,0 +1,396 @@
+[
+{
+"same": "MA04-Y2024-S31-Q13",
+"pq": "Q1"
+},
+{
+"id": "MA05-Y2024-S32-Q02",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q2",
+"text": "The derivative of \\(5^x\\) with respect to \\(e^x\\) is",
+"model": "\\(\\dfrac{d(5^x)/dx}{d(e^x)/dx}=\\dfrac{5^x\\log5}{e^x}=\\left(\\dfrac5e\\right)^x\\log5\\).",
+"opts": [
+"\\(\\left(\\dfrac5e\\right)^x\\dfrac1{\\log5}\\)",
+"\\(\\left(\\dfrac e5\\right)^x\\dfrac1{\\log5}\\)",
+"\\(\\left(\\dfrac5e\\right)^x\\log5\\)",
+"\\(\\left(\\dfrac e5\\right)^x\\log5\\)"
+],
+"ans": 2
+},
+{
+"same": "MA10-Y2024-S31-Q15",
+"pq": "Q3"
+},
+{
+"same": "MA11-Y2024-S31-Q16",
+"pq": "Q4"
+},
+{
+"same": "MA12-Y2024-S31-Q17",
+"pq": "Q5"
+},
+{
+"same": "MA04-Y2024-S31-Q18",
+"pq": "Q6"
+},
+{
+"id": "MA03-Y2024-S32-Q07",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q7",
+"text": "For any square matrix \\(A\\), \\(A-A^{\\prime}\\) is always",
+"model": "\\((A-A^{\\prime})^{\\prime}=A^{\\prime}-A=-(A-A^{\\prime})\\), so it is skew-symmetric.",
+"opts": [
+"an identity matrix",
+"a null matrix",
+"a skew-symmetric matrix",
+"a symmetric matrix"
+],
+"ans": 2
+},
+{
+"id": "MA01-Y2024-S32-Q08",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q8",
+"text": "\\(f:\\mathbb R\\to A\\), \\(f(x)=x^2+1\\), is onto if \\(A\\) is",
+"model": "The range of \\(x^2+1\\) is \\([1,\\infty)\\); \\(f\\) is onto exactly when the co-domain equals the range.",
+"opts": [
+"\\((-\\infty,\\infty)\\)",
+"\\((1,\\infty)\\)",
+"\\([1,\\infty)\\)",
+"\\([-1,\\infty)\\)"
+],
+"ans": 2
+},
+{
+"same": "MA04-Y2024-S31-Q03",
+"pq": "Q9"
+},
+{
+"same": "MA05-Y2024-S31-Q04",
+"pq": "Q10"
+},
+{
+"id": "MA06-Y2024-S32-Q11",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q11",
+"text": "A point of inflexion of \\(f(x)\\) is a point where",
+"model": "A critical point where \\(f^{\\prime}\\) keeps its sign is neither a maximum nor a minimum; the NCERT first derivative test calls it a point of inflexion.",
+"opts": [
+"\\(f^{\\prime}(x)=0\\) and \\(f^{\\prime}(x)\\) changes sign from positive to negative from left to right",
+"\\(f^{\\prime}(x)=0\\) and \\(f^{\\prime}(x)\\) changes sign from negative to positive from left to right",
+"\\(f^{\\prime}(x)=0\\) and \\(f^{\\prime}(x)\\) does not change sign from left to right",
+"\\(f^{\\prime}(x)\\ne0\\)"
+],
+"ans": 2
+},
+{
+"id": "MA07-Y2024-S32-Q12",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q12",
+"text": "\\(g\\) is continuous and \\(g(-x)=-g(x)\\). Then \\(\\displaystyle\\int_0^{2a}g(x)\\,dx\\) equals",
+"model": "Put \\(x=-t\\) in \\(\\displaystyle\\int_{-2a}^0g(x)\\,dx\\): it becomes \\(\\displaystyle\\int_0^{2a}g(-t)\\,dt=-\\int_0^{2a}g(t)\\,dt\\). So \\(\\displaystyle\\int_0^{2a}g=-\\int_{-2a}^0g\\).",
+"opts": [
+"\\(0\\)",
+"\\(2\\displaystyle\\int_0^ag(x)\\,dx\\)",
+"\\(\\displaystyle\\int_{-a}^ag(x)\\,dx\\)",
+"\\(-\\displaystyle\\int_{-2a}^0g(x)\\,dx\\)"
+],
+"ans": 3
+},
+{
+"same": "MA09-Y2024-S31-Q07",
+"pq": "Q13"
+},
+{
+"same": "MA10-Y2024-S31-Q08",
+"pq": "Q14"
+},
+{
+"same": "MA11-Y2024-S31-Q09",
+"pq": "Q15"
+},
+{
+"same": "MA12-Y2024-S31-Q10",
+"pq": "Q16"
+},
+{
+"same": "MA13-Y2024-S31-Q11",
+"pq": "Q17"
+},
+{
+"same": "MA03-Y2024-S31-Q01",
+"pq": "Q18"
+},
+{
+"same": "MA10-Y2024-S31-Q20",
+"pq": "Q19"
+},
+{
+"same": "MA03-Y2024-S31-Q19",
+"pq": "Q20"
+},
+{
+"same": "MA07-Y2024-S31-Q23a",
+"pq": "Q21 (a)"
+},
+{
+"same": "MA07-Y2024-S31-Q23b",
+"pq": "Q21 (b) (OR)"
+},
+{
+"same": "MA10-Y2024-S31-Q24",
+"pq": "Q22"
+},
+{
+"id": "MA10-Y2024-S32-Q23",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q23",
+"text": "\\(\\vec a\\), \\(\\vec b\\) and \\(\\vec c\\) are unit vectors with \\(\\vec a+\\vec b-\\vec c=\\vec0\\). Find the angle between \\(\\vec a\\) and \\(\\vec c\\).",
+"model": "Write \\(\\vec c=\\vec a+\\vec b\\), find \\(\\vec a\\cdot\\vec b\\) from \\(|\\vec c|=1\\), then \\(\\vec a\\cdot\\vec c\\).",
+"scheme": [
+[
+"\\(\\vec c=\\vec a+\\vec b\\Rightarrow1=1+1+2\\,\\vec a\\cdot\\vec b\\Rightarrow\\vec a\\cdot\\vec b=-\\dfrac12\\)",
+1
+],
+[
+"\\(\\vec a\\cdot\\vec c=\\vec a\\cdot(\\vec a+\\vec b)=1-\\dfrac12=\\dfrac12\\Rightarrow\\theta=\\dfrac\\pi3\\)",
+1
+]
+]
+},
+{
+"id": "MA02-Y2024-S32-Q24",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q24",
+"text": "Find the value of \\(\\sin^2\\left\\{\\cos^{-1}\\left(\\dfrac35\\right)\\right\\}+\\tan^2\\left\\{\\sec^{-1}(3)\\right\\}\\).",
+"model": "Use \\(\\sin^2=1-\\cos^2\\) and \\(\\tan^2=\\sec^2-1\\) on the two angles.",
+"scheme": [
+[
+"\\(\\cos^{-1}\\dfrac35=\\theta\\Rightarrow\\sin^2\\theta=1-\\dfrac9{25}=\\dfrac{16}{25}\\)",
+1
+],
+[
+"\\(\\sec^{-1}3=\\phi\\Rightarrow\\tan^2\\phi=\\sec^2\\phi-1=8\\); total \\(=\\dfrac{16}{25}+8=\\dfrac{216}{25}\\)",
+1
+]
+]
+},
+{
+"same": "MA05-Y2024-S31-Q22a",
+"pq": "Q25 (a)"
+},
+{
+"same": "MA05-Y2024-S31-Q22b",
+"pq": "Q25 (b) (OR)"
+},
+{
+"id": "MA07-Y2024-S32-Q26",
+"ch": 307,
+"leaf": "partial-fractions",
+"mch": 307,
+"topic": "partial-fractions",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q26",
+"text": "Find \\(\\displaystyle\\int\\frac{x^{-1}}{(\\log x)^2-5\\log x+4}\\,dx\\).",
+"model": "Substitute \\(t=\\log x\\), factor the quadratic and split into partial fractions.",
+"scheme": [
+[
+"Put \\(t=\\log x\\), \\(dt=\\dfrac{dx}x\\): \\(\\displaystyle\\int\\frac{dt}{(t-1)(t-4)}\\)",
+1
+],
+[
+"\\(\\dfrac1{(t-1)(t-4)}=\\dfrac13\\left(\\dfrac1{t-4}-\\dfrac1{t-1}\\right)\\)",
+1
+],
+[
+"\\(=\\dfrac13\\log\\left|\\dfrac{\\log x-4}{\\log x-1}\\right|+C\\)",
+1
+]
+]
+},
+{
+"same": "MA07-Y2024-S31-Q29a",
+"pq": "Q27 (a)"
+},
+{
+"same": "MA07-Y2024-S31-Q29b",
+"pq": "Q27 (b) (OR)"
+},
+{
+"id": "MA12-Y2024-S32-Q28",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q28",
+"text": "Solve graphically: minimise \\(z=600x+400y\\) subject to \\(x+y\\ge8\\), \\(x+2y\\le16\\), \\(4x+y\\le29\\), \\(x,y\\ge0\\).",
+"model": "\\(x+y=8\\) and \\(x+2y=16\\) meet at \\((0,8)\\); \\(4x+y=29\\) meets them at \\((7,1)\\) and \\((6,5)\\). The least value is at \\((0,8)\\).",
+"scheme": [
+[
+"Feasible region drawn: triangle with corners \\((0,8)\\), \\((7,1)\\), \\((6,5)\\)",
+1.5
+],
+[
+"\\(z=3200,\\ 4600,\\ 5600\\)",
+1
+],
+[
+"Minimum \\(z=3200\\) at \\((0,8)\\)",
+0.5
+]
+]
+},
+{
+"same": "MA13-Y2024-S31-Q31",
+"pq": "Q29"
+},
+{
+"same": "MA05-Y2024-S31-Q26a",
+"pq": "Q30 (a)"
+},
+{
+"same": "MA05-Y2024-S31-Q26b",
+"pq": "Q30 (b) (OR)"
+},
+{
+"same": "MA06-Y2024-S31-Q27a",
+"pq": "Q31 (a)"
+},
+{
+"same": "MA06-Y2024-S31-Q27b",
+"pq": "Q31 (b) (OR)"
+},
+{
+"same": "MA06-Y2024-S31-Q33a",
+"pq": "Q32 (a)"
+},
+{
+"same": "MA06-Y2024-S31-Q33b",
+"pq": "Q32 (b) (OR)"
+},
+{
+"id": "MA08-Y2024-S32-Q33",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q33",
+"text": "Using integration, find the area of the region bounded by the line \\(x-2y=4\\), the lines \\(x=-1\\) and \\(x=6\\), and the \\(x\\)-axis.",
+"model": "The line crosses the axis at \\(x=4\\), so split the integral there and add the two areas.",
+"scheme": [
+[
+"\\(y=\\dfrac{x-4}2\\): below the \\(x\\)-axis for \\(-1\\le x<4\\), above for \\(4<x\\le6\\); sketch",
+1
+],
+[
+"Area \\(=\\displaystyle\\int_{-1}^4\\frac{4-x}2dx+\\int_4^6\\frac{x-4}2dx\\)",
+2
+],
+[
+"\\(=\\dfrac{25}4+1=\\dfrac{29}4\\) sq units",
+2
+]
+]
+},
+{
+"same": "MA11-Y2024-S31-Q35a",
+"pq": "Q34 (a)"
+},
+{
+"same": "MA11-Y2024-S31-Q35b",
+"pq": "Q34 (b) (OR)"
+},
+{
+"id": "MA01-Y2024-S32-Q35",
+"ch": 301,
+"leaf": "equivalence",
+"mch": 301,
+"topic": "equivalence",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/3/2",
+"pq": "Q35",
+"text": "On \\(A=\\{x\\in\\mathbb Z:-10\\le x\\le10\\}\\), \\(R=\\{(x,y):x-y\\text{ is divisible by }5\\}\\). Show that \\(R\\) is an equivalence relation and write the equivalence class \\([5]\\).",
+"model": "Check the three properties; the class of 5 holds every element of \\(A\\) that differs from 5 by a multiple of 5.",
+"scheme": [
+[
+"Reflexive: \\(x-x=0\\) is divisible by 5",
+1
+],
+[
+"Symmetric: \\(5\\mid x-y\\Rightarrow5\\mid y-x\\)",
+1
+],
+[
+"Transitive: \\(x-y=5m\\), \\(y-z=5n\\Rightarrow x-z=5(m+n)\\)",
+1.5
+],
+[
+"\\([5]=\\{-10,-5,0,5,10\\}\\)",
+1.5
+]
+]
+},
+{
+"same": "MA09-Y2024-S31-Q37",
+"pq": "Q36"
+},
+{
+"same": "MA04-Y2024-S31-Q38",
+"pq": "Q37"
+},
+{
+"same": "MA13-Y2024-S31-Q36",
+"pq": "Q38"
+}
+]

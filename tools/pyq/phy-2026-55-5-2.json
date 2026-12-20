@@ -1,0 +1,360 @@
+[
+ {
+  "same": "C12-Y2026-S51-Q10",
+  "pq": "Q1"
+ },
+ {
+  "same": "C13-Y2026-S51-Q09",
+  "pq": "Q3"
+ },
+ {
+  "same": "C14-Y2026-S51-Q11",
+  "pq": "Q5"
+ },
+ {
+  "same": "C07-Y2026-S51-Q05",
+  "pq": "Q10"
+ },
+ {
+  "same": "C08-Y2026-S51-Q06",
+  "pq": "Q11"
+ },
+ {
+  "same": "C13-Y2026-S51-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2026-S51-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C06-Y2026-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C10-Y2026-S51-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2026-S51-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C03-Y2026-S51-Q17a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C03-Y2026-S51-Q17b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S51-Q22",
+  "pq": "Q23"
+ },
+ {
+  "same": "C13-Y2026-S51-Q26a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C12-Y2026-S51-Q26b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C11-Y2026-S51-Q27",
+  "pq": "Q25"
+ },
+ {
+  "same": "C04-Y2026-S51-Q23",
+  "pq": "Q26"
+ },
+ {
+  "same": "C10-Y2026-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2026-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C04-Y2026-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C04-Y2026-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C10-Y2026-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2026-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C03-Y2026-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2026-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C07-Y2026-S51-Q12",
+  "pq": "Q4"
+ },
+ {
+  "id": "C11-Y2026-S52-Q02",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q2",
+  "model": "p = h/λ = 6.63 × 10^-34/0.04 = 1.66 × 10^-32 kg m/s.",
+  "text": "The momentum of a photon of microwave radiation of wavelength 4.00 cm is",
+  "opts": [
+   "1.66 × 10^-32 kg m/s",
+   "1.83 × 10^-34 kg m/s",
+   "2.05 × 10^-34 kg m/s",
+   "1.66 × 10^-34 kg m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2026-S52-Q06",
+  "mch": 1,
+  "topic": "Superposition and forces between multiple charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q6",
+  "model": "The field of −Q points towards it: (kQ/d^2) î. The field of +Q points away from it: −(kQ/d^2) ĵ. Total E = (1/4πε_0)(Q/d^2)(î − ĵ).",
+  "text": "Charges −Q and +Q sit at (d, 0) and (0, d) in the x-y plane. The electric field at the origin is",
+  "opts": [
+   "(1/4πε_0)(2Q/d^2)(î − ĵ)",
+   "(1/4πε_0)(2Q/d^2)(−î − ĵ)",
+   "(1/4πε_0)(Q/d^2)(î − ĵ)",
+   "(1/4πε_0)(Q/d^2)(−î − ĵ)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2026-S52-Q07",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q7",
+  "model": "The force −eE_0 ĵ is constant and perpendicular to the initial velocity, like gravity on a thrown ball: the path is a parabola.",
+  "text": "An electron moves with velocity v_0 î. A uniform electric field E_0 ĵ is switched on. The electron will",
+  "opts": [
+   "move in a circle",
+   "move in a helix",
+   "move along a parabola",
+   "carry on undeflected"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2026-S52-Q08",
+  "mch": 4,
+  "topic": "Lorentz force on a moving charge",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q8",
+  "model": "Undeflected: qE = qvB, so v = E/B. K = ½mv^2 gives m = 2K/v^2 = 2KB^2/E^2.",
+  "text": "A charged particle of mass m and kinetic energy K passes undeflected through crossed electric (E) and magnetic (B) fields. Its mass is",
+  "opts": [
+   "KB^2/(2E^2)",
+   "2KB^2/E^2",
+   "2KE^2/B^2",
+   "KE^2/(2B^2)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2026-S52-Q09",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q9",
+  "model": "Φ = BA = 2.0 × (0.05 × 0.08) = 2.0 × 4 × 10^-3 = 8 × 10^-3 Wb.",
+  "text": "A 5 cm × 8 cm rectangular loop lies in the x-y plane in a uniform field B = 2.0 T k̂. The flux through it is",
+  "opts": [
+   "80 Wb",
+   "16 Wb",
+   "8 × 10^-2 Wb",
+   "8 × 10^-3 Wb"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C12-Y2026-S52-Q12",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q12",
+  "model": "E_n = −13.6/n^2 eV, so E ∝ 1/n^2.",
+  "text": "In Bohr's model of hydrogen, the energy of the electron in the nth orbit is proportional to",
+  "opts": [
+   "n^2",
+   "n",
+   "1/n",
+   "1/n^2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C10-Y2026-S52-Q18",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q18",
+  "model": "Resultant intensity: I_R = I_1 + I_2 + 2√(I_1I_2) cos φ = 2I + 2I cos φ = 4I cos^2(φ/2).\nMaximum: φ = 0, 2π, ...: I_R = 4I.\nMinimum: φ = π, 3π, ...: I_R = 0.",
+  "text": "In Young's double-slit experiment two waves, each of intensity I, overlap. Prove that the intensity is 4I at a maximum and zero at a minimum.",
+  "scheme": [
+   [
+    "I_R = I_1 + I_2 + 2√(I_1I_2) cos φ",
+    1
+   ],
+   [
+    "Maximum 4I",
+    0.5
+   ],
+   [
+    "Minimum 0",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2026-S52-Q20",
+  "mch": 6,
+  "topic": "AC generator",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q20",
+  "model": "ω = 2π × 60/60 = 2π rad/s, A = 0.01 m^2.\nΦ = BA cos ωt, so ε = BAω sin ωt.\nPeak emf ε_0 = BAω = 0.2 × 0.01 × 2π ≈ 1.26 × 10^-2 V. (It varies sinusoidally; its average over a full turn is zero.)",
+  "text": "A square loop of side 10 cm can turn about a vertical axis along one of its sides. It starts perpendicular to a uniform horizontal field of 0.2 T and turns steadily at 60 rpm. Find the emf induced in it.",
+  "scheme": [
+   [
+    "ε = BAω sin ωt",
+    1
+   ],
+   [
+    "ε_0 ≈ 1.26 × 10^-2 V",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S52-Q21",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q21",
+  "model": "n_2/v − n_1/u = (n_2 − n_1)/R with u = −6 cm, R = +24 cm.\n1.5/v + 1/6 = 0.5/24 = 1/48, so 1.5/v = 1/48 − 8/48 = −7/48 and v = −72/7 ≈ −10.3 cm.\nThe image is about 10.3 cm from the surface on the object's side: virtual and erect.",
+  "text": "A point source in air is 6 cm in front of a convex spherical surface of glass (n = 1.5, radius 24 cm). Find the position and nature of the image.",
+  "scheme": [
+   [
+    "Refraction formula with signs",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "v ≈ −10.3 cm",
+    0.5
+   ],
+   [
+    "Virtual",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2026-S52-Q22",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q22",
+  "model": "(a) Inductive reactance X_L = ωL: the opposition of an inductor to ac; it rises with frequency. Capacitive reactance X_C = 1/(ωC): the opposition of a capacitor; it falls with frequency. Impedance Z = √(R^2 + (X_L − X_C)^2): the total opposition of the whole circuit, including resistance.\n(b) Net reactance X = ωL − 1/(ωC). At low frequency it is large and negative (capacitive), it rises through zero at the resonant frequency ω_0 = 1/√(LC), and at high frequency it grows almost linearly and positive (inductive).",
+  "text": "(a) Distinguish between inductive reactance, capacitive reactance and impedance of an ac circuit.<br>(b) An ideal inductor and an ideal capacitor are in series across an ac supply. Sketch how the net reactance varies with the supply frequency.",
+  "scheme": [
+   [
+    "(a) X_L, X_C and Z distinguished",
+    1.5
+   ],
+   [
+    "(b) Graph of X against frequency, zero at resonance",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2026-S52-Q27",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q27",
+  "model": "Conduction current: flow of charges through a conductor. Displacement current: I_d = ε_0 dΦ_E/dt, produced by a changing electric field; no charges move.\nWhile the capacitor charges, a conduction current i flows in the wires, but no charge crosses the gap. Between the plates the field grows: E = q/(ε_0A), so ε_0 dΦ_E/dt = ε_0A × (1/(ε_0A)) dq/dt = i. The displacement current in the gap equals the conduction current in the wires.\nSo total current I = I_c + I_d is the same at every point of the circuit at every instant: in the wires it is all conduction current, in the gap all displacement current.",
+  "text": "Distinguish between conduction current and displacement current. A capacitor is connected to a source giving a time-varying current. Explain how, at any instant, the total current in the circuit is the sum of conduction and displacement currents.",
+  "scheme": [
+   [
+    "Conduction vs displacement current",
+    1
+   ],
+   [
+    "I_d = ε_0 dΦ_E/dt = i in the gap",
+    1
+   ],
+   [
+    "Total current continuous: I_c + I_d",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2026-S52-Q28",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/2",
+  "pq": "Q28",
+  "model": "De Broglie waves (matter waves) are the waves linked with a moving material particle, of wavelength λ = h/p.\nA photon has energy E = hν and, being massless, momentum p = E/c = hν/c.\nIts de Broglie wavelength is h/p = hc/(hν) = c/ν, which is exactly the wavelength λ of the radiation.",
+  "text": "What are de Broglie waves? Show that the wavelength of electromagnetic radiation equals the de Broglie wavelength of its quantum, the photon.",
+  "scheme": [
+   [
+    "Definition, λ = h/p",
+    1
+   ],
+   [
+    "Photon: E = hν, p = E/c",
+    1
+   ],
+   [
+    "h/p = c/ν = λ",
+    1
+   ]
+  ]
+ }
+]

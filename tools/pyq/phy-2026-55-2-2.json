@@ -1,0 +1,379 @@
+[
+ {
+  "same": "C02-Y2026-S21-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2026-S21-Q07",
+  "pq": "Q10"
+ },
+ {
+  "same": "C06-Y2026-S21-Q08",
+  "pq": "Q11"
+ },
+ {
+  "same": "C07-Y2026-S21-Q09",
+  "pq": "Q12"
+ },
+ {
+  "same": "C10-Y2026-S21-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C03-Y2026-S21-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2026-S21-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C14-Y2026-S21-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C09-Y2026-S21-Q21a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2026-S21-Q21b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C14-Y2026-S21-Q17",
+  "pq": "Q20"
+ },
+ {
+  "same": "C11-Y2026-S21-Q18",
+  "pq": "Q21"
+ },
+ {
+  "same": "C06-Y2026-S21-Q25a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2026-S21-Q25b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C13-Y2026-S21-Q22",
+  "pq": "Q26"
+ },
+ {
+  "same": "C09-Y2026-S21-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C14-Y2026-S21-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2026-S21-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C06-Y2026-S21-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C10-Y2026-S21-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2026-S21-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S21-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2026-S21-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C04-Y2026-S21-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C03-Y2026-S21-Q27",
+  "pq": "Q28"
+ },
+ {
+  "id": "C02-Y2026-S22-Q01",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q1",
+  "model": "U = (1/4πε_0)[q(−2q)/1 + q·q/3 + (−2q)q/2] = (q^2/4πε_0)(−2 + 1/3 − 1) = −(8/3)q^2/(4πε_0) = −2q^2/(3πε_0).",
+  "text": "Point charges +q, −2q and +q sit on the x-axis at x = −1 m, x = 0 and x = 2 m. The electrostatic potential energy of the system is",
+  "opts": [
+   "−q^2/(πε_0)",
+   "−2q^2/(3πε_0)",
+   "q^2/(4πε_0)",
+   "−5q^2/(4πε_0)"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2026-S22-Q02",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q2",
+  "model": "eV = hc/λ − φ: the shorter the wavelength, the larger the stopping potential. λ_1 &lt; λ_2 &lt; λ_3 (visible is longer than UV), so V_1 &gt; V_2 &gt; V_3.",
+  "text": "A photosensitive surface is lit in turn by wavelengths λ_1, λ_2 (&gt; λ_1) and λ_3, and electrons are emitted each time. λ_1 and λ_2 are ultraviolet and λ_3 is visible. The stopping potentials V_1, V_2, V_3 satisfy",
+  "opts": [
+   "V_1 = V_2 = V_3",
+   "V_2 &gt; V_1 &gt; V_3",
+   "V_1 &gt; V_2 &gt; V_3",
+   "V_3 &gt; V_1 &gt; V_2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2026-S22-Q03",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q3",
+  "model": "U = −ke^2/r_n and r_n ∝ n^2, so |U| ∝ 1/n^2.",
+  "text": "In Bohr's model of hydrogen, the size of the electron's potential energy in the nth orbit varies as",
+  "opts": [
+   "1/n^2",
+   "1/n",
+   "n",
+   "n^2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C12-Y2026-S22-Q05",
+  "mch": 12,
+  "topic": "Line spectra of hydrogen",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q5",
+  "model": "ν ∝ (1/n_f^2 − 1/n_i^2). 4 → 1: 1 − 1/16 = 15/16. 4 → 2: 1/4 − 1/16 = 3/16. Ratio = 3/15 = 1/5, so the frequency is ν/5.",
+  "text": "In Bohr's model of hydrogen, the transition n = 4 → n = 1 emits a photon of frequency ν. The transition n = 4 → n = 2 emits a photon of frequency",
+  "opts": [
+   "ν/3",
+   "ν/4",
+   "ν/5",
+   "ν/6"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2026-S22-Q06",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q6",
+  "model": "Because of the cut no current can flow in the loop, so there is no opposing magnetic force. The magnet falls freely: its acceleration stays g throughout.",
+  "text": "A bar magnet is dropped vertically through a small wire loop that has a cut in it (the loop is not closed). Which statement is correct?",
+  "opts": [
+   "The magnet speeds up as it approaches the loop and slows down after crossing it.",
+   "Its acceleration grows as it approaches the loop and falls after it crosses.",
+   "Its speed stays constant as it passes through the loop.",
+   "Its acceleration stays the same as it passes through the loop."
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2026-S22-Q07",
+  "mch": 8,
+  "topic": "Speed of EM waves and the relations c = fλ, E0 = c B0",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q7",
+  "model": "Speed = ω/k. I: 1.4 × 10^11/700 = 2 × 10^8 m/s. II: 1.5 × 10^11/600 = 2.5 × 10^8. III: 1.5 × 10^11/500 = 3 × 10^8. IV: 4.8 × 10^11/2000 = 2.4 × 10^8. Only III moves at c.",
+  "text": "The magnetic fields of four electromagnetic waves are:<br>I. B = 4 × 10^-6 sin(0.7 × 10^3 x + 1.4 × 10^11 t) T<br>II. B = 2 × 10^-7 sin(0.6 × 10^3 x + 1.5 × 10^11 t) T<br>III. B = 3 × 10^-5 sin(0.5 × 10^3 x + 1.5 × 10^11 t) T<br>IV. B = 5 × 10^-4 sin(0.2 × 10^4 x + 4.8 × 10^11 t) T<br>Which wave is travelling in free space?",
+  "opts": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C05-Y2026-S22-Q08",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q8",
+  "model": "μ_r ≫ 1 means ferromagnetic: nickel. Aluminium is paramagnetic (μ_r just above 1); copper and lead are diamagnetic (just below 1).",
+  "text": "Which substance has relative permeability μ_r much greater than 1?",
+  "opts": [
+   "Aluminium",
+   "Copper",
+   "Lead",
+   "Nickel"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2026-S22-Q09",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q9",
+  "model": "dB ∝ dl × r̂ = î × ĵ = k̂: along the +z axis.",
+  "text": "A straight conductor along the x-axis carries 2 A in the +x direction. The magnetic field at (0, 40 cm, 0) due to a 1 cm piece of it centred at the origin points along the",
+  "opts": [
+   "+y axis",
+   "−y axis",
+   "+z axis",
+   "−z axis"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2026-S22-Q18",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q18",
+  "model": "R_T = R_27[1 + α(T − 27)]. With R_T = 1.2R_27: α(T − 27) = 0.2, so T − 27 = 0.2/(2 × 10^-4) = 1000.\nT = 1027 °C.",
+  "text": "At what temperature does a conductor's resistance become 20% more than its value at 27 °C? Its temperature coefficient of resistance is 2.0 × 10^-4 °C^-1.",
+  "scheme": [
+   [
+    "R_T = R_0[1 + α(T − T_0)]",
+    0.5
+   ],
+   [
+    "α(T − 27) = 0.2",
+    0.5
+   ],
+   [
+    "T = 1027 °C",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S22-Q19",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q19",
+  "model": "Critical angle: sin C = 1/√2, C = 45°. At the second face r_2 = C = 45°. Since r_1 + r_2 = A, r_1 = 60° − 45° = 15°.\nsin i = √2 sin 15° = 1.414 × 0.259 ≈ 0.366, so i ≈ 21.5°.",
+  "text": "A ray falls on one face of a prism of angle 60° and only just suffers total internal reflection at the second face. The refractive index is √2. Find the angle of incidence.",
+  "scheme": [
+   [
+    "C = 45°",
+    0.5
+   ],
+   [
+    "r_1 = A − r_2 = 15°",
+    0.5
+   ],
+   [
+    "sin i = μ sin r_1",
+    0.5
+   ],
+   [
+    "i ≈ 21.5°",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2026-S22-Q23",
+  "mch": 12,
+  "topic": "De Broglie's explanation of quantised orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q23",
+  "model": "Second excited state: n = 3. E_3 = −13.6/9 = −1.51 eV, so K = 1.51 eV = 2.42 × 10^-19 J.\nλ = h/√(2mK) = 6.6 × 10^-34/√(2 × 9 × 10^-31 × 2.42 × 10^-19) = 6.6 × 10^-34/(6.6 × 10^-25) ≈ 1.0 × 10^-9 m = 1 nm.\nCheck: 2πr_3/3 = 2π(9 × 0.53 Å)/3 ≈ 10 Å.",
+  "text": "Find the de Broglie wavelength of an electron in the second excited state of hydrogen. The ground-state energy is −13.6 eV; m_e = 9 × 10^-31 kg, h = 6.6 × 10^-34 J s.",
+  "scheme": [
+   [
+    "n = 3, E_3 = −1.51 eV",
+    1
+   ],
+   [
+    "K = |E_3|",
+    0.5
+   ],
+   [
+    "λ = h/√(2mK)",
+    0.5
+   ],
+   [
+    "λ ≈ 1 nm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2026-S22-Q24",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q24",
+  "model": "(i) X-rays: about 10^-12 m (10^-3 nm) to 10^-8 m (10 nm).\n(ii) Infrared: about 700 nm to 1 mm.\n(iii) Ultraviolet: about 1 nm (10^-9 m) to 400 nm (4 × 10^-7 m).",
+  "text": "Name the electromagnetic waves used (i) as a diagnostic tool in medicine, (ii) in TV remote controls, (iii) in water purifiers. Give the wavelength range of each.",
+  "scheme": [
+   [
+    "(i) X-rays with range",
+    1
+   ],
+   [
+    "(ii) Infrared with range",
+    1
+   ],
+   [
+    "(iii) Ultraviolet with range",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2026-S22-Q25",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/2",
+  "pq": "Q25",
+  "model": "(i) Field lines start on +q and curve round to end on −q; equipotentials are closed curves around each charge, cutting every field line at right angles; the perpendicular bisector is the zero-potential surface.\n(ii) Moving a charge along an equipotential surface needs no work: dW = qE·dl = −q dV = 0. As E and dl are not zero, E·dl = 0 for every dl along the surface, so E is perpendicular to it. (If E had a component along the surface, the potential would change along it.)",
+  "text": "(i) Draw the electric field lines and equipotential surfaces of two equal and opposite point charges a short distance apart.<br>(ii) Why must the electric field at a point on an equipotential surface be perpendicular to the surface there?",
+  "scheme": [
+   [
+    "(i) Field lines",
+    1
+   ],
+   [
+    "Equipotential surfaces",
+    1
+   ],
+   [
+    "(ii) No work along the surface, so E ⊥ surface",
+    1
+   ]
+  ]
+ }
+]

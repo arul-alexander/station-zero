@@ -77,8 +77,8 @@ def qnum(pq):
     return int(m.group(1)) if m else 0
 
 out_q, papers = [], []
-# the original paper of a year (phy-2025.json) first, then the other series and sets in code order, so 'same' links resolve
-for path in sorted(glob.glob(os.path.join(ROOT, 'tools', 'pyq', '*.json')), key=lambda p: (os.path.basename(p)[:-5].split('-')[:2], os.path.basename(p)[:-5])):
+# the original paper of a year (phy-2025.json) first, then set 1 of the other series, then sets 2 and 3, so 'same' links resolve
+for path in sorted(glob.glob(os.path.join(ROOT, 'tools', 'pyq', '*.json')), key=lambda p: (os.path.basename(p)[:-5].split('-')[:2], len(os.path.basename(p)[:-5].split('-')) == 5 and os.path.basename(p)[:-5].split('-')[4] != '1', os.path.basename(p)[:-5])):
     key = os.path.basename(path)[:-5]
     sub, year = key.split('-')[:2]   # phy-2025.json (first set) or phy-2025-55-4-1.json (another regional series or set)
     raw = json.load(open(path))

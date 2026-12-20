@@ -1,0 +1,391 @@
+[
+ {
+  "same": "C14-Y2026-Q12",
+  "pq": "Q2"
+ },
+ {
+  "same": "C10-Y2026-Q10",
+  "pq": "Q4"
+ },
+ {
+  "same": "C02-Y2026-Q02",
+  "pq": "Q8"
+ },
+ {
+  "same": "C08-Y2026-Q05",
+  "pq": "Q11"
+ },
+ {
+  "same": "C12-Y2026-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C13-Y2026-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C05-Y2026-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2026-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C10-Y2026-Q18a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2026-Q18b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C03-Y2026-Q20",
+  "pq": "Q19"
+ },
+ {
+  "same": "C04-Y2026-Q19",
+  "pq": "Q20"
+ },
+ {
+  "same": "C02-Y2026-Q24",
+  "pq": "Q22"
+ },
+ {
+  "same": "C09-Y2026-Q28",
+  "pq": "Q23"
+ },
+ {
+  "same": "C01-Y2026-Q22a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C03-Y2026-Q22b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C14-Y2026-Q25",
+  "pq": "Q25"
+ },
+ {
+  "same": "C11-Y2026-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C04-Y2026-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C06-Y2026-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C07-Y2026-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C01-Y2026-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C03-Y2026-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2026-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C09-Y2026-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2026-S12-Q01",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q1",
+  "model": "V_A − V_B = ∫ from A to B of E dx = ∫_1^3 4x dx = 2(3^2 − 1^2) = 16 V. A is at the higher potential, since the field points from A towards B.",
+  "text": "In a region the electric field is E = 4x î N/C (x in metres). What is the potential difference V_A − V_B between A (x = 1 m) and B (x = 3 m)?",
+  "opts": [
+   "−16 V",
+   "16 V",
+   "−8 V",
+   "8 V"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2026-S12-Q03",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q3",
+  "model": "The volume stays the same, so A = V/L and R = ρL/A = ρL^2/V. R ∝ L^2, so a 1% rise in L gives about a 2% rise in R.",
+  "text": "A copper wire is stretched so that its length grows by 1%. Its resistance changes by about",
+  "opts": [
+   "1%",
+   "4%",
+   "−4%",
+   "2%"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C09-Y2026-S12-Q05",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q5",
+  "model": "1/f = 1/20 + 1/20 − 1/40 = (2 + 2 − 1)/40 = 3/40, so f = 40/3 cm (converging).",
+  "text": "A concave lens of focal length 40 cm is placed coaxially in contact with two convex lenses of focal length 20 cm each, one on either side. The focal length of the combination is",
+  "opts": [
+   "zero",
+   "20/3 cm",
+   "−20/3 cm",
+   "40/3 cm"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C12-Y2026-S12-Q06",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q6",
+  "model": "At closest approach ½mv^2 = kZe·q/r, so r ∝ q/m. Alpha: q/m = 2e/4u = ½ (e/u); proton: e/u. The proton's ratio is twice as big, so r = 2d.",
+  "text": "An alpha particle moving head-on towards a nucleus with speed v gets as close as d. A proton fired with the same speed would get as close as",
+  "opts": [
+   "2d",
+   "d",
+   "d/2",
+   "d/√2"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C08-Y2026-S12-Q07",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q7",
+  "model": "Ultraviolet radiation kills bacteria and is used in water purifiers. (Ultrasonic waves are sound, not electromagnetic.)",
+  "text": "Which electromagnetic waves are used to purify water?",
+  "opts": [
+   "X-rays",
+   "Ultraviolet rays",
+   "Infrared rays",
+   "Ultrasonic rays"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2026-S12-Q09",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q9",
+  "model": "dB = (μ_0/4π) I dl × r̂/r^2. dl = 0.01 î m, r̂ = ĵ, r = 1 m, and î × ĵ = k̂.\n|dB| = 10^-7 × 10 × 0.01/1^2 = 10^-8 T = 10 nT, along +k̂.",
+  "text": "A straight conductor along the x-axis carries 10 A in the +x direction. The magnetic field at (0, 1 m, 0) due to a 1 cm piece of it centred at the origin is",
+  "opts": [
+   "(1 nT) ĵ",
+   "(10 nT) k̂",
+   "−(10 nT) k̂",
+   "−(1 nT) ĵ"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C10-Y2026-S12-Q10",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q10",
+  "model": "Angular fringe width θ = λ/d: it depends on the wavelength and the slit separation, not on the screen distance.",
+  "text": "In Young's double-slit experiment the angular width of the fringes depends on",
+  "opts": [
+   "the slit-to-screen distance only",
+   "the wavelength only",
+   "both the wavelength and the slit separation",
+   "the slit separation only"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C07-Y2026-S12-Q12",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q12",
+  "model": "The two voltages are 90° out of phase: V^2 = V_R^2 + V_L^2, so V_L = √(400 − 144) = 16 V.",
+  "text": "A resistor and an ideal inductor are in series across a 20 V ac supply. The voltage across the resistor is 12 V. The voltage across the inductor is",
+  "opts": [
+   "6 V",
+   "8 V",
+   "10 V",
+   "16 V"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2026-S12-Q18",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q18",
+  "model": "Take m_α = 4m_p.\n(a) λ = h/(mv). Same v: λ_α/λ_p = m_p/m_α = 1/4.\n(b) λ = h/√(2mK). Same K: λ_α/λ_p = √(m_p/m_α) = 1/2.",
+  "text": "Find the ratio λ_α/λ_p of the de Broglie wavelengths of an alpha particle and a proton when they move with (a) the same speed, (b) the same kinetic energy.",
+  "scheme": [
+   [
+    "(a) λ = h/mv",
+    0.5
+   ],
+   [
+    "ratio 1 : 4",
+    0.5
+   ],
+   [
+    "(b) λ = h/√(2mK)",
+    0.5
+   ],
+   [
+    "ratio 1 : 2",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S12-Q21",
+  "mch": 13,
+  "topic": "The binding energy per nucleon curve",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q21",
+  "model": "Graph: rises steeply for light nuclei, peaks at about 8.75 MeV near A = 56 (iron), is nearly flat around 8 to 8.5 MeV for middle nuclei and falls slowly to about 7.6 MeV for A ≈ 240.\nSignificance: heavy nuclei are less tightly bound per nucleon than middle-mass nuclei. If a heavy nucleus splits into two middle-mass nuclei (fission), the products are more tightly bound and energy is released.",
+  "text": "Sketch how the binding energy per nucleon varies with mass number A. For heavy nuclei (A &gt; 170) the binding energy per nucleon falls as A rises. What does this tell us?",
+  "scheme": [
+   [
+    "Graph",
+    1
+   ],
+   [
+    "Significance: heavy nuclei less stable; fission releases energy",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2026-S12-Q26",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q26",
+  "model": "Initial charge Q = 12 μF × 150 V = 1800 μC. This charge is shared; the two capacitors end up in parallel at a common voltage.\nV = Q/(C_1 + C_2) = 1800/(12 + 6) = 100 V across each.\nQ_1 = 12 × 100 = 1200 μC; Q_2 = 6 × 100 = 600 μC.",
+  "text": "A 12.0 μF capacitor is charged to 150 V. It is then disconnected and joined, terminal to terminal, to an uncharged 6.0 μF capacitor. Find the final potential difference across each capacitor and the charge on each.",
+  "scheme": [
+   [
+    "Initial charge 1800 μC",
+    0.5
+   ],
+   [
+    "Common potential V = Q/(C_1 + C_2)",
+    1
+   ],
+   [
+    "V = 100 V",
+    0.5
+   ],
+   [
+    "Q_1 = 1200 μC",
+    0.5
+   ],
+   [
+    "Q_2 = 600 μC",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2026-S12-Q27",
+  "mch": 14,
+  "topic": "Extrinsic semiconductors: n-type and p-type",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q27",
+  "model": "(a) Holes are now the majority carriers: p-type.\n(b) n_e n_h = n_i^2, so n_e = (3 × 10^8)^2/(6 × 10^10) = 9 × 10^16/6 × 10^10 = 1.5 × 10^6 m^-3.\n(c) The acceptor level E_A sits just above the valence band (about 0.01 to 0.05 eV), so the energy needed to create a hole is much smaller: the effective energy gap decreases.\nDiagram: conduction band E_C at the top, valence band E_V below, with a dotted acceptor level E_A just above E_V holding electrons taken from the valence band, leaving holes in E_V.",
+  "text": "A pure semiconductor has equal electron and hole concentrations of 3 × 10^8 m^-3. After doping, the hole concentration rises to 6 × 10^10 m^-3.<br>(a) What type of semiconductor is it now?<br>(b) Find the new electron concentration.<br>(c) How does doping change the energy gap? Draw the energy band diagram.",
+  "scheme": [
+   [
+    "(a) p-type",
+    0.5
+   ],
+   [
+    "(b) n_e = n_i^2/n_h",
+    0.5
+   ],
+   [
+    "1.5 × 10^6 m^-3",
+    0.5
+   ],
+   [
+    "(c) Effective gap decreases",
+    0.5
+   ],
+   [
+    "Band diagram with acceptor level",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S12-Q28",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/2",
+  "pq": "Q28",
+  "model": "Diagram: the object AB sits just beyond F_o of the objective; the objective forms a real, inverted, enlarged image A'B' inside the focal length of the eyepiece; the eyepiece acts as a magnifier and forms the final virtual image A''B'' at distance D.\nM = m_o × m_e. Objective: m_o = h'/h = L/f_o (L = tube length, the distance between the second focus of the objective and the first focus of the eyepiece), or v_o/|u_o|.\nEyepiece with the image at D: m_e = 1 + D/f_e.\nM = (L/f_o)(1 + D/f_e).",
+  "text": "Draw a labelled ray diagram of a compound microscope forming the final image at the near point (least distance of distinct vision). Derive its magnifying power for this case.",
+  "scheme": [
+   [
+    "Labelled ray diagram",
+    1.5
+   ],
+   [
+    "m_o = L/f_o",
+    0.5
+   ],
+   [
+    "m_e = 1 + D/f_e",
+    0.5
+   ],
+   [
+    "M = (L/f_o)(1 + D/f_e)",
+    0.5
+   ]
+  ]
+ }
+]

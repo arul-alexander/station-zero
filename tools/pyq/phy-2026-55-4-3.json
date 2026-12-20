@@ -1,0 +1,333 @@
+[
+ {
+  "same": "C11-Y2026-S41-Q09",
+  "pq": "Q1"
+ },
+ {
+  "same": "C08-Y2026-S41-Q07",
+  "pq": "Q2"
+ },
+ {
+  "same": "C07-Y2026-S41-Q06",
+  "pq": "Q3"
+ },
+ {
+  "same": "C14-Y2026-S42-Q07",
+  "pq": "Q4"
+ },
+ {
+  "same": "C04-Y2026-S41-Q02",
+  "pq": "Q5"
+ },
+ {
+  "same": "C12-Y2026-S41-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "C11-Y2026-S41-Q10",
+  "pq": "Q7"
+ },
+ {
+  "same": "C09-Y2026-S41-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C14-Y2026-S41-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C03-Y2026-S41-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C05-Y2026-S41-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2026-S41-Q21",
+  "pq": "Q17"
+ },
+ {
+  "same": "C01-Y2026-S41-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2026-S41-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C10-Y2026-S41-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C14-Y2026-S41-Q28",
+  "pq": "Q22"
+ },
+ {
+  "same": "C11-Y2026-S41-Q26",
+  "pq": "Q23"
+ },
+ {
+  "same": "C04-Y2026-S41-Q23a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C06-Y2026-S41-Q23b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C08-Y2026-S42-Q26",
+  "pq": "Q25"
+ },
+ {
+  "same": "C09-Y2026-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C03-Y2026-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2026-S41-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C07-Y2026-S41-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S41-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C03-Y2026-S41-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C09-Y2026-S41-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C10-Y2026-S41-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C03-Y2026-S43-Q08",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q8",
+  "model": "ρ = m/(ne^2τ). In a metal the free electron density n hardly changes with temperature, but collisions become more frequent, so the relaxation time τ falls and ρ rises.",
+  "text": "The resistivity of a metal rises with temperature because",
+  "opts": [
+   "only the relaxation time τ decreases",
+   "only the electron density n rises appreciably",
+   "τ decreases while n does not change appreciably",
+   "τ decreases and n increases"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2026-S43-Q09",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q9",
+  "model": "M depends only on geometry: the number of turns, sizes, separation and orientation of the coils (and the core material), not on the currents or emfs.",
+  "text": "The mutual inductance of two coils placed close together depends on",
+  "opts": [
+   "how fast the currents change",
+   "the relative position and orientation of the coils",
+   "the currents in the coils",
+   "the emf induced in one coil by the other"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2026-S43-Q10",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q10",
+  "model": "μ = eτ/m. A hotter metal has more frequent collisions (smaller τ), so mobility falls. It does not depend on the applied field, and it does depend on the carrier mass.",
+  "text": "Which statement about the mobility of charge carriers in a metal is true?",
+  "opts": [
+   "Mobility rises with the applied field.",
+   "Mobility falls as temperature rises.",
+   "Mobility does not depend on the carrier's mass.",
+   "Mobility rises as temperature rises."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2026-S43-Q11",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q11",
+  "model": "Full-scale current I_g is the same: 1 = I_g(G + 250) and 3 = I_g(G + 900). So 3(G + 250) = G + 900, 2G = 150, G = 75 Ω.",
+  "text": "A galvanometer of resistance G becomes a 0-1 V voltmeter with a 250 Ω resistor in series. With a 900 Ω resistor instead, its range is 0-3 V. G is",
+  "opts": [
+   "150 Ω",
+   "125 Ω",
+   "100 Ω",
+   "75 Ω"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2026-S43-Q12",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q12",
+  "model": "K_A = h(ν − ν/2) = hν/2; K_B = h(ν − ν/3) = 2hν/3. K_A/K_B = (1/2)/(2/3) = 3/4.",
+  "text": "Photons of frequency ν fall on metals A and B, with threshold frequencies ν/2 and ν/3. The ratio of the maximum kinetic energies of electrons from A and from B is",
+  "opts": [
+   "1/3",
+   "3/4",
+   "2/3",
+   "3/2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2026-S43-Q20",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q20",
+  "model": "1/f = (n_lens/n_medium − 1)(1/R_1 − 1/R_2).\nIn air: (1.5 − 1) = 0.5. In the liquid: 1.5/1.25 − 1 = 0.2.\nf_liquid/f_air = 0.5/0.2 = 2.5, so f = 50 cm. It is still positive: the lens stays converging.",
+  "text": "A convex lens of refractive index 1.5 has a focal length of 20 cm in air. What are its nature and focal length in a liquid of refractive index 1.25?",
+  "scheme": [
+   [
+    "Lens maker's formula in both media",
+    1
+   ],
+   [
+    "f = 50 cm",
+    0.5
+   ],
+   [
+    "Converging (convex) lens",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S43-Q26",
+  "mch": 13,
+  "topic": "Mass-energy equivalence",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q26",
+  "model": "(a) Isotopes: same atomic number Z, different mass number A, e.g. C-12 and C-14 (or H-1, H-2). Isobars: same mass number A, different Z, e.g. H-3 and He-3.\n(b) 1 u = 1.66 × 10^-27 kg. E = mc^2 = 1.66 × 10^-27 × (3 × 10^8)^2 = 1.494 × 10^-10 J.\nIn eV: 1.494 × 10^-10/1.6 × 10^-19 = 9.31 × 10^8 eV. So 1 u ≡ 931 MeV.",
+  "text": "(a) Distinguish between isotopes and isobars, with an example of each.<br>(b) Derive the relation between the atomic mass unit (u) and the electron volt (eV).",
+  "scheme": [
+   [
+    "(a) Isotopes with example",
+    0.5
+   ],
+   [
+    "Isobars with example",
+    0.5
+   ],
+   [
+    "(b) E = mc^2 for 1 u",
+    1
+   ],
+   [
+    "1 u = 931 MeV",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2026-S43-Q27",
+  "mch": 3,
+  "topic": "The Wheatstone bridge",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q27",
+  "model": "(a) The arrow only shows the direction of flow along the wire. Currents meeting at a junction add algebraically, not by the vector (parallelogram) law, whatever the angles between the wires, so current is a scalar.\n(b) Bridge: P (A to B), Q (B to C), R (A to D), S (D to C), galvanometer between B and D, cell between A and C. At balance no current flows in the galvanometer, so B and D are at the same potential.\nThen the current I_1 in P also flows in Q, and I_2 in R also flows in S. Loop ABDA: I_1P − I_2R = 0. Loop BCDB: I_1Q − I_2S = 0.\nDividing: P/Q = R/S.",
+  "text": "(a) 'Current is a scalar, though we draw it with an arrow.' Explain.<br>(b) Derive the balance condition of a Wheatstone bridge.",
+  "scheme": [
+   [
+    "(a) Explanation",
+    1
+   ],
+   [
+    "(b) Circuit and I_g = 0",
+    0.5
+   ],
+   [
+    "Loop equations",
+    1
+   ],
+   [
+    "P/Q = R/S",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2026-S43-Q28",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q28",
+  "model": "(a) Field at the centre of the large coil: B = μ_0N_1I/(2R) = 4π × 10^-7 × 50 × 3/(2 × 0.05) ≈ 1.88 × 10^-3 T, nearly uniform over the small coil.\nFlux per turn: BA = 1.88 × 10^-3 × π(5 × 10^-3)^2 ≈ 1.48 × 10^-7 Wb; flux linkage with 10 turns ≈ 1.48 × 10^-6 Wb.\n(b) M = N_2Φ/I = 1.48 × 10^-6/3 ≈ 4.9 × 10^-7 H.",
+  "text": "Two coils share the same centre and axis in air: a small one of radius 0.5 cm with 10 turns, and a large one of radius 5 cm with 50 turns. Find (a) the flux through the small coil when the large one carries 3 A, (b) their mutual inductance.",
+  "scheme": [
+   [
+    "B = μ_0N_1I/2R",
+    1
+   ],
+   [
+    "(a) Flux ≈ 1.48 × 10^-6 Wb (10 turns)",
+    1
+   ],
+   [
+    "(b) M ≈ 4.9 × 10^-7 H",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S43-Q21",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/4/3",
+  "pq": "Q21",
+  "model": "Fission: a heavy nucleus splits into two middle-mass nuclei, releasing energy, e.g. U-235 + n → Ba-141 + Kr-92 + 3n + about 200 MeV.\nFusion: two light nuclei join to form a heavier nucleus, releasing energy; it needs very high temperatures, e.g. H-2 + H-3 → He-4 + n + 17.6 MeV (or the proton-proton cycle in the Sun).",
+  "text": "Distinguish between nuclear fission and nuclear fusion, with an example of each.",
+  "scheme": [
+   [
+    "Fission with example",
+    1
+   ],
+   [
+    "Fusion with example",
+    1
+   ]
+  ]
+ }
+]

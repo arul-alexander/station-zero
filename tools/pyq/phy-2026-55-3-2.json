@@ -1,0 +1,360 @@
+[
+ {
+  "same": "C10-Y2026-S31-Q05",
+  "pq": "Q1"
+ },
+ {
+  "same": "C13-Y2026-S31-Q10",
+  "pq": "Q2"
+ },
+ {
+  "same": "C11-Y2026-S31-Q08",
+  "pq": "Q6"
+ },
+ {
+  "same": "C14-Y2026-S31-Q11",
+  "pq": "Q9"
+ },
+ {
+  "same": "C08-Y2026-S31-Q03",
+  "pq": "Q10"
+ },
+ {
+  "same": "C11-Y2026-S31-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C13-Y2026-S31-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C04-Y2026-S31-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C03-Y2026-S31-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2026-S31-Q17a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C03-Y2026-S31-Q17b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C13-Y2026-S31-Q19",
+  "pq": "Q21"
+ },
+ {
+  "same": "C04-Y2026-S31-Q23a",
+  "pq": "Q24"
+ },
+ {
+  "same": "C04-Y2026-S31-Q23b",
+  "pq": "Q24 (OR)"
+ },
+ {
+  "same": "C08-Y2026-S31-Q25",
+  "pq": "Q26"
+ },
+ {
+  "same": "C13-Y2026-S31-Q27",
+  "pq": "Q27"
+ },
+ {
+  "same": "C04-Y2026-S31-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2026-S31-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2026-S31-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C06-Y2026-S31-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2026-S31-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2026-S31-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S31-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2026-S31-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C09-Y2026-S31-Q04",
+  "pq": "Q12"
+ },
+ {
+  "same": "C14-Y2026-S31-Q28",
+  "pq": "Q22"
+ },
+ {
+  "id": "C09-Y2026-S32-Q03",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q3",
+  "model": "Lens maker: 1/f = (n − 1)(2/R) = 1/15. Each half has one curved face: 1/f' = (n − 1)/R = 1/30, so f' = 30 cm.",
+  "text": "An equiconvex lens of focal length 15 cm is cut into two identical plano-convex halves (along a plane perpendicular to the axis). The focal length of each half is",
+  "opts": [
+   "30 cm",
+   "20 cm",
+   "15 cm",
+   "7.5 cm"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C01-Y2026-S32-Q04",
+  "mch": 1,
+  "topic": "Field of a dipole on axial and equatorial lines",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q4",
+  "model": "Axial: E_1 = 2kp/r^3. Equatorial: E_2 = kp/r^3. Ratio = 2.",
+  "text": "An electric dipole p = 2qa î is centred at the origin. E_1 and E_2 are the field strengths at a distance r (≫ a) along its axis and on its equatorial plane. E_1/E_2 equals",
+  "opts": [
+   "1/4",
+   "1/2",
+   "2",
+   "4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2026-S32-Q05",
+  "mch": 9,
+  "topic": "Lens maker's formula",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q5",
+  "model": "f = R/(n − 1) = 40/0.5 = 80 cm. A same-size (real) image needs the object at 2f = 160 cm.",
+  "text": "A plano-convex glass lens (n = 1.5) has a curved face of radius 40 cm. It forms an image the same size as the object. The object is at a distance of",
+  "opts": [
+   "40 cm",
+   "80 cm",
+   "160 cm",
+   "200 cm"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2026-S32-Q07",
+  "mch": 6,
+  "topic": "Motional emf",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q7",
+  "model": "ε = ½Bωl^2 with ω = 2π × 40 = 80π rad/s: ε = 0.5 × 0.5 × 80π × 1 = 20π ≈ 63 V.",
+  "text": "A 1 m metal rod is pivoted at the centre of a metal ring of radius 1 m, its other end touching the ring, and it turns at 40 rev/s about the ring's axis. A uniform 0.5 T field acts along the axis. The emf between the centre and the ring is close to",
+  "opts": [
+   "20 V",
+   "32 V",
+   "40 V",
+   "63 V"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C14-Y2026-S32-Q08",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q8",
+  "model": "Forward bias needs the p-side at a higher potential than the n-side. −10 V is higher than −15 V, so that diode is forward biased; in the others the p-side is at the lower potential.",
+  "text": "In which case is the p-n junction diode forward biased? (Potentials of the p-side and n-side are given.)",
+  "opts": [
+   "p-side −5 V, n-side 0 V",
+   "p-side −10 V, n-side −15 V",
+   "p-side +5 V, n-side +10 V",
+   "p-side 0 V, n-side +3 V"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C11-Y2026-S32-Q11",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q11",
+  "model": "½mv_max^2 = hc/λ − φ_0: on both the wavelength of the light and the work function, but not on intensity.",
+  "text": "The speed of photoelectrons emitted from a surface depends on",
+  "opts": [
+   "the wavelength of the light only",
+   "the intensity of the light only",
+   "the work function of the surface only",
+   "both the wavelength of the light and the work function"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2026-S32-Q17",
+  "mch": 11,
+  "topic": "de Broglie wavelength of matter",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q17",
+  "model": "λ = h/√(2mK) = 6.63 × 10^-34/√(2 × 1.675 × 10^-27 × 150 × 1.6 × 10^-19) = 6.63 × 10^-34/(2.84 × 10^-22) ≈ 2.3 × 10^-12 m (2.3 pm).",
+  "text": "Find the de Broglie wavelength of a neutron with kinetic energy 150 eV (m_n = 1.675 × 10^-27 kg).",
+  "scheme": [
+   [
+    "λ = h/√(2mK)",
+    0.5
+   ],
+   [
+    "Substitution",
+    1
+   ],
+   [
+    "λ ≈ 2.3 × 10^-12 m",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S32-Q20",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q20",
+  "model": "Diagram: parallel rays from a distant object pass through the objective (long focal length) and meet at its focus, forming a real inverted image there; this point is also the focus of the eyepiece, so the rays leave the eyepiece parallel and the final image is at infinity. Tube length = f_o + f_e.\nMagnifying power m = β/α = f_o/f_e (the final image is inverted).",
+  "text": "Draw a labelled ray diagram of an astronomical telescope with the final image at infinity. Write its magnifying power.",
+  "scheme": [
+   [
+    "Labelled ray diagram",
+    1.5
+   ],
+   [
+    "m = f_o/f_e",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S32-Q23",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q23",
+  "model": "Critical angle: the angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90°.\nRays meeting the surface at more than C are totally reflected, so the edge of the circle is where the angle of incidence is C: sin C = 1/μ.\ntan C = r/H, so r = H tan C = H/√(μ^2 − 1).",
+  "text": "Define critical angle. A small bulb lies at the bottom of a tank filled to depth H with a liquid of refractive index μ. Light comes out only through a circle of radius r on the surface. Find r in terms of H and μ.",
+  "scheme": [
+   [
+    "Definition",
+    1
+   ],
+   [
+    "sin C = 1/μ",
+    0.5
+   ],
+   [
+    "r = H tan C",
+    0.5
+   ],
+   [
+    "r = H/√(μ^2 − 1)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2026-S32-Q25",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q25",
+  "model": "(a) A phase difference of π/4 (not π/2) means one element is a resistor. Voltage leading: X = resistor, Y = inductor, with X_L = R (tan φ = X_L/R = 1). Current leading: Z = capacitor, with X_C = R.\n(b) In series: X_L = X_C, so the reactances cancel. Phase angle 0, power factor cos φ = 1. The circuit is at resonance: Z = R, and the current is the largest possible, in phase with the voltage.",
+  "text": "Elements X and Y in series across an ac source: the voltage leads the current by π/4. When Y is replaced by Z, the current leads the voltage by π/4.<br>(a) Identify X, Y and Z.<br>(b) What are the phase angle and power factor if X, Y and Z are all in series across the same source? What can you say about the current?",
+  "scheme": [
+   [
+    "(a) X resistor, Y inductor, Z capacitor",
+    1.5
+   ],
+   [
+    "(b) Phase angle zero, power factor 1",
+    1
+   ],
+   [
+    "Current maximum (resonance)",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S32-Q28",
+  "mch": 13,
+  "topic": "Properties of the nuclear force",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q28",
+  "model": "Graph: U is large and positive at very small r, falls to a minimum (about −100 MeV) at r_0 ≈ 0.8 fm, then rises towards zero and is negligible beyond a few fm.\nF = −dU/dr.\n(i) For r &gt; r_0 the slope dU/dr is positive, so F is negative: the force pulls the nucleons together (attractive).\n(ii) For r &lt; r_0 the slope is negative, so F is positive: the force pushes them apart (repulsive).",
+  "text": "Sketch the potential energy of a pair of nucleons against their separation r. Use the graph to show that the nuclear force is (i) attractive for r &gt; r_0, (ii) repulsive for r &lt; r_0.",
+  "scheme": [
+   [
+    "Graph",
+    1
+   ],
+   [
+    "(i) Attractive for r &gt; r_0, with reason",
+    1
+   ],
+   [
+    "(ii) Repulsive for r &lt; r_0, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2026-S32-Q18",
+  "mch": 14,
+  "topic": "Formation of a p-n junction",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/3/2",
+  "pq": "Q18",
+  "model": "Diffusion: holes diffuse from the p-side (where they are many) to the n-side, and electrons from the n-side to the p-side. This leaves uncovered negative acceptor ions on the p-side and positive donor ions on the n-side near the junction: the depletion region, with a barrier potential across it.\nDrift: the electric field of this space charge (from n to p) sweeps minority carriers back across the junction. The drift current is opposite to the diffusion current; at equilibrium the two are equal and the net current is zero.\nDiagram: p and n regions, depletion layer with − ions on the p-side and + ions on the n-side, arrows for diffusion and drift.",
+  "text": "With a suitable diagram, explain the two important processes that take place when a p-n junction forms.",
+  "scheme": [
+   [
+    "Diffusion, with depletion region",
+    1
+   ],
+   [
+    "Drift and equilibrium, with diagram",
+    1
+   ]
+  ]
+ }
+]

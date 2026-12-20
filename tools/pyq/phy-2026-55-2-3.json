@@ -1,0 +1,365 @@
+[
+ {
+  "same": "C07-Y2026-S21-Q09",
+  "pq": "Q1"
+ },
+ {
+  "same": "C06-Y2026-S21-Q08",
+  "pq": "Q2"
+ },
+ {
+  "same": "C04-Y2026-S21-Q07",
+  "pq": "Q3"
+ },
+ {
+  "same": "C02-Y2026-S21-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "C03-Y2026-S21-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C10-Y2026-S21-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C14-Y2026-S21-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2026-S21-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C11-Y2026-S21-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C14-Y2026-S21-Q17",
+  "pq": "Q18"
+ },
+ {
+  "same": "C09-Y2026-S21-Q21a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C10-Y2026-S21-Q21b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C06-Y2026-S21-Q25a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2026-S21-Q25b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C04-Y2026-S21-Q28",
+  "pq": "Q23"
+ },
+ {
+  "same": "C13-Y2026-S21-Q22",
+  "pq": "Q24"
+ },
+ {
+  "same": "C03-Y2026-S21-Q27",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2026-S21-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C09-Y2026-S21-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2026-S21-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C03-Y2026-S21-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C07-Y2026-S21-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C06-Y2026-S21-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C10-Y2026-S21-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C09-Y2026-S21-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C12-Y2026-S51-Q10",
+  "pq": "Q9"
+ },
+ {
+  "id": "C04-Y2026-S23-Q05",
+  "mch": 4,
+  "topic": "Ampere's circuital law, straight wire and solenoid",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q5",
+  "model": "Seen from above, a downward current gives clockwise field lines. The point to the person's right is east of the wire, and the clockwise circle there points south.",
+  "text": "A person faces geographic north. A vertical wire in front of them carries current downwards. At a point to the right of the wire (as the person sees it), the magnetic field points",
+  "opts": [
+   "south",
+   "east",
+   "west",
+   "north"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C05-Y2026-S23-Q06",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q6",
+  "model": "Negative susceptibility means diamagnetic: copper. Aluminium and copper chloride are paramagnetic (small positive χ) and nickel is ferromagnetic (large positive χ).",
+  "text": "Which material has a magnetic susceptibility χ in the range −1 &lt; χ &lt; 0?",
+  "opts": [
+   "Aluminium",
+   "Copper chloride",
+   "Copper",
+   "Nickel"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C08-Y2026-S23-Q07",
+  "mch": 8,
+  "topic": "Speed of EM waves and the relations c = fλ, E0 = c B0",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q7",
+  "model": "In vacuum E_0/B_0 = c and the wave speed ω/k = c. So m/n = ω/k = c.",
+  "text": "The fields of an electromagnetic wave in vacuum are E = m sin(kz − ωt) and B = n sin(kz − ωt), where m, n, k and ω are constants. Then",
+  "opts": [
+   "n/m = c and ω/k = c",
+   "m/n = c and k/ω = c",
+   "n/m = k/ω = c",
+   "m/n = ω/k = c"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C06-Y2026-S23-Q08",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q8",
+  "model": "The rising flux through B induces a current that opposes the change (Lenz's law), so it flows opposite to A's current. Neighbouring opposite currents repel, so B is pushed away from A.",
+  "text": "Two identical circular wire loops A and B lie side by side on a table. Loop A is connected to a battery and the current in it is increasing. Loop B",
+  "opts": [
+   "stays still",
+   "is attracted towards A",
+   "is repelled by A",
+   "spins about its fixed centre of mass"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2026-S23-Q10",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q10",
+  "model": "T = 2πr/v with r ∝ n^2 and v ∝ 1/n, so T ∝ n^3.",
+  "text": "In Bohr's model of hydrogen, the time an electron takes to go once round the nth orbit is proportional to",
+  "opts": [
+   "n",
+   "n^2",
+   "n^3",
+   "n^4"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2026-S23-Q11",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q11",
+  "model": "m = E/c^2 = h/(λc) = 6.63 × 10^-34/(10^-7 × 3 × 10^8) = 2.21 × 10^-35 kg.",
+  "text": "The equivalent mass of a photon of wavelength 100 nm is about",
+  "opts": [
+   "2.21 × 10^-35 kg",
+   "6.63 × 10^-33 kg",
+   "1.11 × 10^-35 kg",
+   "3.31 × 10^-33 kg"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C02-Y2026-S23-Q12",
+  "mch": 2,
+  "topic": "Potential energy of charges and dipoles",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q12",
+  "model": "Separation r = √(4^2 + 3^2) = 5 cm. W = kq_1q_2/r = 9 × 10^9 × 5 × 10^-6 × 6 × 10^-6/0.05 = 5.4 J.",
+  "text": "A 5 μC charge is fixed at (1 cm, 1 cm) in the x-y plane. A 6 μC charge is brought from infinity to (−3 cm, 4 cm). The work done is",
+  "opts": [
+   "0.54 J",
+   "5.4 J",
+   "−0.54 J",
+   "10.8 J"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C03-Y2026-S23-Q20",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q20",
+  "model": "(a) Manganin has a very small temperature coefficient of resistance (and a high resistivity), so its resistance hardly changes with temperature.\nR = R_0[1 + α(T − 27.5)] with R = 1.25R_0: 0.004(T − 27.5) = 0.25, T − 27.5 = 62.5, T = 90 °C.\n(b) A semiconductor's resistivity falls with rising temperature (more electron-hole pairs). Graph: ρ falling steeply and curving down towards the T axis.",
+  "text": "(a) Why is manganin used for wire-wound standard resistors? At what temperature does a wire's resistance rise 25% above its value at 27.5 °C, if its temperature coefficient of resistance is 0.004 °C^-1?<br>(b) How does the resistivity of a semiconductor depend on temperature? Show it on a graph.",
+  "scheme": [
+   [
+    "(a) Small temperature coefficient",
+    0.5
+   ],
+   [
+    "T = 90 °C",
+    1
+   ],
+   [
+    "(b) Resistivity decreases, with graph",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S23-Q21",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q21",
+  "model": "To retrace its path the ray must meet the silvered face normally, so r_2 = 0 and r_1 = A − r_2 = A.\nSnell's law at the first face: sin 2A = μ sin A, so 2 sin A cos A = μ sin A and μ = 2 cos A.\nDiagram: ray enters the first face, travels inside perpendicular to the silvered face, reflects straight back.",
+  "text": "A ray strikes one face of a glass prism of angle A at an angle of incidence 2A. After refraction it reaches the opposite face, which is silvered, and the reflected ray retraces its path. Draw the ray diagram and find the relation between the refractive index and A.",
+  "scheme": [
+   [
+    "Ray diagram",
+    0.5
+   ],
+   [
+    "r_1 = A",
+    0.5
+   ],
+   [
+    "sin 2A = μ sin A",
+    0.5
+   ],
+   [
+    "μ = 2 cos A",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2026-S23-Q26",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q26",
+  "model": "(a) Field lines leave each charge and bend away from each other; none crosses the middle, where there is a neutral point. Equipotentials are closed curves around each charge close in, which merge into one surface (peanut shape, then nearly a sphere) further out; each crosses the field lines at right angles.\n(b) On one equipotential surface the field lines are crowded at some points (near the outer sides of the charges) and widely spaced at others (near the middle, where the field is zero at the neutral point). Field strength follows line density, so E varies over the surface even though V is the same everywhere on it.",
+  "text": "(a) Draw the field lines and equipotential surfaces for two equal positive charges a short distance apart.<br>(b) Use your drawing to explain that the electric field need not be the same at every point of an equipotential surface.",
+  "scheme": [
+   [
+    "(a) Field lines",
+    1
+   ],
+   [
+    "Equipotential surfaces",
+    1
+   ],
+   [
+    "(b) Explanation using line spacing",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2026-S23-Q27",
+  "mch": 8,
+  "topic": "Nature and sources of electromagnetic waves",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q27",
+  "model": "(i) Infrared: about 700 nm to 1 mm.\n(ii) Ultraviolet: about 1 nm to 400 nm.\n(iii) Gamma rays: shorter than about 10^-3 nm (10^-12 m).",
+  "text": "Name the electromagnetic waves that are (i) called 'heat waves', (ii) used in LASIK eye surgery, (iii) used to destroy cancer cells. Give the wavelength range of each.",
+  "scheme": [
+   [
+    "(i) Infrared with range",
+    1
+   ],
+   [
+    "(ii) Ultraviolet with range",
+    1
+   ],
+   [
+    "(iii) Gamma rays with range",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2026-S23-Q28",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/2/3",
+  "pq": "Q28",
+  "model": "(a) Kinetic energy gained: ½mv^2 = qV, so p = mv = √(2mqV).\nλ = h/p = h/√(2mqV).\n(b) λ = (h/√(2mq)) × (1/√V): a straight line through the origin with slope h/√(2mq).",
+  "text": "(a) A particle of charge q and mass m is accelerated from rest through a potential difference V. Derive its de Broglie wavelength.<br>(b) Sketch how its de Broglie wavelength λ varies with 1/√V.",
+  "scheme": [
+   [
+    "(a) K = qV",
+    0.5
+   ],
+   [
+    "p = √(2mqV)",
+    0.5
+   ],
+   [
+    "λ = h/√(2mqV)",
+    1
+   ],
+   [
+    "(b) Straight line through origin",
+    1
+   ]
+  ]
+ }
+]

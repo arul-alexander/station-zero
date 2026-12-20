@@ -1,0 +1,371 @@
+[
+ {
+  "same": "C10-Y2026-Q10",
+  "pq": "Q1"
+ },
+ {
+  "same": "C08-Y2026-Q05",
+  "pq": "Q2"
+ },
+ {
+  "same": "C14-Y2026-Q12",
+  "pq": "Q3"
+ },
+ {
+  "same": "C02-Y2026-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "C13-Y2026-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C05-Y2026-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C12-Y2026-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C11-Y2026-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C03-Y2026-Q20",
+  "pq": "Q17"
+ },
+ {
+  "same": "C04-Y2026-Q19",
+  "pq": "Q18"
+ },
+ {
+  "same": "C10-Y2026-Q18a",
+  "pq": "Q19"
+ },
+ {
+  "same": "C10-Y2026-Q18b",
+  "pq": "Q19 (OR)"
+ },
+ {
+  "same": "C14-Y2026-Q25",
+  "pq": "Q22"
+ },
+ {
+  "same": "C02-Y2026-Q24",
+  "pq": "Q23"
+ },
+ {
+  "same": "C09-Y2026-Q28",
+  "pq": "Q24"
+ },
+ {
+  "same": "C01-Y2026-Q22a",
+  "pq": "Q25"
+ },
+ {
+  "same": "C03-Y2026-Q22b",
+  "pq": "Q25 (OR)"
+ },
+ {
+  "same": "C04-Y2026-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C11-Y2026-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2026-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2026-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C06-Y2026-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C07-Y2026-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C01-Y2026-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C03-Y2026-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C02-Y2026-S13-Q05",
+  "mch": 2,
+  "topic": "Equipotential surfaces and the E-V relation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q5",
+  "model": "E = −∇V: E_x = −∂V/∂x = −2x = −4, E_y = −∂V/∂y = 4y = 4 (V/m). The vector (−4, 4) points up and to the left, at 135° to the +x axis.",
+  "text": "In the x-y plane the potential is V = x^2 − 2y^2 (V in volts, x and y in metres). At the point (2 m, 1 m), what angle does the electric field make with the +x axis?",
+  "opts": [
+   "45°",
+   "90°",
+   "135°",
+   "315°"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C03-Y2026-S13-Q06",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q6",
+  "model": "E = ρJ = ρI/A = 1.7 × 10^-8 × 1.5/(1.7 × 10^-7) = 0.15 V/m.",
+  "text": "A steady current of 1.5 A flows in a copper wire 1 m long with cross-section 1.7 × 10^-7 m^2. Copper's resistivity is 1.7 × 10^-8 Ω m. The electric field inside the wire is",
+  "opts": [
+   "0.15 V/m",
+   "0.30 V/m",
+   "1.5 V/m",
+   "3.0 V/m"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C09-Y2026-S13-Q07",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q7",
+  "model": "n_2/v − n_1/u = (n_2 − n_1)/R with u = −|u|: 1.5/v = 0.5/R − 1/|u|. The image is real (v &gt; 0) only when 1/|u| &lt; 1/(2R), that is |u| &gt; 2R.",
+  "text": "Light from a small object in air falls on a convex spherical glass surface (n = 1.5) of radius of curvature R. A real image forms only if the object distance u satisfies",
+  "opts": [
+   "u &lt; R/2",
+   "R/2 &lt; u &lt; R",
+   "R &lt; u &lt; 2R",
+   "u &gt; 2R"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C12-Y2026-S13-Q08",
+  "mch": 12,
+  "topic": "Energy levels, excitation and ionisation",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q8",
+  "model": "K = ke^2/(2r) and U = −ke^2/r, so U/K = −2 for every orbit.",
+  "text": "In Bohr's model of hydrogen, the ratio of the electron's potential energy to its kinetic energy in the nth orbit is",
+  "opts": [
+   "−1/2",
+   "1/2",
+   "2",
+   "−2"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C08-Y2026-S13-Q09",
+  "mch": 8,
+  "topic": "Ultraviolet, X-rays and gamma rays: production and uses",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q9",
+  "model": "The welding arc gives off a lot of ultraviolet light; the special glass absorbs it.",
+  "text": "Welders wear goggles or face masks with special glass windows to protect their eyes from",
+  "opts": [
+   "infrared rays",
+   "ultraviolet rays",
+   "X-rays",
+   "microwaves"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2026-S13-Q10",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q10",
+  "model": "Loop field at the centre: μ_0I/(2R), into the page (clockwise current). The wire must give the same field out of the page: μ_0I'/(2π·2R) = μ_0I/(2R), so I' = 2πI. A current along +x gives a field out of the page at points above the wire, so I' flows along +x.",
+  "text": "A circular loop of radius R carries current I clockwise (as seen with x to the right, y up and z out of the page). A long straight wire AB lies parallel to the x-axis, 2R below the centre of the loop, in the same plane. For the net field at the centre to be zero, the current in AB must be",
+  "opts": [
+   "2πI along +x",
+   "2πI along −x",
+   "πI along +x",
+   "πI along −x"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C10-Y2026-S13-Q11",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q11",
+  "model": "Interference is a property of all waves: longitudinal and transverse mechanical waves as well as electromagnetic waves.",
+  "text": "Interference is shown by",
+  "opts": [
+   "longitudinal mechanical waves only",
+   "transverse mechanical waves only",
+   "electromagnetic waves only",
+   "all these waves"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C07-Y2026-S13-Q12",
+  "mch": 7,
+  "topic": "Power in AC circuits and power factor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q12",
+  "model": "Z = √(3^2 + (8 − 4)^2) = 5 Ω. cos φ = R/Z = 3/5 = 0.60.",
+  "text": "A series LCR circuit has R = 3 Ω, X_C = 4 Ω and X_L = 8 Ω, connected to a 220 V, 50 Hz supply. Its power factor is",
+  "opts": [
+   "0.30",
+   "0.45",
+   "0.50",
+   "0.60"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C11-Y2026-S13-Q20",
+  "mch": 11,
+  "topic": "Wavelength of electrons accelerated through a voltage",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q20",
+  "model": "λ = h/√(2meV), so V = h^2/(2meλ^2).\nV = (6.6 × 10^-34)^2/(2 × 9 × 10^-31 × 1.6 × 10^-19 × (1.1 × 10^-11)^2) = 4.356 × 10^-67/3.485 × 10^-71 ≈ 1.25 × 10^4 V (12.5 kV).",
+  "text": "Electrons in an electron microscope have a de Broglie wavelength of 0.011 nm. Through what voltage were they accelerated? (e = 1.6 × 10^-19 C, m_e = 9 × 10^-31 kg, h = 6.6 × 10^-34 J s)",
+  "scheme": [
+   [
+    "λ = h/√(2meV)",
+    0.5
+   ],
+   [
+    "Rearranged for V and substituted",
+    0.5
+   ],
+   [
+    "V ≈ 1.25 × 10^4 V",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S13-Q21",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q21",
+  "model": "Binding energy before: 240 × 7.6 = 1824 MeV. After: 2 × 120 × 8.5 = 2040 MeV.\nEnergy released = 2040 − 1824 = 216 MeV.",
+  "text": "A nucleus with A = 240 and binding energy per nucleon 7.6 MeV splits into two nuclei of A = 120 each, with binding energy per nucleon 8.5 MeV. Find the energy released.",
+  "scheme": [
+   [
+    "Initial binding energy 1824 MeV",
+    0.5
+   ],
+   [
+    "Final binding energy 2040 MeV",
+    0.5
+   ],
+   [
+    "Energy released 216 MeV",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C02-Y2026-S13-Q26",
+  "mch": 2,
+  "topic": "Capacitance and the parallel plate capacitor",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q26",
+  "model": "The charge Q = CV stays fixed once the battery is removed.\n(a) C' = kε_0A/(2d) = (1.8/2)C = 0.9C: it decreases.\n(b) E = σ/(kε_0) = E_0/1.8 ≈ 0.56E_0: it decreases (the separation does not matter, the dielectric reduces it).\n(c) U = Q^2/(2C') = U_0/0.9 ≈ 1.11U_0: it increases.",
+  "text": "A parallel plate capacitor of capacitance C is charged to V by a battery. The battery is then disconnected and the plate separation is doubled. A slab of dielectric constant k = 1.8 then fills the whole gap. How do (a) the capacitance, (b) the field between the plates and (c) the stored energy change? Justify each.",
+  "scheme": [
+   [
+    "(a) C' = 0.9C, with reason",
+    1
+   ],
+   [
+    "(b) E reduced by factor 1.8, with reason",
+    1
+   ],
+   [
+    "(c) U = U_0/0.9, increases, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C14-Y2026-S13-Q27",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q27",
+  "model": "(a) Forward: almost no current until about 0.7 V, then the current (mA) rises steeply. Reverse: a tiny, nearly constant current (μA) until the breakdown voltage, where it rises sharply.\n(b)(i) In forward bias, electrons cross from the n-side into the p-side and holes from the p-side into the n-side. On arrival they are minority carriers, so the minority carrier concentration near the junction rises: this is minority carrier injection.\n(ii) The reverse voltage at which the reverse current suddenly rises sharply is the breakdown voltage.",
+  "text": "(a) Draw the V-I characteristic of a silicon diode.<br>(b) Explain (i) minority carrier injection in forward bias, (ii) breakdown voltage in reverse bias.",
+  "scheme": [
+   [
+    "(a) Forward and reverse characteristic",
+    1
+   ],
+   [
+    "(b)(i) Minority carrier injection",
+    1
+   ],
+   [
+    "(ii) Breakdown voltage",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S13-Q28",
+  "mch": 9,
+  "topic": "Microscope and telescope",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/1/3",
+  "pq": "Q28",
+  "model": "(a) With the image at infinity the eye muscles are relaxed, so viewing for a long time causes no strain.\n(b)(i) Telescope: objective L2 (large aperture to gather light and resolve, long focal length for high magnification f_o/f_e); eyepiece L3 (shortest focal length).\n(ii) Microscope: objective L3 (shortest focal length, small aperture), eyepiece L1 (short focal length, next highest power), for high magnification.",
+  "text": "(a) Why is it better to view the final image at infinity rather than at the near point in a microscope or telescope?<br>(b) Three lenses: L1 power 6 D, aperture 1 cm; L2 power 3 D, aperture 8 cm; L3 power 10 D, aperture 1 cm. Which would you choose as objective and eyepiece for the best (i) telescope, (ii) compound microscope? Give reasons.",
+  "scheme": [
+   [
+    "(a) Relaxed eye, no strain",
+    1
+   ],
+   [
+    "(b)(i) Telescope: L2 objective, L3 eyepiece, reason",
+    1
+   ],
+   [
+    "(ii) Microscope: L3 objective, L1 eyepiece, reason",
+    1
+   ]
+  ]
+ }
+]

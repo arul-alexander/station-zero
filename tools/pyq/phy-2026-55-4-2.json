@@ -1,0 +1,364 @@
+[
+ {
+  "same": "C04-Y2026-S41-Q02",
+  "pq": "Q4"
+ },
+ {
+  "same": "C12-Y2026-S41-Q11",
+  "pq": "Q5"
+ },
+ {
+  "same": "C11-Y2026-S41-Q10",
+  "pq": "Q6"
+ },
+ {
+  "same": "C07-Y2026-S41-Q06",
+  "pq": "Q9"
+ },
+ {
+  "same": "C08-Y2026-S41-Q07",
+  "pq": "Q10"
+ },
+ {
+  "same": "C11-Y2026-S41-Q09",
+  "pq": "Q11"
+ },
+ {
+  "same": "C14-Y2026-S41-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C03-Y2026-S41-Q13",
+  "pq": "Q14"
+ },
+ {
+  "same": "C05-Y2026-S41-Q14",
+  "pq": "Q15"
+ },
+ {
+  "same": "C09-Y2026-S41-Q15",
+  "pq": "Q16"
+ },
+ {
+  "same": "C10-Y2026-S41-Q18a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C10-Y2026-S41-Q18b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C14-Y2026-S41-Q21",
+  "pq": "Q18"
+ },
+ {
+  "same": "C01-Y2026-S41-Q17",
+  "pq": "Q21"
+ },
+ {
+  "same": "C04-Y2026-S41-Q23a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C06-Y2026-S41-Q23b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C11-Y2026-S41-Q26",
+  "pq": "Q25"
+ },
+ {
+  "same": "C09-Y2026-S41-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C03-Y2026-S41-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C02-Y2026-S41-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C03-Y2026-S41-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C09-Y2026-S41-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C10-Y2026-S41-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2026-S41-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C07-Y2026-S41-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C14-Y2026-S41-Q28",
+  "pq": "Q23"
+ },
+ {
+  "id": "C03-Y2026-S42-Q01",
+  "mch": 3,
+  "topic": "Ohm's law and resistivity",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q1",
+  "model": "Volume is constant, so R ∝ L^2. Doubling L makes R four times as large: an increase of 300%.",
+  "text": "A wire is slowly stretched until it is twice as long (100% longer). Its resistance increases by",
+  "opts": [
+   "100%",
+   "200%",
+   "300%",
+   "400%"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2026-S42-Q02",
+  "mch": 6,
+  "topic": "Self-inductance and energy in an inductor",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q2",
+  "model": "L = μ_0n^2Al. Cutting it keeps n (turns per length) and A, and halves l, so each half has L/2.",
+  "text": "A long, closely wound solenoid of self-inductance L is cut into two identical halves. The self-inductance of each half is",
+  "opts": [
+   "L/2",
+   "2L",
+   "3L",
+   "4L"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C03-Y2026-S42-Q03",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q3",
+  "model": "Thermal velocities are random and average to zero, so they carry no net charge. Only the drift velocity gives a current: I = neAv_d.",
+  "text": "Which property of the electrons sets the current in a conductor?",
+  "opts": [
+   "Drift velocity only",
+   "Thermal velocity only",
+   "Both drift and thermal velocity",
+   "Neither"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C14-Y2026-S42-Q07",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q7",
+  "model": "The depletion region has almost no free carriers, so it has a very high resistance and takes nearly all the applied voltage.",
+  "text": "In a reverse-biased p-n junction diode, most of the applied voltage drops across",
+  "opts": [
+   "the p-region only",
+   "the n-region only",
+   "the depletion region",
+   "the whole diode equally"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2026-S42-Q08",
+  "mch": 4,
+  "topic": "Torque on a current loop; the loop as a magnetic dipole",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q8",
+  "model": "m = NIA = 100 × 5 × 10^-3 × 300 × 10^-6 = 1.5 × 10^-4 A m^2.",
+  "text": "A coil of 100 closely wound turns with cross-section 300 mm^2 carries 5 mA. The size of its magnetic moment is",
+  "opts": [
+   "6 × 10^-4 A m^2",
+   "3 × 10^-5 A m^2",
+   "1.5 × 10^-4 A m^2",
+   "5 × 10^-5 A m^2"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C11-Y2026-S42-Q12",
+  "mch": 11,
+  "topic": "Experimental laws of the photoelectric effect",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q12",
+  "model": "Intensity sets the number of photons (and the photocurrent), not their energy. The maximum kinetic energy, and so the cut-off potential, stay the same; the photocurrent halves.",
+  "text": "In a photoelectric experiment the intensity of the light is halved while the frequency stays the same. As a result",
+  "opts": [
+   "the cut-off potential rises",
+   "the maximum kinetic energy of the photoelectrons stays the same",
+   "the photocurrent rises",
+   "the cut-off potential falls"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2026-S42-Q19",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q19",
+  "model": "f = −8 cm. Real image: m = −v/u = −2, so v = 2u.\n1/v + 1/u = 1/f: 1/(2u) + 1/u = 3/(2u) = −1/8, so u = −12 cm.\nThe object is 12 cm in front of the mirror (the image is 24 cm in front).",
+  "text": "A concave mirror of radius of curvature 16 cm forms a real image twice the size of the object. Where is the object?",
+  "scheme": [
+   [
+    "f = −8 cm, v = 2u",
+    0.5
+   ],
+   [
+    "Mirror formula",
+    0.5
+   ],
+   [
+    "u = −12 cm",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2026-S42-Q20",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q20",
+  "model": "R = R_0A^(1/3), so the volume is (4/3)πR_0^3A. The mass is about mA (m = mass of a nucleon).\nρ = mA/((4/3)πR_0^3A) = 3m/(4πR_0^3).\nA cancels, so the density is the same for every nucleus (about 2.3 × 10^17 kg/m^3).",
+  "text": "Show that nuclear matter has the same density in all nuclei.",
+  "scheme": [
+   [
+    "R = R_0A^(1/3)",
+    0.5
+   ],
+   [
+    "Mass mA and volume",
+    0.5
+   ],
+   [
+    "ρ = 3m/(4πR_0^3), independent of A",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2026-S42-Q24",
+  "mch": 12,
+  "topic": "Radius and speed of Bohr orbits",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q24",
+  "model": "(a) Centripetal force from Coulomb attraction: mv^2/r = e^2/(4πε_0r^2), and mvr = h/2π.\nEliminating v: r_1 = ε_0h^2/(πme^2) = 8.85 × 10^-12 × (6.63 × 10^-34)^2/(3.14 × 9.1 × 10^-31 × (1.6 × 10^-19)^2) ≈ 5.3 × 10^-11 m.\n(b) v_1 = e^2/(2ε_0h) = (1.6 × 10^-19)^2/(2 × 8.85 × 10^-12 × 6.63 × 10^-34) ≈ 2.2 × 10^6 m/s.",
+  "text": "In Bohr's model of hydrogen, find (a) the radius of the innermost orbit, (b) the electron's speed in it.",
+  "scheme": [
+   [
+    "Force balance and quantisation conditions",
+    1
+   ],
+   [
+    "(a) r_1 ≈ 0.53 Å",
+    1
+   ],
+   [
+    "(b) v_1 ≈ 2.2 × 10^6 m/s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2026-S42-Q26",
+  "mch": 8,
+  "topic": "Radio waves, microwaves and infrared: production and uses",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q26",
+  "model": "Microwaves are short-wavelength radio waves, about 0.1 m down to 1 mm (frequencies of a few GHz).\nThey are produced by special vacuum tubes: klystrons, magnetrons and Gunn diodes.\nUses: radar for aircraft navigation; microwave ovens; satellite and mobile communication; speed guns.",
+  "text": "What are microwaves? How are they produced? Give two uses.",
+  "scheme": [
+   [
+    "What they are (wavelength range)",
+    1
+   ],
+   [
+    "Production",
+    1
+   ],
+   [
+    "Two uses",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2026-S42-Q27",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q27",
+  "model": "(a) Charge = area under the I-t graph = ½ × 0.6 × 0.3 = 0.09 C.\n(b) Q = ΔΦ/R, so ΔΦ = QR = 0.09 × 4 = 0.36 Wb.\n(c) ΔΦ = BA, so B = 0.36/(5 × 10^-4) = 720 T.",
+  "text": "A rectangular loop of area 5 cm^2 and resistance 4 Ω is pulled out of a region of uniform field normal to its plane. The induced current falls linearly from 0.3 A at t = 0 to zero at t = 0.6 s. Find (a) the total charge through the loop, (b) the change in flux, (c) the field strength.",
+  "scheme": [
+   [
+    "(a) Q = 0.09 C",
+    1
+   ],
+   [
+    "(b) ΔΦ = QR = 0.36 Wb",
+    1
+   ],
+   [
+    "(c) B = 720 T",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2026-S42-Q28",
+  "mch": 3,
+  "topic": "Kirchhoff's rules",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/4/2",
+  "pq": "Q28",
+  "model": "(a) Junction rule: conservation of charge. Loop rule: conservation of energy.\n(b) Take V_Q = 0 and V_P = x. Currents leaving P: left branch (x + 6)/3, right branch (x − 9)/5, middle x/1.\nJunction rule: (x + 6)/3 + (x − 9)/5 + x = 0, so 5x + 30 + 3x − 27 + 15x = 0, 23x = −3, x = −3/23 V.\nCurrent in 1 Ω = 3/23 A ≈ 0.13 A, flowing from Q to P (P is below Q in potential).",
+  "text": "(a) Kirchhoff's two rules rest on the conservation of two quantities. Name them.<br>(b) Find the size and direction of the current in the 1 Ω resistor.<br>Circuit: junctions P (top) and Q (bottom) are joined by a 1 Ω resistor. Left branch: from P a 6 V cell (negative terminal at P) goes to the top-left corner, then down the left side and through a 3 Ω resistor to Q. Right branch: from P a 2 Ω resistor goes to the top-right corner, then a 9 V cell (positive terminal at the top) down the right side, then a 3 Ω resistor back to Q. The cells have no internal resistance.",
+  "scheme": [
+   [
+    "(a) Charge and energy",
+    1
+   ],
+   [
+    "(b) Loop or junction equations",
+    1
+   ],
+   [
+    "3/23 A, from Q to P",
+    1
+   ]
+  ]
+ }
+]

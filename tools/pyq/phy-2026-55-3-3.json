@@ -1,0 +1,361 @@
+[
+ {
+  "same": "C08-Y2026-S31-Q03",
+  "pq": "Q1"
+ },
+ {
+  "same": "C14-Y2026-S31-Q11",
+  "pq": "Q3"
+ },
+ {
+  "same": "C09-Y2026-S31-Q04",
+  "pq": "Q6"
+ },
+ {
+  "same": "C13-Y2026-S31-Q10",
+  "pq": "Q8"
+ },
+ {
+  "same": "C11-Y2026-S31-Q08",
+  "pq": "Q11"
+ },
+ {
+  "same": "C13-Y2026-S31-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C11-Y2026-S31-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C03-Y2026-S31-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2026-S31-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2026-S21-Q17",
+  "pq": "Q17"
+ },
+ {
+  "same": "C13-Y2026-S31-Q19",
+  "pq": "Q18"
+ },
+ {
+  "same": "C03-Y2026-S31-Q17a",
+  "pq": "Q20"
+ },
+ {
+  "same": "C03-Y2026-S31-Q17b",
+  "pq": "Q20 (OR)"
+ },
+ {
+  "same": "C08-Y2026-S31-Q25",
+  "pq": "Q22"
+ },
+ {
+  "same": "C14-Y2026-S31-Q28",
+  "pq": "Q24"
+ },
+ {
+  "same": "C03-Y2026-S31-Q22",
+  "pq": "Q25"
+ },
+ {
+  "same": "C04-Y2026-S31-Q23a",
+  "pq": "Q26"
+ },
+ {
+  "same": "C04-Y2026-S31-Q23b",
+  "pq": "Q26 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S31-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C04-Y2026-S31-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C09-Y2026-S31-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C10-Y2026-S31-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S31-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2026-S31-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2026-S31-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C06-Y2026-S31-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C10-Y2026-S33-Q02",
+  "mch": 10,
+  "topic": "Refraction of plane waves; wavelength in a medium",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q2",
+  "model": "Frequency is fixed by the source and does not change on reflection or refraction. The refracted light is slower and has a shorter wavelength, and the intensity is shared.",
+  "text": "A monochromatic ray in air strikes a glass slab and is partly reflected and partly refracted. The reflected and refracted light have the same",
+  "opts": [
+   "wavelength",
+   "frequency",
+   "intensity",
+   "speed"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C06-Y2026-S33-Q04",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q4",
+  "model": "The area vector is L^2 k̂, so Φ = B·A = 4B_0L^2. Only the z-component passes through the loop.",
+  "text": "A square loop of side L lies in the x-y plane in a magnetic field B = B_0(2î + 3ĵ + 4k̂). The flux through the loop is",
+  "opts": [
+   "√29 B_0L^2",
+   "4B_0L^2",
+   "3B_0L^2",
+   "2B_0L^2"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C01-Y2026-S33-Q05",
+  "mch": 1,
+  "topic": "Dipole in a uniform electric field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q5",
+  "model": "U = −p·E. Before: U_1 = −2.54 × 10^-28 × 2 × 1000 = −5.08 × 10^-25 J. After: U_2 = −2.54 × 10^-28 × (−3) × 1000 = +7.62 × 10^-25 J.\nW = U_2 − U_1 = 1.27 × 10^-24 J.",
+  "text": "A dipole p = (2.54 × 10^-28 C m)(2î + 3ĵ) sits in a field E = 1000î N/C. An external agent turns it until p = (2.54 × 10^-28 C m)(−3î + 2ĵ). The work done by the agent is",
+  "opts": [
+   "2.54 × 10^-25 J",
+   "1.27 × 10^-24 J",
+   "1.02 × 10^-23 J",
+   "2.29 × 10^-26 J"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C14-Y2026-S33-Q07",
+  "mch": 14,
+  "topic": "Diode in forward and reverse bias",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q7",
+  "model": "Forward bias opposes the built-in field and lowers the barrier; reverse bias raises it. So curve 3 is forward bias and curve 1 is reverse bias.",
+  "text": "V_0 is the barrier potential of an unbiased p-n junction. Curve 1 shows the junction with a barrier higher than V_0, and curve 3 with a barrier lower than V_0. Which is correct?",
+  "opts": [
+   "Curves 1 and 3 are both forward bias.",
+   "Curve 3 is forward bias and curve 1 is reverse bias.",
+   "Curve 1 is forward bias and curve 3 is reverse bias.",
+   "Curves 1 and 3 are both reverse bias."
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2026-S33-Q09",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q9",
+  "model": "sin C = 1/n, and n is larger for shorter wavelengths. Blue and green have a larger n than yellow, so a smaller critical angle: they are totally reflected too. Red has a larger critical angle and passes out.",
+  "text": "A yellow ray is just totally internally reflected at an interface. It is replaced in turn by blue, green and red light at the same angle of incidence. Then",
+  "opts": [
+   "only blue is totally reflected",
+   "only red is totally reflected",
+   "green and blue are both totally reflected",
+   "none of them is totally reflected"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C12-Y2026-S33-Q10",
+  "mch": 12,
+  "topic": "De Broglie's explanation of quantised orbits",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q10",
+  "model": "2πr_n = nλ_n with r_n ∝ n^2, so λ_n ∝ n. λ_1/λ_3 = 1/3.",
+  "text": "The ratio of the de Broglie wavelengths of the electron in the first and third orbits of hydrogen is",
+  "opts": [
+   "1/√3",
+   "√3",
+   "3",
+   "1/3"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C10-Y2026-S33-Q12",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q12",
+  "model": "Constructive interference needs the waves in phase: φ = 2nπ.",
+  "text": "In Young's double-slit experiment, the phase difference between the two waves at a bright fringe is (n an integer)",
+  "opts": [
+   "2nπ",
+   "2nπ + π/4",
+   "2nπ + π/2",
+   "2nπ + π"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C11-Y2026-S33-Q19",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q19",
+  "model": "K_max = ½mv^2 = 0.5 × 9.1 × 10^-31 × (6.63 × 10^5)^2 ≈ 2.0 × 10^-19 J.\nhν = 6.63 × 10^-34 × 5 × 10^14 = 3.32 × 10^-19 J.\nhν_0 = hν − K_max = 1.32 × 10^-19 J, so ν_0 = 1.32 × 10^-19/6.63 × 10^-34 ≈ 2.0 × 10^14 Hz.",
+  "text": "Light of frequency 5.0 × 10^14 Hz falls on a metal and the fastest photoelectrons move at 6.63 × 10^5 m/s. Find the threshold frequency of the metal.",
+  "scheme": [
+   [
+    "hν = hν_0 + ½mv^2",
+    0.5
+   ],
+   [
+    "Substitution",
+    0.5
+   ],
+   [
+    "ν_0 ≈ 2 × 10^14 Hz",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2026-S33-Q21",
+  "mch": 10,
+  "topic": "Coherent sources and superposition",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q21",
+  "model": "(a) At the centre the path difference is zero, so the total phase difference is π: the waves cancel and the central fringe becomes dark. Bright and dark fringes swap places; the fringe width is unchanged.\n(b) There is no interference; the open slit gives a single-slit diffraction pattern: a wide central bright band with weaker side bands, and less intensity at the centre.",
+  "text": "In Young's double-slit experiment the central fringe is bright. What happens if (a) the light from slits S_1 and S_2 starts with a phase difference of π, (b) one slit is closed? Justify.",
+  "scheme": [
+   [
+    "(a) Centre dark, with reason",
+    1
+   ],
+   [
+    "(b) Single-slit diffraction pattern, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S33-Q23",
+  "mch": 9,
+  "topic": "Refraction through a prism",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q23",
+  "model": "Symmetric passage means minimum deviation: i = e = 45°, r_1 = r_2 = A/2 = 30°.\n(a) δ_m = i + e − A = 45° + 45° − 60° = 30°.\n(b) μ = sin i/sin r = sin 45°/sin 30° = (1/√2)/(1/2) = √2 ≈ 1.41.",
+  "text": "A ray hits one face of an equilateral prism at 45° and passes through it symmetrically. Find (a) the angle of minimum deviation, (b) the refractive index.",
+  "scheme": [
+   [
+    "r = A/2 = 30°",
+    0.5
+   ],
+   [
+    "(a) δ_m = 2i − A",
+    0.5
+   ],
+   [
+    "δ_m = 30°",
+    0.5
+   ],
+   [
+    "(b) μ = sin i/sin r",
+    0.5
+   ],
+   [
+    "μ = √2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C06-Y2026-S33-Q27",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q27",
+  "model": "Faraday's law: the emf induced in a circuit equals the rate of change of magnetic flux through it, ε = −dΦ/dt.\nSince Φ = BA cos θ, any of these induces an emf:\n1. Changing B: moving a magnet towards or away from a coil, or changing the current in a nearby coil.\n2. Changing the area: sliding a rod on rails in a field, or shrinking a loop.\n3. Changing the orientation θ: rotating a coil in a field (AC generator).",
+  "text": "State Faraday's law of electromagnetic induction. Briefly describe two ways of producing an induced emf.",
+  "scheme": [
+   [
+    "Statement of Faraday's law",
+    1
+   ],
+   [
+    "Method 1",
+    1
+   ],
+   [
+    "Method 2",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2026-S33-Q28",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/3/3",
+  "pq": "Q28",
+  "model": "At closest approach K = kZe q/r, so r = kZeq/K.\nDeuteron: q = e, m = 2u. Alpha: q = 2e, m = 4u.\n(a) Same v: K = ½mv^2, so r ∝ q/m. Deuteron: 1/2; alpha: 2/4 = 1/2. Ratio r_d : r_α = 1 : 1.\n(b) Same p: K = p^2/(2m), so r ∝ qm. Deuteron: 1 × 2 = 2; alpha: 2 × 4 = 8. Ratio r_d : r_α = 1 : 4.",
+  "text": "A deuteron and an alpha particle are fired head-on, one at a time, at the same target nucleus. Find the ratio of their distances of closest approach when they have (a) the same speed, (b) the same momentum.",
+  "scheme": [
+   [
+    "r = kZeq/K",
+    1
+   ],
+   [
+    "(a) Ratio 1 : 1",
+    1
+   ],
+   [
+    "(b) Ratio 1 : 4",
+    1
+   ]
+  ]
+ }
+]

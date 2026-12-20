@@ -1,0 +1,370 @@
+[
+ {
+  "same": "C14-Y2026-S51-Q11",
+  "pq": "Q2"
+ },
+ {
+  "same": "C08-Y2026-S51-Q06",
+  "pq": "Q4"
+ },
+ {
+  "same": "C07-Y2026-S51-Q05",
+  "pq": "Q6"
+ },
+ {
+  "same": "C12-Y2026-S51-Q10",
+  "pq": "Q7"
+ },
+ {
+  "same": "C07-Y2026-S51-Q12",
+  "pq": "Q8"
+ },
+ {
+  "same": "C10-Y2026-S51-Q14",
+  "pq": "Q13"
+ },
+ {
+  "same": "C13-Y2026-S51-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C11-Y2026-S51-Q16",
+  "pq": "Q15"
+ },
+ {
+  "same": "C06-Y2026-S51-Q13",
+  "pq": "Q16"
+ },
+ {
+  "same": "C14-Y2026-S51-Q21",
+  "pq": "Q20"
+ },
+ {
+  "same": "C03-Y2026-S51-Q17a",
+  "pq": "Q21"
+ },
+ {
+  "same": "C03-Y2026-S51-Q17b",
+  "pq": "Q21 (OR)"
+ },
+ {
+  "same": "C11-Y2026-S51-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "C13-Y2026-S51-Q26a",
+  "pq": "Q27"
+ },
+ {
+  "same": "C12-Y2026-S51-Q26b",
+  "pq": "Q27 (OR)"
+ },
+ {
+  "same": "C02-Y2026-S51-Q29",
+  "pq": "Q29"
+ },
+ {
+  "same": "C10-Y2026-S51-Q30",
+  "pq": "Q30"
+ },
+ {
+  "same": "C10-Y2026-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2026-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C03-Y2026-S51-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C03-Y2026-S51-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C04-Y2026-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C04-Y2026-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "same": "C14-Y2026-S51-Q28",
+  "pq": "Q24"
+ },
+ {
+  "same": "C04-Y2026-S51-Q23",
+  "pq": "Q28"
+ },
+ {
+  "id": "C11-Y2026-S53-Q01",
+  "mch": 11,
+  "topic": "Photons: energy and number",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q1",
+  "model": "The photon's momentum reverses, so Δp = 2h/λ = 2 × 6.63 × 10^-34/(5 × 10^-7) = 2.65 × 10^-27 kg m/s.",
+  "text": "A photon of wavelength 500 nm strikes a perfectly reflecting surface normally and bounces back. The momentum given to the surface is",
+  "opts": [
+   "3.87 × 10^-43 kg m/s",
+   "2.5 × 10^-30 kg m/s",
+   "2.65 × 10^-27 kg m/s",
+   "1.33 × 10^-27 kg m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2026-S53-Q03",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q3",
+  "model": "Φ_1 = BA = 0.4 × 0.25 = 0.10 Wb. After turning 60°: Φ_2 = BA cos 60° = 0.05 Wb. ε = ΔΦ/Δt = 0.05/0.2 = 0.25 V.\nNote: none of the board's printed options (5 V, 3.5 V, 2.5 V, 0) was correct and CBSE gave the mark to everyone who attempted it; option C here is corrected to 0.25 V.",
+  "text": "A square loop of side 0.50 m lies in a uniform 0.4 T field perpendicular to its plane. It is turned through 60° in 0.2 s. The average emf induced is",
+  "opts": [
+   "5 V",
+   "3.5 V",
+   "0.25 V",
+   "zero"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C04-Y2026-S53-Q05",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q5",
+  "model": "r = mv/(qB), so r ∝ 1/B: a falling curve (rectangular hyperbola) that approaches the B axis.",
+  "text": "A charged particle moves at constant speed v on a circle of radius r in a uniform field B. Which graph shows how r varies with B?",
+  "opts": [
+   "A straight line rising from the origin",
+   "A falling curve, r ∝ 1/B",
+   "A horizontal line",
+   "A straight line falling to zero"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C01-Y2026-S53-Q09",
+  "mch": 1,
+  "topic": "Superposition and forces between multiple charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q9",
+  "model": "The fields of the two −q charges at M are equal and opposite, so they cancel. AM = √(2l^2 − l^2) = l. The field of 2q is (1/4πε_0)(2q/l^2) = q/(2πε_0l^2), pointing away from A, that is along AM.",
+  "text": "Triangle ABC has base BC = 2l and AB = AC = l√2. Charges −q sit at B and C, and +2q at A. The net electric field at M, the midpoint of BC, is",
+  "opts": [
+   "q/(4πε_0l^2) along MA",
+   "q/(πε_0l^2) along AM",
+   "q/(2πε_0l^2) along AM",
+   "zero"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C13-Y2026-S53-Q10",
+  "mch": 13,
+  "topic": "Mass defect and binding energy",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q10",
+  "model": "A spontaneous decay releases energy, so mass is lost: M_X &gt; M_Y + M_Z.",
+  "text": "In the spontaneous nuclear reaction X → Y + Z, with nuclear masses M_X, M_Y and M_Z, which relation holds?",
+  "opts": [
+   "M_X − M_Z &lt; M_Y",
+   "M_X − M_Y &lt; M_Z",
+   "M_X &gt; M_Y + M_Z",
+   "M_X &lt; M_Y + M_Z"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C02-Y2026-S53-Q11",
+  "mch": 2,
+  "topic": "Electric potential and potential of point charges",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q11",
+  "model": "The potential at R and at S is the same (same distances from the same charges), so W = q(V_S − V_R) = 0.",
+  "text": "Points R and S are each at the same distance from a charge +Q and from a charge −2Q. The work done in moving a charge −Q from R to S is",
+  "opts": [
+   "zero",
+   "−Q^2/(4πε_0d)",
+   "Q^2/(4πε_0d)",
+   "3Q^2/(4πε_0d)"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C13-Y2026-S53-Q12",
+  "mch": 13,
+  "topic": "Size and density of the nucleus",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q12",
+  "model": "R = R_0A^(1/3) = 1.2 × 125^(1/3) = 1.2 × 5 = 6.0 fm. (The board paper did not give R_0 and gave the mark to all who attempted.)",
+  "text": "Taking R_0 = 1.2 fm, the radius of a nucleus of mass number 125 is",
+  "opts": [
+   "6.0 fm",
+   "30 fm",
+   "72 fm",
+   "150 fm"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C06-Y2026-S53-Q17",
+  "mch": 6,
+  "topic": "Lenz's law and conservation of energy",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q17",
+  "model": "The flux through the ring increases, so a current is induced. By Lenz's law it opposes the change: the ring's face nearer the magnet becomes a N pole (current anticlockwise as seen from the magnet).\nLike poles repel, so the ring is pushed away from the magnet and swings away (moving in the same direction as the magnet).",
+  "text": "A light copper ring hangs freely from a light string. A bar magnet, held horizontally along the ring's axis with its N pole facing the ring, is moved towards it. What happens to the ring? Explain.",
+  "scheme": [
+   [
+    "Induced current opposes the approach (Lenz)",
+    1
+   ],
+   [
+    "Ring is repelled and moves away",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C09-Y2026-S53-Q18",
+  "mch": 9,
+  "topic": "Total internal reflection and critical angle",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q18",
+  "model": "The ray passes AB undeviated and meets the hypotenuse AC at an angle of incidence of 45°.\n(i) μ = √2: sin C = 1/√2, C = 45°. The angle of incidence equals C, so the ray just grazes along AC (refraction angle 90°).\n(ii) μ = √3: sin C = 1/√3, C ≈ 35.3°. 45° &gt; C, so the ray is totally internally reflected at AC, turns through 90°, meets BC normally and leaves undeviated.",
+  "text": "Prism ABC has a right-angled isosceles base: the right angle at B and 45° at A. A ray enters face AB normally. Trace its path when the refractive index is (i) √2, (ii) √3.",
+  "scheme": [
+   [
+    "(i) C = 45°, ray grazes along AC, with diagram",
+    1
+   ],
+   [
+    "(ii) C ≈ 35°, total internal reflection, exits BC normally, with diagram",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C10-Y2026-S53-Q19",
+  "mch": 10,
+  "topic": "Refraction of plane waves; wavelength in a medium",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q19",
+  "model": "Reflection and refraction happen because the light makes the charges of the medium oscillate, and they re-emit at the frequency they are driven at. So frequency cannot change.\nThe speed of light differs in the second medium. Since λ = v/ν with ν fixed, the refracted wavelength changes. The reflected light stays in the first medium at the same speed, so its wavelength is unchanged.",
+  "text": "When monochromatic light hits a boundary between two media, the reflected and refracted light keep the frequency of the incident light, but the refracted light has a different wavelength. Explain why.",
+  "scheme": [
+   [
+    "Frequency set by the source/forced oscillations",
+    1
+   ],
+   [
+    "Speed changes in the new medium, so λ = v/ν changes",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2026-S53-Q22",
+  "mch": 8,
+  "topic": "Displacement current",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q22",
+  "model": "Displacement current: I_d = ε_0 dΦ_E/dt, a current linked with a changing electric field rather than moving charges.\nAmpere-Maxwell law: ∮B·dl = μ_0(i_c + ε_0 dΦ_E/dt).\nTake a loop round the wire: a flat surface on it is crossed by the conduction current i. A surface through the gap is crossed by no charges, but the field there is E = q/(ε_0A), so ε_0 dΦ_E/dt = dq/dt = i.\nBoth surfaces give the same right-hand side, μ_0i: the total current (conduction plus displacement) is continuous and has the same value everywhere in the circuit.",
+  "text": "What is displacement current? A capacitor is being charged by a battery. Show that the Ampere-Maxwell law makes the current continuous and the same throughout the circuit.",
+  "scheme": [
+   [
+    "Definition of displacement current",
+    1
+   ],
+   [
+    "Ampere-Maxwell law",
+    0.5
+   ],
+   [
+    "I_d = i in the gap, current continuous",
+    1.5
+   ]
+  ]
+ },
+ {
+  "id": "C07-Y2026-S53-Q23",
+  "mch": 7,
+  "topic": "Transformers",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q23",
+  "model": "(a) No. A steady dc produces a constant flux, so no emf is induced in the secondary.\n(b) Yes. Feed the input to the winding with more turns and take the output from the one with fewer turns.\n(c) No. When the voltage is stepped up the current is stepped down in the same ratio (V_pI_p = V_sI_s for an ideal transformer), so the power out is not more than the power in.",
+  "text": "(a) Can a transformer step a dc supply up or down?<br>(b) Can a step-up transformer work as a step-down transformer?<br>(c) Does a step-up transformer break the law of conservation of energy? Justify each answer.",
+  "scheme": [
+   [
+    "(a) No, with reason",
+    1
+   ],
+   [
+    "(b) Yes, with reason",
+    1
+   ],
+   [
+    "(c) No, with reason",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C01-Y2026-S53-Q25",
+  "mch": 1,
+  "topic": "Field of a dipole on axial and equatorial lines",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2026 · 55/5/3",
+  "pq": "Q25",
+  "model": "(a) p = q × 2a = 2.5 × 10^-7 × 0.30 = 7.5 × 10^-8 C m, pointing from the negative to the positive charge: along −z.\n(b) Each charge is 0.15 m from the origin. The +q field points away from +q (towards +z); the −q field points towards −q (also +z). They add:\nE = 2 × 9 × 10^9 × 2.5 × 10^-7/(0.15)^2 = 2 × 10^5 N/C, along +z.",
+  "text": "Charges q_1 = 2.5 × 10^-7 C and q_2 = −2.5 × 10^-7 C sit at (0, 0, −15 cm) and (0, 0, 15 cm). Find (a) the dipole moment of the system, (b) the size and direction of the electric field at the origin.",
+  "scheme": [
+   [
+    "(a) p = 7.5 × 10^-8 C m",
+    0.5
+   ],
+   [
+    "along −z",
+    0.5
+   ],
+   [
+    "(b) Each field 10^5 N/C",
+    1
+   ],
+   [
+    "Total 2 × 10^5 N/C along +z",
+    1
+   ]
+  ]
+ }
+]

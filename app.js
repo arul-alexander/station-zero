@@ -10,7 +10,7 @@
   const KEY = TRIAL ? 'stationzero.trial' : 'stationzero.v1';
   const BRAND = (document.getElementById('brand-name') || {}).textContent || 'Board Ready 12';
   /* Theme: light, dark or the device setting. Saved per device (not synced): a shared family PC may differ from a phone. */
-  function applyTheme() { const t = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dark ? '#0f1522' : '#ffffff'; }
+  function applyTheme() { const t = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.dataset.theme = dark ? 'dark' : 'light'; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dark ? '#262421' : '#ffffff'; }
   applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
   /* Header switch: one tap flips between light and dark (an explicit choice). Settings still offers Match this device. */
   function themeButton() { const b = document.getElementById('theme-btn'); if (!b) return; const dark = document.documentElement.dataset.theme === 'dark'; const next = dark ? 'light' : 'dark'; b.setAttribute('aria-label', 'Switch to ' + next + ' theme'); b.title = 'Switch to ' + next + ' theme'; b.querySelector('.tlabel').textContent = dark ? 'Light' : 'Dark'; const sel = document.getElementById('theme'); if (sel) sel.value = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })(); }
@@ -1358,11 +1358,11 @@ Result: ${a.correct ? 'answered correctly' + (a.hints || a.tries > 1 ? ' but nee
     /* All four papers, earliest exam first */
     const subs = Object.values(SUBJECTS).sort((a, b) => (examFor(a) || 9e15) - (examFor(b) || 9e15));
     return `<div class="grid four">${subs.map(sub => { const st = subjectStats(sub); const d = st.days;
-      /* The ring fills as the exam approaches, over a 120 day run-in */
-      const col = d == null ? '#d0d8e5' : d <= 14 ? '#e0605e' : d <= 45 ? '#e3a52d' : '#4f7cf0';
+      /* The ring fills as the exam approaches, over a 120 day run-in; ring and tried bar use the subject's colour */
+      const col = d == null ? '#d0d8e5' : SUBCOL[sub.id];
       return `<div class="card tracker${sub === SUB ? ' cur' : ''}"><div>${ring(d == null ? 0 : 100 - Math.min(100, Math.max(0, d) / 120 * 100), d == null ? '–' : d < 0 ? 'Done' : String(d), d == null ? 'no date' : d < 0 ? '' : d === 1 ? 'day to go' : 'days to go', col)}</div>
         <div class="tracker-body"><h3>${sub.name}</h3><p class="small mute">${examDate(sub) ? 'Paper on ' + new Date(examDate(sub) + 'T00:00:00').toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Exam date not set'}</p>
-        ${pbar('Topics tried', st.seen, st.total, '#4f7cf0')}${pbar('Topics secure', st.secure, st.total, '#26a066')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ef8a2b')}</div></div>`; }).join('')}</div>`;
+        ${pbar('Topics tried', st.seen, st.total, SUBCOL[sub.id])}${pbar('Topics secure', st.secure, st.total, '#26a066')}${pbar('High relevance topics secure', st.highSecure, st.high, '#ef8a2b')}</div></div>`; }).join('')}</div>`;
   }
   /* Exam calendar: one small month grid per month from today to the last paper. Exam days carry the subject colour,
      past days fade, today is ringed. Above it, a bar splits the run-in into the gaps between papers. */

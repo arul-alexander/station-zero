@@ -545,3 +545,32 @@ h1{letter-spacing:-.02em}
 @media (prefers-reduced-motion:reduce){.top,#subj button,.card,#nav button{transition:none}}
 /* The subject you are in stands out among the four countdown cards */
 .card.tracker.cur{border-color:var(--sub-solid);box-shadow:0 0 0 1px var(--sub-solid),var(--sh)}
+
+/* ---------- v64: dark theme moves to warm charcoal (in the spirit of chess.com), not navy ---------- */
+[data-theme=dark]{--bg:#302e2b;--panel:#262421;--panel2:#3a3733;--line:#3f3c38;--line2:#4e4a45;
+  --ink:#f1efec;--mute:#bab6b0;--faint:#8f8a83;
+  --accent:#7b9bff;--accent-d:#a9bcff;--accent-t:#2f3244;
+  --good:#81b64c;--good-t:#2c3324;--warn:#e8b44a;--warn-t:#3a3220;--bad:#f07368;--bad-t:#3b2724;
+  --sh:0 1px 2px rgba(0,0,0,.35),0 3px 10px rgba(0,0,0,.2)}
+[data-theme=dark] body[data-sub=chem]{--accent:#3cc79f;--accent-d:#86e0c5;--accent-t:#25362f}
+[data-theme=dark] body[data-sub=cs]{--accent:#a88aff;--accent-d:#cbb8ff;--accent-t:#332d44}
+[data-theme=dark] body[data-sub=math]{--accent:#ff9455;--accent-d:#ffb88f;--accent-t:#3d2c21}
+[data-theme=dark] .top,[data-theme=dark] #nav{background:#211f1c}
+[data-theme=dark] .top{background:color-mix(in srgb,#211f1c 94%,transparent)}
+@media (max-width:700px){[data-theme=dark] #nav{background:rgba(33,31,28,.97)}}
+[data-theme=dark] .card{background:var(--panel)}
+[data-theme=dark] #subj{background:#2b2926;border-color:var(--line)}
+[data-theme=dark] #nav button:hover{background:#2f2c29}
+[data-theme=dark] #nav button.on{background:color-mix(in srgb,var(--sub-solid) 22%,#211f1c);color:#fff}
+[data-theme=dark] .b-M{background:#2f3244;color:#b4c2ff}[data-theme=dark] .b-L{background:#34312d;color:#bab6b0}[data-theme=dark] .b-H{background:#43301f;color:#ffbf91}
+[data-theme=dark] .t-Developing{background:#2f3244;color:#a9bcff}
+[data-theme=dark] .tag.pyq{background:#263540;color:#9fd0f0}
+[data-theme=dark] .tag{color:#d6d2cc}
+[data-theme=dark] .hint,[data-theme=dark] .hook,[data-theme=dark] .gbanner{border-color:#5b4c2a}
+[data-theme=dark] .gbanner.trial{border-color:#46573a}
+[data-theme=dark] .feedback.ok{border-color:#46573a}[data-theme=dark] .feedback.no{border-color:#6a3a35}
+[data-theme=dark] .card.fix{background:#3a3220}
+[data-theme=dark] .cbar-track i.cov,[data-theme=dark] .key.cov{background:#4e4a45}
+[data-theme=dark] #toast{background:#f1efec;color:#262421}
+[data-theme=dark] .iconbtn{background:#2b2926}
+[data-theme=dark] ::selection{background:color-mix(in srgb,var(--sub-solid) 45%,transparent)}

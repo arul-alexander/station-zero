@@ -1,0 +1,1093 @@
+[
+{
+"id": "MA03-Y2024-S21-Q01",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q1",
+"text": "The sum of all the elements of a \\(3\\times3\\) scalar matrix is 9. The product of all its elements is",
+"model": "A scalar matrix is \\(kI\\): the diagonal sum \\(3k=9\\) gives \\(k=3\\), and the six off-diagonal entries are 0. So the product of all nine entries is 0.",
+"opts": [
+"0",
+"9",
+"27",
+"729"
+],
+"ans": 0
+},
+{
+"id": "MA01-Y2024-S21-Q02",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q2",
+"text": "\\(f:\\mathbb R^+\\to[-5,\\infty)\\), \\(f(x)=9x^2+6x-5\\), where \\(\\mathbb R^+\\) is the set of non-negative reals. Then \\(f\\) is",
+"model": "\\(f(x)=(3x+1)^2-6\\). For \\(x\\ge0\\), \\(3x+1\\ge1\\) and it grows, so \\(f\\) is one-one, starts at \\(f(0)=-5\\) and takes every value above it: onto \\([-5,\\infty)\\). Bijective.",
+"opts": [
+"one-one only",
+"onto only",
+"bijective",
+"neither one-one nor onto"
+],
+"ans": 2
+},
+{
+"id": "MA04-Y2024-S21-Q03",
+"ch": 304,
+"leaf": "properties",
+"mch": 304,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q3",
+"text": "\\(\\begin{vmatrix}-a&b&c\\\\a&-b&c\\\\a&b&-c\\end{vmatrix}=kabc\\). Find \\(k\\).",
+"model": "Take \\(a,b,c\\) out of the columns: \\(abc\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}=abc\\,[-1(0)-1(-2)+1(2)]=4abc\\).",
+"opts": [
+"0",
+"1",
+"2",
+"4"
+],
+"ans": 3
+},
+{
+"id": "MA05-Y2024-S21-Q04",
+"ch": 305,
+"leaf": "continuity",
+"mch": 305,
+"topic": "continuity",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q4",
+"text": "The number of points of discontinuity of \\(f(x)=\\begin{cases}|x|+3,&x\\le-3\\\\-2x,&-3<x<3\\\\6x+2,&x\\ge3\\end{cases}\\) is",
+"model": "At \\(x=-3\\): \\(|{-3}|+3=6\\) and \\(-2(-3)=6\\), so \\(f\\) is continuous. At \\(x=3\\): left limit \\(-6\\), \\(f(3)=20\\), a break. Elsewhere each piece is continuous. One point. (The printed paper dropped the modulus in the first piece, which would give 2 breaks; the board key of 1 matches the NCERT function used here.)",
+"opts": [
+"0",
+"1",
+"2",
+"infinite"
+],
+"ans": 1
+},
+{
+"id": "MA06-Y2024-S21-Q05",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q5",
+"text": "The function \\(f(x)=x^3-3x^2+12x-18\\) is",
+"model": "\\(f'(x)=3x^2-6x+12=3[(x-1)^2+3]>0\\) for all \\(x\\).",
+"opts": [
+"strictly decreasing on \\(\\mathbb R\\)",
+"strictly increasing on \\(\\mathbb R\\)",
+"neither strictly increasing nor strictly decreasing on \\(\\mathbb R\\)",
+"strictly decreasing on \\((-\\infty,0)\\)"
+],
+"ans": 1
+},
+{
+"id": "MA07-Y2024-S21-Q06",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q6",
+"text": "\\(\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin x-\\cos x}{1+\\sin x\\cos x}\\,dx=\\)",
+"model": "Replace \\(x\\) by \\(\\frac\\pi2-x\\): the integrand becomes its own negative while the integral is unchanged, so \\(I=-I\\) and \\(I=0\\).",
+"opts": [
+"\\(\\pi\\)",
+"0",
+"\\(\\displaystyle\\int_0^{\\pi/2}\\frac{2\\sin x}{1+\\sin x\\cos x}\\,dx\\)",
+"\\(\\dfrac{\\pi^2}4\\)"
+],
+"ans": 1
+},
+{
+"id": "MA09-Y2024-S21-Q07",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q7",
+"text": "\\(\\dfrac{dy}{dx}=F(x,y)\\) is NOT a homogeneous differential equation if \\(F(x,y)\\) is",
+"model": "The others depend only on \\(\\frac yx\\) (degree 0). \\(\\cos x\\) changes when \\(x,y\\) are both scaled by \\(\\lambda\\), so (A) is not homogeneous.",
+"opts": [
+"\\(\\cos x-\\sin\\left(\\dfrac yx\\right)\\)",
+"\\(\\dfrac yx\\)",
+"\\(\\dfrac{x^2+y^2}{xy}\\)",
+"\\(\\cos^2\\left(\\dfrac xy\\right)\\)"
+],
+"ans": 0
+},
+{
+"id": "MA10-Y2024-S21-Q08",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q8",
+"text": "For any two vectors \\(\\vec a\\) and \\(\\vec b\\), which statement is always true?",
+"model": "\\(\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta\\) and \\(\\cos\\theta\\le1\\). Equality holds for parallel vectors, so (D) is not always true.",
+"opts": [
+"\\(\\vec a\\cdot\\vec b\\ge|\\vec a||\\vec b|\\)",
+"\\(\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\)",
+"\\(\\vec a\\cdot\\vec b\\le|\\vec a||\\vec b|\\)",
+"\\(\\vec a\\cdot\\vec b<|\\vec a||\\vec b|\\)"
+],
+"ans": 2
+},
+{
+"id": "MA11-Y2024-S21-Q09",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q9",
+"text": "The foot of the perpendicular from \\((0,1,2)\\) to the \\(x\\)-axis is",
+"model": "The foot from \\((x,y,z)\\) to the \\(x\\)-axis is \\((x,0,0)\\). Here \\(x=0\\).",
+"opts": [
+"\\((1,0,0)\\)",
+"\\((2,0,0)\\)",
+"\\((\\sqrt5,0,0)\\)",
+"\\((0,0,0)\\)"
+],
+"ans": 3
+},
+{
+"id": "MA12-Y2024-S21-Q10",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q10",
+"text": "The common region determined by all the constraints of a linear programming problem is called",
+"model": "The set of points satisfying every constraint is the feasible region.",
+"opts": [
+"an unbounded region",
+"an optimal region",
+"a bounded region",
+"a feasible region"
+],
+"ans": 3
+},
+{
+"id": "MA13-Y2024-S21-Q11",
+"ch": 313,
+"leaf": "conditional",
+"mch": 313,
+"topic": "conditional",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q11",
+"text": "\\(E\\) is an event of the sample space \\(S\\) of an experiment. Then \\(P(S|E)=\\)",
+"model": "\\(P(S|E)=\\dfrac{P(S\\cap E)}{P(E)}=\\dfrac{P(E)}{P(E)}=1\\).",
+"opts": [
+"\\(P(S\\cap E)\\)",
+"\\(P(E)\\)",
+"1",
+"0"
+],
+"ans": 2
+},
+{
+"id": "MA03-Y2024-S21-Q12",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q12",
+"text": "\\(A=[a_{ij}]\\) is a \\(3\\times3\\) matrix with \\(a_{ij}=i-3j\\). Which statement is false?",
+"model": "\\(a_{11}=-2\\), \\(a_{12}+a_{21}=-5-1=-6\\), \\(a_{13}=-8\\), \\(a_{31}=0\\). So \\(a_{13}>a_{31}\\) is false.",
+"opts": [
+"\\(a_{11}<0\\)",
+"\\(a_{12}+a_{21}=-6\\)",
+"\\(a_{13}>a_{31}\\)",
+"\\(a_{31}=0\\)"
+],
+"ans": 2
+},
+{
+"id": "MA05-Y2024-S21-Q13",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q13",
+"text": "\\(\\dfrac{d}{dx}\\tan^{-1}(x^2)=\\)",
+"model": "\\(\\dfrac1{1+(x^2)^2}\\cdot2x\\).",
+"opts": [
+"\\(\\dfrac x{1+x^4}\\)",
+"\\(\\dfrac{2x}{1+x^4}\\)",
+"\\(-\\dfrac{2x}{1+x^4}\\)",
+"\\(\\dfrac1{1+x^4}\\)"
+],
+"ans": 1
+},
+{
+"id": "MA09-Y2024-S21-Q14",
+"ch": 309,
+"leaf": "order-degree",
+"mch": 309,
+"topic": "order-degree",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q14",
+"text": "The degree of \\((y'')^2+(y')^3=x\\sin(y')\\) is",
+"model": "\\(\\sin(y')\\) is not a polynomial in the derivatives, so the degree is not defined.",
+"opts": [
+"1",
+"2",
+"3",
+"not defined"
+],
+"ans": 3
+},
+{
+"id": "MA10-Y2024-S21-Q15",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q15",
+"text": "The unit vector perpendicular to both \\(\\hat i+\\hat k\\) and \\(\\hat i-\\hat k\\) is",
+"model": "\\((\\hat i+\\hat k)\\times(\\hat i-\\hat k)=2\\hat j\\); its unit vector is \\(\\hat j\\).",
+"opts": [
+"\\(2\\hat j\\)",
+"\\(\\hat j\\)",
+"\\(\\dfrac{\\hat i-\\hat k}{\\sqrt2}\\)",
+"\\(\\dfrac{\\hat i+\\hat k}{\\sqrt2}\\)"
+],
+"ans": 1
+},
+{
+"id": "MA11-Y2024-S21-Q16",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q16",
+"text": "Direction ratios of a vector parallel to the line \\(\\dfrac{x-1}2=-y=\\dfrac{2z+1}6\\) are",
+"model": "Rewrite as \\(\\dfrac{x-1}2=\\dfrac{y}{-1}=\\dfrac{z+\\frac12}3\\).",
+"opts": [
+"2, −1, 6",
+"2, 1, 6",
+"2, 1, 3",
+"2, −1, 3"
+],
+"ans": 3
+},
+{
+"id": "MA03-Y2024-S21-Q17",
+"ch": 303,
+"leaf": "operations",
+"mch": 303,
+"topic": "operations",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q17",
+"text": "\\(F(x)=\\begin{bmatrix}\\cos x&-\\sin x&0\\\\\\sin x&\\cos x&0\\\\0&0&1\\end{bmatrix}\\) and \\([F(x)]^2=F(kx)\\). Find \\(k\\).",
+"model": "Multiplying gives entries \\(\\cos^2x-\\sin^2x=\\cos2x\\) and \\(2\\sin x\\cos x=\\sin2x\\), so \\(F(x)^2=F(2x)\\).",
+"opts": [
+"1",
+"2",
+"0",
+"−2"
+],
+"ans": 1
+},
+{
+"id": "MA11-Y2024-S21-Q18",
+"ch": 311,
+"leaf": "direction",
+"mch": 311,
+"topic": "direction",
+"marks": 1,
+"fmt": "mcq",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q18",
+"text": "A line makes 30° with the positive \\(x\\)-axis and 120° with the positive \\(y\\)-axis. The angle it makes with the positive \\(z\\)-axis is",
+"model": "\\(\\cos^2\\gamma=1-\\frac34-\\frac14=0\\), so \\(\\gamma=90°\\).",
+"opts": [
+"90°",
+"120°",
+"60°",
+"0°"
+],
+"ans": 0
+},
+{
+"id": "MA03-Y2024-S21-Q19",
+"ch": 303,
+"leaf": "transpose",
+"mch": 303,
+"topic": "transpose",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q19",
+"text": "Assertion (A): For any symmetric matrix \\(A\\), \\(B'AB\\) is a skew-symmetric matrix.<br>Reason (R): A square matrix \\(P\\) is skew-symmetric if \\(P'=-P\\).",
+"model": "\\((B'AB)'=B'A'B=B'AB\\), so it is symmetric, not skew-symmetric: (A) is false. (R) is the definition, so it is true.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 3
+},
+{
+"id": "MA10-Y2024-S21-Q20",
+"ch": 310,
+"leaf": "cross",
+"mch": 310,
+"topic": "cross",
+"marks": 1,
+"fmt": "ar",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q20",
+"text": "Assertion (A): For two non-zero vectors \\(\\vec a\\) and \\(\\vec b\\), \\(\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a\\).<br>Reason (R): For two non-zero vectors \\(\\vec a\\) and \\(\\vec b\\), \\(\\vec a\\times\\vec b=\\vec b\\times\\vec a\\).",
+"model": "The dot product is commutative, but \\(\\vec a\\times\\vec b=-\\vec b\\times\\vec a\\). (A) true, (R) false.",
+"opts": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": 2
+},
+{
+"id": "MA02-Y2024-S21-Q21a",
+"ch": 302,
+"leaf": "principal-value",
+"mch": 302,
+"topic": "principal-value",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q21 (a)",
+"text": "Find \\(\\tan^{-1}\\left(-\\dfrac1{\\sqrt3}\\right)+\\cot^{-1}\\left(\\dfrac1{\\sqrt3}\\right)+\\tan^{-1}\\left[\\sin\\left(-\\dfrac\\pi2\\right)\\right]\\).",
+"model": "\\(\\tan^{-1}\\left(-\\frac1{\\sqrt3}\\right)=-\\frac\\pi6\\), \\(\\cot^{-1}\\frac1{\\sqrt3}=\\frac\\pi3\\), \\(\\tan^{-1}(-1)=-\\frac\\pi4\\). Sum \\(-\\dfrac\\pi{12}\\).",
+"scheme": [
+[
+"\\(-\\dfrac\\pi6+\\dfrac\\pi3-\\dfrac\\pi4\\)",
+1.5
+],
+[
+"\\(-\\dfrac\\pi{12}\\)",
+0.5
+]
+]
+},
+{
+"id": "MA02-Y2024-S21-Q21b",
+"ch": 302,
+"leaf": "domain-range",
+"mch": 302,
+"topic": "domain-range",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q21 (b) (OR)",
+"text": "Find the domain and range of \\(f(x)=\\sin^{-1}(x^2-4)\\).",
+"model": "Need \\(-1\\le x^2-4\\le1\\), i.e. \\(3\\le x^2\\le5\\): domain \\([-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]\\). \\(x^2-4\\) covers all of \\([-1,1]\\), so the range is \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\).",
+"scheme": [
+[
+"\\(-1\\le x^2-4\\le1\\Rightarrow3\\le x^2\\le5\\)",
+1
+],
+[
+"Domain \\([-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]\\)",
+0.5
+],
+[
+"Range \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2024-S21-Q22a",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q22 (a)",
+"text": "\\(f(x)=|\\tan2x|\\). Find \\(f'(x)\\) at \\(x=\\dfrac\\pi3\\).",
+"model": "For \\(\\frac\\pi4<x<\\frac\\pi2\\), \\(\\tan2x<0\\), so \\(f(x)=-\\tan2x\\) and \\(f'(x)=-2\\sec^22x\\). At \\(x=\\frac\\pi3\\), \\(\\sec\\frac{2\\pi}3=-2\\): \\(f'=-2(4)=-8\\).",
+"scheme": [
+[
+"Near \\(\\dfrac\\pi3\\), \\(\\tan2x<0\\): \\(f(x)=-\\tan2x\\)",
+0.5
+],
+[
+"\\(f'(x)=-2\\sec^22x\\)",
+1
+],
+[
+"\\(f'\\left(\\dfrac\\pi3\\right)=-8\\)",
+0.5
+]
+]
+},
+{
+"id": "MA05-Y2024-S21-Q22b",
+"ch": 305,
+"leaf": "inverse-trig-derivative",
+"mch": 305,
+"topic": "inverse-trig-derivative",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q22 (b) (OR)",
+"text": "If \\(y=\\csc(\\cot^{-1}x)\\), prove that \\(\\sqrt{1+x^2}\\,\\dfrac{dy}{dx}-x=0\\).",
+"model": "With \\(\\theta=\\cot^{-1}x\\in(0,\\pi)\\), \\(\\csc\\theta=\\sqrt{1+\\cot^2\\theta}=\\sqrt{1+x^2}\\). So \\(\\dfrac{dy}{dx}=\\dfrac x{\\sqrt{1+x^2}}\\), and \\(\\sqrt{1+x^2}\\,y'-x=0\\).",
+"scheme": [
+[
+"\\(y=\\sqrt{1+x^2}\\)",
+0.5
+],
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac x{\\sqrt{1+x^2}}\\)",
+1
+],
+[
+"Result",
+0.5
+]
+]
+},
+{
+"id": "MA06-Y2024-S21-Q23",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q23",
+"text": "\\(M\\) and \\(m\\) are the local maximum and local minimum values of \\(f(x)=x+\\dfrac1x\\) (\\(x\\ne0\\)). Find \\(M-m\\).",
+"model": "\\(f'(x)=1-\\dfrac1{x^2}\\) vanishes at \\(x=\\pm1\\); \\(f''=\\dfrac2{x^3}\\). Local max \\(f(-1)=-2\\), local min \\(f(1)=2\\). \\(M-m=-4\\) (a local maximum can be below a local minimum).",
+"scheme": [
+[
+"\\(f'(x)=1-\\dfrac1{x^2}=0\\Rightarrow x=\\pm1\\)",
+0.5
+],
+[
+"\\(f''(-1)<0\\): \\(M=f(-1)=-2\\)",
+0.5
+],
+[
+"\\(f''(1)>0\\): \\(m=f(1)=2\\)",
+0.5
+],
+[
+"\\(M-m=-4\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2024-S21-Q24",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q24",
+"text": "Find \\(\\displaystyle\\int\\frac{e^{4x}-1}{e^{4x}+1}\\,dx\\).",
+"model": "Dividing by \\(e^{2x}\\), the numerator \\(e^{2x}-e^{-2x}\\) is half the derivative of the denominator \\(e^{2x}+e^{-2x}\\). Answer: \\(\\dfrac12\\log\\left(e^{2x}+e^{-2x}\\right)+C\\).",
+"scheme": [
+[
+"Divide by \\(e^{2x}\\): \\(\\displaystyle\\int\\frac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}dx\\)",
+1
+],
+[
+"\\(\\dfrac12\\log|e^{2x}+e^{-2x}|+C\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2024-S21-Q25",
+"ch": 306,
+"leaf": "increasing",
+"mch": 306,
+"topic": "increasing",
+"marks": 2,
+"fmt": "sa2",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q25",
+"text": "Show that \\(f(x)=e^x-e^{-x}+x-\\tan^{-1}x\\) is strictly increasing in its domain.",
+"model": "\\(f'(x)=e^x+e^{-x}+1-\\dfrac1{1+x^2}=e^x+e^{-x}+\\dfrac{x^2}{1+x^2}\\). The first two terms are positive and the last is non-negative, so \\(f'>0\\) on \\(\\mathbb R\\).",
+"scheme": [
+[
+"\\(f'(x)=e^x+e^{-x}+1-\\dfrac1{1+x^2}\\)",
+1
+],
+[
+"\\(=e^x+e^{-x}+\\dfrac{x^2}{1+x^2}>0\\) for all \\(x\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2024-S21-Q26a",
+"ch": 305,
+"leaf": "parametric",
+"mch": 305,
+"topic": "parametric",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q26 (a)",
+"text": "If \\(x=e^{\\cos3t}\\) and \\(y=e^{\\sin3t}\\), prove that \\(\\dfrac{dy}{dx}=-\\dfrac{y\\log x}{x\\log y}\\).",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac{3\\cos3t\\,e^{\\sin3t}}{-3\\sin3t\\,e^{\\cos3t}}=-\\dfrac{y\\cos3t}{x\\sin3t}\\). Since \\(\\cos3t=\\log x\\) and \\(\\sin3t=\\log y\\), this is \\(-\\dfrac{y\\log x}{x\\log y}\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dt}=-3\\sin3t\\,e^{\\cos3t}\\)",
+1
+],
+[
+"\\(\\dfrac{dy}{dt}=3\\cos3t\\,e^{\\sin3t}\\)",
+1
+],
+[
+"Use \\(\\cos3t=\\log x\\), \\(\\sin3t=\\log y\\)",
+1
+]
+]
+},
+{
+"id": "MA05-Y2024-S21-Q26b",
+"ch": 305,
+"leaf": "chain",
+"mch": 305,
+"topic": "chain",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q26 (b) (OR)",
+"text": "Show that \\(\\dfrac{d}{dx}|x|=\\dfrac{x}{|x|}\\), \\(x\\ne0\\).",
+"model": "\\(|x|=\\sqrt{x^2}\\), so \\(\\dfrac{d}{dx}|x|=\\dfrac{2x}{2\\sqrt{x^2}}=\\dfrac x{|x|}\\) for \\(x\\ne0\\).",
+"scheme": [
+[
+"\\(|x|=\\sqrt{x^2}\\)",
+1
+],
+[
+"Chain rule: \\(\\dfrac1{2\\sqrt{x^2}}\\cdot2x\\)",
+1
+],
+[
+"\\(=\\dfrac x{|x|}\\)",
+1
+]
+]
+},
+{
+"id": "MA07-Y2024-S21-Q27a",
+"ch": 307,
+"leaf": "properties",
+"mch": 307,
+"topic": "properties",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q27 (a)",
+"text": "Evaluate \\(\\displaystyle\\int_{-2}^2\\sqrt{\\frac{2-x}{2+x}}\\,dx\\).",
+"model": "Multiply top and bottom by \\(\\sqrt{2-x}\\): \\(\\displaystyle\\int_{-2}^2\\frac{2-x}{\\sqrt{4-x^2}}dx\\). \\(\\dfrac{x}{\\sqrt{4-x^2}}\\) is odd and integrates to 0. \\(\\displaystyle\\int_{-2}^2\\frac{2}{\\sqrt{4-x^2}}dx=4\\left[\\sin^{-1}\\frac x2\\right]_0^2=2\\pi\\).",
+"scheme": [
+[
+"\\(\\displaystyle\\int_{-2}^2\\frac{2-x}{\\sqrt{4-x^2}}dx\\)",
+0.5
+],
+[
+"Split: even part and odd part (odd part 0)",
+1
+],
+[
+"\\(4\\displaystyle\\int_0^2\\frac{dx}{\\sqrt{4-x^2}}=4\\left[\\sin^{-1}\\frac x2\\right]_0^2\\)",
+1
+],
+[
+"\\(2\\pi\\)",
+0.5
+]
+]
+},
+{
+"id": "MA07-Y2024-S21-Q27b",
+"ch": 307,
+"leaf": "substitution",
+"mch": 307,
+"topic": "substitution",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q27 (b) (OR)",
+"text": "Find \\(\\displaystyle\\int\\frac{dx}{x\\left[(\\log x)^2-3\\log x-4\\right]}\\).",
+"model": "With \\(t=\\log x\\): \\(\\displaystyle\\int\\frac{dt}{(t-4)(t+1)}=\\frac15\\int\\left(\\frac1{t-4}-\\frac1{t+1}\\right)dt=\\frac15\\log\\left|\\frac{\\log x-4}{\\log x+1}\\right|+C\\).",
+"scheme": [
+[
+"\\(t=\\log x\\), \\(dt=\\dfrac{dx}x\\)",
+0.5
+],
+[
+"\\(\\displaystyle\\int\\frac{dt}{(t-\\frac32)^2-(\\frac52)^2}\\)",
+1
+],
+[
+"\\(\\dfrac15\\log\\left|\\dfrac{t-4}{t+1}\\right|\\)",
+1
+],
+[
+"\\(\\dfrac15\\log\\left|\\dfrac{\\log x-4}{\\log x+1}\\right|+C\\)",
+0.5
+]
+]
+},
+{
+"id": "MA09-Y2024-S21-Q28a",
+"ch": 309,
+"leaf": "homogeneous",
+"mch": 309,
+"topic": "homogeneous",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q28 (a)",
+"text": "Find the particular solution of \\(2xy+y^2-2x^2\\dfrac{dy}{dx}=0\\), given \\(y=2\\) when \\(x=1\\).",
+"model": "\\(\\dfrac{dy}{dx}=\\dfrac yx+\\dfrac12\\left(\\dfrac yx\\right)^2\\). With \\(y=vx\\): \\(x\\dfrac{dv}{dx}=\\dfrac{v^2}2\\), so \\(-\\dfrac2v=\\log|x|+C\\), i.e. \\(-\\dfrac{2x}y=\\log|x|+C\\). At \\((1,2)\\): \\(C=-1\\). So \\(y=\\dfrac{2x}{1-\\log|x|}\\).",
+"scheme": [
+[
+"\\(\\dfrac{dy}{dx}=\\dfrac yx+\\dfrac{y^2}{2x^2}\\); put \\(y=vx\\)",
+1
+],
+[
+"\\(\\displaystyle\\int\\frac{2dv}{v^2}=\\int\\frac{dx}x\\Rightarrow-\\frac{2x}y=\\log|x|+C\\)",
+1
+],
+[
+"\\(C=-1\\): \\(y=\\dfrac{2x}{1-\\log|x|}\\)",
+1
+]
+]
+},
+{
+"id": "MA09-Y2024-S21-Q28b",
+"ch": 309,
+"leaf": "linear",
+"mch": 309,
+"topic": "linear",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q28 (b) (OR)",
+"text": "Find the general solution of \\(y\\,dx=(x+2y^2)\\,dy\\).",
+"model": "As a linear equation in \\(x\\): \\(\\dfrac{dx}{dy}-\\dfrac1yx=2y\\). IF \\(=e^{-\\log y}=\\dfrac1y\\). \\(\\dfrac xy=\\displaystyle\\int2\\,dy=2y+C\\), so \\(x=2y^2+Cy\\).",
+"scheme": [
+[
+"\\(\\dfrac{dx}{dy}-\\dfrac xy=2y\\)",
+1
+],
+[
+"IF \\(=\\dfrac1y\\)",
+1
+],
+[
+"\\(\\dfrac xy=2y+C\\Rightarrow x=2y^2+Cy\\)",
+1
+]
+]
+},
+{
+"id": "MA10-Y2024-S21-Q29",
+"ch": 310,
+"leaf": "dot",
+"mch": 310,
+"topic": "dot",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q29",
+"text": "The vertices of \\(\\triangle ABC\\) have position vectors \\(A(2\\hat i-\\hat j+\\hat k)\\), \\(B(\\hat i-3\\hat j-5\\hat k)\\), \\(C(3\\hat i-4\\hat j-4\\hat k)\\). Find all the angles of the triangle.",
+"model": "\\(\\overrightarrow{AB}=-\\hat i-2\\hat j-6\\hat k\\), \\(\\overrightarrow{AC}=\\hat i-3\\hat j-5\\hat k\\), \\(\\overrightarrow{BC}=2\\hat i-\\hat j+\\hat k\\). \\(\\cos A=\\dfrac{35}{\\sqrt{41}\\sqrt{35}}=\\sqrt{\\dfrac{35}{41}}\\), \\(\\cos B=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{\\sqrt{41}\\sqrt6}=\\sqrt{\\dfrac6{41}}\\), \\(\\overrightarrow{CB}\\cdot\\overrightarrow{CA}=0\\) so \\(C=90°\\). \\(A=\\cos^{-1}\\sqrt{\\frac{35}{41}}\\), \\(B=\\cos^{-1}\\sqrt{\\frac6{41}}\\).",
+"scheme": [
+[
+"\\(\\cos A=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|AB||AC|}=\\dfrac{\\sqrt{35}}{\\sqrt{41}}\\)",
+1
+],
+[
+"\\(\\cos B=\\dfrac{\\sqrt6}{\\sqrt{41}}\\)",
+1
+],
+[
+"\\(\\cos C=0\\Rightarrow C=\\dfrac\\pi2\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2024-S21-Q30",
+"ch": 313,
+"leaf": "random-variable",
+"mch": 313,
+"topic": "random-variable",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q30",
+"text": "A pair of dice is thrown. \\(X\\) is the absolute difference of the two numbers. Find the probability distribution of \\(X\\).",
+"model": "Counting the 36 outcomes: difference 0 in 6, 1 in 10, 2 in 8, 3 in 6, 4 in 4, 5 in 2. So \\(P(X)=\\dfrac16,\\dfrac5{18},\\dfrac29,\\dfrac16,\\dfrac19,\\dfrac1{18}\\) for \\(X=0,\\dots,5\\).",
+"scheme": [
+[
+"\\(X=0,1,2,3,4,5\\)",
+0.5
+],
+[
+"\\(\\dfrac6{36},\\dfrac{10}{36},\\dfrac8{36},\\dfrac6{36},\\dfrac4{36},\\dfrac2{36}\\)",
+2.5
+]
+]
+},
+{
+"id": "MA07-Y2024-S21-Q31",
+"ch": 307,
+"leaf": "parts",
+"mch": 307,
+"topic": "parts",
+"marks": 3,
+"fmt": "sa3",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q31",
+"text": "Find \\(\\displaystyle\\int x^2\\sin^{-1}\\left(x^{3/2}\\right)dx\\).",
+"model": "With \\(t=x^{3/2}\\), \\(x^2dx=\\dfrac23t\\,dt\\). \\(\\displaystyle\\int t\\sin^{-1}t\\,dt=\\frac{t^2}2\\sin^{-1}t-\\frac12\\int\\frac{t^2}{\\sqrt{1-t^2}}dt\\) and \\(\\displaystyle\\int\\frac{t^2}{\\sqrt{1-t^2}}dt=\\frac12\\sin^{-1}t-\\frac t2\\sqrt{1-t^2}\\). Result: \\(\\dfrac13\\left[\\left(x^3-\\dfrac12\\right)\\sin^{-1}x^{3/2}+\\dfrac{x^{3/2}}2\\sqrt{1-x^3}\\right]+C\\).",
+"scheme": [
+[
+"\\(t=x^{3/2}\\): \\(\\dfrac23\\displaystyle\\int t\\sin^{-1}t\\,dt\\)",
+1
+],
+[
+"By parts: \\(\\dfrac23\\left[\\dfrac{t^2}2\\sin^{-1}t-\\displaystyle\\int\\frac{t^2}{2\\sqrt{1-t^2}}dt\\right]\\)",
+1
+],
+[
+"\\(\\dfrac13\\left[x^3\\sin^{-1}x^{3/2}+\\dfrac{x^{3/2}}2\\sqrt{1-x^3}-\\dfrac12\\sin^{-1}x^{3/2}\\right]+C\\)",
+1
+]
+]
+},
+{
+"id": "MA01-Y2024-S21-Q32a",
+"ch": 301,
+"leaf": "function-types",
+"mch": 301,
+"topic": "function-types",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q32 (a)",
+"text": "Show that \\(f:\\mathbb R\\to\\mathbb R\\), \\(f(x)=\\dfrac{2x}{1+x^2}\\) is neither one-one nor onto. Find a set \\(A\\) for which \\(f:\\mathbb R\\to A\\) is onto.",
+"model": "\\(f(x_1)=f(x_2)\\) gives \\((x_1-x_2)(1-x_1x_2)=0\\), so any \\(x_1x_2=1\\) pair collides: \\(f(2)=f\\left(\\frac12\\right)=\\frac45\\). Not one-one. For \\(y\\ne0\\), \\(yx^2-2x+y=0\\) has a real root only if \\(4-4y^2\\ge0\\): the range is \\([-1,1]\\), so it is not onto \\(\\mathbb R\\). Taking \\(A=[-1,1]\\) makes it onto.",
+"scheme": [
+[
+"\\(f(x_1)=f(x_2)\\Rightarrow(x_1-x_2)(1-x_1x_2)=0\\); e.g. \\(f(2)=f(\\frac12)\\): not one-one",
+2
+],
+[
+"\\(yx^2-2x+y=0\\) real \\(\\Rightarrow-1\\le y\\le1\\): range \\([-1,1]\\ne\\mathbb R\\), not onto",
+2
+],
+[
+"\\(A=[-1,1]\\)",
+1
+]
+]
+},
+{
+"id": "MA01-Y2024-S21-Q32b",
+"ch": 301,
+"leaf": "equivalence",
+"mch": 301,
+"topic": "equivalence",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q32 (b) (OR)",
+"text": "On \\(\\mathbb N\\times\\mathbb N\\), \\((a,b)\\,R\\,(c,d)\\iff a-c=b-d\\). Show that \\(R\\) is an equivalence relation.",
+"model": "Reflexive: \\(a-a=0=b-b\\). Symmetric: \\(a-c=b-d\\Rightarrow c-a=d-b\\). Transitive: \\(a-c=b-d\\) and \\(c-e=d-f\\) add to \\(a-e=b-f\\). So \\(R\\) is an equivalence relation.",
+"scheme": [
+[
+"Reflexive: \\(a-a=b-b\\)",
+1.5
+],
+[
+"Symmetric: \\(c-a=d-b\\)",
+1.5
+],
+[
+"Transitive: add the two equations",
+2
+]
+]
+},
+{
+"id": "MA11-Y2024-S21-Q33",
+"ch": 311,
+"leaf": "line",
+"mch": 311,
+"topic": "line",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q33",
+"text": "Find the equation of the line that bisects the segment joining \\(A(2,3,4)\\) and \\(B(4,5,8)\\) and is perpendicular to the lines \\(\\dfrac{x-8}3=\\dfrac{y+19}{-16}=\\dfrac{z-10}7\\) and \\(\\dfrac{x-15}3=\\dfrac{y-29}8=\\dfrac{z-5}{-5}\\).",
+"model": "The direction is \\(\\langle3,-16,7\\rangle\\times\\langle3,8,-5\\rangle=\\langle24,36,72\\rangle\\propto\\langle2,3,6\\rangle\\). It passes through the midpoint \\((3,4,6)\\): \\(\\dfrac{x-3}2=\\dfrac{y-4}3=\\dfrac{z-6}6\\).",
+"scheme": [
+[
+"\\(3a-16b+7c=0\\) and \\(3a+8b-5c=0\\)",
+2
+],
+[
+"\\(a:b:c=2:3:6\\)",
+1.5
+],
+[
+"Midpoint \\((3,4,6)\\)",
+1
+],
+[
+"\\(\\dfrac{x-3}2=\\dfrac{y-4}3=\\dfrac{z-6}6\\)",
+0.5
+]
+]
+},
+{
+"id": "MA04-Y2024-S21-Q34a",
+"ch": 304,
+"leaf": "linear-system",
+"mch": 304,
+"topic": "linear-system",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q34 (a)",
+"text": "Using matrices, solve \\(\\dfrac2x+\\dfrac3y+\\dfrac{10}z=4\\), \\(\\dfrac4x-\\dfrac6y+\\dfrac5z=1\\), \\(\\dfrac6x+\\dfrac9y-\\dfrac{20}z=2\\) (\\(x,y,z\\ne0\\)).",
+"model": "Let \\(u=\\frac1x,v=\\frac1y,w=\\frac1z\\). \\(|A|=1200\\), \\(A^{-1}=\\dfrac1{1200}\\begin{bmatrix}75&150&75\\\\110&-100&30\\\\72&0&-24\\end{bmatrix}\\). \\(A^{-1}\\begin{bmatrix}4\\\\1\\\\2\\end{bmatrix}=\\dfrac1{1200}\\begin{bmatrix}600\\\\400\\\\240\\end{bmatrix}\\), so \\(u=\\frac12,v=\\frac13,w=\\frac15\\): \\(x=2,y=3,z=5\\).",
+"scheme": [
+[
+"\\(A=\\begin{bmatrix}2&3&10\\\\4&-6&5\\\\6&9&-20\\end{bmatrix}\\), unknowns \\(\\frac1x,\\frac1y,\\frac1z\\)",
+1
+],
+[
+"\\(|A|=1200\\)",
+0.5
+],
+[
+"\\(\\operatorname{adj}A=\\begin{bmatrix}75&150&75\\\\110&-100&30\\\\72&0&-24\\end{bmatrix}\\)",
+2
+],
+[
+"\\(\\frac1x=\\frac12,\\ \\frac1y=\\frac13,\\ \\frac1z=\\frac15\\)",
+1
+],
+[
+"\\(x=2,\\ y=3,\\ z=5\\)",
+0.5
+]
+]
+},
+{
+"id": "MA04-Y2024-S21-Q34b",
+"ch": 304,
+"leaf": "inverse",
+"mch": 304,
+"topic": "inverse",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q34 (b) (OR)",
+"text": "If \\(A=\\begin{bmatrix}1&\\cot x\\\\-\\cot x&1\\end{bmatrix}\\), show that \\(A'A^{-1}=\\begin{bmatrix}-\\cos2x&-\\sin2x\\\\\\sin2x&-\\cos2x\\end{bmatrix}\\).",
+"model": "\\(|A|=1+\\cot^2x=\\csc^2x\\) and \\(A^{-1}=\\sin^2x\\begin{bmatrix}1&-\\cot x\\\\\\cot x&1\\end{bmatrix}=A'\\sin^2x\\). \\(A'A^{-1}=\\sin^2x\\begin{bmatrix}1-\\cot^2x&-2\\cot x\\\\2\\cot x&1-\\cot^2x\\end{bmatrix}=\\begin{bmatrix}\\sin^2x-\\cos^2x&-2\\sin x\\cos x\\\\2\\sin x\\cos x&\\sin^2x-\\cos^2x\\end{bmatrix}\\), which is \\(\\begin{bmatrix}-\\cos2x&-\\sin2x\\\\\\sin2x&-\\cos2x\\end{bmatrix}\\).",
+"scheme": [
+[
+"\\(|A|=\\csc^2x\\)",
+1
+],
+[
+"\\(A^{-1}=\\sin^2x\\begin{bmatrix}1&-\\cot x\\\\\\cot x&1\\end{bmatrix}\\)",
+1.5
+],
+[
+"\\(A'=\\begin{bmatrix}1&-\\cot x\\\\\\cot x&1\\end{bmatrix}\\)",
+0.5
+],
+[
+"Product and simplify with double-angle formulas",
+2
+]
+]
+},
+{
+"id": "MA08-Y2024-S21-Q35",
+"ch": 308,
+"leaf": "area-curve",
+"mch": 308,
+"topic": "area-curve",
+"marks": 5,
+"fmt": "la5",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q35",
+"text": "\\(A_1\\) is the area bounded by \\(y^2=4x\\), \\(x=1\\) and the \\(x\\)-axis in the first quadrant. \\(A_2\\) is the area bounded by \\(y^2=4x\\) and \\(x=4\\). Find \\(A_1:A_2\\).",
+"model": "\\(A_1=\\displaystyle\\int_0^12\\sqrt x\\,dx=\\frac43\\). \\(A_2\\) lies on both sides of the \\(x\\)-axis: \\(2\\displaystyle\\int_0^42\\sqrt x\\,dx=2\\cdot\\frac43\\cdot8=\\frac{64}3\\). Ratio \\(1:16\\).",
+"scheme": [
+[
+"Figure",
+1
+],
+[
+"\\(A_1=\\displaystyle\\int_0^12\\sqrt x\\,dx=\\frac43\\)",
+1.5
+],
+[
+"\\(A_2=2\\displaystyle\\int_0^42\\sqrt x\\,dx=\\frac{64}3\\)",
+1.5
+],
+[
+"\\(1:16\\)",
+1
+]
+]
+},
+{
+"id": "MA06-Y2024-S21-Q36",
+"ch": 306,
+"leaf": "maxima-minima",
+"mch": 306,
+"topic": "maxima-minima",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q36",
+"text": "<b>Fuel and speed.</b> Under some conditions the fuel consumption \\(F\\) (litres per 100 km) at speed \\(V\\) (km/h) is \\(F=\\dfrac{V^2}{500}-\\dfrac V4+14\\).<br>(i) Find \\(F\\) when \\(V=40\\) km/h. [1]<br>(ii) Find \\(\\dfrac{dF}{dV}\\). [1]<br>(iii)(a) Find the speed at which \\(F\\) is least. [2]<br>OR (iii)(b) Find the fuel needed to travel 600 km at the speed where \\(\\dfrac{dF}{dV}=-0.01\\). [2]",
+"model": "(i) \\(\\dfrac{1600}{500}-10+14=7.2\\) L/100 km. (ii) \\(\\dfrac{dF}{dV}=\\dfrac V{250}-\\dfrac14\\). (iii)(a) Zero at \\(V=62.5\\) km/h, and \\(F''=\\dfrac1{250}>0\\), so this is the minimum. (iii)(b) \\(\\dfrac V{250}-\\dfrac14=-\\dfrac1{100}\\) gives \\(V=60\\); \\(F=7.2-15+14=6.2\\) L per 100 km, so 600 km needs \\(6\\times6.2=37.2\\) L.",
+"scheme": [
+[
+"(i) \\(F=\\dfrac{36}5\\) L/100 km",
+1
+],
+[
+"(ii) \\(\\dfrac V{250}-\\dfrac14\\)",
+1
+],
+[
+"(iii)(a) \\(V=62.5\\) km/h, \\(F''=\\dfrac1{250}>0\\) (or (b): \\(V=60\\), \\(F=6.2\\), 37.2 L)",
+2
+]
+]
+},
+{
+"id": "MA12-Y2024-S21-Q37",
+"ch": 312,
+"leaf": "corner-point",
+"mch": 312,
+"topic": "corner-point",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q37",
+"text": "<b>Balanced diet.</b> A dietician mixes food X (\\(x\\) kg at ₹16/kg) and food Y (\\(y\\) kg at ₹20/kg). The feasible region (unbounded) lies on or above the lines \\(x+2y=10\\), \\(x+y=6\\) and \\(3x+y=8\\) in the first quadrant, with corners \\((10,0)\\), \\((2,4)\\), \\((1,5)\\) and \\((0,8)\\).<br>(i) Write all the constraints that determine this region. [2]<br>(ii) Minimise \\(Z=16x+20y\\): find \\(x\\), \\(y\\) and the minimum cost, assuming the minimum exists. [2]",
+"model": "(i) \\(x+2y\\ge10\\), \\(x+y\\ge6\\), \\(3x+y\\ge8\\), \\(x\\ge0\\), \\(y\\ge0\\). (ii) \\(Z(10,0)=160\\), \\(Z(2,4)=112\\), \\(Z(1,5)=116\\), \\(Z(0,8)=160\\). Minimum ₹112 at \\(x=2\\) kg, \\(y=4\\) kg. (Check: \\(16x+20y<112\\) has no point in the region, so the minimum does exist.)",
+"scheme": [
+[
+"(i) \\(x+2y\\ge10,\\ x+y\\ge6,\\ 3x+y\\ge8,\\ x,y\\ge0\\)",
+2
+],
+[
+"(ii) \\(Z\\): 160, 112, 116, 160",
+1
+],
+[
+"Minimum ₹112 at \\(x=2,\\ y=4\\)",
+1
+]
+]
+},
+{
+"id": "MA13-Y2024-S21-Q38",
+"ch": 313,
+"leaf": "bayes",
+"mch": 313,
+"topic": "bayes",
+"marks": 4,
+"fmt": "case4",
+"paper": "CBSE 2024 · 65/2/1",
+"pq": "Q38",
+"text": "<b>Air travel.</b> The probability of an airplane crash is 0.00001%. After a crash there is a 95% chance of survivors; with no crash all travellers survive. \\(E_1\\): crash, \\(E_2\\): no crash, \\(A\\): passengers survive.<br>(i) Find the probability that the plane does not crash. [1]<br>(ii) Find \\(P(A|E_1)+P(A|E_2)\\). [1]<br>(iii)(a) Find \\(P(A)\\). [2]<br>OR (iii)(b) Find \\(P(E_2|A)\\). [2]",
+"model": "\\(P(E_1)=0.00001\\%=10^{-7}\\). (i) \\(P(E_2)=1-10^{-7}=0.9999999\\). (ii) \\(0.95+1=1.95\\). (iii)(a) \\(P(A)=10^{-7}(0.95)+0.9999999(1)=0.999999995\\). (iii)(b) \\(P(E_2|A)=\\dfrac{0.9999999}{0.999999995}=\\dfrac{999999900}{999999995}\\).",
+"scheme": [
+[
+"(i) \\(0.9999999\\)",
+1
+],
+[
+"(ii) \\(0.95+1=\\dfrac{195}{100}\\)",
+1
+],
+[
+"(iii)(a) \\(P(A)=\\dfrac{999999995}{10^9}\\) (or (b): \\(\\dfrac{999999900}{999999995}\\))",
+2
+]
+]
+}
+]

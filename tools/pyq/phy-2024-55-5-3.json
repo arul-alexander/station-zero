@@ -1,0 +1,356 @@
+[
+ {
+  "same": "C13-Y2024-S51-Q11",
+  "pq": "Q6"
+ },
+ {
+  "same": "C14-Y2024-S51-Q12",
+  "pq": "Q7"
+ },
+ {
+  "same": "C12-Y2024-S51-Q09",
+  "pq": "Q8"
+ },
+ {
+  "same": "C08-Y2024-S51-Q06",
+  "pq": "Q9"
+ },
+ {
+  "same": "C11-Y2024-S51-Q08",
+  "pq": "Q10"
+ },
+ {
+  "same": "C09-Y2024-S51-Q07",
+  "pq": "Q11"
+ },
+ {
+  "same": "C10-Y2024-S51-Q15",
+  "pq": "Q13"
+ },
+ {
+  "same": "C12-Y2024-S51-Q16",
+  "pq": "Q14"
+ },
+ {
+  "same": "C01-Y2024-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2024-S51-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C04-Y2024-S51-Q18",
+  "pq": "Q17"
+ },
+ {
+  "same": "C01-Y2024-S51-Q17a",
+  "pq": "Q18"
+ },
+ {
+  "same": "C01-Y2024-S51-Q17b",
+  "pq": "Q18 (OR)"
+ },
+ {
+  "same": "C06-Y2024-S51-Q24a",
+  "pq": "Q22"
+ },
+ {
+  "same": "C04-Y2024-S51-Q24b",
+  "pq": "Q22 (OR)"
+ },
+ {
+  "same": "C08-Y2024-S51-Q26",
+  "pq": "Q24"
+ },
+ {
+  "same": "C14-Y2024-S51-Q27",
+  "pq": "Q25"
+ },
+ {
+  "same": "C14-Y2024-S51-Q28",
+  "pq": "Q26"
+ },
+ {
+  "same": "C09-Y2024-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2024-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C07-Y2024-S51-Q32a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C07-Y2024-S51-Q32b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C10-Y2024-S51-Q33a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C09-Y2024-S51-Q33b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S51-Q31a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C01-Y2024-S51-Q31b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C03-Y2024-S53-Q01",
+  "mch": 3,
+  "topic": "Electrical energy and power",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q1",
+  "model": "Rated: P = V^2/R. Half the coil has resistance R/2, so P' = V^2/(R/2) = 2P.",
+  "text": "A heater coil rated (P, V) is cut into two equal halves. One half is connected to a V volt supply. The power it consumes is",
+  "opts": [
+   "P",
+   "P/2",
+   "P/4",
+   "2P"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C04-Y2024-S53-Q02",
+  "mch": 4,
+  "topic": "Biot-Savart law and the circular loop",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q2",
+  "model": "B_1 = μ_0I/(2R) and B_2 = √3μ_0I/(2R), at right angles. B = √(B_1^2 + B_2^2) = (μ_0I/2R) × 2 = μ_0I/R.",
+  "text": "Two insulated concentric circular coils, each of radius R, are at right angles to each other and carry currents I and √3 I. The net magnetic field at their common centre is",
+  "opts": [
+   "μ_0I/R",
+   "μ_0I/(2R)",
+   "√3μ_0I/(2R)",
+   "√2μ_0I/R"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C05-Y2024-S53-Q03",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q3",
+  "model": "Small positive susceptibility means paramagnetic: aluminium. Water and bismuth are diamagnetic (negative χ); gadolinium is ferromagnetic (large χ).",
+  "text": "Which material has a magnetic susceptibility χ in the range 0 &lt; χ &lt; ε, where ε is small and positive?",
+  "opts": [
+   "aluminium",
+   "water",
+   "gadolinium",
+   "bismuth"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C04-Y2024-S53-Q04",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q4",
+  "model": "Shunt S = I_gG/(I − I_g) = (10^-3 × 100)/(0.999) ≈ 0.1 Ω. The ammeter's resistance (S in parallel with G) ≈ 0.1 Ω.",
+  "text": "A 100 Ω galvanometer gives full-scale deflection at 1.0 mA. It is converted into an ammeter of range 0 to 1 A. The resistance of the ammeter is close to",
+  "opts": [
+   "0.1 Ω",
+   "0.8 Ω",
+   "1.0 Ω",
+   "10 Ω"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C06-Y2024-S53-Q05",
+  "mch": 6,
+  "topic": "Mutual inductance",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q5",
+  "model": "ε = M di/dt = 0.05 × 1.0 × 100π cos(...). Peak = 5π V.",
+  "text": "Two coils have mutual inductance 50 mH. The current in one varies as i = 1.0 sin(100πt + π/4) A. The peak emf induced in the other is",
+  "opts": [
+   "π/2 V",
+   "5π V",
+   "0",
+   "10π V"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C09-Y2024-S53-Q12",
+  "mch": 9,
+  "topic": "Refraction and Snell's law",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q12",
+  "model": "n_2/v − n_1/u = (n_2 − n_1)/R with u = −60, R = +40: 1.5/v + 1/60 = 0.5/40 = 1/80.\n1.5/v = 1/80 − 1/60 = −1/240, so v = −360 cm: a virtual image 3.6 m from the surface, on the object's side.",
+  "text": "A point object is 60 cm in front of a convex spherical refracting surface (n = 1.5 inside, radius of curvature 40 cm), in air. The image is",
+  "opts": [
+   "real, 1.8 m from the surface",
+   "virtual, 1.8 m from the surface",
+   "real, 3.6 m from the surface",
+   "virtual, 3.6 m from the surface"
+  ],
+  "ans": 3
+ },
+ {
+  "id": "C09-Y2024-S53-Q19",
+  "mch": 9,
+  "topic": "Power of a lens and lenses in contact",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q19",
+  "model": "P = P_1 + P_2 = 100/10 − 100/15 = 10 − 6.67 = +3.33 D. The power is positive, so the combination acts as a converging lens, of focal length 1/P = 30 cm. (The converging lens is the more powerful one.)",
+  "text": "A thin converging lens of focal length 10 cm is placed coaxially in contact with a thin diverging lens of focal length 15 cm. How does the combination behave? Justify.",
+  "scheme": [
+   [
+    "Converging",
+    1
+   ],
+   [
+    "P = +10/3 D (f = 30 cm)",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S53-Q20",
+  "mch": 13,
+  "topic": "Nuclear energy from fission and fusion",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q20",
+  "model": "2 g of deuterium = 1 mol = 6.02 × 10^23 atoms. Each reaction uses 2 atoms, so energy per atom = 1.635 MeV.\nE = 6.02 × 10^23 × 1.635 × 1.6 × 10^-13 J ≈ 1.58 × 10^11 J.\nt = E/P = 1.58 × 10^11/200 ≈ 7.9 × 10^8 s (about 25 years).",
+  "text": "Deuterium fuses as ²H + ²H → ³He + n + 3.27 MeV. For how long could a 200 W bulb glow on the energy released by fusing 2 g of deuterium?",
+  "scheme": [
+   [
+    "Energy released ≈ 1.58 × 10^11 J",
+    1
+   ],
+   [
+    "t ≈ 7.9 × 10^8 s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S53-Q21",
+  "mch": 12,
+  "topic": "Rutherford's nuclear model and electron orbits",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q21",
+  "model": "Classically, a revolving charge radiates at its frequency of revolution: ν = v/(2πr) = 2.2 × 10^6/(2π × 0.53 × 10^-10) ≈ 6.6 × 10^15 Hz.",
+  "text": "The electron in a hydrogen atom moves at 2.2 × 10^6 m/s in an orbit of radius 0.53 Å. Using classical physics, find the initial frequency of the light it would emit.",
+  "scheme": [
+   [
+    "ν = v/(2πr)",
+    1
+   ],
+   [
+    "6.6 × 10^15 Hz",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S53-Q23",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q23",
+  "model": "(i) φ_0 = hν_0 = 6.63 × 10^-34 × 3.0 × 10^14/(1.6 × 10^-19) ≈ 1.24 eV.\n(ii) ½mv^2 = h(ν − ν_0) = 6.63 × 10^-34 × 6.0 × 10^14 ≈ 3.98 × 10^-19 J.\nv = √(2 × 3.98 × 10^-19/9.1 × 10^-31) ≈ 9.35 × 10^5 m/s.",
+  "text": "The threshold frequency of a metal is 3.0 × 10^14 Hz. Light of frequency 9.0 × 10^14 Hz falls on it. Find (i) the work function in eV and (ii) the maximum speed of the photoelectrons.",
+  "scheme": [
+   [
+    "(i) 1.24 eV",
+    1
+   ],
+   [
+    "(ii) ½mv^2 = h(ν − ν_0)",
+    1
+   ],
+   [
+    "v ≈ 9.35 × 10^5 m/s",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C04-Y2024-S53-Q27",
+  "mch": 4,
+  "topic": "Circular and helical motion in a magnetic field",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q27",
+  "model": "(a) F = q(v × B) = −1.6 × 10^-19 × (3 × 10^6 × 0.091)(î × k̂) = −1.6 × 10^-19 × 2.73 × 10^5 × (−ĵ) ≈ 4.37 × 10^-14 ĵ N.\nr = mv/(qB) = (9.1 × 10^-31 × 3 × 10^6)/(1.6 × 10^-19 × 0.091) ≈ 1.9 × 10^-4 m.\n(b) v is perpendicular to B, so the electron moves in a circle in the x-y plane. It starts along +x and is pushed towards +y, so seen from +z (looking down on the x-y plane) it goes round anticlockwise.",
+  "text": "An electron moves with velocity v = (3 × 10^6 m/s) î into a region of magnetic field B = (91 mT) k̂.<br>(a) Find the magnetic force on it and the radius of its path.<br>(b) Describe the path it follows.",
+  "scheme": [
+   [
+    "Force 4.37 × 10^-14 ĵ N",
+    1
+   ],
+   [
+    "r ≈ 1.9 × 10^-4 m",
+    1
+   ],
+   [
+    "(b) Anticlockwise circle",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S53-Q28",
+  "mch": 3,
+  "topic": "Current, drift velocity and mobility",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/3",
+  "pq": "Q28",
+  "model": "(i) v_d = I/(neA) = 4.25/(8.5 × 10^28 × 1.6 × 10^-19 × 10^-6) ≈ 3.1 × 10^-4 m/s.\n(ii) v_d = eEτ/m with E = V/l = 0.2 V/m: τ = mv_d l/(eV) = (9.1 × 10^-31 × 3.125 × 10^-4 × 5)/(1.6 × 10^-19 × 1.0) ≈ 8.9 × 10^-15 s.",
+  "text": "1.0 V is applied across a conductor of length 5.0 m and cross-section 1.0 mm^2, and a current of 4.25 A flows. The free electron density is 8.5 × 10^28 m^-3. Find (i) the drift speed and (ii) the relaxation time of the electrons.",
+  "scheme": [
+   [
+    "(i) v_d = I/(neA)",
+    0.5
+   ],
+   [
+    "≈ 3.1 × 10^-4 m/s",
+    1
+   ],
+   [
+    "(ii) τ = mv_d l/(eV)",
+    0.5
+   ],
+   [
+    "≈ 8.9 × 10^-15 s",
+    1
+   ]
+  ]
+ }
+]

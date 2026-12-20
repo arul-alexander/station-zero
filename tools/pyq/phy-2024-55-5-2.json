@@ -1,0 +1,360 @@
+[
+ {
+  "same": "C14-Y2024-S51-Q12",
+  "pq": "Q6"
+ },
+ {
+  "same": "C13-Y2024-S51-Q11",
+  "pq": "Q7"
+ },
+ {
+  "same": "C11-Y2024-S51-Q08",
+  "pq": "Q9"
+ },
+ {
+  "same": "C12-Y2024-S51-Q09",
+  "pq": "Q10"
+ },
+ {
+  "same": "C08-Y2024-S51-Q06",
+  "pq": "Q11"
+ },
+ {
+  "same": "C09-Y2024-S51-Q07",
+  "pq": "Q12"
+ },
+ {
+  "same": "C12-Y2024-S51-Q16",
+  "pq": "Q13"
+ },
+ {
+  "same": "C10-Y2024-S51-Q15",
+  "pq": "Q14"
+ },
+ {
+  "same": "C01-Y2024-S51-Q13",
+  "pq": "Q15"
+ },
+ {
+  "same": "C04-Y2024-S51-Q14",
+  "pq": "Q16"
+ },
+ {
+  "same": "C01-Y2024-S51-Q17a",
+  "pq": "Q17"
+ },
+ {
+  "same": "C01-Y2024-S51-Q17b",
+  "pq": "Q17 (OR)"
+ },
+ {
+  "same": "C04-Y2024-S51-Q18",
+  "pq": "Q18"
+ },
+ {
+  "same": "C06-Y2024-S51-Q24a",
+  "pq": "Q23"
+ },
+ {
+  "same": "C04-Y2024-S51-Q24b",
+  "pq": "Q23 (OR)"
+ },
+ {
+  "same": "C14-Y2024-S51-Q27",
+  "pq": "Q26"
+ },
+ {
+  "same": "C14-Y2024-S51-Q28",
+  "pq": "Q27"
+ },
+ {
+  "same": "C04-Y2024-S51-Q25",
+  "pq": "Q28"
+ },
+ {
+  "same": "C09-Y2024-S51-Q30",
+  "pq": "Q29"
+ },
+ {
+  "same": "C02-Y2024-S51-Q29",
+  "pq": "Q30"
+ },
+ {
+  "same": "C10-Y2024-S51-Q33a",
+  "pq": "Q31"
+ },
+ {
+  "same": "C09-Y2024-S51-Q33b",
+  "pq": "Q31 (OR)"
+ },
+ {
+  "same": "C02-Y2024-S51-Q31a",
+  "pq": "Q32"
+ },
+ {
+  "same": "C01-Y2024-S51-Q31b",
+  "pq": "Q32 (OR)"
+ },
+ {
+  "same": "C07-Y2024-S51-Q32a",
+  "pq": "Q33"
+ },
+ {
+  "same": "C07-Y2024-S51-Q32b",
+  "pq": "Q33 (OR)"
+ },
+ {
+  "id": "C03-Y2024-S52-Q01",
+  "mch": 3,
+  "topic": "Emf, internal resistance and terminal voltage",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q1",
+  "model": "A voltmeter has a very high resistance, so at first it takes almost all the voltage and lets little current flow. A resistor across it lowers the resistance of that part: the total resistance falls, so A increases, and the voltage across the low-resistance combination falls, so V decreases.",
+  "text": "An ammeter and a voltmeter are connected in series with a battery; their readings are A and V. A resistor is now connected in parallel with the voltmeter. Then",
+  "opts": [
+   "A increases, V decreases",
+   "A decreases, V increases",
+   "both decrease",
+   "both increase"
+  ],
+  "ans": 0
+ },
+ {
+  "id": "C07-Y2024-S52-Q02",
+  "mch": 7,
+  "topic": "Series LCR circuit: impedance and phase",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q2",
+  "model": "In a pure inductor the current lags the voltage by π/2, that is a quarter of a cycle.",
+  "text": "An ac voltage is applied across an ideal inductor. The current in it",
+  "opts": [
+   "leads the voltage by 1/4 cycle",
+   "lags the voltage by 1/4 cycle",
+   "leads the voltage by 1/2 cycle",
+   "lags the voltage by 1/2 cycle"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C05-Y2024-S52-Q03",
+  "mch": 5,
+  "topic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q3",
+  "model": "The needle becomes magnetised by induction. The field of a bar magnet is non-uniform, so there is a net force of attraction; unless the needle already lies along the field, there is also a torque turning it into line with the field.",
+  "text": "An iron needle is placed near a strong bar magnet. It experiences",
+  "opts": [
+   "attraction and no torque",
+   "attraction and a torque",
+   "a torque and no force",
+   "neither a force nor a torque"
+  ],
+  "ans": 1
+ },
+ {
+  "id": "C04-Y2024-S52-Q04",
+  "mch": 4,
+  "topic": "Converting a galvanometer into an ammeter or voltmeter",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q4",
+  "model": "The galvanometer voltage at full scale is I_gG in both cases: I_gG = (I − I_g)S_1 = (2I − I_g)S_2.\nS_1/S_2 = (2I − I_g)/(I − I_g).",
+  "text": "A galvanometer gives full-scale deflection at current I_g. With a shunt S_1 it becomes an ammeter of range 0 to I; with a shunt S_2 the range becomes 0 to 2I. S_1/S_2 is",
+  "opts": [
+   "(I + I_g)/(I − I_g)",
+   "(I − I_g)/(I + I_g)",
+   "(2I − I_g)/(I − I_g)",
+   "(I − I_g)/(2I − I_g)"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C06-Y2024-S52-Q05",
+  "mch": 6,
+  "topic": "Faraday's law of induction",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q5",
+  "model": "ε = A dB/dt = 0.5 × (t + 2). At t = 1 s: 0.5 × 3 = 1.5 V.",
+  "text": "A coil of area 0.5 m^2 lies in a magnetic field normal to its plane. The field varies as B = 0.5t^2 + 2t (B in tesla, t in seconds). The induced emf at t = 1 s is",
+  "opts": [
+   "0.5 V",
+   "1.0 V",
+   "1.5 V",
+   "3.0 V"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C10-Y2024-S52-Q08",
+  "mch": 10,
+  "topic": "Young's double-slit experiment and fringe width",
+  "marks": 1,
+  "fmt": "mcq",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q8",
+  "model": "β = λD/d and λ in water = λ/n. β' = 0.44/(4/3) = 0.33 mm.",
+  "text": "In a Young's double-slit experiment in air the fringe width is 0.44 mm. The whole set-up is immersed in water (n = 4/3). The fringe width becomes",
+  "opts": [
+   "0.88 mm",
+   "0.59 mm",
+   "0.33 mm",
+   "0.44 mm"
+  ],
+  "ans": 2
+ },
+ {
+  "id": "C09-Y2024-S52-Q19",
+  "mch": 9,
+  "topic": "Mirror equation and magnification",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q19",
+  "model": "f = +15 cm. A convex mirror gives a virtual, erect image: m = −v/u = +1/2, so v = −u/2.\n1/v + 1/u = 1/f: −2/u + 1/u = −1/u = 1/15, so u = −15 cm and v = +7.5 cm (behind the mirror).\nSeparation = 15 + 7.5 = 22.5 cm.",
+  "text": "A convex mirror has radius of curvature 30 cm. It forms an image half the size of the object. Find the distance between the object and the image.",
+  "scheme": [
+   [
+    "v = −u/2",
+    0.5
+   ],
+   [
+    "Mirror formula",
+    0.5
+   ],
+   [
+    "u = 15 cm, v = 7.5 cm",
+    0.5
+   ],
+   [
+    "22.5 cm",
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "C13-Y2024-S52-Q20",
+  "mch": 13,
+  "topic": "Mass-energy equivalence",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q20",
+  "model": "Mass of reactants = 1.007825 + 3.016049 = 4.023874 u. Mass of products = 2 × 2.014102 = 4.028204 u.\nΔm = 4.023874 − 4.028204 = −0.004330 u.\nQ = −0.004330 × 931 ≈ −4.03 MeV. Q is negative: about 4.03 MeV is absorbed.",
+  "text": "Find the energy released or absorbed (in MeV) in the reaction ¹H + ³H → ²H + ²H. Masses: ¹H = 1.007825 u, ²H = 2.014102 u, ³H = 3.016049 u (1 u = 931 MeV/c^2).",
+  "scheme": [
+   [
+    "Mass difference",
+    1
+   ],
+   [
+    "About 4.03 MeV, absorbed",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C12-Y2024-S52-Q21",
+  "mch": 12,
+  "topic": "Alpha-particle scattering experiment",
+  "marks": 2,
+  "fmt": "sa2",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q21",
+  "model": "At closest approach all the kinetic energy becomes potential energy: K = kZe·e/d.\nd = kZe^2/K = (9 × 10^9 × 79 × (1.6 × 10^-19)^2)/(1.6 × 10^6 × 1.6 × 10^-19) ≈ 7.1 × 10^-14 m.",
+  "text": "A proton of energy 1.6 MeV approaches a gold nucleus (Z = 79) head-on. Find its distance of closest approach.",
+  "scheme": [
+   [
+    "d = kZe^2/K",
+    1
+   ],
+   [
+    "7.1 × 10^-14 m",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C11-Y2024-S52-Q22",
+  "mch": 11,
+  "topic": "Einstein's photoelectric equation",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q22",
+  "model": "(i) λ_0 = hc/φ_0 = (6.63 × 10^-34 × 3 × 10^8)/(2.1 × 1.6 × 10^-19) ≈ 5.92 × 10^-7 m (592 nm).\n(ii) E = hc/λ = (6.63 × 10^-34 × 3 × 10^8)/(150 × 10^-9 × 1.6 × 10^-19) ≈ 8.29 eV.\n(iii) K_max = 8.29 − 2.1 ≈ 6.19 eV.",
+  "text": "A photosensitive surface of work function 2.1 eV is lit by radiation of wavelength 150 nm. Find (i) the threshold wavelength, (ii) the energy of an incident photon in eV and (iii) the maximum kinetic energy of the photoelectrons.",
+  "scheme": [
+   [
+    "(i) 592 nm",
+    1
+   ],
+   [
+    "(ii) 8.29 eV",
+    1
+   ],
+   [
+    "(iii) 6.2 eV",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C03-Y2024-S52-Q24",
+  "mch": 3,
+  "topic": "Temperature dependence of resistivity",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q24",
+  "model": "(i) The fractional change in resistance per degree change in temperature: α = (R_2 − R_1)/(R_1ΔT).\n(ii) Resistivity rises almost linearly with temperature over a wide range, curving to a small, nearly constant value near absolute zero.\n(iii) R_2 = R_1[1 + α(T_2 − T_1)] = 10[1 + 1.70 × 10^-4 × (−100)] = 10 × 0.983 = 9.83 Ω.",
+  "text": "(i) Define the temperature coefficient of resistance of a metal.<br>(ii) Sketch how the resistivity of copper changes as its temperature rises.<br>(iii) A wire has resistance 10 Ω at 27 °C. Find its resistance at −73 °C, if its temperature coefficient of resistance is 1.70 × 10^-4 °C^-1.",
+  "scheme": [
+   [
+    "(i) Definition",
+    1
+   ],
+   [
+    "(ii) Graph",
+    1
+   ],
+   [
+    "(iii) 9.83 Ω",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "C08-Y2024-S52-Q25",
+  "mch": 8,
+  "topic": "Order of the electromagnetic spectrum",
+  "marks": 3,
+  "fmt": "sa3",
+  "paper": "CBSE 2024 · 55/5/2",
+  "pq": "Q25",
+  "model": "(i) Ultraviolet: about 400 nm down to 1 nm.\n(ii) Infrared: about 700 nm up to 1 mm.\n(iii) Radio waves: longer than about 0.1 m (short-wave band about 10 to 100 m).\nNote: the board's scheme printed the infrared range as 1 nm to 700 nm; the range above is the standard one.",
+  "text": "Name the part of the electromagnetic spectrum that is (i) stopped by the face masks worn by welders, (ii) used in detectors on Earth-observation satellites and (iii) used in the short-wave band in communication. Give the order of its wavelength in each case.",
+  "scheme": [
+   [
+    "(i) Ultraviolet with range",
+    1
+   ],
+   [
+    "(ii) Infrared with range",
+    1
+   ],
+   [
+    "(iii) Radio with range",
+    1
+   ]
+  ]
+ }
+]

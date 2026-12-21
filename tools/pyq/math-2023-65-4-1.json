@@ -170,7 +170,7 @@
 "paper": "CBSE 2023 · 65/4/1",
 "pq": "Q9",
 "text": "If \\(\\displaystyle\\int_0^a3x^2dx=8\\), then \\(a=\\)",
-"model": "\\(a^3=8\\).",
+"model": "\\(\\displaystyle\\int_0^a3x^2dx=\\left[x^3\\right]_0^a=a^3\\). So \\(a^3=8\\) and \\(a=2\\).",
 "opts": [
 "2",
 "4",

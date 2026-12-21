@@ -222,11 +222,11 @@
 
   { id: 'C08-uses', ch: 8, topic: 'EM spectrum', leaf: 'spectrum', skill: 'recall', diff: 2,
     gen: r => { const set = r.pick([
-      ['Which EM waves are used in LASIK eye surgery and water purification?', 'Ultraviolet', ['Infrared', 'Microwaves', 'Gamma rays']],
-      ['Which EM waves are used in TV remote controls?', 'Infrared', ['Ultraviolet', 'X-rays', 'Radio waves']],
-      ['Which EM waves are used in radar and in cooking food?', 'Microwaves', ['Infrared', 'Ultraviolet', 'X-rays']],
-      ['Which EM waves are used to destroy cancer cells?', 'Gamma rays', ['Microwaves', 'Infrared', 'Radio waves']]]);
-      return { text: set[0], opts: [{ t: set[1], ok: true }].concat(set[2].map(t => ({ t, mc: 'Mixed up uses of EM spectrum bands' }))), hints: ['Think of the energy of each band.'], sol: set[1] + '.' }; } },
+      ['Which EM waves are used in LASIK eye surgery and water purification?', 'Ultraviolet', ['Infrared', 'Microwaves', 'Gamma rays'], 'Ultraviolet has short wavelengths, so it can be focused to a narrow, precise spot for LASIK, and its energy kills germs in water.'],
+      ['Which EM waves are used in TV remote controls?', 'Infrared', ['Ultraviolet', 'X-rays', 'Radio waves'], 'A remote sends coded pulses of infrared, which the eye cannot see and which a small sensor on the TV picks up.'],
+      ['Which EM waves are used in radar and in cooking food?', 'Microwaves', ['Infrared', 'Ultraviolet', 'X-rays'], 'Their short wavelength (compared with radio) lets radar send a narrow beam. In an oven their frequency matches water molecules, which take up the energy and heat the food.'],
+      ['Which EM waves are used to destroy cancer cells?', 'Gamma rays', ['Microwaves', 'Infrared', 'Radio waves'], 'Gamma rays have the highest energy in the spectrum, enough to destroy the cells they are aimed at.']]);
+      return { text: set[0], opts: [{ t: set[1], ok: true }].concat(set[2].map(t => ({ t, mc: 'Mixed up uses of EM spectrum bands' }))), hints: ['Think of the energy of each band.'], sol: '<b>' + set[1] + '.</b> ' + set[3] }; } },
 
   { id: 'C08-displacement', ch: 8, topic: 'Displacement current', leaf: 'displacement', skill: 'concept', diff: 3,
     gen: r => ({ text: 'Displacement current exists in the gap of a charging capacitor because:',

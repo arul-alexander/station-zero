@@ -111,13 +111,13 @@
   "fmt": "mcq",
   "paper": "CBSE 2025 · 55/1/2",
   "pq": "Q1",
-  "model": "W = QΔV depends only on the potential difference between the start and end points, not on the path's length or shape. Path C crosses the most equipotentials, so ΔV and the work are greatest along C.",
-  "text": "Curved equipotential surfaces at 10 V, 15 V, 20 V and 25 V are drawn. A charge Q starting at one point is moved along four paths A, B, C and D, which end on different surfaces; path C ends on the surface whose potential differs most from the starting point. The work done on the charge is greatest along",
+  "model": "W = QΔV depends only on the potential difference between the start and end points, not on the path's length or shape. ΔV is 5 V along A, 10 V along B, 15 V along C and zero along D, so the work is greatest along C.",
+  "text": "Four equipotential surfaces are at 10 V, 15 V, 20 V and 25 V. A charge Q is moved along four paths: A runs from 10 V to 15 V by a long curved route, B from 15 V to 25 V, C from 10 V to 25 V by the shortest route, and D starts and ends on the 20 V surface after a long loop. The work done on the charge is greatest along",
   "opts": [
-   "A",
-   "B",
-   "C",
-   "D"
+   "path A",
+   "path B",
+   "path C",
+   "path D"
   ],
   "ans": 2
  },

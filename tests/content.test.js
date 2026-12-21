@@ -11,7 +11,7 @@ for (const q of Q){
     const err=m=>{console.log(q.id,s,m);bad++;};
     if(!v||!v.text||(cs&&(!v.sol||!v.hints))) {err('text'); continue;}
     if(q.type==='order'){ if(!v.steps||v.steps.length<3||new Set(v.steps).size!==v.steps.length) err('steps'); continue;}
-    if(v.opts){ if(v.opts.filter(o=>o.ok).length!==1) err('ok count'); const t=v.opts.map(o=>o.t); if(new Set(t).size!==t.length) err('dup opts '+t); if(v.opts.some(o=>!o.ok&&!o.mc)) err('mc tag'); if(v.opts.length<3) err('few opts'); if(q.skill==='assertion'&&(!v.fixed||v.opts.length!==4||v.opts.some((o,i)=>!String(o.t).startsWith('('+'abcd'[i]+') ')))) err('assertion options must be fixed and labelled (a) to (d)'); continue;}
+    if(v.opts){ if(v.opts.filter(o=>o.ok).length!==1) err('ok count'); const t=v.opts.map(o=>o.t); if(new Set(t).size!==t.length) err('dup opts '+t); if(!q.pyq&&v.opts.some(o=>!o.ok&&!o.mc)) err('mc tag'); if(v.opts.some(o=>/^Past paper/.test(o.mc||''))) err('generic gap'); if(v.opts.length<3) err('few opts'); if(q.skill==='assertion'&&(!v.fixed||v.opts.length!==4||v.opts.some((o,i)=>!String(o.t).startsWith('('+'abcd'[i]+') ')))) err('assertion options must be fixed and labelled (a) to (d)'); continue;}
     if(v.out!==undefined){ if(typeof v.out!=='string'||!v.out.trim()) err('out'); if((v.traps||[]).some(t=>!t.mc||t.o===v.out)) err('trap'); continue;}
     if(!v.sol||!v.hints) err('text');
     if(!isFinite(v.ans)) err('ans '+v.ans);
@@ -20,6 +20,17 @@ for (const q of Q){
   }
   if(bad>20) break;
 }
+/* Past papers: every paper points at real questions, corrected questions carry a known flag */
+{ const W=global.SZPQ||[], by=new Map(Q.concat(W).map(q=>[q.id,q])); let n=0, fix=0;
+  for (const p of global.SZPAPERS) for (const id of p.order) { n++; if(!by.has(id)){console.log('paper',p.key,'points at missing',id);bad++;} }
+  for (const q of by.values()) if (q.pyq&&q.pyq.fix!==undefined) { fix++; if(!'qk'.includes(q.pyq.fix)||q.pyq.fix.length!==1){console.log('fix flag',q.id);bad++;} }
+  for (const q of W) { const v=q.gen(SZ.rng(1)), m=v.scheme.reduce((a,x)=>a+x[1],0); if(Math.abs(m-q.pyq.marks)>1e-9){console.log(q.id,'value points add to',m,'not',q.pyq.marks);bad++;} if(!v.sol){console.log(q.id,'no model answer');bad++;} }
+  console.log('papers',global.SZPAPERS.length,'question slots',n,'written',W.length,'corrected',fix); }
+/* Topics outside the 2026-27 syllabus: every entry in the list still names something real */
+{ const B=global.SZB, all=Q.concat(global.SZPQ||[]), off=all.filter(B.isOff), ids=new Set(all.map(q=>q.id)), leaves=new Set(all.map(q=>q.ch+':'+q.leaf));
+  for (const id of [].concat(B.off.ids||[],B.off.part||[],B.off.keep||[])) if(![...ids].some(x=>x===id)){console.log('off-syllabus list names a missing question',id);bad++;}
+  for (const l of B.off.leaves||[]) if(!leaves.has(l)){console.log('off-syllabus list names a missing topic',l);bad++;}
+  console.log('outside the syllabus, kept only inside past papers or hidden:',off.length); }
 console.log('templates',Q.length,'per chapter',JSON.stringify(per),'problems',bad);
 
 /* Board focus: every topic has a relevance rating, every rating points at a real topic, every chapter has guidance */

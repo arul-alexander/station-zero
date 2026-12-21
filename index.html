@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Board Ready 12: CBSE Class 12 board prep</title>
-<meta name="claude:search" content="A Class 12 CBSE board exam prep app for Physics, Chemistry, Maths and Computer Science: adaptive daily practice, exam plan with section and unit marks, chapter notes and cheat sheets, mocks, reworded past board papers marked by CBSE value points, a mistake notebook and a progress dashboard. Clean light design. Works offline.">
-<meta name="description" content="CBSE Class 12 board prep for Physics, Chemistry, Maths and Computer Science: exam plan, adaptive practice, past papers, mocks and progress. Works offline.">
+<meta name="description" content="Daily practice for the CBSE Class 12 boards in Physics, Chemistry, Maths and Computer Science: a three step plan each day, past papers, mocks, a mistake notebook and progress. Works offline.">
+<meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 <script>try{var t=localStorage.getItem('sz-theme')||'auto';document.documentElement.dataset.theme=(t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,13 +14,16 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="vendor/fonts/board-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-sub="phy">
+<a class="skip" href="#app" onclick="document.getElementById('app').focus();return false">Skip to content</a>
 <header class="top">
-  <button class="brand" id="go-home" aria-label="Home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b6cf6"/><stop offset="1" stop-color="#1a3fae"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M7.5 10.2c2.9-1 5.8-.6 8.5 1.3 2.7-1.9 5.6-2.3 8.5-1.3v11.6c-2.9-1-5.8-.6-8.5 1.3-2.7-1.9-5.6-2.3-8.5-1.3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 11.5v11.4" stroke="#fff" stroke-width="1.8"/><path d="M19.2 16.4l1.7 1.7 3.3-3.6" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="bname"><b id="brand-name">Board Ready 12</b><small>CBSE Class 12 · Boards 2027</small></span></button>
+  <button class="brand" id="go-home" title="Go to Today"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d3a8f"/><path d="M7 10.6c3-1 6-.6 9 1.3 3-1.9 6-2.3 9-1.3v11.2c-3-1-6-.6-9 1.3-3-1.9-6-2.3-9-1.3z" fill="#fff"/><path d="M16 11.9v11.2" stroke="#1d3a8f" stroke-width="1.6"/><path d="M18.6 16.6l1.7 1.7 3-3.3" fill="none" stroke="#1d3a8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="bname"><b id="brand-name">Board Ready 12</b><small>CBSE Class 12, boards 2027</small></span></button>
   <div id="subj" class="seg" role="group" aria-label="Subject"><button data-sub="phy" aria-pressed="false"><i class="dot"></i>Physics</button><button data-sub="chem" aria-pressed="false"><i class="dot"></i><span class="wide">Chemistry</span><span class="narrow">Chem</span></button><button data-sub="math" aria-pressed="false"><i class="dot"></i>Maths</button><button data-sub="cs" aria-pressed="false"><i class="dot"></i><span class="wide">Computer Science</span><span class="narrow">CS</span></button></div>
   <button id="theme-btn" class="iconbtn" type="button" aria-label="Switch theme" title="Switch theme"><svg class="i-moon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 12.2A6.5 6.5 0 0 1 7.8 4a6.5 6.5 0 1 0 8.2 8.2z"/></svg><svg class="i-sun" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.4"/><path d="M10 2v2 M10 16v2 M2 10h2 M16 10h2 M4.3 4.3l1.4 1.4 M14.3 14.3l1.4 1.4 M4.3 15.7l1.4-1.4 M14.3 5.7l1.4-1.4"/></svg><span class="tlabel"></span></button>
+  <button id="set-btn" class="iconbtn" type="button" aria-label="Settings" title="Settings"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h7 M14 6h3 M3 14h3 M10 14h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></svg></button>
   <button id="sync-chip" class="chip" hidden></button>
 </header>
 <nav id="nav" aria-label="Sections">
@@ -29,16 +32,21 @@
   <button data-view="home"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5L10 4l6.5 5.5V16a1 1 0 0 1-1 1h-3.5v-4.5h-4V17H4.5a1 1 0 0 1-1-1z"/></svg></i>Today</button>
   <button data-view="blueprint"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5h12 M5.5 16v-4 M9 16V8 M12.5 16v-6 M16 16V4"/></svg></i><span class="wide">Exam plan</span><span class="narrow">Plan</span></button>
   <span class="ngroup">Learn</span>
-  <button data-view="chapters"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5c2.2-.8 4.4-.5 6.5 1 2.1-1.5 4.3-1.8 6.5-1v10.5c-2.2-.8-4.4-.5-6.5 1-2.1-1.5-4.3-1.8-6.5-1z M10 6v10.5"/></svg></i><span class="wide">Chapters</span><span class="narrow">Learn</span></button>
+  <button data-view="chapters"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5c2.2-.8 4.4-.5 6.5 1 2.1-1.5 4.3-1.8 6.5-1v10.5c-2.2-.8-4.4-.5-6.5 1-2.1-1.5-4.3-1.8-6.5-1z M10 6v10.5"/></svg></i>Chapters</button>
   <button data-view="reference" class="sec"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h7l3 3v11H5z M12 3v3h3 M7.5 10h5 M7.5 13h5"/></svg></i>Reference sheets</button>
   <span class="ngroup">Practise</span>
-  <button data-view="mock"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-12a1 1 0 0 1 1-1z M7.8 8l1.2 1.2 2.4-2.6 M7.8 13h4.4"/></svg></i><span class="wide">Mocks and papers</span><span class="narrow">Practise</span></button>
+  <button data-view="mock"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-12a1 1 0 0 1 1-1z M7.8 8l1.2 1.2 2.4-2.6 M7.8 13h4.4"/></svg></i><span class="wide">Papers and mocks</span><span class="narrow">Papers</span></button>
   <button data-view="notebook" class="sec"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l1-4 8-8 3 3-8 8z M11.5 5.5l3 3"/></svg></i>Mistakes <span id="nb-count" class="pill"></span></button>
   <span class="ngroup">Track</span>
   <button data-view="progress"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5h12 M5.5 16V11 M10 16V5 M14.5 16V8"/></svg></i>Progress</button>
+  <span class="nfill"></span>
+  <button data-view="settings" class="sec tail"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7 M14 6h3 M3 14h3 M10 14h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></svg></i>Settings</button>
+  <button data-view="about" class="sec tail"><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 9.2V14 M10 6.4v.1"/></svg></i>About and sources</button>
 </nav>
 <div id="gbanner" class="gbanner" role="status" hidden></div>
-<main id="app"><p class="loading">Loading…</p></main>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+<footer class="foot"><p>Board Ready 12 is an independent, free study site made by a family for one student. It is not affiliated with or endorsed by CBSE or NCERT.</p><p><button type="button" data-foot="about">About and sources</button><button type="button" data-foot="settings">Settings and privacy</button></p></footer>
+<noscript><p class="loading">This site needs JavaScript to run.</p></noscript>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="engine.js"></script>
 <script src="content/c01-03.js"></script>

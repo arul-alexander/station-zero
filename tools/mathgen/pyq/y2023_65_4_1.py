@@ -23,7 +23,7 @@ q(7, 305, 'chain', 1, r'If \(y=\sin^2(x^3)\), then \(\dfrac{dy}{dx}=\)', [r'\(2\
   model=r'\(2\sin(x^3)\cdot\cos(x^3)\cdot3x^2\).')
 q(8, 307, 'standard', 1, r'\(\displaystyle\int e^{5\log x}dx=\)', [r'\(\dfrac{x^5}5+C\)', r'\(\dfrac{x^6}6+C\)', r'\(5x^4+C\)', r'\(6x^5+C\)'], 'B',
   model=r'\(e^{5\log x}=x^5\).')
-q(9, 307, 'definite', 1, r'If \(\displaystyle\int_0^a3x^2dx=8\), then \(a=\)', ['2', '4', '8', '10'], 'A', model=r'\(a^3=8\).')
+q(9, 307, 'definite', 1, r'If \(\displaystyle\int_0^a3x^2dx=8\), then \(a=\)', ['2', '4', '8', '10'], 'A', model=r'\(\displaystyle\int_0^a3x^2dx=\left[x^3\right]_0^a=a^3\). So \(a^3=8\) and \(a=2\).')
 q(10, 309, 'linear', 1, r'The integrating factor of \(x\dfrac{dy}{dx}-y=2x^2\) is', [r'\(e^{-y}\)', r'\(e^{-x}\)', r'\(x\)', r'\(\dfrac1x\)'], 'D',
   model=r'\(\dfrac{dy}{dx}-\dfrac yx=2x\): IF \(=e^{-\log x}=\dfrac1x\).')
 q(11, 309, 'order-degree', 1, r"The order and degree (if defined) of \(\left(\dfrac{d^2y}{dx^2}\right)^2+\left(\dfrac{dy}{dx}\right)^3=x\sin\left(\dfrac{dy}{dx}\right)\) are", ['2, 2', '1, 3', '2, 3', '2, degree not defined'], 'D',

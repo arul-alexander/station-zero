@@ -1,4 +1,4 @@
-/* Station Zero cloud sync.
+/* Board Ready 12 cloud sync.
    Progress always lives on the device first (localStorage). When the student signs in with Google,
    the same progress is merged with a private copy in Firestore, so nothing is lost if a device breaks.
    The database rules allow one approved account only. The values in CONFIG identify the Firebase
@@ -37,7 +37,12 @@
     /* Tutor spend: per month, per device. Each device only ever raises its own figure, so the larger value is the newer one. */
     for (const [mo, devs] of Object.entries(B.tutor || {})) { S.tutor = S.tutor || {}; const mine = S.tutor[mo] = S.tutor[mo] || {}; for (const [d, usd] of Object.entries(devs || {})) if (!(mine[d] >= usd)) mine[d] = usd; }
     for (const [k, v] of Object.entries(B.ai || {})) { S.ai = S.ai || {}; if (v && (!S.ai[k] || v.t > S.ai[k].t)) S.ai[k] = v; }
-    if (B.profile && (!S.profile || !S.profile.name)) S.profile = B.profile;
+    /* Reported questions and paper scores typed in by hand: one entry per id, the newer copy wins (a deleted entry keeps its id) */
+    const byId = (mine, theirs) => { const m = {}; for (const x of (mine || []).concat(theirs || [])) if (x && x.id && (!m[x.id] || (x.u || x.t || 0) > (m[x.id].u || m[x.id].t || 0))) m[x.id] = x; return Object.values(m).sort((a, b) => a.t - b.t); };
+    if (B.reports || S.reports) S.reports = byId(S.reports, B.reports);
+    if (B.papers || S.papers) S.papers = byId(S.papers, B.papers);
+    /* Exam dates and internal marks: the profile saved last wins, so a change on one device reaches the others */
+    if (B.profile && (!S.profile || !S.profile.name || (B.profile.name && (B.profile.u || 0) > (S.profile.u || 0)))) S.profile = B.profile;
     return added;
   }
 
@@ -162,7 +167,7 @@
       setStatus(X.guardian ? 'guardian' : 'synced');
       if (added && H.onMerged) H.onMerged(added);
     } catch (e) {
-      if (e.denied) { H.toast(((X.user && X.user.email) || 'This Google account') + ' is not approved for Station Zero. Reload the page once and try again, or pick another account.'); await X.signOut(); setStatus('off', 'denied'); }
+      if (e.denied) { H.toast(((X.user && X.user.email) || 'This Google account') + ' is not approved for Board Ready 12. Reload the page once and try again, or pick another account.'); await X.signOut(); setStatus('off', 'denied'); }
       else setStatus(navigator.onLine === false ? 'offline' : 'error', e.message);
     } finally {
       busy = false;

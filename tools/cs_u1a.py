@@ -217,7 +217,7 @@ out('CS02-continue', C, 'Function calls', 'calls', 4, 'def f(n, s=0):\n    for i
 
 order('CS02-arrange', C, 'Defining and calling', 'define', 2, [
     dict(text='Put the lines in order to make a working program.', steps=['def area(l, b):', '    return l * b', 'a = area(4, 5)', 'print("Area:", a)'], sol='The function must be defined before it is called, its body is indented under the header, and the result is stored before it is printed.'),
-    dict(text='Put the lines in order to make a working program.', steps=['def greet(name):', '    msg = "Hello " + name', '    return msg', 'print(greet("Augustus"))'], sol='Header first, then the indented body in the order it must run, then the call.'),
+    dict(text='Put the lines in order to make a working program.', steps=['def greet(name):', '    msg = "Hello " + name', '    return msg', 'print(greet("Meera"))'], sol='Header first, then the indented body in the order it must run, then the call.'),
     dict(text='Put the lines in order to make a working program.', steps=['def total(L):', '    s = 0', '    for x in L:', '        s += x', '    return s', 'print(total([2, 4, 6]))'], sol='s must be set to 0 before the loop, the return comes after the loop at function level, and the call comes last.')],
     hints=['A function must be defined before the line that calls it.'])
 

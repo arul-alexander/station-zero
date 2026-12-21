@@ -224,8 +224,8 @@
       must: ['Draw the constraint lines and shade the feasible region.', 'Find every corner point by solving pairs of equations.', 'Evaluate Z at each corner and state the optimum.', 'Handle an unbounded region with the half plane check.'],
       lose: 'Missing a corner point, and shading the wrong side of a line.' },
     313: { marks: 'Unit VI, Probability: 8 of 80 marks.',
-      asked: 'Conditional probability and independent events for 2 or 3 marks, and Bayes\' theorem as a 5 mark question or a case study, plus the mean of a random variable.',
-      must: ['Use P(A|B) = P(A ∩ B)/P(B) and count inside the given event.', 'Test and use independence.', 'Draw a tree and apply total probability and Bayes\' theorem.', 'Find k in a probability distribution and the mean E(X).'],
+      asked: 'Conditional probability and independent events for 2 or 3 marks, and total probability or Bayes\' theorem as a 5 mark question or a case study.',
+      must: ['Use P(A|B) = P(A ∩ B)/P(B) and count inside the given event.', 'Test and use independence.', 'Draw a tree and apply total probability and Bayes\' theorem.', 'Say clearly which events split the sample space before using Bayes\' theorem.'],
       lose: 'Confusing independent with mutually exclusive events, and dividing by the wrong total in Bayes.' },
     201: { marks: 'Unit 1, Solutions: 7 of 70 marks.',
       asked: 'A 3 mark numerical on a colligative property (boiling point elevation, freezing point depression or osmotic pressure), often with the van \'t Hoff factor, plus 1 mark questions on Raoult\'s law deviations and Henry\'s law.',
@@ -269,5 +269,18 @@
       lose: 'Vague one word answers where a reason is asked, and mixing up the bases of DNA and RNA.' }
   };
 
-  window.SZB = { rel, focus, label: { H: 'High', M: 'Medium', L: 'Low' } };
+  /* Not in the CBSE 2026-27 syllabus. Checked on 21 Dec 2026 against the official syllabus PDFs
+     (cbseacademic.nic.in, SecPart2) and the 2026-27 reprint of the NCERT books. These questions are left out of practice,
+     mocks and the score estimate. In a past paper they stay in their place, with a label.
+     Maths: Unit VI stops at Bayes' theorem, and NCERT Chapter 13 has no section on random variables.
+     Physics: hysteresis, eddy currents, the cyclotron, polarisation and the meter bridge (practical work only) are out. */
+  const off = {
+    leaves: ['10:polarisation', '313:random-variable'],
+    ids: ['C03-meterbridge', 'C04-cyclotron', 'C05-d-loops', 'C05-ar-materials2', 'C06-tube'],
+    part: ['PYQ-C06-Y2018-Q25a', 'PYQ-C09-Y2020-Q37a'],
+    keep: ['PYQ-MA13-Y2026-Q37'] /* filed under random variables, but answered with basic probability alone */
+  };
+  const isOff = q => !off.keep.includes(q.id) && (off.leaves.includes(q.ch + ':' + q.leaf) || off.ids.includes(q.id));
+
+  window.SZB = { rel, focus, off, isOff, label: { H: 'High', M: 'Medium', L: 'Low' } };
 })();

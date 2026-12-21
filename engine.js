@@ -1,4 +1,4 @@
-/* Station Zero revision engine: mastery scoring, spaced repetition, session composer.
+/* Board Ready 12 revision engine: mastery scoring, spaced repetition, session composer.
    Plain JS, no dependencies. Works in the browser (window.SZ) and in Node (module.exports). */
 (function (root) {
   'use strict';

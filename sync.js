@@ -130,7 +130,7 @@
     } catch (e) {}
   }
 
-  /* Guardians set how strongly practice adapts to mistakes. The setting lives in config/adaptive:
+  /* Guardians set how strongly practice adapts to mistakes, and may change the week plan. The settings live in config/adaptive:
      the student and guardians may read it, only guardians may write it. Failures never affect progress sync. */
   async function fetchAdapt() {
     if (!H.setAdapt) return;
@@ -142,6 +142,7 @@
       if (f.weak && typeof f.weak.stringValue === 'string') o.weak = f.weak.stringValue;
       if (f.ease && f.ease.integerValue != null) o.ease = +f.ease.integerValue;
       if (f.at && f.at.timestampValue) o.at = Date.parse(f.at.timestampValue);
+      if (f.plan && f.plan.stringValue) { try { o.plan = JSON.parse(f.plan.stringValue); } catch (e) {} }
       H.setAdapt(o);
     } catch (e) {}
   }
@@ -149,6 +150,7 @@
   X.saveAdapt = async function (o) {
     if (!X.user || !X.guardian) return false;
     const fields = { weak: { stringValue: String(o.weak) }, ease: { integerValue: String(o.ease | 0) }, at: { timestampValue: new Date().toISOString() } };
+    if (o.plan) fields.plan = { stringValue: JSON.stringify(o.plan) };
     try {
       const res = await call(ADAPT_DOC, { method: 'PATCH', body: JSON.stringify({ fields }) }, await X.user.getIdToken());
       return res.ok;

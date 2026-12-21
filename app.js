@@ -481,8 +481,8 @@
   }
   document.querySelectorAll('#subj button').forEach(b => b.addEventListener('click', () => setSubject(b.dataset.sub)));
   /* Every screen has its own address (#/papers, #/chapter/5), so the browser's back button and a reload work as expected. */
-  const TITLES = { home: 'Today', blueprint: 'Exam plan', chapters: 'Chapters', reference: 'Reference sheets', mock: 'Papers and mocks', notebook: 'Mistakes', progress: 'Progress', settings: 'Settings', about: 'About and sources', play: 'Practice', setup: 'Welcome' };
-  const PATHS = { home: 'today', blueprint: 'plan', chapters: 'chapters', reference: 'sheets', mock: 'papers', notebook: 'mistakes', progress: 'progress', settings: 'settings', about: 'about', play: 'practice', setup: 'welcome' };
+  const TITLES = { home: 'Today', weeks: 'Week by week', blueprint: 'Exam plan', chapters: 'Chapters', reference: 'Reference sheets', mock: 'Papers and mocks', notebook: 'Mistakes', progress: 'Progress', settings: 'Settings', about: 'About and sources', play: 'Practice', setup: 'Welcome' };
+  const PATHS = { home: 'today', weeks: 'weeks', blueprint: 'plan', chapters: 'chapters', reference: 'sheets', mock: 'papers', notebook: 'mistakes', progress: 'progress', settings: 'settings', about: 'about', play: 'practice', setup: 'welcome' };
   const pathOf = () => '#/' + (view === 'chapters' && chOpen ? 'chapter/' + chOpen : view === 'reference' && refCh ? 'sheet/' + refCh : view === 'progress' && progTab !== 'overview' ? 'progress/' + progTab : PATHS[view]);
   function readPath() {
     const [p, x] = location.hash.replace(/^#\/?/, '').split('/'), n = +x;
@@ -547,10 +547,10 @@
     document.body.dataset.view = view;
     document.title = (view === 'chapters' && chOpen ? CHAPTERS[chOpen] : TITLES[view]) + ' | ' + BRAND;
     syncSubjectUI();
-    const phone = matchMedia('(max-width:700px)').matches, grp = { reference: 'chapters', notebook: 'mock' };
+    const phone = matchMedia('(max-width:700px)').matches, grp = { blueprint: 'weeks', reference: 'chapters', notebook: 'mock' };
     document.querySelectorAll('#nav button').forEach(b => { const on = b.dataset.view === view || (phone && grp[view] === b.dataset.view); b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
     const gear = $('#set-btn'); if (gear) gear.classList.toggle('on', view === 'settings');
-    ({ home: renderHome, blueprint: renderBlueprint, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, settings: renderSettings, about: renderAbout, play: renderPlay, setup: renderSetup })[view]();
+    ({ home: renderHome, weeks: renderWeeks, blueprint: renderBlueprint, chapters: renderChapters, notebook: renderNotebook, progress: renderProgress, reference: renderReference, mock: renderMock, settings: renderSettings, about: renderAbout, play: renderPlay, setup: renderSetup })[view]();
     subTabs();
   }
   /* Wide tables and code scroll sideways: let the keyboard reach them. Options that hold a formula get it in words. */
@@ -558,8 +558,8 @@
     app.querySelectorAll('.scroll:not([tabindex]),pre.code:not([tabindex]),table.data:not([tabindex])').forEach(s => { if (s.closest('.opt') || s.scrollWidth <= s.clientWidth + 1) return; s.tabIndex = 0; if (s.tagName !== 'TABLE') { s.setAttribute('role', 'region'); s.setAttribute('aria-label', s.tagName === 'PRE' ? 'Code, scrolls sideways' : 'Table, scrolls sideways'); } });
     if (window.SZTeX && window.SZTeX.say) app.querySelectorAll('.opt:not([aria-label])').forEach(b => { if (b.querySelector('.katex')) b.setAttribute('aria-label', window.SZTeX.say(b)); });
   }); }).observe(app, { childList: true, subtree: true }); }
-  /* On a phone the side menu becomes five tabs; Reference and Mistakes are reached through these section tabs */
-  const TABS = { chapters: [['chapters', 'Chapters'], ['reference', 'Reference sheets']], reference: 'chapters', mock: [['mock', 'Papers and mocks'], ['notebook', 'Mistakes']], notebook: 'mock' };
+  /* On a phone the side menu becomes five tabs; Exam plan, Reference and Mistakes are reached through these section tabs */
+  const TABS = { weeks: [['weeks', 'Week by week'], ['blueprint', 'Exam plan']], blueprint: 'weeks', chapters: [['chapters', 'Chapters'], ['reference', 'Reference sheets']], reference: 'chapters', mock: [['mock', 'Papers and mocks'], ['notebook', 'Mistakes']], notebook: 'mock' };
   function subTabs() {
     const g = typeof TABS[view] === 'string' ? TABS[view] : view; const tabs = TABS[g];
     if (!Array.isArray(tabs) || (view === 'reference' && refCh) || (view === 'chapters' && chOpen)) return;
@@ -592,11 +592,12 @@
     const h = new Date().getHours(), P = planState(), I = streakInfo(), open = openSessions(), r = recommend();
     const hello = h < 4 ? 'Good evening' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
     const last = S.attempts.length ? S.attempts[S.attempts.length - 1].t : null, away = last ? Math.floor((Date.now() - last) / DAY) : null;
-    const left = P.steps.filter(s => !s.done), mins = left.reduce((a, s) => a + (s.id === 'warm' ? 5 : s.id === 'main' ? planLen : 10), 0);
+    const mLen = mainLen(), light = isLight(dayKey(Date.now()), planSet()), left = P.steps.filter(s => !s.done), mins = left.reduce((a, s) => a + (s.id === 'warm' ? 5 : s.id === 'main' ? mLen : 10), 0);
     const lead = (h >= 23 || h < 4) && !P.all && S.attempts.length ? 'It is late. One short step at most, then sleep: rest is when memory settles.' : !S.attempts.length ? 'Three short steps a day. Start with the first one: it takes five minutes and shows where to begin.'
       : P.all ? 'All three steps are done for today.'
       : P.done ? `${P.done === 2 ? 'One step' : 'Two steps'} left today, about ${mins} minutes.`
       : away >= 3 ? `Welcome back. A five minute warm-up is enough to get going again.`
+      : light ? `A light day: three short steps, about ${mins} minutes in all.`
       : `Three steps today, about ${mins} minutes in all.`;
     const recTxt = r && r.sub !== SUB && !P.done ? `<p class="small rec">Suggested today: <button class="btn link" data-gosub="${r.sub.id}">${esc(r.sub.name)}</button> because ${esc(r.why)}.</p>` : r && r.sub === SUB && !P.done && S.attempts.length ? `<p class="small rec mute">${esc(SUB.name)} is suggested today because ${esc(r.why)}.</p>` : '';
     app.innerHTML = `
@@ -614,9 +615,10 @@
         <button class="way" data-mode="notebook"><b>Your mistakes</b><span>Beat each one twice with new numbers to close it.</span></button>
         <button class="way" data-mode="mock"><b>Papers and mocks</b><span>Sit a past paper against the clock.</span></button>
       </div>`;
-    app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { planLen = +b.dataset.len; try { localStorage.setItem('sz-len', planLen); } catch (e) {} const y = window.scrollY; renderHome(); window.scrollTo(0, y); const n = app.querySelector('.len.on'); if (n) n.focus({ preventScroll: true }); }));
+    app.querySelectorAll('[data-len]').forEach(b => b.addEventListener('click', () => { const n = +b.dataset.len, d = dayKey(Date.now()), lt = isLight(d, planSet()); if (!lt) planLen = n; try { localStorage.setItem(lt ? 'sz-len-light' : 'sz-len', lt ? d + '|' + n : n); } catch (e) {} const y = window.scrollY; renderHome(); window.scrollTo(0, y); const on = app.querySelector('.len.on'); if (on) on.focus({ preventScroll: true }); }));
     app.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => startStep(b.dataset.step)));
     app.querySelectorAll('[data-gosub]').forEach(b => b.addEventListener('click', () => setSubject(b.dataset.gosub)));
+    app.querySelectorAll('[data-view-go]').forEach(b => b.addEventListener('click', () => nav(b.dataset.viewGo)));
     app.querySelectorAll('[data-openfocus]').forEach(b => b.addEventListener('click', () => openChapter(+b.dataset.openfocus)));
     if ($('#nextwin')) $('#nextwin').addEventListener('click', () => nextWinNow && nextWinNow.go());
     if ($('#g-in1')) $('#g-in1').addEventListener('click', () => SYNC.signIn());
@@ -825,6 +827,9 @@
     }).filter(Boolean).sort((a, b) => b.score - a.score);
     if (!list.length) return null;
     const first = list.filter(x => x.days != null).sort((a, b) => a.days - b.days)[0];
+    /* Outside the last week before a paper, the week plan decides */
+    const f = first && first.days <= 7 ? null : focusItem(), byPlan = f && list.find(x => x.sub === subOf(f.ch));
+    if (byPlan) { byPlan.why = `${CHAPTERS[f.ch]} is next in this week's plan`; return byPlan; }
     const r = first && first.days <= 7 ? first : list[0];
     r.why = r === first && r.days <= 7 ? `the paper is ${r.days === 1 ? 'tomorrow' : 'in ' + r.days + ' days'}` : !r.tried ? 'you have not started it here yet' : r.idle >= 3 ? `you last practised it ${r.idle} days ago` : r === first ? `its paper comes first, in ${r.days} days` : 'it has the most marks still to gain';
     return r;
@@ -850,24 +855,25 @@
     const q = use[i]; return [{ id: q.id, seed: 1, why: 'Written board question', bucket: 'written' }];
   }
   const WR = 'Written answer';
-  let planLen = (() => { try { return +localStorage.getItem('sz-len') || 30; } catch (e) { return 30; } })();
+  /* The length the student picked for the main session; 0 until then, so that the week plan can suggest one */
+  let planLen = (() => { try { return +localStorage.getItem('sz-len') || 0; } catch (e) { return 0; } })();
   function startStep(id) {
     if (id === 'warm') return startSession(dcItems(SUB), DC);
-    if (id === 'main') return startSession(compose(planLen), 'Daily practice');
+    if (id === 'main') return startSession(mainItems(), 'Daily practice');
     return startSession(writtenItem(SUB), WR);
   }
   function planCard() {
-    const P = planState(), I = streakInfo(), n = P.T.length, ok = P.T.filter(a => a.correct).length;
+    const len = mainLen(), focus = focusItem(SUB), P = planState(), I = streakInfo(), n = P.T.length, ok = P.T.filter(a => a.correct).length;
     /* A step done in another subject says so, because the card is headed with the subject on screen */
     const where = { warm: a => a.mode === DC, main: a => a.mode !== DC && !isWritten(a), write: isWritten }, doneIn = id => { const ss = [...new Set(P.T.filter(where[id]).map(a => subOf(a.ch)))]; return ss.length && !ss.includes(SUB) ? 'Done in ' + ss.map(x => x.name).join(' and ') : 'Done'; };
     const TXT = {
       warm: ['Warm up', `Five one mark questions on topics the board asks often, weakest first.`, '5 min'],
-      main: ['Main session', 'Revision that is due, your weak spots and one or two new topics.', planLen + ' min'],
+      main: ['Main session', focus ? `<b>${esc(CHAPTERS[focus.ch])}</b> from this week's plan, plus revision that is due.` : 'Revision that is due, your weak spots and one or two new topics.', len + ' min'],
       write: ['Write one answer', 'One past board question on paper. Then mark it step by step.', '10 min'] };
     const row = (s, i) => { const [h, t, m] = TXT[s.id], now = P.next === s;
       return `<li class="pstep${s.done ? ' done' : now ? ' now' : ''}"><span class="pnum" aria-hidden="true">${s.done ? ICON.tick : i + 1}</span>
         <div class="pbody"><h3>${h}${s.done ? ' <span class="sr">done</span>' : ''} <span class="pmin">${s.done ? doneIn(s.id) : s.n ? `${s.n} of ${s.of} answered` : 'about ' + m}</span></h3><p class="small mute">${t}</p>
-        ${s.id === 'main' && !s.done ? `<div class="lens" role="group" aria-label="Length of the main session">${[15, 30, 60].map(x => `<button type="button" class="len${x === planLen ? ' on' : ''}" data-len="${x}" aria-pressed="${x === planLen}">${x} min</button>`).join('')}</div>` : ''}</div>
+        ${s.id === 'main' && !s.done ? `<div class="lens" role="group" aria-label="Length of the main session">${[15, 30, 60].map(x => `<button type="button" class="len${x === len ? ' on' : ''}" data-len="${x}" aria-pressed="${x === len}">${x} min</button>`).join('')}</div>` : ''}</div>
         <button class="btn ${now ? 'primary' : ''}" data-step="${s.id}"${guardian ? ' disabled' : ''}>${s.done ? 'Do more' : now ? (s.n ? 'Continue' : 'Start') : 'Start'}<span class="sr"> ${h}</span></button></li>`; };
     return `<section class="card plan" aria-labelledby="plan-h"><div class="planhead"><h2 id="plan-h">Today in ${esc(SUB.name)}</h2><span class="planct" aria-label="${P.done} of 3 steps done">${P.steps.map(s => `<i class="${s.done ? 'on' : ''}"></i>`).join('')}${P.done} of 3</span></div>
       ${P.all ? `<p class="plandone">${ICON.tick} <span><b>Today is complete.</b> ${n} answers, ${ok} right${I.n > 1 ? `, and ${I.n} study days in a row` : ''}. Rest is part of the plan too.</span></p>` : ''}
@@ -882,8 +888,199 @@
     return `<section class="card week"><h2>Your week</h2>
       <div class="streak"><b>${I.n}</b><span>${I.n === 1 ? 'study day' : 'study days'} in a row${I.best > I.n ? `<small>Best so far: ${I.best}</small>` : I.n > 1 ? '<small>Your best run yet</small>' : ''}</span></div>
       <ol class="wdots">${dots}</ol>
-      <p class="small mute">${I.weekDone} of ${WEEK_GOAL} study days this week${I.weekDone >= WEEK_GOAL ? ': goal reached' : ''}. Five answers make a study day. ${I.freezeLeft ? 'One missed day a week does not break the run.' : 'This week\'s rest day has been used.'}</p></section>`;
+      <p class="small mute">${I.weekDone} of ${weekGoal(I.week[0])} study days this week${I.weekDone >= weekGoal(I.week[0]) ? ': goal reached' : ''}. Five answers make a study day. ${I.freezeLeft ? 'One missed day a week does not break the run.' : 'This week\'s rest day has been used.'}</p>${weekChapters()}</section>`;
   }
+  /* ---------- week plan ----------
+     Every chapter is met once by a set day, then full papers up to each exam. Days marked light carry a short session only.
+     The chapters of a week are worked out from the answers given before its Monday, so the list holds still all week and
+     is the same on every device. Whatever is left over moves into the next week by itself. */
+  const PLAN0 = { from: '2026-12-22', to: '2027-01-04', light: 30, finish: '2027-01-31' }, PLAN_START = '2026-12-21', FOCUS_SHARE = 0.6;
+  /* Fixed dates outside the four papers (CBSE circulars for 2027). show: when to bring it up on this week's card */
+  const PLAN_NOTES = [
+    { on: '2027-01-01', show: ['2026-12-21', '2027-02-13'], t: '<b>School practicals</b> run from 1 January to 13 February. Ask your school for your dates early: a missed practical cannot be held after the window closes.' },
+    { on: '2027-03-05', show: ['2027-02-22', '2027-03-05'], t: '<b>English Core</b> is on 5 March, if it is one of your papers. Keep two evenings free for it.' }];
+  const isDay = s => /^\d{4}-\d\d-\d\d$/.test(s || '');
+  function cleanPlan(p) {
+    const o = {}; if (!p || typeof p !== 'object') return o;
+    if (isDay(p.from) && isDay(p.to) && p.from <= p.to) { o.from = p.from; o.to = p.to; } else if (p.from === '' || p.to === '') o.from = o.to = '';
+    if (p.light === 30 || p.light === 45) o.light = p.light;
+    if (isDay(p.finish)) o.finish = p.finish;
+    return o;
+  }
+  /* The student or a guardian may change the plan. The change made last counts. */
+  function planSet() { const own = S.profile.plan, g = ADAPT.plan; return Object.assign({}, PLAN0, cleanPlan((g && g.u || 0) > (own && own.u || 0) ? g : own)); }
+  const isLight = (ds, P) => !!P.from && ds >= P.from && ds <= P.to;
+  const lightMain = P => P.light >= 45 ? 30 : 15, focusN = len => Math.round(LEN[len] * FOCUS_SHARE);
+  const daysBetween = (a, b) => Math.round((Date.parse(b + 'T12:00:00') - Date.parse(a + 'T12:00:00')) / DAY);
+
+  /* Each chapter as it stood at time t. Covered: at least two thirds of its skills tried. */
+  let CHAT = {}, CHATat = null;
+  function chaptersAt(t) {
+    const last = S.attempts[S.attempts.length - 1], k = t + ':' + S.attempts.length + ':' + (last ? last.id : '');
+    if (CHATat !== S.attempts) { CHAT = {}; CHATat = S.attempts; }
+    if (CHAT[k]) return CHAT[k];
+    if (Object.keys(CHAT).length > 5) CHAT = {};
+    const out = {};
+    for (const sub of Object.values(SUBJECTS)) for (const l of leafIndex(sub)) {
+      const c = out[l.ch] = out[l.ch] || { ch: l.ch, seen: 0, total: 0, sum: 0 }, at = l.at.filter(a => a.t < t);
+      c.total++; if (at.length) c.seen++; c.sum += SZ.mastery(at, t).m;
+    }
+    for (const c of Object.values(out)) { c.m = Math.round(c.sum / c.total); c.goal = Math.ceil(c.total * 2 / 3); c.need = Math.max(0, c.goal - c.seen); }
+    return CHAT[k] = out;
+  }
+  const soon = () => Math.floor(Date.now() / 60000) * 60000 + 60000;
+
+  function weekPlan(mon) {
+    const P = planSet(), st = chaptersAt(Date.parse(mon + 'T00:00:00')), weeks = [];
+    const exams = bySoon().filter(s => examDate(s) && examDate(s) >= mon); if (!exams.length) return weeks;
+    const first = examDate(exams[0]), fin = P.finish < first ? P.finish : addDays(first, -1), end = weekOf(examDate(exams[exams.length - 1]));
+    for (let d = mon; d <= end && weeks.length < 60; d = addDays(d, 7)) {
+      const days = [...Array(7)].map((_, i) => addDays(d, i)), light = days.filter(x => isLight(x, P)).length;
+      weeks.push({ mon: d, sun: days[6], light, learn: d <= fin, full: Math.min(6, days.filter(x => !isLight(x, P) && x <= fin).length), items: [], papers: [], exams: exams.filter(s => examDate(s) >= d && examDate(s) <= days[6]), notes: PLAN_NOTES.filter(n => n.on >= d && n.on <= days[6]) });
+    }
+    /* Chapters still to meet: within a subject the most marks for the least time come first; subjects take turns, the earliest paper slightly ahead */
+    const worth = c => MARKS[c.ch] * (1 - c.m / 100) / (c.need + 3), cover = [];
+    exams.forEach((s, i) => { const cs = subChs(s).map(ch => st[ch]).filter(c => c && c.need).sort((a, b) => worth(b) - worth(a)); cs.forEach((c, j) => cover.push({ ch: c.ch, kind: 'cover', need: c.need, pos: (j + 0.5) / cs.length * (0.82 + 0.12 * i) })); });
+    cover.sort((a, b) => a.pos - b.pos);
+    const lift = s => subChs(s).map(ch => st[ch]).filter(c => c && !c.need && c.m < 60).sort((a, b) => MARKS[b.ch] * (60 - b.m) - MARKS[a.ch] * (60 - a.m)).map(c => ({ ch: c.ch, kind: 'lift' }));
+    /* Light weeks take four chapters at most. The rest is spread evenly over the full days left before the finish date. */
+    const learn = weeks.filter(w => w.learn), perLight = focusN(lightMain(P)); let k = 0, turn = 0;
+    learn.forEach((w, i) => {
+      const rest = learn.slice(i), light = rest.reduce((a, x) => a + x.light, 0) * perLight, full = rest.reduce((a, x) => a + x.full, 0), need = cover.slice(k).reduce((a, c) => a + c.need, 0);
+      const perFull = full ? Math.max(0, need - light) / full : 0, cap = w.light * perLight + w.full * perFull, max = w.light >= 4 ? 4 : Math.max(12, Math.ceil((cover.length - k) / rest.filter(x => x.light < 4).length)), end = i === learn.length - 1; let used = 0;
+      while (k < cover.length && (end || w.items.length < max && used + cover[k].need / 2 <= cap)) { used += cover[k].need; w.items.push(cover[k++]); }
+      w.main = perFull > focusN(30) ? 60 : 30; w.heavy = perFull > focusN(60) * 1.15 || used > cap * 1.5 + 10;
+      if (w.full >= 4) w.papers.push({ sub: exams[turn++ % exams.length], n: 1 });
+    });
+    /* With few chapters left to meet, the weakest ones fill the week */
+    if (learn.length && learn[0].items.length < 3) { const pool = exams.map(lift); for (let r = 0; learn[0].items.length < 3 && pool.some(p => p[r]); r++) for (const p of pool) if (p[r] && learn[0].items.length < 3) learn[0].items.push(p[r]); }
+    weeks.filter(w => !w.learn).forEach((w, i) => {
+      const ahead = exams.filter(s => examDate(s) >= w.mon), a = ahead[0], b = ahead[1], ex = daysBetween(w.mon, examDate(a)), inWeek = ex <= 6, after = inWeek ? 6 - ex : 0;
+      /* No full paper on the day before an exam, and fewer in a week that also holds another one */
+      let nA = !inWeek ? 3 : ex >= 6 ? 3 : ex >= 4 ? 2 : ex >= 2 ? 1 : 0; if (w.notes.length || w.light >= 4) nA = Math.min(nA, 2);
+      const nB = !b ? 0 : inWeek ? (after >= 4 ? 2 : after >= 2 ? 1 : 0) : daysBetween(w.mon, examDate(b)) <= 28 ? 1 : 0;
+      w.focus = a; w.main = 30; if (nA) w.papers.push({ sub: a, n: nA }); if (nB) w.papers.push({ sub: b, n: nB });
+      if (i || weeks[0].learn) return;
+      const todo = s => cover.filter(c => subOf(c.ch) === s).concat(lift(s)); w.items = todo(a).slice(0, inWeek && ex < 2 ? 1 : 4); if (inWeek && b) w.items = w.items.concat(todo(b).slice(0, 2));
+    });
+    return weeks;
+  }
+  /* A full paper sat here, or one written on paper and logged */
+  function papersIn(sub, w) {
+    const by = {}, a = Date.parse(w.mon + 'T00:00:00'), z = Date.parse(addDays(w.sun, 1) + 'T00:00:00');
+    for (const x of S.attempts) if (x.t >= a && x.t < z && /^(Past paper: |Board pattern paper)/.test(x.mode || '') && subOf(x.ch) === sub) by[x.sid] = (by[x.sid] || 0) + 1;
+    return Object.values(by).filter(n => n >= sub.paperQ * 0.6).length + (S.papers || []).filter(p => !p.del && p.sub === sub.id && p.t >= a && p.t < z && p.of >= sub.total * 0.8).length;
+  }
+  const itemDone = (it, now) => { const c = now[it.ch]; return !!c && (it.kind === 'cover' ? !c.need : c.m >= 60); };
+  /* Study days to aim for: every day of a light week, five in a full one */
+  const weekGoal = mon => { const P = planSet(), n = [...Array(7)].filter((_, i) => isLight(addDays(mon, i), P)).length; return n >= 4 ? n : WEEK_GOAL; };
+  function thisWeek() {
+    const mon = weekOf(dayKey(Date.now())), w = weekPlan(mon)[0]; if (!w) return null;
+    const now = chaptersAt(soon()); w.items.forEach(it => { it.done = itemDone(it, now); it.c = now[it.ch]; });
+    return w;
+  }
+  function focusItem(sub) { const w = thisWeek(); return w && w.items.find(it => !it.done && (!sub || subOf(it.ch) === sub)) || null; }
+  /* One question from each skill of the chapter: untried skills first, those the board asks most ahead, then the weakest */
+  function coverItems(ch, n, why) {
+    const by = {}; for (const q of BANK) if (q.ch === ch) (by[leafKey(q)] = by[leafKey(q)] || []).push(q);
+    const ls = Object.entries(by).map(([k, qs]) => { const s = leafState(k); return { qs, r: (s.seen ? 100 + s.m : 0) + REL_ORDER[relOf(qs[0])] * 5 + Math.random() * 6 }; }).sort((a, b) => a.r - b.r).slice(0, n);
+    return ls.map(l => { const easy = Math.min(...l.qs.map(q => q.diff || 2)), c = l.qs.filter(q => (q.diff || 2) <= easy + (l.r >= 100 ? 1 : 0)), q = c[Math.floor(Math.random() * c.length)]; return { id: q.id, seed: (Math.random() * 1e9) | 0, why: why || 'This week\'s chapter: ' + CHAPTERS[ch], bucket: l.r >= 100 ? 'weak' : 'fresh' }; });
+  }
+  /* The main session: more than half on this week's chapter, the rest due revision and weak spots from the whole subject */
+  function mainItems() {
+    const len = mainLen(), f = focusItem(SUB); if (!f) return compose(len);
+    const a = coverItems(f.ch, focusN(len)), rest = compose(len).filter(x => BYID[x.id].ch !== f.ch).slice(0, LEN[len] - a.length);
+    return SZ.rng(Date.now()).shuffle(a.concat(rest));
+  }
+  function mainLen() {
+    const today = dayKey(Date.now()), P = planSet();
+    if (!isLight(today, P)) return planLen || (thisWeek() || {}).main || 30;
+    try { const [d, l] = (localStorage.getItem('sz-len-light') || '').split('|'); if (d === today && LEN[l]) return +l; } catch (e) {}
+    return lightMain(P);
+  }
+
+  const dayName = ds => new Date(ds + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+  const span = (a, b) => { const x = new Date(a + 'T12:00:00'), y = new Date(b + 'T12:00:00'), m = d => d.toLocaleDateString('en-GB', { month: 'short' }); return x.getMonth() === y.getMonth() ? `${x.getDate()} to ${y.getDate()} ${m(y)}` : `${x.getDate()} ${m(x)} to ${y.getDate()} ${m(y)}`; };
+  const papersTxt = w => { const s = w.papers.map(paperTxt).join(' and '); return s[0] + s.slice(1).replace(/ and (One|Two|Three)/, x => x.toLowerCase()) + ', timed and marked.'; };
+  const paperTxt = p => `${['', 'One', 'Two', 'Three'][p.n]} full ${p.sub.name} paper${p.n > 1 ? 's' : ''}`;
+  const weekKind = w => w.light >= 4 ? ['light', 'Light week'] : w.learn ? ['learn', 'Finish the syllabus'] : ['papers', w.focus.name + (w.exams.includes(w.focus) ? ' exam week' : ' papers')];
+  function weekTime(w) {
+    const P = planSet(), light = `${P.light} minutes a day`;
+    if (w.light >= 7) return light;
+    const full = `${15 + w.main} minutes a day${w.papers.length ? w.learn ? ', plus one full paper' : ', plus the papers' : ''}`;
+    return w.light ? `${light} to ${fmtDate(Date.parse(P.to + 'T12:00:00'))}, then ${full}` : full;
+  }
+  /* On the Today page: this week's chapters, the next ones first */
+  function weekChapters() {
+    const w = thisWeek(); if (!w || !w.items.length) return '';
+    const done = w.items.filter(x => x.done).length, show = w.items.filter(x => !x.done).concat(w.items.filter(x => x.done)).slice(0, 4), more = w.items.length - show.length;
+    return `<div class="wkmini"><h3>This week's chapters <span class="small mute">${done} of ${w.items.length} done</span></h3><ul>${show.map(it => `<li class="${it.done ? 'done' : ''}" style="--c:var(--${subOf(it.ch).id})"><i aria-hidden="true">${it.done ? ICON.tick : ''}</i><button class="btn link" data-openfocus="${it.ch}">${esc(CHAPTERS[it.ch])}</button><span class="small mute">${esc(subOf(it.ch).name)}${it.done ? ', done' : ''}</span></li>`).join('')}</ul><button class="btn link" data-view-go="weeks">${more > 0 ? `${more} more in the week plan` : 'See the week plan'}</button></div>`;
+  }
+
+  function renderWeeks() {
+    const today = dayKey(Date.now()), mon = weekOf(today), weeks = weekPlan(mon), P = planSet(), w = thisWeek(), now = chaptersAt(soon()), all = Object.values(now), met = all.filter(c => !c.need).length;
+    if (!w) { app.innerHTML = '<div class="pagehead"><div><h1>Week by week</h1><p>The last paper is behind you. There is nothing left to plan here.</p></div></div>'; return; }
+    const wr = S.attempts.filter(a => isWritten(a) && !a.blank && dayKey(a.t) >= w.mon && dayKey(a.t) <= w.sun).length, I = streakInfo(), lightNow = isLight(today, P), wrGoal = w.light >= 4 ? 3 : w.learn ? 4 : 2, dayGoal = weekGoal(mon), shown = PLAN_NOTES.filter(n => today >= n.show[0] && today <= n.show[1]);
+    const [kind, label] = weekKind(w), lightWeeks = weeks.filter(x => x.light >= 4 && x.items.length), sheets = [...new Set(lightWeeks.flatMap(x => x.items).flatMap(it => subOf(it.ch).pages(it.ch)))];
+    /* How last week went, from the plan as it stood then */
+    const lm = addDays(mon, -7), lw = lm >= PLAN_START && S.attempts.length ? weekPlan(lm)[0] : null, atMon = chaptersAt(Date.parse(mon + 'T00:00:00')), lwDone = lw ? lw.items.filter(it => itemDone(it, atMon)).length : 0;
+    const row = it => { const s = subOf(it.ch), c = it.c, next = w.items.find(x => !x.done) === it, mk = Math.round(MARKS[it.ch]);
+      return `<li class="wki${it.done ? ' done' : ''}" style="--c:var(--${s.id})"><span class="wkdot" aria-hidden="true">${it.done ? ICON.tick : ''}</span><div><h3>${esc(CHAPTERS[it.ch])}</h3><p class="small mute">${esc(s.name)}, chapter ${chNo(it.ch)}. About ${mk} mark${mk === 1 ? '' : 's'}. ${it.kind === 'cover' ? it.done ? 'Covered.' : `${c.seen} of ${c.goal} skills tried, about ${Math.max(10, Math.round(c.need * 2.5 / 5) * 5)} min to go.` : it.done ? `Now at ${c.m} of 100.` : `Covered but weak: ${c.m} of 100, aim for 60.`}</p></div>
+        <div class="row"><button class="btn${next ? ' primary' : ''}" data-cover="${it.ch}"${guardian ? ' disabled' : ''}>Practise<span class="sr"> ${esc(CHAPTERS[it.ch])}</span></button><button class="btn" data-open="${it.ch}">Notes<span class="sr"> for ${esc(CHAPTERS[it.ch])}</span></button></div></li>`; };
+    const goal = (n, of, t) => `<li class="${n >= of ? 'on' : ''}"><b>${Math.min(n, of)} of ${of}</b><span>${t}</span></li>`;
+    const names = x => { const by = {}; x.items.forEach(it => (by[subOf(it.ch).id] = by[subOf(it.ch).id] || []).push(CHAPTERS[it.ch])); return bySoon().filter(s => by[s.id]).map(s => [s.id, by[s.id]]).map(([id, cs]) => `<p class="wkl" style="--c:var(--${id})"><b>${esc(SUBJECTS[id].name)}</b> ${cs.map(esc).join(', ')}</p>`).join(''); };
+    const ahead = weeks.slice(1).map(x => { const [k, l] = weekKind(x);
+      return `<li class="wk ${k}"><div class="wkh"><h3>${span(x.mon, x.sun)}</h3><span class="tag">${esc(l)}</span></div><div class="wkb">
+        ${x.items.length ? names(x) : x.learn ? '<p>Your weakest chapters, picked from your answers when the week starts.</p>' : ''}
+        ${!x.learn && !x.papers.some(p => p.sub === x.focus) ? `<p>${esc(x.focus.name)}: reference sheets, formulas and open mistakes. No full paper this close to the exam.</p>` : ''}
+        ${x.papers.length ? `<p>${papersTxt(x)}${x.learn ? '' : ' Then the weakest chapters from your answers.'}</p>` : ''}
+        ${x.exams.map(s => `<p class="wkx" style="--c:var(--${s.id})">${ICON.goal}<span><b>${esc(s.name)} board paper</b>, ${dayName(examDate(s))}, 10:30 am</span></p>`).join('')}
+        ${x.notes.filter(n => !shown.includes(n)).map(n => `<p class="small mute">${n.t}</p>`).join('')}
+        <p class="small mute">${weekTime(x)}</p></div></li>`; }).join('');
+    const recipe = lightNow ? `<b>${P.light} minutes is enough today:</b> five for the warm-up, ${lightMain(P)} on one chapter, ten for one written answer.` : `<b>${weekTime(w)[0].toUpperCase() + weekTime(w).slice(1)}.</b> The Today page splits it into three steps.`;
+    app.innerHTML = `<div class="pagehead"><div><h1>Week by week</h1><p>${met === all.length ? 'Every chapter is covered. From here it is weak spots and full papers.' : today > P.finish ? `${all.length - met} chapters are still to be covered. They come first in each subject's weeks, next to the full papers.` : `Every chapter covered by ${fmtDate(Date.parse(P.finish + 'T12:00:00'))}, then full papers up to each exam. The plan follows your answers, and what is left over moves into the next week.`}</p></div></div>
+      <div class="wkmet"><p><b>${met} of ${all.length}</b> chapters covered <span class="small mute">at least two thirds of the skills tried, all four subjects</span></p><span class="pbar-track" aria-hidden="true"><i style="width:${100 * met / all.length}%"></i></span></div>
+      <section class="card wknow"><div class="wkh"><h2>This week, ${span(w.mon, w.sun)}</h2><span class="tag ${kind}">${esc(label)}</span></div>
+        <p>${recipe}</p>${w.heavy ? `<p class="small mute">This is a heavy pace. A later finish date below makes the weeks lighter.</p>` : ''}
+        ${w.exams.map(s => `<p class="wkx" style="--c:var(--${s.id})">${ICON.goal}<span><b>${esc(s.name)} board paper</b>, ${dayName(examDate(s))}, 10:30 am</span></p>`).join('')}
+        ${w.items.length ? `<ol class="wkitems">${w.items.map(row).join('')}</ol>` : '<p class="mute">No chapter is waiting this week. Use the time for papers and your open mistakes.</p>'}
+        <ul class="wkgoals">${goal(I.weekDone, dayGoal, 'study days')}${goal(wr, wrGoal, 'written answers')}${w.papers.map(p => goal(papersIn(p.sub, w), p.n, `full ${esc(p.sub.name)} paper${p.n > 1 ? 's' : ''}`)).join('')}</ul>
+        ${lw && lw.items.length ? `<p class="small mute">${lwDone === lw.items.length ? `Last week: all ${lwDone} chapters done.` : lwDone ? `Last week: ${lwDone} chapter${lwDone > 1 ? 's' : ''} done. The rest is spread over the weeks ahead.` : 'Chapters from last week are not lost: they are spread over the weeks ahead.'}</p>` : ''}
+        ${shown.map(n => `<p class="wknote">${n.t}</p>`).join('')}
+        ${sheets.length ? `<div class="wkoff"><p class="small"><b>No internet on the way?</b> Questions and notes work offline once this site has been opened on the device. Reference sheets need saving first.</p><button class="btn" id="wk-save">Save ${sheets.length} sheet pages</button></div>` : ''}</section>
+      ${ahead ? `<h2>The weeks ahead</h2><ol class="wks">${ahead}</ol>` : ''}
+      <details class="card wkset"><summary><b>Change the plan</b> <span class="small mute">light days and finish date</span></summary><form id="wk-form"><div class="flds">
+        <label class="fld">Light days from<input type="date" id="wk-from" value="${P.from}"></label><label class="fld">to<input type="date" id="wk-to" value="${P.to}"></label>
+        <label class="fld">Time on a light day<select id="wk-light"><option value="30"${P.light === 30 ? ' selected' : ''}>30 minutes</option><option value="45"${P.light === 45 ? ' selected' : ''}>45 minutes</option></select></label>
+        <label class="fld">Cover every chapter by<input type="date" id="wk-fin" value="${P.finish}" required></label></div>
+        <p class="small mute">Leave both light dates empty for no light days. Exam dates are in Settings.</p><button class="btn primary" type="submit">Save the plan</button></form></details>
+      <p class="small mute">How chapters are ordered: marks still to gain for the time needed, with the subjects taking turns. This is our plan, not a CBSE one. School work and homework come on top.</p>`;
+    app.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openChapter(+b.dataset.open)));
+    app.querySelectorAll('[data-cover]').forEach(b => b.addEventListener('click', () => { const ch = +b.dataset.cover; if (subOf(ch) !== SUB) { SUB = subOf(ch); S.subject = SUB.id; LEAVES = allLeaves(); } startSession(coverItems(ch, 10), 'Ch ' + chNo(ch) + ' practice'); }));
+    bindSaveSheets(sheets);
+    $('#wk-form').addEventListener('submit', async e => {
+      e.preventDefault(); const f = $('#wk-from').value, t = $('#wk-to').value, none = !f && !t, first = bySoon().map(examDate).filter(d => d && d >= today)[0];
+      if (!none && (!f || !t || f > t)) return toast('Check the light days: the first date must come before the last.');
+      if (first && $('#wk-fin').value >= first) return toast('Choose a finish date before the first paper.');
+      const p = { from: none ? '' : f, to: none ? '' : t, light: +$('#wk-light').value, finish: $('#wk-fin').value, u: Date.now() };
+      if (guardian) { const ok = SYNC && SYNC.saveAdapt ? await SYNC.saveAdapt(Object.assign({}, ADAPT, { plan: p })) : false; if (!ok) return toast('Could not save. Check the connection and try again.'); setAdapt(Object.assign({}, ADAPT, { plan: p, at: Date.now() })); toast('Saved. It applies on the student\'s next sync.'); }
+      else { S.profile.plan = p; S.profile.u = Date.now(); save(); toast('Plan updated'); }
+      render(); window.scrollTo(0, 0);
+    });
+  }
+  /* Reference sheets are pictures, saved for offline use only when opened. This saves the ones for the light weeks in one go. */
+  async function bindSaveSheets(urls) {
+    const b = $('#wk-save'); if (!b) return;
+    const missing = async () => { if (!window.caches) return urls; const r = await Promise.all(urls.map(u => caches.match(u))); return urls.filter((u, i) => !r[i]); };
+    const saved = () => { if (!b.isConnected) return; b.disabled = true; b.textContent = 'Sheets saved on this device'; };
+    try { if (!(await missing()).length) return saved(); } catch (e) { return; }
+    b.addEventListener('click', async () => {
+      b.disabled = true; b.textContent = 'Saving';
+      try { for (const u of await missing()) { const r = await fetch(u); if (!r.ok) throw new Error(u); await (await caches.open('sz-sheets-1')).put(u, r); } saved(); toast('Saved. The sheets now open without internet.'); }
+      catch (e) { b.disabled = false; b.textContent = 'Try again'; toast('Not all sheets were saved. Check the connection and try again.'); }
+    });
+  }
+
   /* What is working: only things the answer log can prove. Nothing here is general praise. */
   function wins(sub) {
     const now = Date.now(), wk = now - 7 * DAY, out = [], act = S.attempts.filter(a => subOf(a.ch) === sub && a.t >= wk && !isExtra(a));
@@ -1961,7 +2158,7 @@ Mistakes: ${MIS().filter(m => m.status !== 'closed').length} open, ${MIS().filte
     const lock = guardian ? ' disabled' : '', theme = (() => { try { return localStorage.getItem('sz-theme') || 'auto'; } catch (e) { return 'auto'; } })();
     app.innerHTML = `<div class="pagehead"><div><h1>Settings</h1><p>Changes save as you make them.</p></div></div><div class="settings">
       <section class="card"><h2>Account and sync</h2><div id="syncbox">${syncBox()}</div></section>
-      <section class="card"><h2>Exam dates and school marks</h2><p class="small mute">The daily plan, revision dates and score estimate all use these. School marks count as full until you know them.</p>
+      <section class="card"><h2>Exam dates and school marks</h2><p class="small mute">The daily plan, week plan, revision dates and score estimate all use these. School marks count as full until you know them. Light days and the finish date are under <button class="btn link" data-view-go="weeks">Week plan</button>.</p>
         <div class="dates">${bySoon().map(s => `<fieldset><legend>${esc(s.name)}</legend><label>Exam date<input type="date" data-exd="${s.id}" value="${esc(examDate(s) || '')}"${lock}></label><label>${s.id === 'math' ? 'Internal' : 'Practical'} marks, out of ${100 - s.total}<input type="number" class="inmk" data-sub="${s.id}" min="0" max="${100 - s.total}" step="1" inputmode="numeric" value="${internalOf(s)}"${lock}></label></fieldset>`).join('')}</div></section>
       <section class="card"><h2>Practice</h2>
         <p><label class="chk"><input type="checkbox" id="set-g"${S.guided ? ' checked' : ''}${lock}> In numericals, ask for the formula first</label></p>
@@ -2001,6 +2198,7 @@ Mistakes: ${MIS().filter(m => m.status !== 'closed').length} open, ${MIS().filte
       <section class="card"><h2>What is an estimate</h2><ul>
         <li><b>Board score estimate:</b> worked out from your answers here. It is a guide for planning, not a prediction from CBSE.</li>
         <li><b>Practice marks:</b> on-screen marks copy the CBSE step-marking method. Written answers are marked by you, so ask a teacher to mark a few as a check.</li>
+        <li><b>Week plan:</b> our order for the chapters and papers, worked out from marks and your answers. Your school's plan comes first where the two differ.</li>
         <li><b>"Board: High" labels:</b> our reading of unit marks and of what recent papers keep asking.</li>
         <li><b>Marks per chapter:</b> CBSE gives marks per unit. The split between chapters of a unit is ours.</li></ul></section>
       <section class="card"><h2>Copyright and thanks</h2><p>Copyright in the original papers and marking schemes belongs to the Central Board of Secondary Education (CBSE), <a href="https://www.cbse.gov.in" target="_blank" rel="noopener">www.cbse.gov.in</a>. NCERT books belong to NCERT. The site uses KaTeX (MIT licence), Firebase (Apache 2.0) and the IBM Plex typefaces, renamed after subsetting (SIL Open Font Licence).</p></section>
@@ -2023,15 +2221,17 @@ Mistakes: ${MIS().filter(m => m.status !== 'closed').length} open, ${MIS().filte
     const n = Object.assign({ weak: 'normal', ease: 3 }, o || {});
     if (!WEAK_TEXT[n.weak]) n.weak = 'normal';
     n.ease = Math.min(5, Math.max(2, n.ease | 0 || 3));
-    const changed = JSON.stringify(n) !== JSON.stringify(ADAPT);
+    if (n.plan) n.plan = Object.assign(cleanPlan(n.plan), { u: +n.plan.u || 0 });
+    const newPlan = JSON.stringify(n.plan) !== JSON.stringify(ADAPT.plan), changed = JSON.stringify(n) !== JSON.stringify(ADAPT);
     ADAPT = n; try { localStorage.setItem(ADAPT_KEY, JSON.stringify(ADAPT)); } catch (e) {}
     if (changed && $('#adaptset') && !document.activeElement.closest('#adaptset')) { $('#adaptset').innerHTML = adaptSettings(); bindAdapt(); }
+    if (newPlan && S.profile.name && (view === 'home' || view === 'weeks') && !(document.activeElement && document.activeElement.closest('#wk-form'))) render();
   }
   function bindAdapt() {
     const b = $('#ad-save'); if (!b) return;
     $('#ad-weak').addEventListener('change', e => { $('#ad-note').textContent = WEAK_TEXT[e.target.value]; });
     b.addEventListener('click', async () => {
-      const o = { weak: $('#ad-weak').value, ease: +$('#ad-ease').value };
+      const o = { weak: $('#ad-weak').value, ease: +$('#ad-ease').value, plan: ADAPT.plan };
       b.disabled = true;
       const ok = SYNC && SYNC.saveAdapt ? await SYNC.saveAdapt(o) : false;
       b.disabled = false;

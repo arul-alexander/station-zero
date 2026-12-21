@@ -8,6 +8,8 @@ Made by a family for one student. Not affiliated with or endorsed by CBSE or NCE
 
 `app.js` opens on Today: a warm-up of five questions, a main session, and one written answer marked against value points. Any practice counts towards the plan, so a full past paper completes it. Everything on the plan is worked out from the answer log, so every device agrees.
 
+The week plan (`#/weeks`) spreads the chapters not yet covered over the weeks up to a finish date, with fewer on light days, and then sets full papers up to each exam. The list of a week depends only on answers given before its Monday, so it holds still while the week runs. Defaults are in `PLAN0` in `app.js`; the student or a guardian can change them on the page. The main session on Today draws on the chapter of the week.
+
 ## Files
 
 - `index.html`, `style.css`: page shell and design (light and dark themes, phone to desktop, print).

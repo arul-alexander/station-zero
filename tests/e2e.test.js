@@ -34,7 +34,7 @@ const oldHistory = days => {
     },
     async oldProgress() {
       const p = await page(DESK, 25), before = await state(p);
-      for (const v of ['today', 'plan', 'chapters', 'chapter/3', 'papers', 'mistakes', 'progress', 'progress/strengths', 'progress/activity', 'settings', 'about']) { await at(p, v); await p.waitForTimeout(60); }
+      for (const v of ['today', 'weeks', 'plan', 'chapters', 'chapter/3', 'papers', 'mistakes', 'progress', 'progress/strengths', 'progress/activity', 'settings', 'about']) { await at(p, v); await p.waitForTimeout(60); }
       const S = await state(p); ok(S.attempts.length === p.seeded && JSON.stringify(S.attempts) === JSON.stringify(before.attempts) && JSON.stringify(S.srs) === JSON.stringify(before.srs) && JSON.stringify(S.mistakes) === JSON.stringify(before.mistakes), `all ${p.seeded} answers from an older version are kept, untouched, after opening every screen`);
       await at(p, 'mistakes'); await p.waitForTimeout(60); ok(!/GONE/.test(await p.innerText('main')), 'a question that no longer exists does not show up or break a page');
       await at(p, 'today'); await p.waitForSelector('.streak'); ok(+(await p.innerText('.streak b')) >= 7, 'study streak counts days from the older history'); return p;
@@ -92,26 +92,49 @@ const oldHistory = days => {
       const p = await page(DESK, 15), S0 = await state(p); await p.evaluate(() => localStorage.removeItem('stationzero.v1'));
       await p.route('**/sync.js', async r => { const res = await r.fetch(); r.fulfill({ response: res, body: await res.text() + `;SZSync.init = h => { SZSync.ready = true; SZSync.user = { email: 'guardian@example.com' }; SZSync.status = 'guardian'; SZSync.lastSync = () => Date.now(); setTimeout(() => h.onGuardian(${JSON.stringify(S0)}, Date.now()), 30); };` }); });
       await p.reload(); await p.waitForSelector('.ptabs'); ok(/Guardian view/.test(await p.innerText('#gbanner')), 'a guardian lands on the progress page, marked read-only');
-      for (const v of ['today', 'plan', 'papers', 'mistakes', 'progress/activity', 'settings', 'about']) { await at(p, v); await p.waitForTimeout(50); }
+      for (const v of ['today', 'weeks', 'plan', 'papers', 'mistakes', 'progress/activity', 'settings', 'about']) { await at(p, v); await p.waitForTimeout(50); }
       await at(p, 'today'); await p.waitForSelector('.plan'); ok(await p.isDisabled('[data-step=warm]'), 'a guardian cannot start practice'); await at(p, 'settings'); await p.waitForSelector('.settings'); ok(await p.isDisabled('[data-exd=phy]') && await p.isVisible('#ad-save'), 'a guardian cannot change exam dates but can set how practice adapts');
+      await p.evaluate(() => { SZSync.saveAdapt = async o => { window.sentPlan = o; return true; }; }); await at(p, 'weeks'); await p.click('.wkset summary'); await p.fill('#wk-fin', '2027-01-20'); await p.click('#wk-form button'); await p.waitForFunction(() => window.sentPlan);
+      ok(await p.isDisabled('[data-cover] >> nth=0') && (await p.evaluate(() => sentPlan.plan.finish === '2027-01-20' && sentPlan.weak === 'normal')) && /20 Jan/.test(await p.innerText('.pagehead')), 'a guardian can change the week plan for the student, and only that');
       ok((await state(p)) === null, 'nothing of the student is written to the guardian\'s device'); return p;
     },
     async signIn() {
       const p = await page(PHONE); await p.route('**/sync.js', async r => { const res = await r.fetch(); r.fulfill({ response: res, body: await res.text() + `;SZSync.init = h => { window.H = h; SZSync.ready = true; };` }); });
       await p.reload(); await p.waitForSelector('#g-in0'); await p.fill('#s-name', 'Asha'); await p.evaluate(() => { SZSync.status = 'off'; H.onStatus(); }); ok(await p.inputValue('#s-name') === 'Asha', 'a name being typed survives sign-in finishing in the background');
       await p.evaluate(() => { SZSync.user = { email: 'student@example.com' }; SZSync.lastSync = () => Date.now(); SZSync.status = 'syncing'; H.onStatus(); }); ok(/Restoring/.test(await p.innerText('#g-in0')), 'signing in on a new device says the progress is being restored');
-      await p.evaluate(() => { const S = H.getState(); S.profile.name = 'Asha'; SZSync.status = 'synced'; H.onStatus(); }); await p.waitForSelector('.plan'); ok(true, 'restored progress opens the daily plan'); return p;
+      await p.evaluate(() => { const S = H.getState(); S.profile.name = 'Asha'; SZSync.status = 'synced'; H.onStatus(); }); await p.waitForSelector('.plan'); ok(true, 'restored progress opens the daily plan');
+      await p.evaluate(() => H.setAdapt({ weak: 'strong', ease: 3, plan: { from: '', to: '', light: 30, finish: '2027-01-15', u: Date.now(), extra: '<b>' } })); await at(p, 'weeks'); await p.waitForSelector('.wknow'); ok(/15 Jan/.test(await p.innerText('.pagehead')) && !/extra/.test(await p.evaluate(() => localStorage.getItem('sz-adapt'))), 'a plan set by a guardian reaches the student'); return p;
     },
     /* The whole site from the service worker alone: the server is out of reach, and sheets saved by an older release are kept */
     async offline() {
       const c = await b.newContext({ viewport: DESK }), p = await c.newPage(); p.setDefaultTimeout(15000); p.errors = []; p.on('pageerror', e => p.errors.push(e.message)); await p.goto(URL);
       await p.evaluate(async () => { const o = await caches.open('sz-v77'); await o.add('ref/ch01-1.jpg'); await o.add('app.js'); await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready; });
-      await p.waitForFunction(async () => { const k = await caches.keys(); return k.length === 2 && !k.includes('sz-v77'); }); await p.reload(); await p.waitForSelector('#s-name'); await c.setOffline(true);
+      await p.waitForFunction(async () => { const k = await caches.keys(); return k.length === 2 && !k.includes('sz-v77'); }); await p.reload(); await p.waitForSelector('#s-name');
+      await p.evaluate(() => localStorage.setItem('stationzero.v1', JSON.stringify({ v: 1, profile: { name: 'Asha', plan: { from: '2026-01-01', to: '2027-02-10', light: 30, finish: '2027-01-31', u: 1 } }, attempts: [], srs: {}, mistakes: {}, sessions: [], tests: [] }))); await p.goto(URL + '#/weeks'); await p.reload();
+      await p.waitForSelector('#wk-save'); const sheets = +(await p.innerText('#wk-save')).match(/\d+/)[0]; await p.click('#wk-save'); await p.waitForFunction(() => /Sheets saved/.test(document.querySelector('#wk-save').innerText)); await p.evaluate(() => localStorage.clear()); await p.goto(URL); await p.waitForSelector('#s-name'); await c.setOffline(true);
       await p.reload(); await p.fill('#s-name', 'Asha'); await p.click('#f-setup button[type=submit]'); await p.waitForSelector('.plan'); ok(true, 'offline, the site opens and shows the daily plan');
       ok(await p.evaluate(() => fetch('ref/ch01-1.jpg').then(r => r.ok, () => false)), 'a reference sheet saved by an older release still opens offline');
+      ok(sheets > 0 && await p.evaluate(async () => (await (await caches.open('sz-sheets-1')).keys()).length) >= sheets, 'the sheets of the light weeks can be saved in one go');
       ok(await p.evaluate(async () => { await document.fonts.ready; return document.fonts.check('16px "Board Ready Sans"'); }), 'fonts load offline');
       for (const s of ['chem', 'math', 'cs', 'phy']) { await p.click(`#subj [data-sub=${s}]`); await p.click('[data-step=warm]'); await p.waitForSelector('#work'); ok(!/\\\(|undefined/.test(await p.innerText('#work')), `offline, a ${s} question opens and formulas are drawn`); await at(p, 'today'); await p.waitForSelector('.plan'); }
       return p;
+    },
+    async weeks() {
+      const c = await b.newContext({ viewport: PHONE, serviceWorkers: 'block' }), p = await c.newPage(); p.setDefaultTimeout(8000); p.errors = []; p.on('pageerror', e => p.errors.push(e.message));
+      const when = d => p.clock.setFixedTime(new Date(d)), open = async h => { await p.goto(URL + '#/' + h); await p.reload(); await p.waitForSelector('main h1'); }, list = () => p.$$eval('.wki h3', x => x.map(e => e.textContent));
+      await when('2026-12-22T09:00:00'); await p.goto(URL); await p.evaluate(oldHistory, 12); await open('weeks');
+      const first = await list(); ok(/Light week/.test(await p.innerText('.wknow')) && first.length >= 1 && first.length <= 4, 'a light week asks for half an hour a day and at most four chapters');
+      const named = await p.$$eval('.wkl', x => x.map(e => e.textContent.replace(/^(Physics|Chemistry|Maths|Computer Science) /, '')).join(', ')); ok((named + ', ' + first.join(', ')).length > 600, 'the weeks ahead name the chapters that are left');
+      await open('today'); ok((await p.getAttribute('.len.on', 'data-len')) === '15' && /This week's chapters/.test(await p.innerText('.week')), 'the main session is 15 minutes on a light day, and Today lists the chapters of the week');
+      await p.click('[data-step=main]'); await p.waitForSelector('#work'); const its = await p.evaluate(() => { const o = JSON.parse(localStorage.getItem('stationzero.v1.open') || '[]')[0]; return o ? o.items : []; });
+      ok(!its.length || its.filter(x => /This week's chapter/.test(x.why)).length >= Math.min(3, its.length / 3), 'the main session draws on the chapter of the week');
+      await p.evaluate(() => { const S = JSON.parse(localStorage.getItem('stationzero.v1')), seen = {}, now = Date.now(); for (const q of SZQ) { const k = q.ch + ':' + q.leaf + ':' + (q.skill || 'concept'); if (q.ch !== 8 || seen[k]) continue; seen[k] = 1; S.attempts.push({ id: 'w' + k, t: now - 1000, qid: q.id, seed: 5, leaf: k, ch: 8, skill: q.skill, diff: 2, correct: true, partial: 0, hints: 0, tries: 1, ms: 30000, mode: 'Daily practice', sid: now }); } localStorage.setItem('stationzero.v1', JSON.stringify(S)); });
+      await open('weeks'); const again = await list(); ok(JSON.stringify(again) === JSON.stringify(first), 'the list of a week holds still while its chapters are being done'); if (first.includes('Electromagnetic Waves')) ok(/Covered/.test(await p.innerText('.wki.done')), 'a chapter is ticked once two thirds of its skills are tried');
+      await when('2027-01-12T09:00:00'); await open('weeks'); ok(/Finish the syllabus/.test(await p.innerText('.wknow')) && (await list()).length > 4, 'full weeks carry more chapters');
+      await when('2027-02-10T09:00:00'); await open('weeks'); ok(/Physics papers/.test(await p.innerText('.wknow')) && /full Physics papers/.test(await p.innerText('.wkgoals')), 'before the Physics exam the week is built on full papers');
+      await when('2027-04-10T09:00:00'); await open('weeks'); ok(/last paper is behind you/.test(await p.innerText('main')), 'after the last exam the plan ends cleanly'); await open('today'); await p.waitForSelector('.plan');
+      await when('2026-12-22T09:00:00'); await open('weeks'); await p.click('.wkset summary'); await p.fill('#wk-from', ''); await p.fill('#wk-to', ''); await p.fill('#wk-fin', '2027-01-24'); await p.click('#wk-form button'); await p.waitForFunction(() => !/Light week/.test(document.querySelector('.wknow').innerText));
+      const S = await state(p); ok(S.profile.plan.finish === '2027-01-24' && S.profile.plan.from === '' && /24 Jan/.test(await p.innerText('.pagehead')), 'the plan can be changed and is saved with the profile'); return p;
     },
     async navigation() {
       const p = await page(DESK, 10); await p.click('#nav [data-view=chapters]'); await p.click('.cell >> nth=2'); ok(/#\/chapter\/3$/.test(p.url()), 'a chapter has its own address'); await p.reload(); ok(/Current Electricity/.test(await p.innerText('h1')), 'a reload stays on the chapter'); await p.goBack(); await p.waitForSelector('.heat'); ok(true, 'the back button returns to the chapter list');

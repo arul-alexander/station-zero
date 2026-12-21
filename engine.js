@@ -117,15 +117,19 @@
     return { error: 'Calculation error', conf: 'Possible' };
   }
 
-  /* Parse a number typed by a student: 2.5e-3, 2.5x10^-3, 2.5*10^-3, 2.5 × 10^-3, 2.5×10-3 */
+  /* Parse a number typed by a student: 2.5e-3, 2.5x10^-3, 2.5*10^-3, 2.5 × 10^-3, 2.5×10-3, 2.5×10⁻³, 100, 3/4.
+     A bare whole number is always read as written: 100 is one hundred. Only 10^3, 10-3 and 10⁻³ mean a power of ten. */
+  const SUPS = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁻': '-', '⁺': '+' };
   function parseNum(s) {
     if (s == null) return NaN;
-    s = String(s).trim().replace(/\s+/g, '').replace(/[×xX*]/g, '*').replace(/−/g, '-').replace(/,/g, '');
-    let m = s.match(/^([+-]?\d*\.?\d+)\*10\^?\(?([+-]?\d+)\)?$/);
-    if (m) return parseFloat(m[1]) * Math.pow(10, parseInt(m[2], 10));
-    m = s.match(/^10\^?\(?([+-]?\d+)\)?$/);
-    if (m) return Math.pow(10, parseInt(m[1], 10));
+    s = String(s).trim().replace(/[⁻⁺⁰¹²³⁴-⁹]+/g, m => '^' + [...m].map(c => SUPS[c]).join('')).replace(/\s+/g, '').replace(/[×xX*]/g, '*').replace(/[−–]/g, '-').replace(/,/g, '');
     if (/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i.test(s)) return parseFloat(s);
+    let m = s.match(/^([+-]?\d*\.?\d+)\*(10+)$/);
+    if (m) return parseFloat(m[1]) * parseFloat(m[2]);
+    m = s.match(/^([+-]?\d*\.?\d+)\*10\^?\(?([+-]?\d+)\)?$/);
+    if (m) return parseFloat(m[1]) * Math.pow(10, parseInt(m[2], 10));
+    m = s.match(/^([+-]?)10(?:\^\(?([+-]?\d+)\)?|([+-]\d+))$/);
+    if (m) return (m[1] === '-' ? -1 : 1) * Math.pow(10, parseInt(m[2] || m[3], 10));
     /* Fractions for Maths answers: 3/4, -5/2, 1.5/3 */
     m = s.match(/^([+-]?(?:\d+\.?\d*|\.\d+))\/([+-]?(?:\d+\.?\d*|\.\d+))$/);
     if (m && parseFloat(m[2]) !== 0) return parseFloat(m[1]) / parseFloat(m[2]);
